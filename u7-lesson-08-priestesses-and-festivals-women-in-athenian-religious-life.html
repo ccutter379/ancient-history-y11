@@ -768,6 +768,33 @@ html:not(.read) .read-only{display:none !important;}
 @media (max-width:900px){ .u7l08-plan li{grid-template-columns:8.4em 1fr;} }
 @media (max-height:820px){ html:not(.read) .u7l08-dense .u7l08-plan li{font-size:calc(var(--fs-body)*.76);} }
 .u7l08-wq .mk2, .u7l08-q .mk2{display:inline-block; margin-left:.4em; padding:0 .5em; border:1px solid var(--deep); border-radius:999px; font-size:.82em; color:var(--deep); font-weight:700; white-space:nowrap;}
+
+/* ---- Life Skills task slide */
+.u7l08-lspics{display:grid; grid-template-columns:repeat(var(--n,2),minmax(0,1fr)); gap:clamp(8px,1vw,14px); margin:0;}
+.u7l08-lspics figure{margin:0;}
+.u7l08-lspics img{display:block; width:100%; height:26vh; object-fit:contain; background:var(--surface-2); border-radius:10px;}
+.u7l08-lspics figcaption{font-size:var(--fs-chrome); color:var(--slate); margin-top:.3em; line-height:1.3;}
+.u7l08-lspics figcaption b{color:var(--deep);}
+.u7l08-lsbank{display:flex; flex-wrap:wrap; gap:.4em; margin-bottom:.3em;}
+.u7l08-lsbank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.1em .7em;
+  background:var(--w-keyterm); font-size:calc(var(--fs-body)*.9); font-weight:600;}
+.u7l08-lsbank.words span{border-radius:8px; color:var(--ink); border-color:var(--rule); background:var(--surface); font-weight:600;}
+.u7l08-ls .u7l08-lspics + *{margin-top:.2em;}
+@media (max-width:900px){ .u7l08-lspics img{height:auto; max-height:34vh;} }
+@media (max-height:820px){
+  html:not(.read) .u7l08-dense.u7l08-ls{gap:8px;}
+  html:not(.read) .u7l08-dense.u7l08-ls h2{font-size:calc(var(--fs-h2)*.8);}
+  html:not(.read) .u7l08-ls .u7l08-lspics img{height:19vh;}
+  html:not(.read) .u7l08-ls .u7l08-lspics figcaption{font-size:calc(var(--fs-chrome)*.88); margin-top:.15em;}
+  html:not(.read) .u7l08-ls .u7l08-lsbank span{font-size:calc(var(--fs-body)*.72); padding:.05em .6em;}
+  html:not(.read) .u7l08-dense.u7l08-ls .card{padding:8px 14px;}
+  html:not(.read) .u7l08-dense.u7l08-ls .src{padding:8px 14px;}
+  html:not(.read) .u7l08-dense.u7l08-ls .src .quote.sm{font-size:calc(var(--fs-body)*.66); line-height:1.32;}
+  html:not(.read) .u7l08-dense.u7l08-ls .src .body, html:not(.read) .u7l08-dense.u7l08-ls .src .prov{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
+  html:not(.read) .u7l08-dense.u7l08-ls .card .body, html:not(.read) .u7l08-dense.u7l08-ls .note .body{font-size:calc(var(--fs-body)*.7); line-height:1.32;}
+  html:not(.read) .u7l08-dense.u7l08-ls .note{padding:.35em .8em;}
+  html:not(.read) .u7l08-dense.u7l08-ls .stack{gap:8px;}
+}
 </style>
 </head>
 <body>
@@ -892,7 +919,7 @@ html:not(.read) .read-only{display:none !important;}
     <div class="tbl-scroll"><table class="tbl compact">
       <tr><th>Content terms</th><th>Meaning</th></tr>
       <tr><td>Priestess / peplos</td><td>A woman who served a deity in public office / the robe woven for Athena’s statue.</td></tr>
-      <tr><td>Thesmophoria</td><td>A festival of Demeter for women only. The evidence suggests it was for citizen wives; non-citizen and unmarried women appear not to have taken part.</td></tr>
+      <tr><td>Thesmophoria</td><td>A festival of Demeter for women only: men were not allowed to take part, and married citizen women were placed in charge of it (Kane, 1992).</td></tr>
       <tr><td>Stele (plural stelai)</td><td>An upright stone slab, often a grave marker with a relief and an inscription.</td></tr>
       <tr><th>Added today</th><th>Meaning</th></tr>
       <tr><td>By lot</td><td>Chosen by drawing lots, not by vote or by family. Athens used it for offices in the democracy.</td></tr>
@@ -960,8 +987,8 @@ html:not(.read) .read-only{display:none !important;}
       <p class="body">At the Great Panathenaia, every four years, Athens gave Athena’s old wooden statue a new robe, the peplos. Olga Palagia (2008) argues that priestesses and young girls (the arrhephoroi) set up the loom, and that girls of marriageable age from leading families wove it. The evidence for the weaving girls is from inscriptions of the late 2nd and 1st centuries BCE, but she says it may well reflect Classical practice.</p>
       <p class="body small">The idea is Palagia’s; the wording is ours.</p></div>
     <div class="card"><div class="k">The Thesmophoria · a festival of Demeter</div>
-      <p class="body">A festival of Demeter and her daughter Persephone, for women only. In Athens it ran for three days in autumn, and its rites were kept secret. Non-citizen and unmarried women appear not to have taken part.</p>
-      <p class="body small">The best evidence is partly a comedy that makes fun of it, Aristophanes’ <i>Thesmophoriazusae</i>, so details are uncertain.</p></div>
+      <p class="body">A festival of Demeter, for women only: men were not allowed to take part, and married citizen women were placed in charge of its conduct (Susan Kane, Penn Museum, 1992).</p>
+      <p class="body small">One source is a comedy that makes fun of it, Aristophanes’ <i>Thesmophoriazusae</i>, so details are uncertain.</p></div>
   </div>
   <p class="cue reveal">Two public religious roles: a priestess held an office; women and girls worked and took part in festivals.</p>
 </div>
@@ -978,7 +1005,7 @@ html:not(.read) .read-only{display:none !important;}
     <div class="row"><div class="cq">How was Lysimache’s case different?</div>
       <div class="nts reveal">priestess of Athena Polias, about 360 BCE statue base, partly restored <span class="sep">·</span> “sixty-four years” <span class="sep">·</span> by descent from a genos (Eteoboutadai, AIO) <span class="sep">·</span> private base: a family’s honour</div></div>
     <div class="row"><div class="cq">In which festivals did women act?</div>
-      <div class="nts reveal">peplos: loom set up by priestesses and young girls, woven by girls of leading families (Palagia, 2008; later evidence) <span class="sep">·</span> Thesmophoria for Demeter: women only; non-citizen and unmarried women appear not to have taken part <span class="sep">·</span> two roles: an office, and work in festivals</div></div>
+      <div class="nts reveal">peplos: loom set up by priestesses and young girls, woven by girls of leading families (Palagia, 2008; later evidence) <span class="sep">·</span> Thesmophoria for Demeter: women only; married citizen women in charge (Kane, 1992) <span class="sep">·</span> two roles: an office, and work in festivals</div></div>
   </div>
 </div>
 </section>
@@ -1051,7 +1078,7 @@ html:not(.read) .read-only{display:none !important;}
   <div class="split" style="--cols:1.35fr 1fr">
     <div class="stack">
     <div class="card accent"><div class="k">I do · watch</div>
-      <p class="body">Reading time is for <b>thinking, not writing</b>: deconstruct each question, read each source for its provenance first, then plan <b>one point per mark</b> (department advice), all in your head. For the new-syllabus HSC paper (first set in 2028 — the one you will sit), NESA says “3 hours plus 10 minutes reading time”, and in the HSC you may not write on or mark the paper during it.</p>
+      <p class="body">Reading time is for <b>thinking, not writing</b>: deconstruct each question, read each source for its provenance first, then plan <b>one point per mark</b> (department advice), all in your head. For the HSC paper for this syllabus, NESA says “3 hours plus 10 minutes reading time”, and in the HSC you may not write on or mark the paper during it.</p>
       <p class="u7l08-wq"><b>How reliable</b> is the Phanostrate stele as evidence of women’s work in Athens? <span class="mk2">4 marks</span> <span class="small">Practice source, from Lesson 7 · the plan written as one sentence, for this lesson; a full answer develops each point</span></p>
       <p class="quote sm model" data-booklet="model"><span class="match" data-step="m1">Phanostrate’s stele, set up about the middle of the 4th century BCE,</span> <span class="match" data-step="m2">calls her “Midwife (maia) and doctor (iatros)” and says “she caused pain to no-one”;</span> <span class="match" data-step="m3">it is probably reliable for how her skill was meant to be remembered,</span> <span class="match" data-step="m4">but it cannot show how many women did such work.</span></p>
       <div class="u7l08-moves">
@@ -1067,7 +1094,7 @@ html:not(.read) .read-only{display:none !important;}
     <div class="stack">
     <div class="card"><div class="k">We do · together</div>
       <p class="body">In pairs, <b>deconstruct today’s two questions out loud</b>: verb · topic · limits · do. Say what each asks you to do. <b>Don’t answer them.</b></p>
-      <p class="u7l08-q"><span class="nq">1 · <b>What</b> does the epitaph of Myrrhine <b>reveal</b> about the qualities Athenians valued in a priestess?</span> <span class="mk2">3 marks</span></p>
+      <p class="u7l08-q"><span class="nq">1 · According to its epitaph, <b>why</b> was Myrrhine a fitting priestess?</span> <span class="mk2">3 marks</span></p>
       <p class="u7l08-q"><span class="nq">2 · <b>How reliable</b> is Pliny’s note on Lysimache as evidence of women’s status in Athenian religion?</span> <span class="mk2">5 marks</span></p>
       <p class="qprompt">Cold call: what does each question ask you to do? Then check your deconstruction against the table that follows.</p>
     </div>
@@ -1080,15 +1107,15 @@ html:not(.read) .read-only{display:none !important;}
 <div class="wrap u7l08-dense">
   <p class="eyebrow">3 · Writing focus · We do · check your deconstruction</p>
   <h2>Today’s two questions: what does each ask you to do?</h2>
-  <p class="u7l08-q"><span class="nq">1 · <b>What</b> does the epitaph of Myrrhine <b>reveal</b> about the qualities Athenians valued in a priestess?</span> <span class="mk2">3 marks</span></p>
+  <p class="u7l08-q"><span class="nq">1 · According to its epitaph, <b>why</b> was Myrrhine a fitting priestess?</span> <span class="mk2">3 marks</span></p>
   <p class="u7l08-q"><span class="nq">2 · <b>How reliable</b> is Pliny’s note on Lysimache as evidence of women’s status in Athenian religion?</span> <span class="mk2">5 marks</span></p>
   <div data-veil="Deconstruct them first — then show the answers">
   <div class="tbl-scroll"><table class="tbl compact u7l08-dqt">
     <tr><th>Step</th><th>Question 1</th><th>Question 2</th></tr>
-    <tr class="reveal"><td>Verb</td><td><b>What … reveal</b>: not a word in NESA’s glossary, but a self-explanatory question. It asks what this source shows (its value for the question), not what was true of every priestess</td><td><b>How reliable … as evidence of</b>: also self-explanatory. It asks you to judge the source for this question: reliable for what, and not for what</td></tr>
-    <tr class="reveal"><td>Topic</td><td>the qualities valued in a priestess</td><td>women’s status in Athenian religion: their standing, not only what they did</td></tr>
-    <tr class="reveal"><td>Limits</td><td>the epitaph of Myrrhine only (about 410 BCE); “reveal” means what it shows, not every priestess</td><td>Pliny’s note only, not the inscription; judged for women’s status, not for every question</td></tr>
-    <tr class="reveal"><td>Do</td><td>3 marks: about three points (department advice), each tied to the epitaph’s own words</td><td>5 marks: a developed paragraph (department advice): provenance, value, purpose, a judgement of “reliable for … but not for …”, a limit</td></tr>
+    <tr class="reveal"><td>Verb</td><td><b>Why</b>: a self-explanatory question word, like “how” or “to what extent”; the nearest glossary verb is <i>explain</i>, NESA: ‘Relate cause and effect. Make the relationships between things evident. Provide why and/or how.’ It asks for the reasons the epitaph itself gives, not what was true of every priestess</td><td><b>How reliable … as evidence of</b>: also self-explanatory. It asks you to judge the source for this question: reliable for what, and not for what</td></tr>
+    <tr class="reveal"><td>Topic</td><td>the reasons the epitaph gives for Myrrhine being a fitting priestess</td><td>women’s status in Athenian religion: their standing, not only what they did</td></tr>
+    <tr class="reveal"><td>Limits</td><td>the epitaph of Myrrhine only (about 410 BCE); “why” means the reasons the epitaph itself gives for her being fitting, not why the epitaph was set up and not every priestess</td><td>Pliny’s note only, not the inscription; judged for women’s status, not for every question</td></tr>
+    <tr class="reveal"><td>Do</td><td>3 marks: about three reasons (department advice), each tied to the epitaph’s own words</td><td>5 marks: a developed paragraph (department advice): provenance, value, purpose, a judgement of “reliable for … but not for …”, a limit</td></tr>
   </table></div>
   </div>
 </div>
@@ -1105,9 +1132,9 @@ html:not(.read) .read-only{display:none !important;}
         <li class="reveal"><span class="num">2</span><span class="t">Read each source for its provenance</span><span class="d">Who made it, when, where and why. Then notice the words that answer each question.</span></li>
         <li class="reveal"><span class="num">3</span><span class="t">Plan one point per mark (department advice)</span><span class="d">Three points for the 3-mark question, five for the 5-mark question. Decide the order and your time: about 6 minutes and 12 minutes.</span></li>
       </ol>
-      <p class="small">NESA’s 2027 HSC student guide says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).” So practise it today: think only. In the first minute of writing time, mark the sources and jot your plan.</p>
+      <p class="small">NESA’s HSC student guide (<i>HSC Rules and Procedures</i>) says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).” So practise it today: think only. In the first minute of writing time, mark the sources and jot your plan.</p>
       <div class="card accent sm"><div class="k">The paper · two sources, two questions</div>
-        <p class="body"><b>1</b> · What does the epitaph of Myrrhine reveal about the qualities Athenians valued in a priestess? <b>(3 marks)</b></p>
+        <p class="body"><b>1</b> · According to its epitaph, why was Myrrhine a fitting priestess? <b>(3 marks)</b></p>
         <p class="body"><b>2</b> · How reliable is Pliny’s note on Lysimache as evidence of women’s status in Athenian religion? <b>(5 marks)</b></p></div>
     </div>
     <div class="card quiet sm"><div class="k">Support · a planning grid (fill it in in the first minutes of writing time)</div>
@@ -1139,7 +1166,7 @@ html:not(.read) .read-only{display:none !important;}
     <p class="quote sm">Far-shining memorial of Kallimachos’ daughter, who first tended (amphepoleuse) the temple of Nike. She had a name companion to (sunemporon) her good repute (eulogiai), as by divine fortune Myrrhine she was called in truth; she was first to tend the statue (?) (hedos) of Athena Nike, (chosen) by lot from all, Myrrhine by good fortune.</p>
     <p class="prov">A verse epitaph on a stele (a gravestone), found on the slope of Mount Hymettos, near Athens · trans. S. Lambert and R. Osborne, Attic Inscriptions Online · round brackets give the Greek word or the translators’ gloss · Nike = the goddess of victory, worshipped with Athena on the Acropolis</p>
   </div>
-  <div class="card accent sm"><div class="k">Question 1 · 3 marks</div><p class="body">What does the epitaph of Myrrhine reveal about the qualities Athenians valued in a priestess?</p></div>
+  <div class="card accent sm"><div class="k">Question 1 · 3 marks</div><p class="body">According to its epitaph, why was Myrrhine a fitting priestess?</p></div>
   <p class="u7l08-gloss">Words to know: <b>tended</b> = looked after (served) · <b>stele</b> = an upright gravestone · <b>by lot</b> = chosen by drawing lots · <b>epitaph</b> = words written on a gravestone.</p>
 </div>
 </section>
@@ -1149,7 +1176,7 @@ html:not(.read) .read-only{display:none !important;}
   <p class="eyebrow">3 · Timed source questions · the paper · Question 2</p>
   <h2>The paper: Pliny’s note on Lysimache</h2>
   <div class="src">
-    <div class="k">Source · Pliny the Elder, <i>Natural History</i> 34.76 · a Roman encyclopaedia, about 77 CE</div>
+    <div class="k">Source · Pliny the Elder, <i>Natural History</i> 34.76 · a Roman encyclopaedia, written before Pliny’s death in 79 CE</div>
     <p class="quote sm">Chæreas made statues of Alexander the Great and of his father Philip. Desilaüs made a Doryphoros and a wounded Amazon; and Demetrius a statue of Lysimache, who was priestess of Minerva sixty-four years. This statuary also made the Minerva, which has the name of Musica …</p>
     <p class="prov">Pliny the Elder (23–79 CE), a Roman author writing in Latin · this passage is in the book on metals, in a list of bronze statues and the sculptors who made them · Lysimache’s statue base is dated about 360 BCE (Attic Inscriptions Online), more than four centuries before · trans. J. Bostock and H. T. Riley (1855) · Minerva = the Roman name for Athena</p>
   </div>
@@ -1165,7 +1192,7 @@ html:not(.read) .read-only{display:none !important;}
   <div class="split" style="--cols:1.1fr 1fr">
     <div class="stack">
       <div class="card accent"><div class="k">Everyone</div>
-        <p class="body"><b>Question 1 · 3 marks</b> · What does the epitaph of Myrrhine reveal about the qualities Athenians valued in a priestess?</p>
+        <p class="body"><b>Question 1 · 3 marks</b> · According to its epitaph, why was Myrrhine a fitting priestess?</p>
         <p class="body"><b>Question 2 · 5 marks</b> · How reliable is Pliny’s note on Lysimache as evidence of women’s status in Athenian religion?</p>
         <ol class="body">
           <li>In the first minute, mark the sources and jot your plan: one point per mark (department advice).</li>
@@ -1178,7 +1205,7 @@ html:not(.read) .read-only{display:none !important;}
     <div class="stack">
       <div class="card quiet sm"><div class="k">Support</div><p class="body">Use your Notes 1 and 2 and fill in your planning grid in the first minutes. Word bank:</p>
         <div class="u7l08-bank"><span>priestess</span><span>by lot</span><span>genos</span><span>festival</span><span>provenance</span></div>
-        <p class="body">Frames: <span class="nq">“The epitaph reveals that …, because it says …”</span> · <span class="nq">“Pliny’s note is reliable for … but not for … because …”</span> Modality: <i>may · probably · suggests · shows</i></p></div>
+        <p class="body">Frames: <span class="nq">“According to the epitaph, she was a fitting priestess because it says …”</span> · <span class="nq">“Pliny’s note is reliable for … but not for … because …”</span> Modality: <i>may · probably · suggests · shows</i></p></div>
       <div class="card quiet"><div class="k">Your 20 minutes · time by marks (department advice)</div>
         <ol class="u7l08-plan">
           <li><span class="t">20:00 → 19:00</span><span><b>Mark</b> the sources and <b>jot</b> your plan</span></li>
@@ -1222,15 +1249,15 @@ html:not(.read) .read-only{display:none !important;}
   <p class="eyebrow">Check · marking guidance · after you have written · mark in another colour, then hand in</p>
   <h2>What a strong answer includes</h2>
   <div class="split" style="--cols:1fr 1.15fr">
-    <div class="note reveal" data-code="evidence" data-veil="Write first — then show what a strong answer to Question 1 includes"><div class="k">Question 1 · 3 marks · about three points, each tied to the epitaph’s words</div>
+    <div class="note reveal" data-code="evidence" data-veil="Write first — then show what a strong answer to Question 1 includes"><div class="k">Question 1 · 3 marks · about three reasons, each tied to the epitaph’s words</div>
       <ul class="body">
-        <li>A good reputation: her name was a “companion to” her “good repute (eulogiai)”.</li>
-        <li>Descent: the verse opens with her father, “Kallimachos’ daughter” (AIO reads this as showing she was properly qualified by descent).</li>
-        <li>Being first and fitting: she “first tended” the temple, and her name, Myrrhine (“myrtle”, a sacred plant, AIO), suited a priestess. (Hedge: one epitaph; who set it up is not stated.)</li>
+        <li>Her good reputation: her name was a “companion to” her “good repute (eulogiai)”.</li>
+        <li>Her descent: the verse opens with her father, “Kallimachos’ daughter” (AIO reads this as showing she was properly qualified by descent).</li>
+        <li>Being first, and a fitting name: she “first tended” the temple, and her name, Myrrhine (“myrtle”, a sacred plant, AIO), suited a priestess. (Hedge: one epitaph; who set it up is not stated.)</li>
       </ul></div>
     <div class="note reveal" data-code="evidence" data-veil="Write first — then show what a strong answer to Question 2 includes"><div class="k">Question 2 · 5 marks · OVPRL, in order, ending with a judgement</div>
       <ul class="body">
-        <li><b>Origin:</b> Pliny the Elder, a Roman, writing in Latin about 77 CE, more than four centuries after the statue; translated 1855.</li>
+        <li><b>Origin:</b> Pliny the Elder, a Roman, writing in Latin before his death in 79 CE, more than four centuries after the statue; translated 1855.</li>
         <li><b>Value:</b> a statue by Demetrius of Lysimache, priestess for sixty-four years, which agrees with the inscription for Lysimache.</li>
         <li><b>Purpose:</b> a list of bronze statues and their makers for Roman readers; not about priestesses or women’s status.</li>
         <li><b>Reliability:</b> reliable for the statue and her long service; not for what the office meant for women’s status. (A very strong answer notices that her name on the base is restored, in square brackets, so the base does not confirm Pliny fully independently.)</li>
@@ -1256,7 +1283,7 @@ html:not(.read) .read-only{display:none !important;}
       </div>
       <div class="src reveal" data-veil="Show a model summary">
         <div class="k">A model summary · written for this lesson</div>
-        <p class="quote sm model">Myrrhine, the first priestess of Athena Nike, was chosen “by lot from all”, whereas Lysimache served Athena Polias for sixty-four years as a woman of a privileged descent group. Girls from leading families also wove Athena’s peplos, as Palagia argues, and the Thesmophoria was a women’s festival, although non-citizen and unmarried women appear not to have taken part. Religion probably gave women a public role because goddesses’ cults needed priestesses and the city’s welfare was thought to depend on women’s rites, although these reasons rest on a few inscriptions and on modern scholars’ readings.</p>
+        <p class="quote sm model">Myrrhine, the first priestess of Athena Nike, was chosen “by lot from all”, whereas Lysimache served Athena Polias for sixty-four years as a woman of a privileged descent group. Girls from leading families also wove Athena’s peplos, as Palagia argues, and the Thesmophoria was a women’s festival, run by married citizen women. Religion probably gave women a public role because goddesses’ cults needed priestesses and the city’s welfare was thought to depend on women’s rites, although these reasons rest on a few inscriptions and on modern scholars’ readings.</p>
       </div>
     </div>
     <div class="card quiet">
@@ -1288,11 +1315,11 @@ html:not(.read) .read-only{display:none !important;}
     <li><span class="n">4</span><span>Reading time is for writing your answer in full.</span>
       <span class="sol no reveal">False <span class="why">— it is for thinking: deconstruct, read for provenance, plan. In the HSC you may not write or mark anything during reading time.</span></span></li>
     <li><span class="n">5</span><span>Pliny saw Lysimache serve as priestess.</span>
-      <span class="sol no reveal">False <span class="why">— he wrote about 77 CE, more than four centuries after the statue base, which is dated about 360 BCE.</span></span></li>
+      <span class="sol no reveal">False <span class="why">— he wrote before his death in 79 CE, more than four centuries after the statue base, which is dated about 360 BCE.</span></span></li>
     <li><span class="n">6</span><span>A source that is reliable for one question is reliable for every question.</span>
       <span class="sol no reveal">False <span class="why">— reliability is judged for a question: reliable for … but not for … because …</span></span></li>
-    <li><span class="n">7</span><span>The Thesmophoria was open to every woman in Athens.</span>
-      <span class="sol no reveal">False <span class="why">— it was for women only, and non-citizen and unmarried women appear not to have taken part.</span></span></li>
+    <li><span class="n">7</span><span>Men could take part in the Thesmophoria.</span>
+      <span class="sol no reveal">False <span class="why">— “Male participation was not allowed in the Thesmophoria” (Kane, 1992).</span></span></li>
   </ol>
 </div>
 </section>
@@ -1304,12 +1331,12 @@ html:not(.read) .read-only{display:none !important;}
   <div class="cols c2">
     <div class="stack">
       <div class="card accent"><div class="k">Exercise 1 · deconstruct (verb · topic · limits · do)</div>
-        <p class="body"><span class="nq"><b>What</b> does the statue base of Lysimache <b>reveal</b> about the qualities Athenians valued in a priestess? (3 marks)</span></p></div>
+        <p class="body"><span class="nq">According to its inscription, <b>why</b> was Lysimache a fitting priestess? (3 marks)</span></p></div>
       <div class="src"><div class="k">Source · the statue base of Lysimache, IG II² 3453 · Acropolis, about 360 BCE · partly restored</div>
         <p class="quote sm">[This . . . Lysimache] was by her descent (genos) (daughter) of Drakontides; she completed [eighty-eight] years; . . . sixty-four years she [served (latreus')] Athena and lived to see four [generations (genē)] of children.</p>
         <p class="prov">trans. S. Lambert, Attic Inscriptions Online</p></div>
       <div class="src reveal" data-veil="Show a model deconstruction"><div class="k">A model deconstruction · written for this lesson</div>
-        <p class="quote sm model"><b>Verb:</b> “What … reveal” is self-explanatory: what this source shows. <b>Topic:</b> the qualities valued in a priestess. <b>Limits:</b> this base only, partly restored. <b>Do:</b> about three points, each tied to its words, and no claim beyond one woman.</p></div>
+        <p class="quote sm model"><b>Verb:</b> “Why” is self-explanatory: the reasons this source gives. <b>Topic:</b> the reasons the base gives for her being a fitting priestess. <b>Limits:</b> this base only, partly restored. <b>Do:</b> about three reasons, each tied to its words, and no claim beyond one woman.</p></div>
     </div>
     <div class="stack">
       <div class="card accent"><div class="k">Exercise 2 · fix the sentence: match the modality to the evidence</div>
@@ -1361,6 +1388,30 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: why did women have a role in religion?" data-kind="practice">
+<div class="wrap u7l08-dense u7l08-ls">
+  <p class="eyebrow">Life Skills · AH-LS-04 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: why did women have a role in religion?</h2>
+  <div class="split" style="--cols:1fr 1fr">
+    <div class="stack">
+      <div class="u7l08-lspics" style="--n:1"><figure><img src="images/u7l08-temple-of-athena-nike-acropolis.jpg" alt="A small white marble temple with four slender columns at the front, on a rock above the city, under a blue sky" loading="lazy"><figcaption><b>Temple of Athena Nike</b> · the Acropolis, Athens, built about 420 BCE</figcaption></figure></div>
+      <p class="small credline">Images: Jebulon (CC0 1.0). Full details on the last slide.</p>
+      <div class="src"><div class="k">The source in plain English · a paraphrase, not the original</div><p class="body">A modern reviewer reports a scholar’s argument that priestesses played an important part in keeping the city healthy, safe and working.</p>
+        <p class="quote sm">“Priestesses played an integral role in ensuring the health, safety, and functionality of the polis.”</p><p class="prov">Jessica Paga, review of <i>Worshiping Women: Ritual and Reality in Classical Athens</i> (2008), <i>Bryn Mawr Classical Review</i> 2009.05.45 · her summary of Joan Breton Connelly’s chapter on priesthoods · the paraphrase above is ours</p></div>
+      
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Read the plain-English box. Who says it?</li><li>Remember: Myrrhine was the first priestess of Athena Nike.</li><li>Finish: <span class="nq">“Women had a role in religion because …”</span></li></ol></div>
+      
+      <div class="card quiet sm"><div class="k">Word bank</div><div class="u7l08-lsbank"><span>priestess</span><span>festival</span><span>temple</span><span>goddess</span></div><ul class="body"><li><span class="nq">“Women had a role in religion because …”</span></li><li><span class="nq">“Myrrhine was a priestess of …”</span></li></ul><p class="body"><b>You can say it, type it, or tell a helper who writes it down.</b></p></div>
+    </div>
+  </div>
+  <div class="veil-parts" data-veil="Try it first — then show the check">
+    <div class="note vp reveal" data-code="evidence"><div class="k">Check</div><p class="body">A sample answer: <span class="nq">“Women had a role in religion because the goddesses’ temples needed priestesses, and women also took part in festivals.”</span> The reason is a modern reading of the evidence, not something a priestess said. Accept any answer that gives a reason with “because” and uses two words from the bank.</p></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u7l08-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1368,7 +1419,7 @@ html:not(.read) .read-only{display:none !important;}
   <div class="cols c2">
     <div class="card quiet u7l08-cite"><div class="k">Written sources</div>
       <p class="small">Attic Inscriptions Online (AIO), <a href="https://www.atticinscriptions.com/inscription/IGI3/1330">IG I³ 1330</a> (Myrrhine; trans. S. Lambert and R. Osborne), <a href="https://www.atticinscriptions.com/inscription/IGII2/3453">IG II² 3453</a> (Lysimache; trans. S. Lambert) and <a href="https://www.atticinscriptions.com/inscription/IGII2/6873">IG II² 6873</a> (Phanostrate; trans. S. Lambert and L. Totelin), <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>; the commentary quoted is AIO’s. Pliny the Elder, <i>Natural History</i> 34.76 (Book 34, chapter 19): trans. J. Bostock and H. T. Riley (London: Taylor and Francis, 1855; public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=34:chapter=19">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>). Connect: Xenophon, <i>Oeconomicus</i> 7 and Demosthenes 57, as in Lesson 7.</p>
-      <p class="small">Historians: Olga Palagia, <span class="nq">“Women in the Cult of Athena”</span>, in N. Kaltsas and A. Shapiro (eds), <i>Worshiping Women: Ritual and Reality in Classical Athens</i> (Onassis Foundation USA, 2008), pp. 31–37, her account of the peplos paraphrased, with no words quoted. Jessica Paga, review of that volume, <a href="https://bmcr.brynmawr.edu/2009/2009.05.45/">Bryn Mawr Classical Review 2009.05.45</a>, brief quotations for study. Background summaries (not quoted at length): Wikipedia, <a href="https://en.wikipedia.org/wiki/Thesmophoria">“Thesmophoria”</a>, <a href="https://en.wikipedia.org/wiki/Women_in_classical_Athens">“Women in classical Athens”</a>, <a href="https://en.wikipedia.org/wiki/Temple_of_Athena_Nike"><span class="nq">“Temple of Athena Nike”</span></a>, <a href="https://en.wikipedia.org/wiki/Erechtheion">“Erechtheion”</a> and <a href="https://en.wikipedia.org/wiki/Natural_History_(Pliny)"><span class="nq">“Natural History (Pliny)”</span></a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). NESA, <a href="https://curriculum.nsw.edu.au/learning-areas/hsie/ancient-history-11-12-2024/assessment/hsc-examinations">Ancient History HSC examination specifications</a>.</p></div>
+      <p class="small">Historians: Olga Palagia, <span class="nq">“Women in the Cult of Athena”</span>, in N. Kaltsas and A. Shapiro (eds), <i>Worshiping Women: Ritual and Reality in Classical Athens</i> (Onassis Foundation USA, 2008), pp. 31–37, her account of the peplos paraphrased, with no words quoted. Jessica Paga, review of that volume, <a href="https://bmcr.brynmawr.edu/2009/2009.05.45/">Bryn Mawr Classical Review 2009.05.45</a>, brief quotations for study. Susan Kane, <a href="https://www.penn.museum/sites/expedition/kores-return/"><span class="nq">“Kore’s Return”</span></a>, <i>Expedition</i> 34.1–2 (Penn Museum, 1992) (the Thesmophoria); Pliny the Elder, <i>Natural History</i>, preface 3 (Latin), <a href="https://www.thelatinlibrary.com/pliny.nhpr.html">The Latin Library</a>, and <a href="https://www.livius.org/articles/person/pliny-the-elder/">Livius.org</a> for his dates (23–79). Background summaries (not quoted at length): Wikipedia, <a href="https://en.wikipedia.org/wiki/Women_in_classical_Athens">“Women in classical Athens”</a>, <a href="https://en.wikipedia.org/wiki/Temple_of_Athena_Nike"><span class="nq">“Temple of Athena Nike”</span></a>, <a href="https://en.wikipedia.org/wiki/Erechtheion">“Erechtheion”</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). NESA, <a href="https://curriculum.nsw.edu.au/learning-areas/hsie/ancient-history-11-12-2024/assessment/hsc-examinations">Ancient History HSC examination specifications</a>. NESA, <a href="https://www.nsw.gov.au/sites/default/files/2026-08/nesa-2027-hsc-rules-and-procedures-guide.pdf"><i>HSC Rules and Procedures: Student guide</i></a> (2027 edition), p. 19 (step 3, “Reading time”).</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA. Directive verbs: NESA, <a href="https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary"><i>Glossary of key words</i></a>.</p></div>

@@ -735,6 +735,23 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u5l02-dense .u5l02-hinge .note .body{font-size:calc(var(--fs-body)*.72); line-height:1.32;}
   html:not(.read) .u5l02-dense .u5l02-hinge .note{padding:.35em .75em;}
 }
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l02-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l02-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l02-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l02-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l02-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+@media (max-height:820px){
+  html:not(.read) .u5l02-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l02-ls .u5l02-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l02-ls .u5l02-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l02-ls .u5l02-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+@media (max-width:900px){ .u5l02-lsfigs{grid-template-columns:1fr;} .u5l02-lsfigs .figure.short img{height:auto; max-height:240px;} }
 </style>
 </head>
 <body>
@@ -807,7 +824,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
     </div>
   </div>
-  <p class="small u5l02-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts · AH-11-08 plans and conducts historical investigations and presents conclusions, using evidence from a range of sources. <b>Life Skills:</b> AH-LS-12 participates in a historical investigation · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u5l02-syl"><b>Syllabus outcomes:</b> AH-11-02 proposes ideas about the varying causes and effects of events and developments · AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts · AH-11-08 plans and conducts historical investigations and presents conclusions, using evidence from a range of sources. <b>Life Skills:</b> AH-LS-12 participates in a historical investigation · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -1216,6 +1233,22 @@ html:not(.read) .read-only{display:none !important;}
     <li>How strongly should a hypothesis be pitched, and why?
       <span class="sol reveal">In the middle of the modality scale (<i>more probably</i>, <i>is likely to</i>), with a rival and a reason, because so far you have only background reading.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: finish ‘I think … because …’" data-kind="practice">
+<div class="wrap u5l02-ls u5l02-dense">
+  <p class="eyebrow">Life Skills · AH-LS-12 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: finish ‘I think … because …’</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the two pictures.</li><li>Choose one picture.</li><li>Finish the sentence: ‘I think … because …’</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l02-lsbank"><span>evidence</span><span>guess</span><span>because</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">I think … because …</li><li class="nq">This is only a guess. I would need more evidence about …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l02-lsfigs"><figure class="figure short"><img src="images/u5l02-giza-from-a-balloon-1904.jpg" alt="The Giza pyramids from a balloon about 600 metres up, photographed by Eduard Spelterini in 1904: from left, the pyramids of Menkaure, Khafre and Khufu (the Great Pyramid). An overview first, then the detail" loading="lazy"><figcaption>The Giza pyramids from a balloon about 600 metres up, photographed by Eduard Spelterini in 1904: from left, the pyramids of Menkaure, Khafre and Khufu (the Great Pyramid). An overview first, then the detail — <span class="cr">Photo: Eduard Spelterini · Public domain</span></figcaption></figure><figure class="figure short"><img src="images/u5l02-fall-of-nineveh-chronicle.jpg" alt="Part of the Babylonian Chronicle, often called the Fall of Nineveh Chronicle: a clay tablet recording the years 616–609 BCE, written about 550–400 BCE; British Museum, 1896,0409.6 (BM 21901)" loading="lazy"><figcaption>Part of the Babylonian Chronicle, often called the Fall of Nineveh Chronicle: a clay tablet recording the years 616–609 BCE, written about 550–400 BCE; British Museum, 1896,0409.6 (BM 21901) — <span class="cr">Photo: Zunkir · CC BY-SA 4.0</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">I chose the photograph of the pyramids. I think a lot of people worked on them, because they are so big. This is only a guess. I would need evidence to be sure. <span class="small">(Any sentence that finishes ‘I think … because …’ about the chosen picture and uses two of the words is a good answer.)</span></p></div></div>
+  </div>
 </div>
 </section>
 

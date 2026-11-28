@@ -784,6 +784,17 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u4l16-dense .figure img{max-height:34vh;}
 }
 
+/* Life Skills task slide (coverage fix, 29 Nov 2026): compact so it fits 1366x768 */
+html:not(.read) .u4l16-dense.u4l16-ls .figure img, .u4l16-ls .figure img{max-height:22vh;}
+.u4l16-ls .stack{gap:.5em;}
+.u4l16-ls .card.sm{padding:.45em .85em;}
+.u4l16-ls .card.sm .body{font-size:calc(var(--fs-body)*.8); line-height:1.35;}
+.u4l16-ls .card.accent .body{font-size:calc(var(--fs-body)*.9);}
+.u4l16-ls .note .body{font-size:calc(var(--fs-body)*.84);}
+
+/* label on pre-written whole-class feedback (coverage fix, 29 Nov 2026) */
+.u4l16-example{margin:.1em 0 .5em; font-style:italic; color:var(--slate);}
+
 /* the same dark rules for a dark device (added by build_lesson.device_dark_twins) */
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .u4l16-check .num{color:var(--ground);}
@@ -935,6 +946,7 @@ html:not(.read) .read-only{display:none !important;}
 <div class="wrap u4l16-dense">
   <p class="eyebrow">1 · Whole-class feedback · 1½ minutes · the most common strengths</p>
   <h2>What worked in the first extended responses</h2>
+  <p class="small u4l16-example">Example feedback: your teacher will update this after marking.</p>
   <div class="split" style="--cols:1.25fr 1fr">
     <div class="stack">
       <div class="card accent"><div class="k"><span class="u4l16-pt">2</span>A clear position</div>
@@ -969,6 +981,7 @@ html:not(.read) .read-only{display:none !important;}
 <div class="wrap u4l16-dense">
   <p class="eyebrow">1 · Whole-class feedback · 2½ minutes · the most common next steps · before → after</p>
   <h2>Next steps 1–3: the introduction, the thesis, the body paragraphs</h2>
+  <p class="small u4l16-example">Example feedback: your teacher will update this after marking.</p>
   <p class="u4l16-q">Every <b>Before</b> is an invented sentence, written for this lesson, on a parallel question: <b>Assess</b> the role of Suetonius Paulinus in the revolt of 60 or 61 CE.</p>
   <div class="u4l16-ns veil-parts" data-veil="Fix it first — then show one way">
     <div class="u4l16-nsk"><span class="u4l16-pt">1</span><span><b>Set the context</b><span class="d">who, when, where, in expanded noun groups; limit the key term</span></span></div>
@@ -1001,6 +1014,7 @@ html:not(.read) .read-only{display:none !important;}
 <div class="wrap u4l16-dense">
   <p class="eyebrow">1 · Whole-class feedback · 2½ minutes · the most common next steps · before → after</p>
   <h2>Next steps 4–6: evidence, language, the conclusion</h2>
+  <p class="small u4l16-example">Example feedback: your teacher will update this after marking.</p>
   <p class="u4l16-q">Every <b>Before</b> is an invented sentence, written for this lesson, on the same parallel question: the role of Suetonius Paulinus.</p>
   <div class="u4l16-ns veil-parts" data-veil="Fix it first — then show one way">
     <div class="u4l16-nsk"><span class="u4l16-pt">4</span><span><b>Evidence: give it provenance</b><span class="d">a signal phrase, who wrote it and when, a short quotation, a reference</span></span></div>
@@ -1321,6 +1335,7 @@ html:not(.read) .read-only{display:none !important;}
       <span class="sol reveal"><span class="nq">… because the legion held the narrow defile, then charged in a wedge (<i>Annals</i> 14.37) · … but the British losses Tacitus gives are only what ‘some indeed say’ (14.37) · … so the Romans spent the rest of the war ravaging the tribes that ‘still wavered or were hostile’ (14.38).</span></span></li>
   </ol>
 </div>
+  <p class="small">Optional homework: redraft your whole extended response (your Lesson 15 response, or the Catus response you assembled before Lesson 15), using your next step from today.</p>
 </section>
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — extension: a historian in your conclusion" data-kind="practice">
@@ -1372,6 +1387,33 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: what do I know now?" data-kind="practice">
+<div class="wrap u4l16-dense u4l16-ls">
+  <p class="eyebrow">Life Skills · AH-LS-03 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: what do I know now?</h2>
+  <div class="split" style="--cols:1fr 1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body">
+          <li>Look back at Lessons 3 and 6. What do you know now that you did not know in Lesson 1?</li>
+          <li>Say one sentence about the revolt. Use two words: <b>procurator</b> and <b>veterans</b>.</li>
+          <li>Start: <span class="nq">“Now I know that …”</span></li>
+        </ol></div>
+      <div class="card quiet sm"><div class="k">Word card · procurator</div><p class="body">The official who ran a province’s money and taxes for the emperor. At the time of the revolt it was Decianus Catus.</p></div>
+      <div class="card quiet sm"><div class="k">Word card · veterans</div><p class="body">Retired soldiers. Tacitus says the new settlers at Camulodunum “drove people out of their houses, ejected them from their farms” (<i>Annals</i> 14.31). <b>In plain English (a paraphrase):</b> they took houses and farms from the Britons.</p></div>
+    </div>
+    <div class="stack">
+      <figure class="figure contain"><figure class="figure contain"><img src="images/u4l03-colchester-castle.jpg" alt="Colchester Castle, a Norman keep built on top of the podium of the Roman temple of the Divine Claudius; much of the podium, about 32 by 23.5 metres, survives beneath it" loading="lazy"><figcaption>Colchester Castle, a Norman keep built on top of the podium of the Roman temple of the Divine Claudius; much of the podium, about 32 by 23.5 metres, survives beneath it — <span class="cr">Photo: Jonathan Dann · CC BY-SA 4.0</span></figcaption></figure></figure>
+      <div class="card quiet sm"><div class="k">Word bank</div>
+        <div class="bank"><span>procurator</span><span>veterans</span><span>now</span><span>know</span><span>because</span></div></div>
+      <p class="qprompt">Check: does your sentence use both words?</p>
+      <div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><p class="body"><span class="nq">A sample answer: “Now I know that the veterans took farms from the Britons, and that the procurator ran the money.”</span> Any true new fact from the unit is correct.</p></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u4l16-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1385,7 +1427,7 @@ html:not(.read) .read-only{display:none !important;}
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>
       <div class="card quiet u4l16-cite"><div class="k">Images</div>
-        <ul class="small credits"><li><b>Boadicea and Her Daughters, bronze group by Thomas Thornycroft beside Westminster Bridge, London, seen from the south-west</b> · Photo: Doyle of London · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Boudicca_Statue,_Westminster_(Southwest_View_-_01).jpg">source</a></li></ul>
+        <ul class="small credits"><li><b>Boadicea and Her Daughters, bronze group by Thomas Thornycroft beside Westminster Bridge, London, seen from the south-west</b> · Photo: Doyle of London · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Boudicca_Statue,_Westminster_(Southwest_View_-_01).jpg">source</a></li><li><b>Colchester Castle, built on the podium of the Roman temple of the Divine Claudius</b> · Photo: Jonathan Dann · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Colchester_Castle_2023.jpg">source</a></li></ul>
         <p class="small">All images are public domain or openly licensed, and were resized or cropped for the web. Each is shared under the licence shown.</p></div>
     </div>
   </div>

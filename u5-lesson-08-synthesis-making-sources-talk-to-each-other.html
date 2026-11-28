@@ -737,6 +737,34 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u5l08-dense .prac{gap:6px;}
   html:not(.read) .u5l08-dense .cornell .cq, html:not(.read) .u5l08-dense .cornell .nts{font-size:calc(var(--fs-body)*.74); padding:.32em .75em;}
 }
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l08-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l08-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l08-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l08-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l08-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+.u5l08-lsfigs .figure figcaption .cr{white-space:normal;}
+@media (max-width:900px){ .u5l08-lsfigs{grid-template-columns:1fr;} .u5l08-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l08-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l08-ls .u5l08-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l08-ls .u5l08-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l08-ls .u5l08-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+/* ---- coverage fix 29 Nov 2026: Life Skills cards */
+.u5l08-lscards{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:0; padding:0; list-style:none;}
+.u5l08-lscards li{border:2px solid var(--deep); border-radius:10px; padding:.5em .7em; background:var(--surface); font-size:calc(var(--fs-body)*.95); line-height:1.3;}
+.u5l08-lscards li b{display:block; color:var(--deep); font-size:.8em; letter-spacing:.05em; text-transform:uppercase; margin-bottom:.15em;}
+@media (max-width:900px){ .u5l08-lscards{grid-template-columns:1fr;} }
+@media (max-height:820px){ html:not(.read) .u5l08-lscards li{font-size:calc(var(--fs-body)*.74); padding:.35em .55em;} }
+
+.u5l08-lsfigs{grid-template-columns:minmax(0,1fr);}
+
+.u5l08-lsfigs{grid-template-columns:1fr 1fr;}
 </style>
 </head>
 <body>
@@ -812,7 +840,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
     </div>
   </div>
-  <p class="small u5l08-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-08 plans and conducts historical investigations and presents conclusions, using evidence from a range of sources. <b>Life Skills:</b> AH-LS-10 compares representations of the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u5l08-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts · AH-11-08 plans and conducts historical investigations and presents conclusions, using evidence from a range of sources. <b>Life Skills:</b> AH-LS-10 compares representations of the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -1208,6 +1236,22 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: compare two pictures of the past" data-kind="practice">
+<div class="wrap u5l08-ls u5l08-dense">
+  <p class="eyebrow">Life Skills · AH-LS-10 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: compare two pictures of the past</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the two pictures.</li><li>Say one thing that is <b>similar</b>.</li><li>Say one thing that is different.</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l08-lsbank"><span>picture</span><span>similar</span><span>different</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">Both pictures show …</li><li class="nq">One picture shows … but the other shows …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l08-lsfigs"><figure class="figure short"><img src="images/u5l03-relief-with-king-khufus-cattle-met.jpg" alt="A museum database result: a limestone relief with King Khufu’s cattle, dated by The Met to his reign (about 2551–2528 BCE in The Met’s dating), found re-used at Lisht North in The Met’s excavations, 1920–22 (The Met, 22.1.3a, b)" loading="lazy"><figcaption>A museum database result: a limestone relief with King Khufu’s cattle, dated by The Met to his reign (about 2551–2528 BCE in The Met’s dating), found re-used at Lisht North in The Met’s excavations, 1920–22 (The Met, 22.1.3a, b) — <span class="cr">The Metropolitan Museum of Art, Rogers Fund and Edward S. Harkness Gift, 1922 · CC0 1.0</span></figcaption></figure><figure class="figure short"><img src="images/u5l07-poynter-israel-in-egypt-1867.jpg" alt="Israel in Egypt, a Victorian history painting by Edward Poynter, 1867 (oil on canvas, Guildhall Art Gallery, London), named after the Bible’s story of the Israelites in Egypt: a crowd hauls a colossal lion statue on a wheeled platform while overseers with whips and sticks drive them on, with a pyramid in the distance" loading="lazy"><figcaption>Israel in Egypt, a Victorian history painting by Edward Poynter, 1867 (oil on canvas, Guildhall Art Gallery, London), named after the Bible’s story of the Israelites in Egypt: a crowd hauls a colossal lion statue on a wheeled platform while overseers with whips and sticks drive them on, with a pyramid in the distance — <span class="cr">Painting: Edward Poynter (1836–1919), reproduced via the Art Renewal Center · Public domain</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body"><b>Similar:</b> both pictures show ancient Egypt. <b>Different:</b> the relief was made in Khufu’s own time, and the painting was made in 1867, more than 4,000 years later, and adds overseers with whips and sticks. <span class="small">(Any one similarity and one difference, said using <i>picture</i> and <i>similar</i>, is a good answer.)</span></p></div></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u5l08-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1220,7 +1264,7 @@ html:not(.read) .read-only{display:none !important;}
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>
       <div class="card quiet u5l08-cite"><div class="k">Images</div>
-        <ul class="small credits"><li><b>The Rosetta Stone</b> · Photo: Hans Hillewaert · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG">source</a></li><li><b>Clay tablet with part of the Babylonian Chronicle, the years 616–609 BCE (British Museum, 1896,0409.6)</b> · Photo: Zunkir · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Fall_of_Nineveh_Chronicle_BM_21901.jpg">source</a></li></ul>
+        <ul class="small credits"><li><b>The Rosetta Stone</b> · Photo: Hans Hillewaert · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG">source</a></li><li><b>Clay tablet with part of the Babylonian Chronicle, the years 616–609 BCE (British Museum, 1896,0409.6)</b> · Photo: Zunkir · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Fall_of_Nineveh_Chronicle_BM_21901.jpg">source</a></li><li><b>Relief fragment with King Khufu’s cattle, limestone, reign of Khufu (The Met, 22.1.3a, b)</b> · The Metropolitan Museum of Art, Rogers Fund and Edward S. Harkness Gift, 1922 · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://www.metmuseum.org/art/collection/search/543890">source</a></li><li><b>Israel in Egypt, a painting by Edward Poynter, 1867 (Guildhall Art Gallery, London)</b> · Painting: Edward Poynter (1836–1919), reproduced via the Art Renewal Center · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a> · <a href="https://commons.wikimedia.org/wiki/File:1867_Edward_Poynter_-_Israel_in_Egypt.jpg">source</a></li></ul>
         <p class="small">All images are public domain or openly licensed, and were resized or cropped for the web. Each is shared under the licence shown.</p></div>
     </div>
   </div>

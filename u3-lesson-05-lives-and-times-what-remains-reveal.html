@@ -717,6 +717,22 @@ html:not(.read) .read-only{display:none !important;}
 .u3l05-wf .opts li{font-size:calc(var(--fs-body)*.8); line-height:1.34; padding:.4em .75em;}
 .u3l05-wf .model{font-size:calc(var(--fs-body)*.92); line-height:1.45;}
 
+/* content note before a photograph of remains; Life Skills task cards */
+.u3l05-cn{margin:0; padding:.28em .8em; border-left:4px solid var(--slate); background:var(--surface-2); border-radius:0 8px 8px 0;
+  font-size:calc(var(--fs-body)*.8); line-height:1.35; color:var(--ink);}
+.u3l05-lsnote{margin:0; color:var(--slate);}
+.u3l05-lscards{display:flex; flex-direction:column; gap:.45em;}
+.u3l05-lsrow{display:grid; grid-template-columns:7em repeat(3,minmax(0,1fr)); gap:clamp(8px,1vw,14px); align-items:stretch;}
+.u3l05-lshead{display:flex; align-items:center; font-weight:700; color:var(--deep); text-transform:uppercase; letter-spacing:.06em; font-size:calc(var(--fs-body)*.64);}
+.u3l05-lsc{position:relative; display:flex; flex-direction:column; gap:.1em; padding:.4em .7em .45em 2.5em; background:var(--surface); border:1px solid var(--rule); border-radius:10px; box-shadow:var(--shadow); font-size:calc(var(--fs-body)*.74); line-height:1.3;}
+.u3l05-lsc .n{position:absolute; left:.6em; top:.45em; width:1.5em; height:1.5em; border-radius:50%; background:var(--solid); color:#fff; display:grid; place-items:center; font-weight:700; font-size:.85em;}
+.u3l05-lsc b{color:var(--deep); font-family:var(--disp); font-size:1.08em;}
+.u3l05-lsidea{padding:.45em .8em; background:var(--tint); border-left:5px solid var(--bright); border-radius:0 10px 10px 0; font-size:calc(var(--fs-body)*.74); line-height:1.35;}
+.u3l05-lsidea .k{font-weight:700; color:var(--deep); margin-bottom:.2em;}
+.u3l05-lsidea .body{margin:.2em 0; font-size:1em;}
+.u3l05-lsprov{display:block; color:var(--slate); font-size:.92em;}
+@media (max-width:900px){ .u3l05-lsrow{grid-template-columns:1fr;} .u3l05-lshead{margin-top:.4em;} }
+
 /* phones (Read mode) */
 @media (max-width:900px){
   .u3l05-cards{grid-template-columns:repeat(2,minmax(0,1fr));}
@@ -729,6 +745,11 @@ html:not(.read) .read-only{display:none !important;}
 
 /* short projectors (e.g. 1366 × 768): the busiest slides tighten up */
 @media (max-height:820px){
+  html:not(.read) .u3l05-dense .u3l05-lsc{font-size:calc(var(--fs-body)*.66); padding:.28em .6em .32em 2.3em;}
+  html:not(.read) .u3l05-dense .u3l05-lsidea{font-size:calc(var(--fs-body)*.66); padding:.3em .7em;}
+  html:not(.read) .u3l05-dense .u3l05-lscards{gap:.3em;}
+  html:not(.read) .u3l05-dense .u3l05-lshead{font-size:calc(var(--fs-body)*.58);}
+  html:not(.read) .u3l05-dense .u3l05-cn{font-size:calc(var(--fs-body)*.7); padding:.2em .7em;}
   html:not(.read) .u3l05-dense{gap:10px;}
   html:not(.read) .u3l05-dense h2{font-size:calc(var(--fs-h2)*.86);}
   html:not(.read) .u3l05-dense .quote.sm{font-size:calc(var(--fs-body)*.74); line-height:1.4;}
@@ -847,7 +868,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
     </div>
   </div>
-  <p class="small u3l05-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-09 identifies different interpretations of the past.</p>
+  <p class="small u3l05-syl"><b>Syllabus outcomes:</b> AH-11-03 explains the role and significance of forces, features, events, individuals and groups in shaping the past · AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-09 identifies different interpretations of the past.</p>
 </div>
 </section>
 
@@ -1142,6 +1163,7 @@ html:not(.read) .read-only{display:none !important;}
   <h2>A king studied without unwrapping: Amenhotep I</h2>
   <div class="split" style="--cols:1fr 1.15fr">
     <div class="stack">
+      <p class="u3l05-cn"><b>Content note:</b> the photograph shows the wrapped body of a real person, in a museum catalogue of 1912.</p>
       <figure class="figure contain"><img src="images/u3l05-amenhotep-i-coffin-1912.jpg" alt="The coffin and wrapped body of King Amenhotep I, as published in G. Elliot Smith’s catalogue The Royal Mummies (Cairo, 1912); the body has never been unwrapped in modern times" loading="lazy"><figcaption>The coffin and wrapped body of King Amenhotep I, as published in G. Elliot Smith’s catalogue The Royal Mummies (Cairo, 1912); the body has never been unwrapped in modern times — <span class="cr">Photo: probably Émile Brugsch, in G. Elliot Smith, The Royal Mummies (1912) · Public domain</span></figcaption></figure>
       <ul class="u3l05-facts">
         <li><b>Who:</b> King Amenhotep I of Egypt’s 18th Dynasty, who reigned about 1525–1504 BCE</li>
@@ -1350,6 +1372,8 @@ html:not(.read) .read-only{display:none !important;}
       <span class="sol no reveal">False <span class="why">— they appear to have come from a genetically isolated local population that borrowed farming and herding from neighbours.</span></span></li>
     <li><span class="n">6</span><span>CT scanning showed what killed Amenhotep I.</span>
       <span class="sol no reveal">False <span class="why">— the study found no sign of disease or cause of death.</span></span></li>
+    <li><span class="n">7</span><span>Only scientists have a say in what happens to the Tarim mummified people.</span>
+      <span class="sol no reveal">False <span class="why">— according to National Geographic, Uyghur nationalists claim them as ancestors, and the Chinese government rejects this and has been reluctant to allow scientists to study them or look at their ancient DNA.</span></span></li>
   </ol>
 </div>
 </section>
@@ -1396,7 +1420,42 @@ html:not(.read) .read-only{display:none !important;}
       <span class="sol reveal">His age (about 35), 30 amulets and pieces of jewellery, including a probably gold girdle, and probable later repairs by embalmers; it found no sign of disease or of what killed him.</span></li>
     <li>Explain how the Tarim mummified people are significant for different purposes.
       <span class="sol reveal">For geneticists, evidence that the earliest people appear to have come from an isolated local population that adopted herding and farming; according to National Geographic, Uyghur nationalists claim them as ancestors, and the Chinese government rejects this.</span></li>
+    <li>Who has a say in what happens to the Tarim mummified people, and what does that show about ownership?
+      <span class="sol reveal">According to National Geographic, Uyghur nationalists claim them as ancestors, the Chinese government rejects this and has been reluctant to allow scientists to study them or look at their ancient DNA, and in 2011 China withdrew some from a travelling exhibition, claiming they were too fragile. Geneticists want to study them. Several groups claim a say for different purposes, so who “owns” the remains is contested.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: what do the remains show?" data-kind="practice">
+<div class="wrap u3l05-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-09 · during the You do · no picture of a body is shown</p>
+  <h2>Life Skills task: what do the remains show?</h2>
+  <div class="u3l05-lscards">
+    <div class="u3l05-lsrow"><div class="u3l05-lshead">Who</div>
+      <div class="u3l05-lsc"><span class="n">1</span><b>Tollund Man</b><span>a man in a bog, Denmark · his gut was studied</span></div>
+      <div class="u3l05-lsc"><span class="n">2</span><b>King Amenhotep I</b><span>a king of Egypt · studied by CT scan, without unwrapping</span></div>
+      <div class="u3l05-lsc"><span class="n">3</span><b>People of the Tarim Basin</b><span>people buried in the desert · their tooth tartar was studied</span></div></div>
+    <div class="u3l05-lsrow"><div class="u3l05-lshead">What it shows about life</div>
+      <div class="u3l05-lsc"><span class="n">A</span><b>Dairy farming</b><span>they used milk from their animals</span></div>
+      <div class="u3l05-lsc"><span class="n">B</span><b>A last meal</b><span>a porridge of barley, pale persicaria and flax, and probably some fish</span></div>
+      <div class="u3l05-lsc"><span class="n">C</span><b>Care for the dead</b><span>30 amulets and pieces of jewellery were buried with him</span></div></div>
+  </div>
+  <div class="split" style="--cols:1fr 1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body"><li>Match each case (1–3) to one thing it shows about life (A–C). Say it aloud.</li><li>Read the two ideas. Which source gives which?</li></ol></div>
+      <div class="bank" aria-label="Word bank"><span>bog</span><span>CT scan</span><span>milk</span><span>punishment</span><span>sacrifice</span><span>gods</span></div>
+      <p class="small"><b>Start with:</b> <span class="nq">“… shows that …”</span> · <span class="nq">“Tacitus says …”</span> · <span class="nq">“The museum says …”</span><br>You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack">
+      <div class="u3l05-lsidea"><div class="k">Why was Tollund Man killed? People disagree.</div>
+        <p class="body"><b>Idea X.</b> In plain English (a paraphrase): Tacitus, a Roman writer, said that some Germanic peoples hanged traitors on trees and put cowards in a bog. <span class="u3l05-lsprov">Tacitus, <i>Germania</i> 12 (Church and Brodribb): “Traitors and deserters are hanged on trees”</span></p>
+        <p class="body"><b>Idea Y.</b> Museum Silkeborg: “it is reasonable to see Tollund Man as a human sacrifice to the god or gods”, but also “we shall never know” why he was hanged.</p></div>
+      <div class="note reveal" data-code="evidence" data-veil="Match first — then show the check"><div class="k">Check</div>
+        <p class="body"><b>1 → B</b> (his last meal) · <b>2 → C</b> (care for the dead) · <b>3 → A</b> (dairy farming).</p>
+        <p class="body"><b>X</b> is a punishment (Tacitus). <b>Y</b> is a sacrifice, an offering to the gods (Museum Silkeborg), and the museum adds that “we shall never know”.</p></div>
+    </div>
+  </div>
 </div>
 </section>
 

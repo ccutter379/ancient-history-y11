@@ -785,6 +785,19 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u1l07-tight .note{padding:.35em .8em;}
   html:not(.read) .u1l07-tight .note .body{font-size:calc(var(--fs-body)*.7); line-height:1.3;}
 }
+
+/* ---- Coverage fix (29 November 2026): inline citations and the Life Skills slide */
+.u1l07-from{font-family:var(--ui); font-size:.82em; color:var(--slate); font-style:normal; font-weight:400;}
+.u1l07-ls .u1l07-pair .figure img{height:34vh; object-fit:contain; background:var(--surface);}
+@media (max-width:900px){ .u1l07-ls .u1l07-pair .figure img{height:auto; max-height:40vh;} }
+@media (max-height:820px){
+  html:not(.read) .u1l07-ls .u1l07-pair .figure img{height:30vh;}
+  html:not(.read) .u1l07-ls .bank span{font-size:calc(var(--fs-body)*.66);}
+}
+@media (max-height:820px){
+  html:not(.read) .u1l07-dense .u1l07-facts.u1l07-s16{font-size:calc(var(--fs-body)*.66); line-height:1.3;}
+  html:not(.read) .u1l07-dense .u1l07-care{font-size:calc(var(--fs-body)*.68);}
+}
 </style>
 </head>
 <body>
@@ -962,7 +975,7 @@ html:not(.read) .read-only{display:none !important;}
         <div class="u1l07-q"><span class="u1l07-qn">2</span><div><p class="qprompt">Which parts are interpretation?</p>
           <p class="u1l07-model interp vp reveal">The smooth, brightly painted parts: the face, the background, most of the outstretched left arm and the cord in its hand. And one big decision: that all the pieces belong to one walking man.</p></div></div>
         <div class="u1l07-q"><span class="u1l07-qn">3</span><div><p class="qprompt">Is the name ‘Priest-King’ evidence?</p>
-          <p class="u1l07-model interp vp reveal">No: it is Evans’s interpretation. He believed the figure showed “one of the actual Priest-Kings of Knossos”.</p></div></div>
+          <p class="u1l07-model interp vp reveal">No: it is Evans’s interpretation. He believed the figure showed “one of the actual Priest-Kings of Knossos” <span class="u1l07-from">(Evans, 1928, as quoted by Günkel-Maschek, <i>Annual of the British School at Athens</i> 119, 2024)</span>.</p></div></div>
         <div class="note vp reveal" data-code="judgement"><p class="body"><b>So:</b> the panel is evidence of what Evans and his restorers imagined, built round a few real fragments, not direct evidence of how the wall once looked.</p></div>
       </div>
     </div>
@@ -985,10 +998,10 @@ html:not(.read) .read-only{display:none !important;}
     </div>
     <div class="stack">
       <ol class="u1l07-time">
-        <li class="reveal"><span class="when">1901</span><span>Evans’s first report: the pieces seemed to come from <b>three</b> figures. He saw the crowned head as “a Mycenaean King”, and thought this torso’s clenched hand “may suggest a boxer”.</span></li>
+        <li class="reveal"><span class="when">1901</span><span>Evans’s first report: the pieces seemed to come from <b>three</b> figures. He saw the crowned head as “a Mycenaean King”, and thought this torso’s clenched hand “may suggest a boxer”. <span class="u1l07-from">(Evans, <i>Annual of the British School at Athens</i> 7, 1901, pp. 15–17)</span></span></li>
         <li class="reveal"><span class="when">1903–1926</span><span>Evans decided the pieces belonged to <b>one</b> figure; his restorers, Emile Gilliéron and his son, joined them (1905; final version 1926). Evans called him the ‘Priest-King’.</span></li>
         <li class="reveal"><span class="when">since 1979</span><span>Other scholars have redrawn the same pieces as a boxer, a god, or an athlete walking in a procession.</span></li>
-        <li class="reveal"><span class="when">today</span><span>The Ashmolean Museum: “Most scholars now believe that the fragments belong to several different figures.”</span></li>
+        <li class="reveal"><span class="when">today</span><span>The Ashmolean Museum: “Most scholars now believe that the fragments belong to several different figures.” <span class="u1l07-from">(Ashmolean Museum, The Minoan Room)</span></span></li>
       </ol>
       <div class="card accent sm"><div class="k">Gesture vote · thumbs up, down or sideways</div>
         <p class="body nq">“The ‘Priest-King’ shows a priest-king who ruled Knossos.”</p></div>
@@ -1016,7 +1029,7 @@ html:not(.read) .read-only{display:none !important;}
         <p class="quote sm">It was, indeed, my own lot to experience its strange power of <span class="match" data-step="m1">imaginative suggestion</span> … the whole place seemed to awake awhile to life and movement. Such was the force of <span class="match" data-step="m1">the illusion</span> that <span class="match" data-step="m2">the Priest-King with his plumed lily crown</span>, <span class="match" data-step="m3">great ladies, tightly girdled, flounced and corseted</span>, long-stoled priests, and, after them, <span class="match" data-step="m3">a retinue of elegant but sinewy youths</span> — <span class="match" data-step="m4">as if the Cup-bearer and his fellows had stepped down from the walls</span> — passed and repassed on the flights below.</p>
         <p class="prov">Arthur Evans, <i>The Palace of Minos at Knossos</i>, vol. III (London, 1930), p. 301 · the Cup-bearer = a figure in a Knossos wall painting</p>
       </div>
-      <div class="note vp reveal" data-code="judgement"><p class="body"><b>So:</b> the rebuilt palace mixes real Bronze Age remains with what Evans imagined, shaped by his own world: the rebuilt parts are evidence of his imagination, not direct evidence of Bronze Age Crete. The Ashmolean Museum: “Often the reconstruction on paper provided the inspiration for the physical reconstruction, adding a layer of interpretation along the way.”</p></div>
+      <div class="note vp reveal" data-code="judgement"><p class="body"><b>So:</b> the rebuilt palace mixes real Bronze Age remains with what Evans imagined, shaped by his own world: the rebuilt parts are evidence of his imagination, not direct evidence of Bronze Age Crete. The Ashmolean Museum: “Often the reconstruction on paper provided the inspiration for the physical reconstruction, adding a layer of interpretation along the way.” <span class="u1l07-from">(A. Shapland, <i>Rebuilding the Palace of Minos at Knossos</i>, Ashmolean Museum)</span></p></div>
     </div>
   </div>
 </div>
@@ -1144,7 +1157,7 @@ html:not(.read) .read-only{display:none !important;}
     <tr class="reveal"><td>A · stone wall · B · storage jar · C · silver coin</td><td class="u1l07-pile s">usually survive</td><td>inorganic: stone, fired clay and metal last, though pottery breaks, silver tarnishes and walls can be rebuilt later (Lesson 1’s ‘Clayton Wall’)</td></tr>
     <tr class="reveal"><td>D · iron sword</td><td class="u1l07-pile d">depends</td><td>metal, but iron decays the most of the metals and becomes highly corroded</td></tr>
     <tr class="reveal"><td>E · animal bones</td><td class="u1l07-pile d">depends</td><td>bones and teeth can survive if the soil is not too acidic</td></tr>
-    <tr class="reveal"><td>F · ink on wood · G · leather shoe · H · woollen cloak · I · food</td><td class="u1l07-pile d">usually rot: special conditions only</td><td>organic: they usually decay, unless the ground is very wet, very dry or frozen. The Vindolanda tablets survived in “damp, anaerobic conditions” (airless, wet ground); Ötzi’s clothes of hide, leather and grass survived in ice</td></tr>
+    <tr class="reveal"><td>F · ink on wood · G · leather shoe · H · woollen cloak · I · food</td><td class="u1l07-pile d">usually rot: special conditions only</td><td>organic: they usually decay, unless the ground is very wet, very dry or frozen. The Vindolanda tablets survived in “damp, anaerobic conditions” (airless, wet ground) <span class="u1l07-from">(Bowman and Thomas, <i>Tab. Vindol.</i> I)</span>; Ötzi’s clothes of hide, leather and grass survived in ice</td></tr>
     <tr class="reveal"><td>J · a farmer’s thoughts</td><td class="u1l07-pile x">lost unless written down</td><td>only if someone wrote them down, and most surviving texts speak for the powerful: a king (Behistun), priests (the Rosetta Stone), a general (Thucydides), officers’ wives (Vindolanda)</td></tr>
   </table></div>
   <div class="note reveal" data-code="judgement"><p class="body"><b>So:</b> the evidence is uneven. Stone, pottery and metal, and the inscriptions of kings and priests, survive far better than wood, cloth, food and the voices of ordinary people. A gap in the evidence is not proof that something never existed.</p></div>
@@ -1159,12 +1172,11 @@ html:not(.read) .read-only{display:none !important;}
   <div class="split" style="--cols:1fr 1fr">
     <div class="stack">
       <div class="card quiet sm"><div class="k">Your reading</div>
-        <p class="body">James Nye, <i class="nq">The strange and mysterious Dr Glidden</i>, <i>Daily Mail</i> (London), May 2013: a report on a 2013 exhibition about him. Note who wrote it, where, and its tone.</p>
-        <p class="u1l07-care"><b>Before you read:</b> these were the graves of Indigenous people. Santa Catalina Island (Pimu) was Tongva land, but the museum can say only that the remains “could be affiliated with Tongva or Chumash”. They were real people, with descendants alive today, so this page shows no photographs of them.</p></div>
-      <ul class="u1l07-facts">
-        <li><b>Who:</b> Ralph Glidden, a self-styled archaeologist</li>
-        <li><b>When:</b> mainly 1919–1928, much of it paid for by the Heye Foundation, New York</li>
-        <li><b>What:</b> hundreds of burials and thousands of objects taken from Santa Catalina and three other Channel Islands, California; he put human remains on show in his own tourist museum (closed 1950)</li>
+        <p class="body">James Nye, <i class="nq">The strange and mysterious Dr Glidden</i>, <i>Daily Mail</i> (London), May 2013: a report on a 2013 exhibition about him. Note who wrote it, where, and its tone. If you do not have the printout, read the extracts below instead: they come from the museum’s 2016 legal notice and an AP report, not from the article.</p>
+        <p class="u1l07-care"><b>Before you read:</b> these were the graves of Indigenous people. Santa Catalina Island (Pimu) was Tongva land, but the museum can say only that the remains “could be affiliated with Tongva or Chumash” <span class="u1l07-from">(Federal Register notice, 2016)</span>. They were real people, with descendants alive today, so this page shows no photographs of them.</p></div>
+      <ul class="u1l07-facts u1l07-s16">
+        <li><b>Who:</b> Ralph Glidden, a self-styled archaeologist, who put human remains on show in his own tourist museum (closed 1950)</li>
+        <li><b>What:</b> “… hundreds of burials and thousands of objects were removed by Glidden from Santa Catalina, San Clemente, San Nicolas, and San Miguel Islands between 1919 and 1928” <span class="u1l07-from">(Federal Register notice, 2016)</span>; the Heye Foundation, New York, sponsored most of the collection</li>
       </ul>
       <div class="src">
         <div class="k">The exhibition’s verdict, as reported by AP (2013)</div>
@@ -1182,7 +1194,7 @@ html:not(.read) .read-only{display:none !important;}
         <p class="qprompt">1 · What did Glidden fail to record, and what was lost?</p>
         <p class="u1l07-model vp reveal">He numbered his finds in his journals but never marked the numbers on the remains or objects. So nothing can be traced to its grave: the findspot, the layer and the things buried with each person (the context) are lost.</p>
         <p class="qprompt">2 · Why does this matter to Tongva and Chumash people today?</p>
-        <p class="u1l07-model vp reveal">No person can be linked to a particular grave or community: the museum could only “surmise” that they “could be affiliated with Tongva or Chumash”. In 2016 it agreed to transfer control of the remains to the Santa Ynez Band of Chumash Mission Indians, but no family or community can be sure which ancestors are theirs.</p>
+        <p class="u1l07-model vp reveal">No person can be linked to a particular grave or community: the museum could only “surmise” that they “could be affiliated with Tongva or Chumash” <span class="u1l07-from">(Federal Register notice, 2016)</span>. In 2016 it agreed to transfer control of the remains to the Santa Ynez Band of Chumash Mission Indians, but no family or community can be sure which ancestors are theirs.</p>
       </div>
     </div>
   </div>
@@ -1286,7 +1298,7 @@ html:not(.read) .read-only{display:none !important;}
       <div class="card quiet sm"><div class="k">Support</div>
         <p class="body">Use: <span class="nq">One challenge of reconstructing the past is … For example, … This means that historians … A second challenge is …</span> Word bank: interpretation, reconstruction, organic, context, provenance.</p></div>
       <div class="card quiet sm"><div class="k">Extension</div>
-        <p class="body">Assess the claim: <span class="nq">“Every reconstruction of the ancient past says as much about the reconstructor as about the past.”</span> Use Evans as evidence.</p></div>
+        <p class="body">Assess the claim: <span class="nq">“Every reconstruction of the ancient past says as much about the reconstructor as about the past.”</span> Use Evans as evidence. Build it as <b>Judge → Evidence → Analyse → Evaluate → Resolve</b>. Your Writing toolkit (booklet pages 3–4): the argument paragraph. OVPRL is the structure for analysing a single source.</p></div>
     </div>
     <div class="src reveal" data-veil="Write yours first — then show a model paragraph">
       <div class="k">A model paragraph · written for this lesson</div>
@@ -1393,9 +1405,9 @@ html:not(.read) .read-only{display:none !important;}
         <p class="quote sm model">The mystery room may have been a shrine, but its four finds also fit a home or a store. · The ‘Priest-King’ panel is a restoration, built round a few ancient fragments.</p></div>
     </div>
     <div class="stack">
-      <div class="card quiet"><div class="k">3 · Extension</div><p class="body">Assess the claim: <span class="nq">“Every reconstruction of the ancient past says as much about the reconstructor as about the past.”</span> Use Evans as evidence.</p></div>
+      <div class="card quiet"><div class="k">3 · Extension</div><p class="body">Assess the claim: <span class="nq">“Every reconstruction of the ancient past says as much about the reconstructor as about the past.”</span> Use Evans as evidence. Build it as <b>Judge → Evidence → Analyse → Evaluate → Resolve</b>. Your Writing toolkit (booklet pages 3–4): the argument paragraph. OVPRL is the structure for analysing a single source.</p></div>
       <div class="src reveal" data-veil="Show a model paragraph"><div class="k">A model paragraph · written for this lesson</div>
-        <p class="quote sm model">The claim is largely true of Evans at Knossos. His restorers turned fragments that he first thought came from three figures into a single ‘Priest-King’, the name reflected his own belief in priestly rulers, and his description of the rebuilt Grand Staircase peopled it with “great ladies” and a “retinue”, the language of a royal court. Yet the claim overstates the case, because his reconstructions were built round real evidence: the fragments are ancient, and the column sockets and steps are Bronze Age. A reconstruction therefore says a great deal about its maker, but historians can still separate the evidence it contains from the interpretation added to it, which is exactly why the surviving fragments matter.</p></div>
+        <p class="quote sm model">The claim is largely true of Evans at Knossos. His restorers turned fragments that he first thought came from three figures into a single ‘Priest-King’, the name reflected his own belief in priestly rulers, and his description of the rebuilt Grand Staircase peopled it with “great ladies” and a “retinue” (Evans, 1930, p. 301), the language of a royal court. Yet the claim overstates the case, because his reconstructions were built round real evidence: the fragments are ancient, and the column sockets and steps are Bronze Age. A reconstruction therefore says a great deal about its maker, but historians can still separate the evidence it contains from the interpretation added to it, which is exactly why the surviving fragments matter.</p></div>
     </div>
   </div>
 </div>
@@ -1419,6 +1431,34 @@ html:not(.read) .read-only{display:none !important;}
     <li>Is a reconstruction evidence?
       <span class="sol reveal">Yes, but of what its maker imagined, not direct evidence of the past. The same is true of drawings, models and digital reconstructions.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: fragment and restoration" data-kind="practice">
+<div class="wrap u1l07-dense u1l07-ls">
+  <p class="eyebrow">Life Skills · AH-LS-09 · AH-LS-10 · during the You do</p>
+  <h2>Life Skills task: same pieces, different pictures</h2>
+  <div class="split" style="--cols:1.15fr 1fr">
+    <div class="stack">
+      <div class="u1l07-pair">
+        <figure class="figure contain"><img src="images/u1l07-priest-king-torso-1901.jpg" alt="One fragment on its own: the ‘male torso with the lily collar’, painted plaster relief, as photographed for Arthur Evans’s first report on the 1901 season" loading="lazy"><figcaption>One fragment on its own: the ‘male torso with the lily collar’, painted plaster relief, as photographed for Arthur Evans’s first report on the 1901 season — <span class="cr">A. J. Evans, BSA 7 (1901), fig. 6 · Public domain</span></figcaption></figure>
+        <figure class="figure contain"><img src="images/u1l07-priest-king-restored.jpg" alt="The ‘Priest-King’ (also called the Prince of the Lilies) as restored for Arthur Evans: pieces of ancient painted plaster relief, found at Knossos in 1901, set into a modern panel (Heraklion Archaeological Museum)" loading="lazy"><figcaption>The ‘Priest-King’ (also called the Prince of the Lilies) as restored for Arthur Evans: pieces of ancient painted plaster relief, found at Knossos in 1901, set into a modern panel (Heraklion Archaeological Museum) — <span class="cr">Photo: ArchaiOptix · CC BY-SA 4.0</span></figcaption></figure>
+      </div>
+      <div class="bank" aria-label="Word bank"><span>fragment</span><span>restored</span><span>ancient</span><span>modern</span><span>interpretation</span></div>
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body">
+          <li><b>Look at the two pictures.</b> Say one way they are different.</li>
+          <li><b>Two groups looked at the same room</b> (a hearth, a bench, a figurine, three storage jars). Group 1 said: <span class="nq">“It was a home.”</span> Group 2 said: <span class="nq">“It was a shrine.”</span> Say one way their ideas are different.</li></ol></div>
+      <div class="card quiet sm"><div class="k">Sentence starters</div>
+        <p class="body"><span class="nq">The fragment is …, but the restored panel …</span><br><span class="nq">Group 1 thinks …, but Group 2 thinks …</span></p></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+      <div class="stack veil-parts" data-veil="Answer first — then show the check">
+        <div class="note vp reveal" data-code="evidence"><div class="k">Check: a sample answer</div><p class="body">The fragment is one small piece of ancient plaster, but the restored panel adds a whole man: the face, the background and most of one arm are modern. Group 1 thinks the room was a home, but Group 2 thinks it was a shrine. They used the same finds, so interpretations can be different.</p></div>
+      </div>
+    </div>
+  </div>
 </div>
 </section>
 

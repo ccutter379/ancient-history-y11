@@ -758,6 +758,28 @@ html:not(.read) .read-only{display:none !important;}
 
 /* the last slide is short: give it room so a link to the slide before it can scroll to the top (Read mode) */
 html.read .u5l12-credits{min-height:75vh;}
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l12-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l12-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l12-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l12-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l12-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+.u5l12-lsfigs .figure figcaption .cr{white-space:normal;}
+@media (max-width:900px){ .u5l12-lsfigs{grid-template-columns:1fr;} .u5l12-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l12-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l12-ls .u5l12-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l12-ls .u5l12-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l12-ls .u5l12-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+/* ---- coverage fix 29 Nov 2026: lsfigs */
+
+.u5l12-lsfigs{grid-template-columns:minmax(0,1fr);}
+
 </style>
 </head>
 <body>
@@ -951,19 +973,19 @@ html.read .u5l12-credits{min-height:75vh;}
 </div>
 </section>
 
-<section class="slide" data-sec="2 · Planning" data-title="Planning: the conditions and your section question" data-kind="notes">
+<section class="slide" data-sec="2 · Planning" data-title="Planning: drafting habits and your section question" data-kind="notes">
 <div class="wrap u5l12-dense">
-  <p class="eyebrow">2 · Planning · 6 minutes · the conditions · check first · then choose your section</p>
+  <p class="eyebrow">2 · Planning · 6 minutes · drafting habits · check first · then choose your section</p>
   <h2>Planning: what the drafting needs from you</h2>
   <div class="split" style="--cols:1.05fr .95fr">
     <div class="stack">
-      <div class="card accent"><div class="k">Conditions</div>
+      <div class="card accent"><div class="k">Drafting habits</div>
         <ul class="body">
-          <li>Individual and quiet.</li>
-          <li>Allowed: your notes, research log, synthesis grid and annotated source list.</li>
-          <li>Not allowed: draft text you prepared earlier. Today’s draft is written today.</li>
-          <li>Paper or a device, and whether the internet is on, are your teacher’s choice. Your teacher will say which.</li>
-          <li>Your draft is collected, and comes back next lesson with one strength and one next step.</li>
+          <li>Start from your plan sheet and synthesis grid.</li>
+          <li>Keep your notes, research log and annotated source list beside you.</li>
+          <li>Write each move in your own words, and cite as you go.</li>
+          <li>Your teacher will tell you today’s conditions.</li>
+          <li>Expect feedback: one strength and one next step.</li>
         </ul></div>
       <div class="card quiet sm"><div class="k">Everyone</div>
         <ol class="body">
@@ -1164,6 +1186,22 @@ html.read .u5l12-credits{min-height:75vh;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: write three sentences about what you found" data-kind="practice">
+<div class="wrap u5l12-ls u5l12-dense">
+  <p class="eyebrow">Life Skills · AH-LS-12 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: write three sentences about what you found</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the picture of a museum record.</li><li>Write or say three sentences about what you found.</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l12-lsbank"><span>source</span><span>found</span><span>tells me</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">I looked at … </li><li class="nq">I found that …</li><li class="nq">This tells me …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l12-lsfigs"><figure class="figure short"><img src="images/u5l03-relief-with-king-khufus-cattle-met.jpg" alt="A museum database result: a limestone relief with King Khufu’s cattle, dated by The Met to his reign (about 2551–2528 BCE in The Met’s dating), found re-used at Lisht North in The Met’s excavations, 1920–22 (The Met, 22.1.3a, b)" loading="lazy"><figcaption>A museum database result: a limestone relief with King Khufu’s cattle, dated by The Met to his reign (about 2551–2528 BCE in The Met’s dating), found re-used at Lisht North in The Met’s excavations, 1920–22 (The Met, 22.1.3a, b) — <span class="cr">The Metropolitan Museum of Art, Rogers Fund and Edward S. Harkness Gift, 1922 · CC0 1.0</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body"><span class="nq">I looked at a museum record of a stone relief. I found that it shows King Khufu’s cattle and that The Met dates it to his reign. This tells me that the people of his time made pictures of cattle.</span> <span class="small">(Any three sentences about what the student found in their own research, using <i>source</i> and <i>found</i>, are a good answer. The sample uses the picture on this page, not the student’s topic.)</span></p></div></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u5l12-dense u5l12-credits">
   <p class="eyebrow">Sources and credits</p>
@@ -1176,7 +1214,7 @@ html.read .u5l12-credits{min-height:75vh;}
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>
       <div class="card quiet u5l12-cite"><div class="k">Images</div>
-        <ul class="small credits"><li><b>The Great Pyramid of Giza, built for King Khufu (Kheops in Herodotus)</b> · Photo: Nina Aldin Thune · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a> · <a href="https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg">source</a></li></ul>
+        <ul class="small credits"><li><b>The Great Pyramid of Giza, built for King Khufu (Kheops in Herodotus)</b> · Photo: Nina Aldin Thune · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a> · <a href="https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg">source</a></li><li><b>Relief fragment with King Khufu’s cattle, limestone, reign of Khufu (The Met, 22.1.3a, b)</b> · The Metropolitan Museum of Art, Rogers Fund and Edward S. Harkness Gift, 1922 · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://www.metmuseum.org/art/collection/search/543890">source</a></li></ul>
         <p class="small">All images are public domain or openly licensed, and were resized or cropped for the web. Each is shared under the licence shown.</p></div>
     </div>
   </div>

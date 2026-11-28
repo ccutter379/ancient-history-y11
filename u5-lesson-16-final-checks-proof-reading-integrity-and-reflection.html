@@ -823,6 +823,32 @@ html:not(.read) .read-only{display:none !important;}
 /* the last slide is short: give it room so a link to the slide before it can scroll to the top (Read mode) */
 html.read .u5l16-credits{min-height:75vh;}
 
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l16-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l16-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l16-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l16-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l16-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+.u5l16-lsfigs .figure figcaption .cr{white-space:normal;}
+@media (max-width:900px){ .u5l16-lsfigs{grid-template-columns:1fr;} .u5l16-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l16-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l16-ls .u5l16-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l16-ls .u5l16-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l16-ls .u5l16-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+/* ---- coverage fix 29 Nov 2026: lsfigs */
+
+.u5l16-lsfigs{display:none;}
+
+@media (max-height:820px){
+  html:not(.read) .u5l16-dense .u5l16-seven li{padding-top:.18em; padding-bottom:.18em; font-size:calc(var(--fs-body)*.74);}
+  html:not(.read) .u5l16-dense .u5l16-seven{gap:4px;}
+}
+
 /* the same dark rules for a dark device (added by build_lesson.device_dark_twins) */
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .u5l16-pt{color:var(--ground);}
@@ -973,6 +999,7 @@ html.read .u5l16-credits{min-height:75vh;}
           <li><span><b>Every claim cited</b> (author–date)</span></li>
           <li><span><b>Reference list</b> complete and consistent, both ways</span></li>
           <li><span><b>Hedges</b> matched to the evidence</span></li>
+          <li><span><b>Interpretations:</b> at least one historian’s view named, attributed and weighed against the evidence</span></li>
           <li><span><b>Formal register:</b> impersonal and precise</span></li>
           <li><span><b>Headings:</b> claims, in the order of your sub-questions</span></li>
         </ol></div>
@@ -984,7 +1011,7 @@ html.read .u5l16-credits{min-height:75vh;}
         <li><span><span class="u5l16-pt">J</span><b>Judge:</b> answers the sub-question with a degree (largely, partly) and one hedge.</span></li>
         <li><span><span class="u5l16-pt">Ev</span><b>Evidence:</b> two or more sources, each named, attributed with an accurate verb and cited (author–date).</span></li>
         <li><span><span class="u5l16-pt">A</span><b>Analyse:</b> says what the sources show together, with a precise verb (<i>suggests</i>, <i>indicates</i>), never <i>proves</i>.</span></li>
-        <li><span><span class="u5l16-pt">Evl</span><b>Evaluate:</b> names what the evidence cannot show (a gap, a later date, one team, sources that are not independent).</span></li>
+        <li><span><span class="u5l16-pt">Evl</span><b>Evaluate:</b> names what the evidence cannot show (a gap, a later date, one team, sources that are not independent), and weighs any historian’s view you cite against the evidence.</span></li>
         <li><span><span class="u5l16-pt">R</span><b>Resolve:</b> a refined judgement at the same degree, with no new evidence.</span></li>
         <li><span><span class="u5l16-pt">O</span><b>Own words:</b> paraphrase, not patchwriting; present tense for what sources say, past tense for what happened.</span></li>
       </ol></div>
@@ -1343,6 +1370,22 @@ html.read .u5l16-credits{min-height:75vh;}
     <li>What are the three kinds of change a hypothesis can show, and what must a reflection name?
       <span class="sol reveal">Confirmed, modified or rejected (Lesson 2). It names the evidence that changed it (a source, author and year) and why.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: say what you found and what you want to find next" data-kind="practice">
+<div class="wrap u5l16-ls u5l16-dense">
+  <p class="eyebrow">Life Skills · AH-LS-12 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: say what you found and what you want to find next</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Think about your investigation.</li><li>Say one thing you found out.</li><li>Say one thing you would like to find out next.</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l16-lsbank"><span>investigation</span><span>source</span><span>next</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">One thing I found out is …</li><li class="nq">Next I would like to find out …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body"><span class="nq">One thing I found out is that the workers’ town had bakeries and kitchens. Next I would like to find out who worked in them. A source I could use is the AERA page.</span> <span class="small">(Any one thing found and one thing to find out next, said using <i>investigation</i> and <i>source</i>, is a good answer. The sample is on the class topic, not the student’s own.)</span></p></div></div>
+  </div>
 </div>
 </section>
 

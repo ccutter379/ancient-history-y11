@@ -769,6 +769,20 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u6l10-wf .small{font-size:calc(var(--fs-body)*.62);}
   html:not(.read) .u6l10-wf .card{padding:8px 14px;}
 }
+
+/* Life Skills task slide (coverage fix, 29 Nov 2026) */
+.u6l10-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u6l10-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u6l10-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint); font-weight:700;}
+.u6l10-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u6l10-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+@media (max-height:820px){
+  html:not(.read) .u6l10-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u6l10-ls .u6l10-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u6l10-ls .u6l10-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u6l10-ls .u6l10-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+@media (max-width:900px){ .u6l10-lsfigs{grid-template-columns:1fr;} .u6l10-lsfigs .figure img{height:auto; max-height:240px;} }
 </style>
 </head>
 <body>
@@ -808,7 +822,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Lesson 10" data-title="Connect: one Evaluate sentence on Cato’s rations" data-kind="intro">
 <div class="wrap u6l10-dense">
-  <p class="eyebrow">Connect · 3 minutes · books closed · everyone writes</p>
+  <p class="eyebrow">Connect · 2 minutes · books closed · everyone writes</p>
   <h2>One Evaluate sentence about Cato’s rations, from memory</h2>
   <div class="split" style="--cols:.95fr 1.05fr">
     <div class="stack">
@@ -905,7 +919,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The economy map" data-title="The economy map: four settings" data-kind="notes">
 <div class="wrap u6l10-dense">
-  <p class="eyebrow">1 · The economy map · I do — where our sources place the work · 2½ minutes</p>
+  <p class="eyebrow">1 · The economy map · I do — where our sources place the work · 2 minutes</p>
   <h2>Estates, mines, cities and a market: four settings</h2>
   <div class="split" style="--cols:1.45fr 1fr">
     <div class="stack">
@@ -1095,12 +1109,12 @@ html:not(.read) .read-only{display:none !important;}
 <text class="u6l10-t u6l10-badgen" x="804.1" y="278.7" text-anchor="middle">4</text>
 </svg><figcaption>Where today’s sources place enslaved labour. Every area and point is approximate: the shading marks a country, not where estates or mines were; no estate is placed, and Diodorus names Iberia, not a district. Cilicia, where Strabo’s pirates came from, lies off the map to the east. Drawn for this lesson from Natural Earth data.</figcaption></figure>
       <p class="qprompt">For each setting, who is telling us, and about when?</p>
-      <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body"><b>1</b> Owners writing farming handbooks: Cato (about 160 BCE), Varro (37 BCE) and Columella (mid-1st century CE). <b>2</b> Diodorus, a Greek historian writing between about 60 and 30 BCE, drawing on earlier writers. <b>3</b> Scheidel, a modern historian arguing from a model. <b>4</b> Strabo, a Greek geographer writing in the early 1st century CE. None of them writes from the point of view of an enslaved person.</p></div>
+      <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body"><b>1</b> Owners writing farming handbooks: Cato (about 160 BCE), Varro (37 BCE) and Columella (mid-1st century CE). <b>2</b> Diodorus, a Greek historian writing between about 60 and 30 BCE, drawing on earlier writers. <b>3</b> Scheidel, a modern historian arguing from a model; and, for the city and the state, a historian (Bodel), an emperor’s-time historian (Tacitus) and an official report (Frontinus). <b>4</b> Strabo, a Greek geographer writing in the early 1st century CE. None of them writes from the point of view of an enslaved person.</p></div>
     </div>
     <ol class="keylist u6l10-steps">
       <li class="reveal"><span class="num">1</span><span class="t">Estates (Italy)</span><span class="d">Owners’ handbooks list the workers an estate needs and give advice: Cato, Varro, Columella.</span></li>
       <li class="reveal"><span class="num">2</span><span class="t">Mines (Iberia)</span><span class="d">A Greek historian describes silver mines worked by ‘slaves’ and names no district: Diodorus.</span></li>
-      <li class="reveal"><span class="num">3</span><span class="t">Cities</span><span class="d">A modern historian says enslaved people were ‘disproportionately concentrated in the cities’: Scheidel (2011). Rome is marked as one example.</span></li>
+      <li class="reveal"><span class="num">3</span><span class="t">Cities and the state</span><span class="d">A modern historian says enslaved people were ‘disproportionately concentrated in the cities’: Scheidel (2011). Rome is marked as one example. An official and a water gang show them working for the state, and a tax on their sale shows the state profiting.</span></li>
       <li class="reveal"><span class="num">4</span><span class="t">A market (Delos)</span><span class="d">A Greek geographer says Delos could admit and send away ‘ten thousand slaves on the same day’: a claim about what the market could do, not a count: Strabo.</span></li>
     </ol>
   </div>
@@ -1198,6 +1212,41 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="2 · The evidence" data-title="The city and the state: an official, a tax, a water gang" data-kind="notes">
+<div class="wrap u6l10-dense u6l10-tight">
+  <p class="eyebrow">2 · The evidence · We do — supported reading (3 of 3) · the city and the state · 3 minutes · underline who is enslaved, circle who gains</p>
+  <h2>In the city and for the state: an official, a tax and a water gang</h2>
+  <div class="split" style="--cols:1.75fr 1fr">
+    <div class="u6l10-cs">
+      <div class="src">
+        <div class="k">Source · a modern historian, on an enslaved official</div>
+        <p class="quote sm">… a high-ranking imperial slave, a financial official of the emperor Tiberius in charge of the Gallic Treasury in Lyon …</p>
+        <p class="prov">John Bodel (2011), p. 322, on the epitaph <i>CIL</i> VI 5197, set up at Rome by sixteen under-slaves travelling with him (Lesson 4)</p>
+      </div>
+      <div class="src">
+        <div class="k">Source · a modern historian, on business capital</div>
+        <p class="quote sm">The convenience of using a slave was greatly enhanced by allocating to him a peculium, that is, a fund of property or money made available to the slave for the conduct of business …</p>
+        <p class="prov">Jane F. Gardner (2011), p. 421: the peculium “remained his <span class="ed">[the master’s]</span> property”</p>
+      </div>
+      <div class="src">
+        <div class="k">Source · a Roman historian, on a tax on sales</div>
+        <p class="quote sm">A tax also of four per cent. on the sale of slaves was remitted, an apparent more than a real boon, for as the seller was ordered to pay it, purchasers found that it was added as part of the price.</p>
+        <p class="prov">Tacitus, <i>Annals</i> 13.31, on Nero’s second consulship (Nero reigned 54–68 CE) · trans. A. J. Church and W. J. Brodribb (1876), Perseus Digital Library</p>
+      </div>
+      <div class="src">
+        <div class="k">Source · the water commissioner’s own report</div>
+        <p class="quote sm">There are two of those gangs, one belonging to the State, the other to Caesar. <span class="ed">[…]</span> It numbers about 240 men. The number in Caesar’s gang is 460 …</p>
+        <p class="prov">Frontinus, <i>De Aquaeductu</i> (On the Water Supply of Rome) 116, late 1st century CE, on the gangs of slaves who maintained Rome’s aqueducts · trans. C. E. Bennett (Loeb, 1925)</p>
+      </div>
+    </div>
+    <div class="stack">
+      <p class="qprompt reveal">For each source: who is enslaved, what do they do for the city or the state, and what can the source not show?</p>
+      <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body"><b>Bodel:</b> an enslaved man ran an emperor’s treasury in Gaul: one epitaph, so one man. <b>Gardner:</b> owners lent enslaved people capital to run a business, but the fund stayed the owner’s property; no number. <b>Tacitus:</b> the sale of enslaved people was taxed, and the buyers ended up paying; no figure for sales. <b>Frontinus:</b> the State and the emperor each owned a gang for the aqueducts, about 240 and 460 men: a precise count, but for one city’s water only.</p></div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="2 · The evidence" data-title="The evidence sort: enslaved, free, both or not stated" data-kind="notes">
 <div class="wrap u6l10-dense">
   <p class="eyebrow">2 · The evidence · We do — pairs sort the evidence · 2½ minutes · enslaved, free, both or not stated? Say why.</p>
@@ -1213,6 +1262,8 @@ html:not(.read) .read-only{display:none !important;}
     <tr><td>Columella 1.7.6</td><td>far distant estates</td><td><span class="vp reveal"><b>Free</b>: tenant farmers advised, set against ‘slave overseers’</span></td></tr>
     <tr><td>Diodorus 5.38.1</td><td>silver mines in Iberia (not an estate)</td><td><span class="vp reveal"><b>Enslaved</b>: ‘the slaves who are engaged in the working of them’</span></td></tr>
     <tr><td>Strabo 14.5.2</td><td>a market at Delos (not an estate)</td><td><span class="vp reveal"><b>Enslaved</b>: the people traded, as the Romans ‘used many slaves’</span></td></tr>
+    <tr><td>Bodel, on Scurranus</td><td>an emperor’s treasury (not an estate)</td><td><span class="vp reveal"><b>Enslaved</b>: ‘a high-ranking imperial slave’ and his ‘under-slaves’</span></td></tr>
+    <tr><td>Frontinus 116</td><td>Rome’s aqueducts (not an estate)</td><td><span class="vp reveal"><b>Enslaved</b>: ‘gangs of slaves’, one the State’s, one Caesar’s</span></td></tr>
   </table></div>
   </div>
 </div>
@@ -1309,13 +1360,13 @@ html:not(.read) .read-only{display:none !important;}
       <div class="veil-parts" data-veil="Check yours first — then show the answers">
         <dl class="u6l10-dq">
           <dt>Verb</dt><dd><span class="vp reveal"><b>to what extent</b>: not a glossary word. Department advice: it asks for a judgement of degree, closest to <b>assess</b> (NESA, <i>Glossary of key words</i>: ‘Make a judgement of value, quality, outcomes, results or size.’): how far, not yes or no</span></dd>
-          <dt>Topic</dt><dd><span class="vp reveal">how far <i>large estates in Italy</i> depended on enslaved labour, not whether enslaved people existed and not the mines or the market</span></dd>
+          <dt>Topic</dt><dd><span class="vp reveal">how far <i>large estates in Italy</i> depended on enslaved labour, not whether enslaved people existed and not the mines, the market, the city or the state</span></dd>
           <dt>Limits</dt><dd><span class="vp reveal">estates in Italy; the evidence on your sheet (Cato 10.1 and 11.1, Varro 1.17.2–3, Columella 1.7.6, Scheidel 2011, Bradley 1989); ‘depend on’ means what the estates needed, and what else they could use</span></dd>
           <dt>Do</dt><dd><span class="vp reveal">a degree from the ladder, held to the end; evidence for enslaved labour and for other labour, each source with its writer; a counter-view weighed; what the evidence cannot show</span></dd>
         </dl>
       </div>
       <div class="card quiet sm"><div class="k">Planning is part of your writing time</div>
-        <p class="body">Write your plan on your planning template in the first 5 minutes of writing time. In the HSC, reading time is for thinking only. NESA’s 2027 HSC student guide says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).”</p></div>
+        <p class="body">Write your plan on your planning template in the first 5 minutes of writing time. In the HSC, reading time is for thinking only. NESA’s HSC student guide (<i>HSC Rules and Procedures</i>) says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).”</p></div>
     </div>
     <div class="stack">
       <div class="card accent"><div class="k">Everyone · plan 5 minutes · then one paragraph in 15</div>
@@ -1332,7 +1383,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Close" data-title="Check: make your degree words match" data-kind="notes">
 <div class="wrap u6l10-dense">
-  <p class="eyebrow">3 · Check · untimed revision · 6 minutes</p>
+  <p class="eyebrow">3 · Check · untimed revision · 5 minutes</p>
   <h2>Underline your degree words, then make them match</h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="card accent"><div class="k">With a second colour · 6 minutes</div>
@@ -1358,10 +1409,10 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Close" data-title="Check: before-and-after Resolves" data-kind="notes">
 <div class="wrap u6l10-dense">
-  <p class="eyebrow">3 · Check · two students read before-and-after Resolves · 4 minutes</p>
+  <p class="eyebrow">3 · Check · two students read before-and-after Resolves · 3½ minutes</p>
   <h2>Listen for the rung: did the degree change?</h2>
   <div class="split" style="--cols:1fr 1fr">
-    <div class="card accent"><div class="k">Two volunteers · 2 minutes each</div>
+    <div class="card accent"><div class="k">Two volunteers · 1½ minutes each</div>
       <ol class="body">
         <li>Read your <b>Judge</b> aloud. Say its degree word.</li>
         <li>Read your Resolve <b>before</b> you revised it, then <b>after</b>. Say each degree word.</li>
@@ -1422,7 +1473,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — true, false, justify" data-kind="practice">
 <div class="wrap prac u6l10-dense">
-  <p class="eyebrow">Practice and review · 1 of 4 · true, false, justify</p>
+  <p class="eyebrow">Practice and review · 1 of 5 · true, false, justify</p>
   <h2>True or false? Justify your answer</h2>
   <ol class="tf" data-answers>
     <li><span class="n">1</span><span>Cato’s list for an oliveyard of 240 iugera gives a total of thirteen persons.</span>
@@ -1437,13 +1488,15 @@ html:not(.read) .read-only{display:none !important;}
       <span class="sol no reveal">False <span class="why">— it is a hedged ceiling from a model (“it would seem difficult to defend an estimate in excess of” it), and he calls a related figure “a highly tenuous conjecture”.</span></span></li>
     <li><span class="n">6</span><span>A Judge that says “largely” and a Resolve that says “partly” hold the same degree.</span>
       <span class="sol no reveal">False <span class="why">— they are two rungs apart on the ladder, so the paragraph ends on a different answer from the one it began with.</span></span></li>
+    <li><span class="n">7</span><span>Tacitus reports that removing the tax on the sale of slaves was a real benefit to buyers.</span>
+      <span class="sol no reveal">False <span class="why">— he calls the remission “an apparent more than a real boon”, because the seller was ordered to pay the tax and purchasers found it “added as part of the price”.</span></span></li>
   </ol>
 </div>
 </section>
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — fix the drift and place the words" data-kind="practice">
 <div class="wrap prac u6l10-dense">
-  <p class="eyebrow">Practice and review · 2 of 4 · one degree</p>
+  <p class="eyebrow">Practice and review · 2 of 5 · one degree</p>
   <h2>Fix a drift, then place degree words on the ladder</h2>
   <div class="cols c2">
     <div class="stack">
@@ -1467,7 +1520,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — extension: Bradley and Scheidel" data-kind="practice">
 <div class="wrap prac u6l10-dense u6l10-tight">
-  <p class="eyebrow">Practice and review · 3 of 4 · extension</p>
+  <p class="eyebrow">Practice and review · 3 of 5 · extension</p>
   <h2>Do these two historians conflict?</h2>
   <div class="split" style="--cols:1fr 1.3fr">
     <div class="stack">
@@ -1485,9 +1538,38 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Practice — a second question: the city and the state" data-kind="practice">
+<div class="wrap prac u6l10-dense u6l10-tight">
+  <p class="eyebrow">Practice and review · 4 of 5 · a second question · plan in five minutes</p>
+  <h2><b>Assess</b> the importance of enslaved people to the economy of the city of Rome and to the state.</h2>
+  <div class="split" style="--cols:1fr 1.1fr">
+    <div class="stack">
+      <p class="qprompt">Deconstruct it first. What does it ask you to do?</p>
+      <div class="veil-parts" data-veil="Deconstruct it first — then show the answers">
+        <dl class="u6l10-dq">
+          <dt>Verb</dt><dd><span class="vp reveal"><b>assess</b>: NESA, <i>Glossary of key words</i>: ‘Make a judgement of value, quality, outcomes, results or size.’ Judge how important, not whether they mattered at all</span></dd>
+          <dt>Topic</dt><dd><span class="vp reveal">what enslaved people did for businesses in the city and for the state (officials, taxes, public works), not estates or mines</span></dd>
+          <dt>Limits</dt><dd><span class="vp reveal">Rome and the state, about 200 BCE – 200 CE; the sources on the city-and-state slide, plus Scheidel (2011) on the cities</span></dd>
+          <dt>Do</dt><dd><span class="vp reveal">a five-minute plan: a degree from the ladder, three points with a source and its writer, and what the evidence cannot show</span></dd>
+        </dl>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Plan · 5 minutes, then a paragraph if you have time</div>
+        <ol class="body">
+          <li>A degree for your Judge, from the ladder.</li>
+          <li>Three points, each with a source, its writer and what it shows: the official, the tax, the water gang, the peculium, Scheidel on the cities.</li>
+          <li>One counter-view or limit: what the sources cannot show.</li>
+        </ol></div>
+      <div class="note reveal" data-code="judgement" data-veil="Plan it first — then show what a strong plan names"><div class="k">What a strong plan names</div><p class="body">A degree on the ladder, held to the Resolve. Evidence from at least three of the sources, each with its writer, and with what each can and cannot show: one epitaph, one remitted tax, one commissioner’s count of his own gangs. A limit: no figure gives the city’s or the state’s share of the economy. Historians attributed in the present tense, with their hedges kept.</p></div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u6l10-dense">
-  <p class="eyebrow">Practice and review · 4 of 4 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 5 of 5 · cover your notes and answer from memory</p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>How many workers does Cato list for an oliveyard of 240 iugera and for a vineyard of 100 iugera, and what do the lists not say?
@@ -1504,7 +1586,25 @@ html:not(.read) .read-only{display:none !important;}
       <span class="sol reveal">As no more than “a highly tenuous conjecture”.</span></li>
     <li>What must be true of the degree words in your Judge and your Resolve?
       <span class="sol reveal">They sit on the same rung of the ladder, even if the words change.</span></li>
+    <li>Name two ways enslaved people worked for the city or the state, with a source for each.
+      <span class="sol reveal">As an official: Musicus Scurranus, an imperial slave in charge of the emperor Tiberius’s Gallic Treasury at Lyon; sixteen of his under-slaves set up his epitaph (Bodel, 2011, p. 322, on <i>CIL</i> VI 5197). In public works: the State’s and Caesar’s gangs of slaves for Rome’s aqueducts, about 240 and 460 men (Frontinus, <i>De Aquaeductu</i> 116).</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: why owners used enslaved workers" data-kind="practice">
+<div class="wrap u6l10-ls u6l10-dense">
+  <p class="eyebrow">Life Skills · AH-LS-04 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: why owners used enslaved workers</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Read the two sentences: Owners used enslaved workers because … Owners also hired free workers because …</li><li>Look at the picture of Delos, a market where, Strabo says, captives were sold. Today’s sources also name estates, mines and a city.</li><li>Finish both sentences. Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u6l10-lsbank"><span>estate</span><span>labour</span><span>profit</span><span>hired</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">Owners used enslaved workers because …</li><li class="nq">Owners also hired free workers because …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u6l10-lsfigs"><figure class="figure contain"><img src="images/u6l10-delos-from-mount-kynthos.jpg" alt="Delos, an island in the Aegean Sea, seen from Mount Kynthos: the ruins of the ancient town and the harbour. Strabo names Delos as the market where the pirates’ captives were sold (Geography 14.5.2)" loading="lazy"><figcaption>Delos, an island in the Aegean Sea, seen from Mount Kynthos: the ruins of the ancient town and the harbour. Strabo names Delos as the market where the pirates’ captives were sold (<i>Geography</i> 14.5.2) — <span class="cr">Photo: Olaf Tausch · CC BY 3.0</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">Owners used enslaved workers because they owned them and could put them to work on estates and in mines. Owners also hired free workers because a speaker in Varro’s dialogue says hired hands are ‘more profitable’ for heavy work. <span class="small">(Any pair of sentences that gives a reason from the lesson’s sources, using two bank words correctly, is a good answer. The Varro line is one speaker’s opinion, not what every owner did.)</span></p></div></div>
+  </div>
 </div>
 </section>
 
@@ -1514,8 +1614,8 @@ html:not(.read) .read-only{display:none !important;}
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u6l10-cite"><div class="k">Written sources</div>
-      <p class="small">Cato, <i>De Agri Cultura</i> 10.1 and 11.1, and Varro, <i>De Re Rustica</i> 1.17.2–3: trans. W. D. Hooper and H. B. Ash (Loeb Classical Library, 1934, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cato/De_Agricultura/A*.html">Cato</a> and <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Varro/de_Re_Rustica/1*.html">Varro</a> on LacusCurtius. Columella, <i>De Re Rustica</i> 1.7.6: trans. H. B. Ash (Loeb, 1941, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Columella/de_Re_Rustica/1*.html">LacusCurtius</a>. Diodorus of Sicily, <i>Library of History</i> 5.38.1: trans. C. H. Oldfather (Loeb, 1939, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B*.html">LacusCurtius</a>. Strabo, <i>Geography</i> 14.5.2: trans. H. L. Jones (Loeb, 1929, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/14E*.html">LacusCurtius</a>.</p>
-      <p class="small">Modern historians, quoted briefly: W. Scheidel, “The Roman slave supply”, ch. 14, p. 289, and K. R. Bradley, <i>Slavery and Rebellion in the Roman World, 140 B.C.–70 B.C.</i> (Indiana University Press, 1989), p. 19; Scheidel is in K. Bradley and P. Cartledge (eds), <i>The Cambridge World History of Slavery</i>, vol. 1 (Cambridge University Press, 2011). Wikipedia, “Jugerum”, for the size of an iugerum. The NESA <i>Glossary of key words</i> (definitions quoted word for word) and the NESA 2027 HSC student guide, p. 19 (step 3, “Reading time”).</p></div>
+      <p class="small">Tacitus, <i>Annals</i> 13.31: trans. A. J. Church and W. J. Brodribb (1876, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=13:chapter=31">Perseus Digital Library</a>. Frontinus, <i>De Aquaeductu</i> 116: trans. C. E. Bennett (Loeb, 1925, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Frontinus/De_Aquis/Bennett/2*.html">LacusCurtius</a>. J. Bodel (2011), p. 322; J. F. Gardner, <span class="nq">“Slavery and Roman law”</span> (2011), p. 421; and N. Morley, <span class="nq">“Slavery under the Principate”</span> (2011), pp. 279 and 282, all in <i>The Cambridge World History of Slavery</i>, vol. 1; N. Lenski, <span class="nq">“Slavery in the Roman Empire”</span> in D. A. Pargas and J. Schiel (eds), <i>The Palgrave Handbook of Global Slavery throughout History</i> (2023, open access), p. 96. Cato, <i>De Agri Cultura</i> 10.1 and 11.1, and Varro, <i>De Re Rustica</i> 1.17.2–3: trans. W. D. Hooper and H. B. Ash (Loeb Classical Library, 1934, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cato/De_Agricultura/A*.html">Cato</a> and <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Varro/de_Re_Rustica/1*.html">Varro</a> on LacusCurtius. Columella, <i>De Re Rustica</i> 1.7.6: trans. H. B. Ash (Loeb, 1941, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Columella/de_Re_Rustica/1*.html">LacusCurtius</a>. Diodorus of Sicily, <i>Library of History</i> 5.38.1: trans. C. H. Oldfather (Loeb, 1939, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B*.html">LacusCurtius</a>. Strabo, <i>Geography</i> 14.5.2: trans. H. L. Jones (Loeb, 1929, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/14E*.html">LacusCurtius</a>.</p>
+      <p class="small">Modern historians, quoted briefly: W. Scheidel, “The Roman slave supply”, ch. 14, p. 289, and K. R. Bradley, <i>Slavery and Rebellion in the Roman World, 140 B.C.–70 B.C.</i> (Indiana University Press, 1989), p. 19; Scheidel is in K. Bradley and P. Cartledge (eds), <i>The Cambridge World History of Slavery</i>, vol. 1 (Cambridge University Press, 2011). Wikipedia, “Jugerum”, for the size of an iugerum. The NESA <i>Glossary of key words</i> (definitions quoted word for word) and NESA, <i>HSC Rules and Procedures: Student guide</i> (2027 edition), p. 19 (step 3, “Reading time”).</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>

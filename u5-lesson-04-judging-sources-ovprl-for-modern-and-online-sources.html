@@ -747,6 +747,29 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u5l04-dense .u5l04-bank span{font-size:calc(var(--fs-body)*.68);}
   html:not(.read) .u5l04-dense .figure img{max-height:26vh;}
 }
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l04-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l04-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l04-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l04-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l04-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+@media (max-width:900px){ .u5l04-lsfigs{grid-template-columns:1fr;} .u5l04-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l04-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l04-ls .u5l04-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l04-ls .u5l04-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l04-ls .u5l04-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+/* ---- coverage fix 29 Nov 2026: Life Skills cards */
+.u5l04-lscards{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:0; padding:0; list-style:none;}
+.u5l04-lscards li{border:2px solid var(--deep); border-radius:10px; padding:.5em .7em; background:var(--surface); font-size:calc(var(--fs-body)*.95); line-height:1.3;}
+.u5l04-lscards li b{display:block; color:var(--deep); font-size:.8em; letter-spacing:.05em; text-transform:uppercase; margin-bottom:.15em;}
+@media (max-width:900px){ .u5l04-lscards{grid-template-columns:1fr;} }
+@media (max-height:820px){ html:not(.read) .u5l04-lscards li{font-size:calc(var(--fs-body)*.74); padding:.35em .55em;} }
 </style>
 </head>
 <body>
@@ -1336,6 +1359,22 @@ html:not(.read) .read-only{display:none !important;}
     <li>Write the frame for a reliability judgement.
       <span class="sol reveal">[Source], [who/what it is], is reliable for … but not for …, because …</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: sort four source cards" data-kind="practice">
+<div class="wrap u5l04-ls u5l04-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: sort four source cards</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Read the four source cards.</li><li>Sort each card: <b>check carefully</b> or <b>trust for facts</b>.</li><li>Choose one card. Say one sentence about it.</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l04-lsbank"><span>author</span><span>date</span><span>check</span><span>trust</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">Card … has an author and a date, so …</li><li class="nq">Card … has no …, so I would check it carefully.</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l04-lsfigs"><ol class="u5l04-lscards"><li><b>Card 1</b>A page by a named expert at a museum, with a date and a link to its evidence.</li><li><b>Card 2</b>A page with no author and no date that asks you for money.</li><li><b>Card 3</b>A chatbot’s answer to a question.</li><li><b>Card 4</b>A report in a journal that other experts checked before it was printed.</li></ol></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · the answer</div><p class="body"><b>Trust for facts (a good place to start):</b> card 1 and card 4. They name who made them, give a date, and show their evidence. <b>Check carefully:</b> card 2 (no author, no date, wants money) and card 3 (a chatbot can invent facts). <span class="small">A sentence about one card that uses <i>author</i> or <i>date</i> correctly, for example <span class="nq">“Card 2 has no author and no date, so I would check it carefully”</span>, is a good answer.</span></p></div></div>
+  </div>
 </div>
 </section>
 

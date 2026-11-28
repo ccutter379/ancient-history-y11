@@ -797,6 +797,24 @@ html:not(.read) .read-only{display:none !important;}
    not the shared .code span, which switches on the colour legend over the foot of the slide) */
 .u2l14-verb{color:var(--c-directive); background:var(--w-directive); box-shadow:inset 0 0 0 2px var(--c-directive);
   border-radius:4px; padding:0 .18em;}
+
+/* coverage fix (F7): "Interpretations you have met" cards, and the Life Skills pictures */
+.u2l14-met{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(8px,1.1vw,16px);}
+.u2l14-metc{background:var(--surface); border:1px solid var(--rule); border-top:5px solid var(--deep); border-radius:10px;
+  padding:.55em .8em .65em; display:flex; flex-direction:column; gap:.35em; box-shadow:var(--shadow);}
+.u2l14-metc .l{font-size:calc(var(--fs-body)*.66); letter-spacing:.06em; text-transform:uppercase; font-weight:700; color:var(--slate);}
+.u2l14-metc .q{font-family:var(--disp); font-weight:700; color:var(--deep); font-size:calc(var(--fs-body)*.9); line-height:1.25;}
+.u2l14-metc .a{margin:0; font-size:calc(var(--fs-body)*.74); line-height:1.38; padding:.3em .6em; border-radius:0 6px 6px 0;
+  border-left:4px solid var(--c-evidence,var(--bright)); background:var(--surface-2);}
+.u2l14-lspics{display:grid; grid-template-columns:1fr 1fr; gap:clamp(8px,1.1vw,16px);}
+.u2l14-lspics img{display:block; width:100%; height:25vh; object-fit:contain; background:var(--surface); border-radius:8px;}
+@media (max-width:900px){ .u2l14-met,.u2l14-lspics{grid-template-columns:1fr;} .u2l14-lspics img{height:auto; max-height:40vh;} }
+@media (max-height:820px){ html:not(.read) .u2l14-metc .a{font-size:calc(var(--fs-body)*.64); line-height:1.3;} html:not(.read) .u2l14-metc .q{font-size:calc(var(--fs-body)*.8);} }
+.u2l14-lsn{display:block; font-weight:700; color:var(--deep); letter-spacing:.06em; text-transform:uppercase; font-size:calc(var(--fs-body)*.7); margin-bottom:.2em;}
+
+.u2l14-lspics figcaption{font-size:calc(var(--fs-chrome)*.9); line-height:1.25;}
+.u2l14-lspics.u2l14-lspics .u2l14-pic img{height:25vh;}
+@media (max-height:820px){ html:not(.read) .u2l14-dense .u2l14-lspics .u2l14-pic img{height:24vh;} }
 </style>
 </head>
 <body>
@@ -1264,7 +1282,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — true, false, justify" data-kind="practice">
 <div class="wrap prac u2l14-dense">
-  <p class="eyebrow">Practice and review · 1 of 3 · true, false, justify</p>
+  <p class="eyebrow">Practice and review · 1 of 4 · true, false, justify</p>
   <h2>True or false? Justify your answer</h2>
   <ol class="tf" data-answers>
     <li><span class="n">1</span><span>‘The most hateful of the cities of Asia’ is Diodorus’s own judgement of Persepolis.</span>
@@ -1285,7 +1303,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — writing" data-kind="practice">
 <div class="wrap prac u2l14-dense u2l14-pw">
-  <p class="eyebrow">Practice and review · 2 of 3 · writing</p>
+  <p class="eyebrow">Practice and review · 2 of 4 · writing</p>
   <h2>Write it as a historian</h2>
   <div class="split" style="--cols:1fr 1.3fr">
     <div class="stack">
@@ -1304,9 +1322,31 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Interpretations you have met" data-kind="practice">
+<div class="wrap u2l14-dense">
+  <p class="eyebrow">Practice and review · 3 of 4 · dot point 9 · differing interpretations and representations</p>
+  <h2>Interpretations you have met in this unit</h2>
+  <div class="u2l14-met veil-parts" data-veil="Recall first — then show the rival views">
+    <div class="u2l14-metc"><span class="l">Lesson 5 · the plan</span><span class="q">What was the building called the ‘Harem’ for?</span>
+      <p class="a vp reveal"><b>A name is an interpretation.</b> The 1930s excavators chose it and read the rooms as women’s quarters; no ancient text gives it. Livius.org now argues the name is better avoided.</p></div>
+    <div class="u2l14-metc"><span class="l">Lesson 6 · the Apadana</span><span class="q">Which delegation is which on the stairway?</span>
+      <p class="a vp reveal"><b>Identified by dress and gifts.</b> None is labelled, and a 2021 study found that nine scholars agree on only about half of the 23 (Swart, 2021).</p></div>
+    <div class="u2l14-metc"><span class="l">Lesson 9 · design</span><span class="q">Was the ‘court style’ a deliberate program?</span>
+      <p class="a vp reveal"><b>Root (1979):</b> yes, the court chose images from many traditions and repeated them on purpose. <b>Roaf:</b> the borrowed motifs were hardly modified from their originals.</p></div>
+    <div class="u2l14-metc"><span class="l">Lesson 11 · power</span><span class="q">Was Persepolis built for Nowruz, the New Year festival?</span>
+      <p class="a vp reveal"><b>Herzfeld (1941)</b> and others said yes; some still defend it (Shahbazi: the case “cannot be taken lightly”). Critics find no evidence for Nowruz in the Achaemenid period, and no ancient text supports it.</p></div>
+    <div class="u2l14-metc"><span class="l">Lesson 13 · the burning</span><span class="q">Was the burning planned or drunken?</span>
+      <p class="a vp reveal"><b>Planned:</b> Briant, Shahbazi, San José Campos. <b>Drunken:</b> Farr, Ansari, following the Thaïs story. It turns on which ancient account is trusted, and on what the archaeology can show.</p></div>
+    <div class="u2l14-metc"><span class="l">Lesson 14 · 1971</span><span class="q">What did the 1971 celebration represent?</span>
+      <p class="a vp reveal"><b>The Shah:</b> himself as heir of Cyrus, after 2,500 years of monarchy. <b>Critics:</b> TIME reported that many Iranians resented a national festival turned into a celebration of the monarchy; Khomeini attacked the kings’ record.</p></div>
+  </div>
+  <p class="cue">For each question: name the rival views, then say what the disagreement turns on (the evidence, a name, or the maker’s purpose).</p>
+</div>
+</section>
+
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u2l14-dense">
-  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 4 of 4 · cover your notes and answer from memory</p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>Distinguish an interpretation from a representation.
@@ -1322,6 +1362,33 @@ html:not(.read) .read-only{display:none !important;}
     <li>Why do representations of Persepolis differ?
       <span class="sol reveal">Mainly because each maker used it for a purpose of their own time and audience; partly because of what each could see or know of the site.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: two pictures of Persepolis" data-kind="practice">
+<div class="wrap u2l14-dense">
+  <p class="eyebrow">Life Skills · AH-LS-09 · AH-LS-10 · during the You do</p>
+  <h2>Life Skills task: how are the two pictures different?</h2>
+  <div class="u2l14-lspics">
+    <figure class="u2l14-pic contain"><span class="u2l14-lsn">Picture 1</span><img src="images/u2l14-apadana-delegations-relief.jpg" alt="Picture 1: two rows of carved figures in long robes walking in procession, carrying bowls and leading animals"><figcaption>Delegations from the peoples of the empire walk in rows, separated by trees, bringing gifts or tribute: the Apadana’s eastern stairway, Persepolis, carved in the late 6th to early 5th century BCE — <span class="cr">Photo: Diego Delso · CC BY-SA 4.0</span></figcaption></figure>
+    <figure class="u2l14-pic contain"><span class="u2l14-lsn">Picture 2</span><img src="images/u2l14-kayhan-banquet-page-16-october-1971.jpg" alt="Picture 2: a newspaper page in Persian with a large photograph of a banquet in a great tent hung with chandeliers"><figcaption>Kayhan, 16 October 1971 (page 13, upper part): the newspaper’s report on the royal banquet for the foreign guests, held in a great tent in the tent city at Persepolis — <span class="cr">Kayhan (Tehran), 16 October 1971; scan on Wikimedia Commons · Public domain</span></figcaption></figure>
+  </div>
+  <div class="split" style="--cols:1.15fr 1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body">
+          <li>Who made picture 1? Who made picture 2?</li>
+          <li>Say one way the two pictures are different.</li>
+          <li>Finish: <span class="nq">“… because the maker wanted …”</span></li>
+        </ol></div>
+      <div class="bank" aria-label="Word bank"><span>carving</span><span>newspaper</span><span>king</span><span>Shah</span><span>stone</span><span>photograph</span></div>
+      <p class="small"><b>You can say it, type it, or tell a helper who writes it down.</b></p>
+    </div>
+    <div class="stack">
+      <div class="card quiet sm"><div class="k">Sentence starter</div><p class="body nq">“Picture 1 is a … Picture 2 is a … They are different because …”</p></div>
+      <div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">Picture 1 was made by sculptors for a king, and picture 2 by a newspaper in 1971. Picture 1 is a stone carving of people bringing gifts to a king; picture 2 is a photograph of a banquet for the Shah’s guests, because the maker wanted to show the king’s power, and the newspaper wanted to show the Shah’s celebration.</p></div>
+    </div>
+  </div>
 </div>
 </section>
 

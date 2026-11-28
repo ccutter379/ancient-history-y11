@@ -783,6 +783,22 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u2l12-dq{padding:.35em .85em;}
   html:not(.read) .u2l12-dq .body{font-size:calc(var(--fs-body)*.76); line-height:1.35;}
 }
+
+/* kings of Persia strip (coverage fix F10): names and dates only, above the time line */
+.u2l12-kings{display:flex; flex-wrap:wrap; align-items:stretch; gap:.25em .4em; margin:0 0 .35em;}
+.u2l12-kings .kl{align-self:center; font-weight:700; color:var(--deep); font-size:calc(var(--fs-body)*.74); letter-spacing:.05em; text-transform:uppercase;}
+.u2l12-kings span:not(.kl){display:flex; flex-direction:column; padding:.1em .45em; border:1px solid var(--rule); border-radius:8px;
+  background:var(--surface); font-size:calc(var(--fs-body)*.62); line-height:1.2; font-family:var(--mono);}
+.u2l12-kings span b{font-family:var(--disp); color:var(--deep); font-size:calc(var(--fs-body)*.7);}
+.u2l12-kings span.k1,.u2l12-kings span.k3{border-color:var(--bright); border-width:2px;}
+.u2l12-kings .kn{flex:1 1 100%; margin:0; font-size:calc(var(--fs-body)*.68); color:var(--ink); line-height:1.35;}
+@media (max-width:900px){ .u2l12-kings span:not(.kl){font-size:.8rem;} }
+
+/* Life Skills task: three big reason cards */
+.u2l12-lscards{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.5em;}
+.u2l12-lscards span{display:grid; place-items:center; text-align:center; padding:.7em .4em; border:2px solid var(--bright); border-radius:10px;
+  background:var(--surface); font-family:var(--disp); font-weight:700; color:var(--deep); font-size:calc(var(--fs-body)*1.05);}
+.u2l12-lscards + .src .body{font-size:calc(var(--fs-body)*.82);}
 </style>
 </head>
 <body>
@@ -913,8 +929,9 @@ html:not(.read) .read-only{display:none !important;}
   <p class="eyebrow">1 · The context · I do — the time line, 334–330 BCE</p>
   <h2>From Gaugamela to Persepolis, and the fire</h2>
   <div class="split" style="--cols:.95fr 1.05fr; align-items:start">
+    <div class="stack">
     <figure class="u2l12-mapfig">
-      <div class="u2l12-mapbox" style="--ar:1.1433; --h:50vh">
+      <div class="u2l12-mapbox" style="--ar:1.1433; --h:42vh">
         <img src="images/u2l03-relief-map-fars-susa.jpg" alt="Relief map of Mesopotamia and Iran with markers for Gaugamela, Babylon, Susa, the Persian Gates, Persepolis and Ecbatana, joined by a route line">
         <svg class="u2l12-route" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2,6 L6.8,44.6 L35.3,48.1 L59.9,63.3 L69.6,70.6"/><path class="later" d="M69.6,70.6 L37.2,22"/></svg>
         <span class="u2l12-pin" style="--x:2%; --y:6%"><i></i><b>Gaugamela</b></span>
@@ -926,6 +943,12 @@ html:not(.read) .read-only{display:none !important;}
       </div>
       <figcaption>Relief map of Iran and its neighbours; markers added for this lesson — <span class="cr">Map: Uwe Dedering (Natural Earth data) · CC BY-SA 3.0</span> · the route is simplified; the dotted line is the march after the fire</figcaption>
     </figure>
+    <div class="u2l12-kings" aria-label="The kings of Persia from Darius I to Darius III, with the years they reigned">
+      <span class="kl">Kings of Persia (BCE)</span>
+      <span class="k1"><b>Darius I</b>522–486</span><span><b>Xerxes I</b>486–465</span><span><b>Artaxerxes I</b>465–424</span><span><b>Darius II</b>423–404</span><span><b>Artaxerxes II</b>404–358</span><span><b>Artaxerxes III</b>358–338</span><span><b>Arses</b>338–336</span><span class="k3"><b>Darius III</b>336–330</span>
+      <p class="kn"><b>Two different kings:</b> Darius I began Persepolis in about 518 BCE; Darius III, the king Alexander defeated at Gaugamela, lost it in 330 BCE, about 190 years later. (Two claimants of 423 BCE are left out.)</p>
+    </div>
+    </div>
     <div class="stack">
       <ol class="u2l12-tl">
         <li class="reveal"><span class="when">334–332 BCE</span><span>Alexander crosses into Asia (May 334), defeats Darius III at Issus (333), then takes Tyre and Egypt.</span></li>
@@ -1397,6 +1420,39 @@ html:not(.read) .read-only{display:none !important;}
     <li>Explain one reason the accounts differ.
       <span class="sol reveal">They used different lost histories (Ptolemy and Aristobulus, or probably Cleitarchus), and wrote for different purposes, such as Plutarch’s aim to show character.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: why was the palace burned?" data-kind="practice">
+<div class="wrap u2l12-dense">
+  <p class="eyebrow">Life Skills · AH-LS-04 · AH-LS-09 · during the You do</p>
+  <h2>Life Skills task: why was the palace burned?</h2>
+  <div class="split" style="--cols:.8fr 1.2fr">
+    <div class="stack">
+      <div class="u2l12-lscards" aria-label="Reason cards"><span>revenge</span><span>drinking party</span><span>Thaïs</span></div>
+      <div class="src">
+        <div class="k">Two writers, two stories</div>
+        <p class="body"><b>Arrian (our paraphrase):</b> Alexander burnt the palace on purpose, to take revenge for what the Persians did in Greece.</p>
+        <p class="quote sm">He burnt down the Persian palace, though Parmenio advised him to preserve it, …</p>
+        <p class="prov">Arrian, <i>Anabasis</i> 3.18 · trans. E. J. Chinnock (1884)</p>
+        <p class="body"><b>Diodorus (our paraphrase):</b> at a drinking party, a woman called Thaïs said they should burn it, and the drinkers called for revenge for Greece.</p>
+        <p class="quote sm">She was the first, after the king, to hurl her blazing torch into the palace.</p>
+        <p class="prov">Diodorus, <i>Library of History</i> 17.72 · trans. C. Bradford Welles (Loeb, 1963)</p>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body">
+          <li>Three reason cards: <b>revenge</b> · <b>drinking party</b> · <b>Thaïs</b>. Which cards go with Arrian?</li>
+          <li>Which cards go with Diodorus?</li>
+          <li>Finish: <span class="nq">“Arrian says … but Diodorus says …”</span> Then change <i>says</i> to <i>reports</i>.</li>
+        </ol></div>
+      <div class="bank" aria-label="Word bank"><span>revenge</span><span>drinking party</span><span>Thaïs</span><span>on purpose</span><span>Greece</span></div>
+      <div class="card quiet sm"><div class="k">Sentence starter</div><p class="body nq">“Arrian says Alexander burnt the palace … but Diodorus says …”</p></div>
+      <p class="small"><b>You can say it, type it, or tell a helper who writes it down.</b></p>
+      <div class="note reveal" data-code="evidence" data-veil="Try it first — then show the answer"><div class="k">Check · the answer</div><p class="body"><b>Arrian:</b> revenge. <b>Diodorus:</b> revenge, drinking party and Thaïs. Sample sentence: <span class="nq">“Arrian reports that Alexander burnt the palace on purpose to take revenge, but Diodorus reports that it began at a drinking party where Thaïs urged it.”</span></p></div>
+    </div>
+  </div>
 </div>
 </section>
 

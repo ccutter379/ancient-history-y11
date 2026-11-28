@@ -737,6 +737,14 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u1l01-tight .quote.sm{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
   html:not(.read) .u1l01-tight .stack{gap:7px;}
 }
+
+/* ---- Life Skills task slide (coverage fix, 29 November 2026): four picture cards, no captions */
+.u1l01-ls-cards{grid-template-columns:repeat(4,minmax(0,1fr));}
+.u1l01-ls-cards .u1l01-card img{height:26vh;}
+@media (max-width:900px){
+  .u1l01-ls-cards{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .u1l01-ls-cards .u1l01-card img{height:auto; aspect-ratio:4/3;}
+}
 </style>
 </head>
 <body>
@@ -835,7 +843,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
     </div>
   </div>
-  <p class="small u1l01-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u1l01-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts · AH-11-08 plans and conducts historical investigations and presents conclusions, using evidence from a range of sources (here: framing inquiry questions). <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -960,7 +968,7 @@ html:not(.read) .read-only{display:none !important;}
   <h2>Sort the ten cards: what type? primary or secondary?</h2>
   <div class="u1l01-cards">
     <figure class="u1l01-card"><span class="l">A</span><img src="images/rosetta-stone.jpg" alt="The Rosetta Stone"><figcaption><b>The Rosetta Stone</b>a decree carved in three scripts, 196 BCE</figcaption></figure>
-    <figure class="u1l01-card"><span class="l">B</span><div class="u1l01-txt long">“Thucydides, an Athenian, wrote the history of the war between the Peloponnesians and the Athenians …”</div><figcaption><b>A page of Thucydides</b>an Athenian general on the war he lived through (431–404 BCE); trans. R. Crawley, 1874</figcaption></figure>
+    <figure class="u1l01-card"><span class="l">B</span><div class="u1l01-txt long">“Thucydides, an Athenian, wrote the history of the war between the Peloponnesians and the Athenians …”</div><figcaption><b>A page of Thucydides</b>an Athenian general on the war he lived through (431–404 BCE); Thucydides 1.1, trans. R. Crawley, 1874</figcaption></figure>
     <figure class="u1l01-card"><span class="l">C</span><img src="images/standard-of-ur-war-side.jpg" alt="The ‘Standard of Ur’, war side"><figcaption><b>The ‘Standard of Ur’</b>an inlaid object of unknown purpose from a royal grave at Ur, about 2600–2400 BCE (‘Standard’ was the excavator’s guess)</figcaption></figure>
     <figure class="u1l01-card"><span class="l">D</span><img src="images/tanum-vitlycke-ship-carving.jpg" alt="Ships carved into rock, painted red"><figcaption><b>Ship carvings, Tanum, Sweden</b>carved in the Bronze Age; the red paint is modern</figcaption></figure>
     <figure class="u1l01-card"><span class="l">E</span><img class="fit" src="images/trajan-denarius-114-ce.jpg" alt="Both sides of a Roman silver coin"><figcaption><b>A silver coin of Trajan</b>minted in Rome, about 114 CE</figcaption></figure>
@@ -1269,6 +1277,36 @@ html:not(.read) .read-only{display:none !important;}
     <li>What did Wheeler mean by digging up “not things, but people”?
       <span class="sol reveal">Objects matter for what they reveal about the people who made and used them.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: sources and the tablet" data-kind="practice">
+<div class="wrap u1l01-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: sources and the tablet</h2>
+  <div class="split" style="--cols:1.25fr 1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Step 1 · Match each picture to its name</div>
+        <div class="bank" aria-label="Word bank"><span>Rosetta Stone</span><span>silver coin</span><span>rock carving</span><span>stone wall</span></div></div>
+      <div class="u1l01-cards u1l01-ls-cards">
+        <figure class="u1l01-card"><span class="l">A</span><img src="images/rosetta-stone.jpg" alt="A dark stone slab covered in lines of writing"></figure>
+        <figure class="u1l01-card"><span class="l">B</span><img class="fit" src="images/trajan-denarius-114-ce.jpg" alt="Both sides of a round silver coin"></figure>
+        <figure class="u1l01-card"><span class="l">C</span><img src="images/tanum-vitlycke-ship-carving.jpg" alt="Ships carved into rock, painted red"></figure>
+        <figure class="u1l01-card"><span class="l">D</span><img src="images/hadrians-wall-housesteads-crags.jpg" alt="A stone wall running along a ridge"></figure>
+      </div>
+      <p class="small credline">Images: Hans Hillewaert (CC BY-SA 4.0) · CNG (CC BY-SA 2.5) · Bengt Oberger (CC BY-SA 3.0) · G Laird (CC BY-SA 2.0). Full details on the last slide.</p>
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Step 2 · Say one thing the tablet tells us</div>
+        <p class="body">Look at the letter from Vindolanda (Tablet 291, a letter in ink on wood, about 97–105 CE). Say one thing it tells us about life at the Roman fort.</p>
+        <p class="body nq">Start with: “The tablet is a letter. It tells us that …”</p>
+        <div class="bank" aria-label="Word bank"><span>letter</span><span>fort</span><span>friend</span><span>birthday</span><span>evidence</span></div></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+      <div class="note reveal" data-code="evidence" data-veil="Try it first — then check"><div class="k">Check</div>
+        <p class="body"><b>Step 1:</b> A Rosetta Stone · B silver coin · C rock carving · D stone wall.</p>
+        <p class="body"><b>Step 2, a sample answer:</b> <span class="nq">“The tablet is a letter. It tells us that Claudia Severa invited her friend Lepidina to her birthday.”</span> Other answers that fit: Severa’s husband and her little son sent greetings; Severa wrote the last lines in her own hand.</p></div>
+    </div>
+  </div>
 </div>
 </section>
 

@@ -672,7 +672,7 @@ html:not(.read) .read-only{display:none !important;}
   background:var(--w-keyterm); font-size:calc(var(--fs-body)*.8); font-weight:600;}
 
 /* the source cards to sort (A–H) */
-.u6l01-sort{display:grid; grid-template-columns:repeat(4, 1fr); gap:clamp(8px,1.2vw,14px);}
+.u6l01-sort{display:grid; grid-template-columns:repeat(5, 1fr); gap:clamp(8px,1.2vw,14px);}
 .u6l01-sc{background:var(--surface); border:1px solid var(--rule); border-top:5px solid var(--deep); border-radius:8px;
   padding:.5em .75em .6em; font-size:calc(var(--fs-body)*.8); line-height:1.36; display:flex; flex-direction:column; gap:.3em;}
 .u6l01-sc .u6l01-lt{display:flex; align-items:baseline; gap:.5em;}
@@ -732,12 +732,33 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u6l01-dense .prac{gap:6px;}
   html:not(.read) .u6l01-dense .cornell .cq, html:not(.read) .u6l01-dense .cornell .nts{font-size:calc(var(--fs-body)*.76); padding:.35em .8em;}
   html:not(.read) .u6l01-dense .u6l01-timeline{max-height:37vh;}
-  html:not(.read) .u6l01-dense .u6l01-sc{font-size:calc(var(--fs-body)*.7); padding:.4em .6em .45em;}
-  html:not(.read) .u6l01-dense .u6l01-sc img{height:11vh;}
+  html:not(.read) .u6l01-dense .u6l01-sc{font-size:calc(var(--fs-body)*.6); padding:.35em .5em .4em; line-height:1.28;}
+  html:not(.read) .u6l01-dense .u6l01-sorthead .body{font-size:calc(var(--fs-body)*.74); line-height:1.3;}
+  html:not(.read) .u6l01-dense .u6l01-sorthead{padding:.4em .8em;}
+  html:not(.read) .u6l01-dense .u6l01-sc img{height:8vh;}
   html:not(.read) .u6l01-dense .u6l01-relief .figure img{max-height:40vh;}
   html:not(.read) .u6l01-dense .u6l01-names .figure img{max-height:8vh;}
+  html:not(.read) .u6l01-persp .note .body{font-size:calc(var(--fs-body)*.72); line-height:1.3;}
+  html:not(.read) .u6l01-persp .qprompt{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u6l01-persp .src{padding:.4em .8em;}
+  html:not(.read) .u6l01-persp .src .quote{font-size:calc(var(--fs-body)*.74); margin:.2em 0;}
+  html:not(.read) .u6l01-persp .src .prov{font-size:calc(var(--fs-body)*.56); line-height:1.25;}
   html:not(.read) .u6l01-dense .checks label{font-size:calc(var(--fs-body)*.78);}
 }
+
+/* Life Skills task slide (coverage fix, 29 Nov 2026) */
+.u6l01-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u6l01-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u6l01-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint); font-weight:700;}
+.u6l01-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u6l01-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+@media (max-height:820px){
+  html:not(.read) .u6l01-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u6l01-ls .u6l01-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u6l01-ls .u6l01-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u6l01-ls .u6l01-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+@media (max-width:900px){ .u6l01-lsfigs{grid-template-columns:1fr;} .u6l01-lsfigs .figure img{height:auto; max-height:240px;} }
 </style>
 </head>
 <body>
@@ -1015,9 +1036,9 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · The sources" data-title="Sort the source cards" data-kind="notes">
 <div class="wrap u6l01-dense">
-  <p class="eyebrow">2 · The sources · We do — pairs · 5 minutes · press K for the timer</p>
+  <p class="eyebrow">2 · The sources · We do — pairs · 6 minutes · press K for the timer</p>
   <h2>Sort the sources: what type, and whose perspective?</h2>
-  <div class="card accent"><div class="k">Pairs · on your sort grid</div><p class="body" style="max-width:none">For each card, write its <b>type</b> (owners’ handbook · Stoic letter · letters · history · law · inscription · relief · object) and <b>whose perspective</b> it gives. Some cards could go in two types: say why.</p></div>
+  <div class="card accent u6l01-sorthead"><div class="k">Pairs · on your sort grid</div><p class="body" style="max-width:none">For each card, write its <b>type</b> (owners’ handbook · Stoic letter · letters · history · law · inscription · relief · object · legal document) and <b>whose perspective</b> it gives. Some cards could go in two types: say why.</p></div>
   <div class="u6l01-sort">
     <div class="u6l01-sc"><div class="u6l01-lt"><b>A</b><span>about 160 BCE</span></div><p>Cato the Elder, a senator, writes a guide for a farm owner: how to check the overseer’s work, what to sell, how much to feed the workers.</p></div>
     <div class="u6l01-sc"><div class="u6l01-lt"><b>B</b><span>about 62–65 CE</span></div><p>Seneca, a philosopher and adviser to the emperor Nero, writes to a friend about how an owner should treat the enslaved people in his household.</p></div>
@@ -1027,14 +1048,16 @@ html:not(.read) .read-only{display:none !important;}
     <div class="u6l01-sc"><div class="u6l01-lt"><b>F</b><span>about 80 BCE</span></div><img src="images/u6l01-hermia-philematium-relief.jpg" alt="A long carved stone panel: a man and a woman stand in the centre, with lines of Latin carved on both sides" loading="lazy"><p>From a tomb in Rome: a husband and wife, both freed by the same owner, and a verse in their own voices. He was a butcher.</p></div>
     <div class="u6l01-sc"><div class="u6l01-lt"><b>G</b><span>about 30–10 BCE</span></div><img src="images/u6l01-licinius-freedmen-relief.jpg" alt="A carved stone panel shaped like a small temple: two men’s heads and shoulders, with carved tools around them and names below" loading="lazy"><p>From a tomb near Rome: two men, their names, the rods and axes of a freeing ceremony, and the tools of their trades.</p></div>
     <div class="u6l01-sc"><div class="u6l01-lt"><b>H</b><span>4th century CE or later · after our period</span></div><img src="images/u6l01-zoninus-collar.jpg" alt="A rusted iron ring with a small square green-brown tag hanging from it; the tag is covered in carved Latin letters" loading="lazy"><p>An iron collar with a bronze tag. The tag speaks as the wearer: it asks the finder to hold the wearer and return them to the owner, Zoninus, for a gold coin.</p></div>
+    <div class="u6l01-sc"><div class="u6l01-lt"><b>I</b><span>about 80–120 CE</span></div><p>From London, in Britain: a wooden writing tablet. A deed of sale scratched through its wax records the sale of a girl for 600 denarii, and a guarantee that she is in good health and will not run away.</p></div>
+    <div class="u6l01-sc"><div class="u6l01-lt"><b>J</b><span>2nd century CE</span></div><img src="images/u6l01-arbeia-tombstones.jpg" alt="A carved sandstone tombstone in a museum case: a woman seated in an arched niche" loading="lazy"><p>From a Roman fort in northern England: a tombstone for Regina, aged 30, with lines in Latin and in Palmyrene, the language of her husband’s home city. He set it up. He had freed her.</p></div>
   </div>
-  <p class="small credline">Images: Marie-Lan Nguyen (CC BY 2.5) · APK (CC BY 4.0) · Mark Landon (CC BY 4.0). Full details on the last slide.</p>
+  <p class="small credline">Images: Marie-Lan Nguyen (CC BY 2.5) · APK (CC BY 4.0) · Mark Landon (CC BY 4.0) · Jeremy Bolwell (CC BY-SA 2.0). Full details on the last slide.</p>
 </div>
 </section>
 
 <section class="slide" data-sec="2 · The sources" data-title="Whose perspective? Who is missing?" data-kind="notes">
 <div class="wrap u6l01-dense">
-  <p class="eyebrow">2 · The sources · We do — check the sort · build the perspective column · 4 minutes</p>
+  <p class="eyebrow">2 · The sources · We do — check the sort · build the perspective column · 4½ minutes</p>
   <h2>Whose perspective? And who is missing?</h2>
   <div class="split" style="--cols:1.35fr 1fr">
     <div data-veil="Sort first — then show the answers">
@@ -1048,13 +1071,19 @@ html:not(.read) .read-only{display:none !important;}
         <tr class="reveal"><td>F · the butcher’s tomb</td><td>inscription (on a relief)</td><td>a freed couple, as they chose to be remembered</td></tr>
         <tr class="reveal"><td>G · the two men</td><td>relief (with names)</td><td>freed men, as they chose to be remembered</td></tr>
         <tr class="reveal"><td>H · the collar</td><td>object (with words)</td><td>an owner, in the wearer’s voice</td></tr>
+        <tr class="reveal"><td>I · the London deed</td><td>legal document (on a writing tablet)</td><td>the people who made the sale: it records what the seller guaranteed to the buyer</td></tr>
+        <tr class="reveal"><td>J · Regina’s tombstone</td><td>inscription (on a relief)</td><td>her husband, who had freed her, as he chose to remember her</td></tr>
       </table></div>
     </div>
-    <div class="stack">
+    <div class="stack u6l01-persp">
       <p class="qprompt">Look down the perspective column. Whose voice is missing?</p>
-      <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Enslaved people’s own. Owners and other free men wrote almost every text. Enslaved people speak mainly through tombs set up by or for <b>freed</b> people (F, G): people who had been freed and could afford a monument. Even the collar’s “I” is the owner’s words.</p></div>
+      <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Enslaved people’s own. Owners and other free men wrote almost every text. Enslaved people speak mainly through tombs set up by or for <b>freed</b> people (F, G, J): people who had been freed and could afford a monument. The deed (I) names a girl, Fortunata, but speaks for the people who made the sale. Even the collar’s “I” is the owner’s words.</p></div>
       <p class="qprompt reveal">So what can the surviving sources reveal best?</p>
       <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">Owners’ aims and views, the law’s rules, and how some freed people wished to be seen. Enslaved people’s own experiences are much harder to reach.</p></div>
+    <div class="src reveal" data-veil="Sort first — then read a line of the verse from card F"><div class="k">Source · card F: a line of the verse, in a freed woman’s voice</div>
+      <p class="quote sm">In life I was named Aurelia Philematium <span class="ed">[“Little Kiss”]</span>, a woman chaste and modest, knowing not the crowd, faithful to her man.</p>
+      <p class="prov">Verse epitaph on the relief of Lucius Aurelius Hermia and Aurelia Philematium, CIL VI 9499, Rome, about 80 BCE or later; the words are represented as spoken by Aurelia Philematium, a freedwoman · trans. E. H. Warmington (Loeb, 1940), <i>Remains of Old Latin</i> vol. 4, on attalus.org</p>
+    </div>
     </div>
   </div>
 </div>
@@ -1062,7 +1091,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · The sources" data-title="Supported looking: the Licinius relief" data-kind="notes">
 <div class="wrap u6l01-dense">
-  <p class="eyebrow">2 · The sources · We do — supported looking · 4 minutes</p>
+  <p class="eyebrow">2 · The sources · We do — supported looking · 3½ minutes</p>
   <h2>Who paid for this, and why?</h2>
   <div class="split" style="--cols:.95fr 1.05fr">
     <div class="stack">
@@ -1314,6 +1343,22 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: use a carving as evidence" data-kind="practice">
+<div class="wrap u6l01-ls u6l01-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: use a carving as evidence</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the carving of two freed men.</li><li>Say what you can see: names, tools, rods and axes.</li><li>Finish the sentence with two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u6l01-lsbank"><span>freed</span><span>relief</span><span>owner</span><span>tools</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">This carving shows …, so it tells us …</li><li class="nq">A relief is a carving. The men were freed, so …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u6l01-lsfigs"><figure class="figure contain"><img src="images/u6l01-licinius-freedmen-relief.jpg" alt="Funerary relief of two freed men, Publius Licinius Philonicus and Publius Licinius Demetrius, about 30–10 BCE, from the Villa Muti at Frascati, near Rome; British Museum, 1954,1214.1" loading="lazy"><figcaption>Funerary relief of two freed men, Publius Licinius Philonicus and Publius Licinius Demetrius, about 30–10 BCE, from the Villa Muti at Frascati, near Rome; British Museum, 1954,1214.1 — <span class="cr">Photo: APK · CC BY 4.0</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">This carving shows two freed men and the tools of their trades, so it tells us that they were freed and wanted their trades remembered. <span class="small">(Any sentence that says what the carving shows, and uses <i>freed</i> and <i>relief</i> correctly, is a good answer. The relief is a tombstone: it shows how the men wished to be remembered, not how they lived as enslaved people.)</span></p></div></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u6l01-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1321,12 +1366,12 @@ html:not(.read) .read-only{display:none !important;}
   <div class="cols c2">
     <div class="card quiet u6l01-cite"><div class="k">Written sources</div>
       <p class="small">Cato, <i>On Agriculture</i> (<i>De Agri Cultura</i>) 2.7, and the editors’ introduction: trans. W. D. Hooper and H. B. Ash (Loeb, 1934), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cato/De_Agricultura/A*.html">LacusCurtius</a> (public domain). Seneca, <i>Letters to Lucilius</i> 47.1, 47.11 and 12.3, and Gummere’s introduction: trans. R. M. Gummere (Loeb, vol. I, 1917), <a href="https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_47">Wikisource</a> (public domain; Wikisource text CC BY-SA 4.0).</p>
-      <p class="small">The Licinius relief, British Museum 1954,1214.1: the museum’s gallery label, quoted briefly as transcribed on <a href="https://commons.wikimedia.org/wiki/File:At_the_British_Museum_2024_176.jpg">Wikimedia Commons</a> (Mike Peel, 2024; CC BY-SA 4.0); the inscription (CIL XIV 2721–2722) and its translation, quoted briefly from <a href="https://ancientrome.ru/art/artworken/img.htm?id=4888">ancientrome.ru</a>. The Hermia and Philematium relief (CIL VI 9499): the museum’s label as transcribed on <a href="https://commons.wikimedia.org/wiki/File:At_the_British_Museum_2024_181.jpg">Commons</a> (Mike Peel, 2024) and its Commons file record. The Zoninus collar (CIL XV 7194): its Commons file record; J. Trimble, <span class="nq">“The Zoninus Collar and the Archaeology of Roman Slavery”</span>, <i>American Journal of Archaeology</i> 120 (2016), for its iron ring and bronze tag. Strabo, <i>Geography</i> 7.7.3, citing Polybius: trans. H. L. Jones (Loeb, vol. III, 1924), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7G*.html">LacusCurtius</a> (public domain). Facts: Livius.org (<a href="https://www.livius.org/articles/person/augustus/">Augustus</a>; <a href="https://www.livius.org/articles/dynasty/antonines/">the Antonines</a>). Timeline drawn for this lesson. The NESA <i>Glossary of key words</i> (definitions quoted word for word).</p></div>
+      <p class="small">The Licinius relief, British Museum 1954,1214.1: the museum’s gallery label, quoted briefly as transcribed on <a href="https://commons.wikimedia.org/wiki/File:At_the_British_Museum_2024_176.jpg">Wikimedia Commons</a> (Mike Peel, 2024; CC BY-SA 4.0); the inscription (CIL XIV 2721–2722) and its translation, quoted briefly from <a href="https://ancientrome.ru/art/artworken/img.htm?id=4888">ancientrome.ru</a>. The Hermia and Philematium relief (CIL VI 9499): the museum’s label as transcribed on <a href="https://commons.wikimedia.org/wiki/File:At_the_British_Museum_2024_181.jpg">Commons</a> (Mike Peel, 2024) and its Commons file record. The Zoninus collar (CIL XV 7194): its Commons file record; J. Trimble, <span class="nq">“The Zoninus Collar and the Archaeology of Roman Slavery”</span>, <i>American Journal of Archaeology</i> 120 (2016), for its iron ring and bronze tag. Roman Inscriptions of Britain online, <a href="https://romaninscriptionsofbritain.org/inscriptions/Brit.34.22">Brit. 34.22</a> (the deed of sale; R. S. O. Tomlin, <i>Britannia</i> 34, 2003, pp. 41–51) and <a href="https://romaninscriptionsofbritain.org/inscriptions/1065">RIB 1065</a> (Regina’s tombstone); London Museum, <a href="https://londonmuseum.org.uk/collections/v/object-523294/writing-tablet">writing tablet ONE94[18195]&lt;5160&gt;</a> (the tablet’s date). The verse on the Hermia and Philematium relief: trans. E. H. Warmington, <i>Remains of Old Latin</i> vol. 4 (Loeb, 1940), <a href="https://www.attalus.org/docs/cil/epitaph.html">attalus.org</a> (CIL I² 1221). Strabo, <i>Geography</i> 7.7.3, citing Polybius: trans. H. L. Jones (Loeb, vol. III, 1924), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7G*.html">LacusCurtius</a> (public domain). Facts: Livius.org (<a href="https://www.livius.org/articles/person/augustus/">Augustus</a>; <a href="https://www.livius.org/articles/dynasty/antonines/">the Antonines</a>). Timeline drawn for this lesson. The NESA <i>Glossary of key words</i> (definitions quoted word for word).</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>
       <div class="card quiet u6l01-cite"><div class="k">Images</div>
-        <ul class="small credits"><li><b>Funerary relief of the freedmen Publius Licinius Philonicus and Publius Licinius Demetrius, about 30–10 BCE (British Museum, 1954,1214.1)</b> · Photo: APK · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Marble_relief_with_portraits_of_the_freedmen_Publius_Licinius_Philonicus_and_Publius_Licinius_Demetrius,_British_Museum.jpg">source</a></li><li><b>Funerary relief of Lucius Aurelius Hermia and Aurelia Philematium, with a verse epitaph, Rome, about 80 BCE (British Museum, 1867,0508.55)</b> · Photo: Marie-Lan Nguyen · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a> · <a href="https://commons.wikimedia.org/wiki/File:Stele_Aurelius_Hermia_Aurelia_Philmatium_BM_1867.5-8.55.jpg">source</a></li><li><b>An iron collar with an inscribed bronze tag naming an owner, Zoninus, 4th century CE or later (Museo Nazionale Romano, inv. 65043)</b> · Photo: Mark Landon · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Inscribed_bronze_slave_collar_(Rome_MNR_65043;_CIL_XV_7194).jpg">source</a></li><li><b>The inscribed names on the Licinius relief (detail), about 30–10 BCE (British Museum, 1954,1214.1)</b> · Photo: APK · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Marble_relief_with_portraits_of_the_freedmen_Publius_Licinius_Philonicus_and_Publius_Licinius_Demetrius,_British_Museum.jpg">source</a></li></ul>
+        <ul class="small credits"><li><b>Funerary relief of the freedmen Publius Licinius Philonicus and Publius Licinius Demetrius, about 30–10 BCE (British Museum, 1954,1214.1)</b> · Photo: APK · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Marble_relief_with_portraits_of_the_freedmen_Publius_Licinius_Philonicus_and_Publius_Licinius_Demetrius,_British_Museum.jpg">source</a></li><li><b>Funerary relief of Lucius Aurelius Hermia and Aurelia Philematium, with a verse epitaph, Rome, about 80 BCE (British Museum, 1867,0508.55)</b> · Photo: Marie-Lan Nguyen · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a> · <a href="https://commons.wikimedia.org/wiki/File:Stele_Aurelius_Hermia_Aurelia_Philmatium_BM_1867.5-8.55.jpg">source</a></li><li><b>An iron collar with an inscribed bronze tag naming an owner, Zoninus, 4th century CE or later (Museo Nazionale Romano, inv. 65043)</b> · Photo: Mark Landon · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Inscribed_bronze_slave_collar_(Rome_MNR_65043;_CIL_XV_7194).jpg">source</a></li><li><b>Regina's tombstone, RIB 1065, 2nd century CE (Arbeia Roman Fort museum, South Shields; cropped from a photograph of the museum case)</b> · Photo: Jeremy Bolwell · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Roman_era_tombstones_in_the_museum_at_Arbeia_Roman_Fort_at_Lawe_Top,_South_Shields_-_geograph.org.uk_-_6927896.jpg">source</a></li><li><b>The inscribed names on the Licinius relief (detail), about 30–10 BCE (British Museum, 1954,1214.1)</b> · Photo: APK · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Marble_relief_with_portraits_of_the_freedmen_Publius_Licinius_Philonicus_and_Publius_Licinius_Demetrius,_British_Museum.jpg">source</a></li></ul>
         <p class="small">All images are public domain or openly licensed, and were resized or cropped for the web. Each is shared under the licence shown.</p></div>
     </div>
   </div>

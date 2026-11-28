@@ -743,6 +743,22 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u5l03-dense .cornell .cq, html:not(.read) .u5l03-dense .cornell .nts{font-size:calc(var(--fs-body)*.74); padding:.32em .75em;}
   html:not(.read) .u5l03-dense .u5l03-bank span{font-size:calc(var(--fs-body)*.7);}
 }
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l03-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l03-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l03-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l03-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l03-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+@media (max-width:900px){ .u5l03-lsfigs{grid-template-columns:1fr;} .u5l03-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l03-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l03-ls .u5l03-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l03-ls .u5l03-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l03-ls .u5l03-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
 </style>
 </head>
 <body>
@@ -1146,7 +1162,9 @@ html:not(.read) .read-only{display:none !important;}
           <li>Log every search as you go.</li>
           <li>For each promising source, record who made it, the date, the title, where you found it, the URL and the date you viewed it.</li>
           <li>Aim for at least four promising sources, each with the move that found it.</li>
-        </ol></div>
+          <li>Start your annotated source list: for each source you keep, one line on why it might help your question, and one doubt about it.</li>
+        </ol>
+        <p class="small"><b>Targets for this block:</b> at least five log entries, four sources and a line on each.</p></div>
       <dl class="u5l03-tpl" aria-label="The research log template">
         <dt>Date</dt><dd>When you searched.</dd>
         <dt>Where</dt><dd>The catalogue, a text collection, a museum database, Google Scholar …</dd>
@@ -1287,13 +1305,29 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: find two sources and say what each tells you" data-kind="practice">
+<div class="wrap u5l03-ls u5l03-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: find two sources and say what each tells you</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the pictures: a library and a museum website.</li><li>With your teacher-librarian, find two sources on your topic: one book and one website.</li><li>Say one thing each one tells you.</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l03-lsbank"><span>book</span><span>website</span><span>source</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">The book tells me …</li><li class="nq">The website tells me …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l03-lsfigs"><figure class="figure short"><img src="images/u5l03-state-library-nsw-mitchell-reading-room.jpg" alt="The reading room of the Mitchell Building at the State Library of New South Wales, Sydney, in 2023. NSW residents can join the Library free, online" loading="lazy"><figcaption>The reading room of the Mitchell Building at the State Library of New South Wales, Sydney, in 2023. NSW residents can join the Library free, online — <span class="cr">Photo: Geoff Barker · CC BY-SA 4.0</span></figcaption></figure><figure class="figure short"><img src="images/u5l03-relief-with-king-khufus-cattle-met.jpg" alt="A museum database result: a limestone relief with King Khufu’s cattle, dated by The Met to his reign (about 2551–2528 BCE in The Met’s dating), found re-used at Lisht North in The Met’s excavations, 1920–22 (The Met, 22.1.3a, b)" loading="lazy"><figcaption>A museum database result: a limestone relief with King Khufu’s cattle, dated by The Met to his reign (about 2551–2528 BCE in The Met’s dating), found re-used at Lisht North in The Met’s excavations, 1920–22 (The Met, 22.1.3a, b) — <span class="cr">The Metropolitan Museum of Art, Rogers Fund and Edward S. Harkness Gift, 1922 · CC0 1.0</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">My topic is the Great Pyramid. I found a book and a website. The book tells me when it was built. The website tells me where it is. <span class="small">(Any one thing from each source, said using <i>book</i> and <i>website</i> correctly, is a good answer.)</span></p></div></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u5l03-dense">
   <p class="eyebrow">Sources and credits</p>
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u5l03-cite"><div class="k">Written sources</div>
-      <p class="small">W. H. Walters and E. I. Wilder, <a href="https://www.nature.com/articles/s41598-023-41032-5"><span class="nq">“Fabrication and errors in the bibliographic citations generated by ChatGPT”</span></a>, <i>Scientific Reports</i> 13, 14045 (2023), open access (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), quoted briefly. P. Tallet and G. Marouard (2014), <i>Near Eastern Archaeology</i> 77(1), pp. 4–14, <a href="https://doi.org/10.5615/neareastarch.77.1.0004">doi:10.5615/neareastarch.77.1.0004</a>. D. Weiss, <a href="https://archaeology.org/issues/july-august-2022/features/egypt-wadi-el-jarf-port-papyri/"><span class="nq">“Journeys of the Pyramid Builders”</span></a>, <i>Archaeology</i> (July/August 2022). Herodotus 2.124, A. D. Godley’s translation (Loeb, 1920), as revised by the <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=124">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>), quoted briefly in the teacher notes. Wikipedia, <a href="https://en.wikipedia.org/wiki/Diary_of_Merer">“Diary of Merer”</a> (a lead only). The Met’s collection records <a href="https://www.metmuseum.org/art/collection/search/543890">22.1.3a, b</a> and <a href="https://www.metmuseum.org/art/collection/search/555206">10.130.2</a>. Livius.org, <a href="https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/"><span class="nq">“ABC 3 (Fall of Nineveh Chronicle)”</span></a>; A. Sinha et al., <i>Science Advances</i> 5(11) (2019), <a href="https://doi.org/10.1126/sciadv.aax6656">open access</a>.</p>
+      <p class="small">W. H. Walters and E. I. Wilder, <a href="https://www.nature.com/articles/s41598-023-41032-5"><span class="nq">“Fabrication and errors in the bibliographic citations generated by ChatGPT”</span></a>, <i>Scientific Reports</i> 13, 14045 (2023), open access (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), quoted briefly. P. Tallet and G. Marouard (2014), <i>Near Eastern Archaeology</i> 77(1), pp. 4–14, <a href="https://doi.org/10.5615/neareastarch.77.1.0004">doi:10.5615/neareastarch.77.1.0004</a>. D. Weiss, <a href="https://archaeology.org/issues/july-august-2022/features/egypt-wadi-el-jarf-port-papyri/"><span class="nq">“Journeys of the Pyramid Builders”</span></a>, <i>Archaeology</i> (July/August 2022). Herodotus 2.124, the Perseus page whose address the lesson reads: A. D. Godley’s translation (Loeb, 1920), as revised by the <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=124">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>); linked, not quoted. Wikipedia, <a href="https://en.wikipedia.org/wiki/Diary_of_Merer">“Diary of Merer”</a> (a lead only). The Met’s collection records <a href="https://www.metmuseum.org/art/collection/search/543890">22.1.3a, b</a> and <a href="https://www.metmuseum.org/art/collection/search/555206">10.130.2</a>. Livius.org, <a href="https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/"><span class="nq">“ABC 3 (Fall of Nineveh Chronicle)”</span></a>; A. Sinha et al., <i>Science Advances</i> 5(11) (2019), <a href="https://doi.org/10.1126/sciadv.aax6656">open access</a>.</p>
       <p class="small">Places and search help (all free, checked 27 November 2026): <a href="https://www.sl.nsw.gov.au/join/become-library-member">State Library of NSW</a> and its <a href="https://eresources.sl.nsw.gov.au/">eresources</a>; <a href="https://trove.nla.gov.au/">Trove</a>; <a href="https://about.jstor.org/oa-and-free/">JSTOR, open and free content</a>; <a href="https://www.perseus.tufts.edu/hopper/">Perseus Digital Library</a>; <a href="https://penelope.uchicago.edu/Thayer/E/Roman/home.html">LacusCurtius</a>; <a href="https://www.livius.org/">Livius.org</a>; <a href="https://www.metmuseum.org/art/collection/search">The Met collection</a>; <a href="https://collections.louvre.fr/en/">Louvre collections</a>; <a href="https://scholar.google.com/">Google Scholar</a> and its <a href="https://scholar.google.com/intl/en/scholar/help.html">Search Help</a>; Google Search Help, <a href="https://support.google.com/websearch/answer/2466433">“Refine Google searches”</a>; OCLC, <a href="https://www.oclc.org/content/dam/oclc/dewey/resources/summaries/deweysummaries.pdf">Dewey Decimal Classification summaries</a>.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>

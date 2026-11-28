@@ -716,6 +716,25 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u5l05-dense .u5l05-wfkey .mq{font-size:calc(var(--fs-body)*.66); line-height:1.3;}
   html:not(.read) .u5l05-dense .u5l05-bank span{font-size:calc(var(--fs-body)*.7);}
 }
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l05-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l05-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l05-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l05-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l05-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+@media (max-width:900px){ .u5l05-lsfigs{grid-template-columns:1fr;} .u5l05-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l05-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l05-ls .u5l05-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l05-ls .u5l05-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l05-ls .u5l05-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+.u5l05-lsfigs{grid-template-columns:minmax(0,1fr);}
+.u5l05-lsfigs .figure figcaption .cr{white-space:normal;}
+@media (max-height:820px){ html:not(.read) .u5l05-ls .u5l05-lsfigs .figure img{max-height:14vh;} html:not(.read) .u5l05-ls .src .quote{font-size:calc(var(--fs-body)*.85);} }
 </style>
 </head>
 <body>
@@ -1191,6 +1210,24 @@ html:not(.read) .read-only{display:none !important;}
     <li>What does NESA say about words that came from a machine?
       <span class="sol reveal">“It doesn’t matter if they came from another person or a machine, the point is that they didn’t come from you.” Any AI use your teacher permits must be acknowledged.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: say what a source tells us" data-kind="practice">
+<div class="wrap u5l05-ls u5l05-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: say what a source tells us</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Listen while your teacher reads the source aloud.</li><li>Say what it tells us, in your own words.</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l05-lsbank"><span>source</span><span>workers</span><span>tells us</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">The source tells us that the workers …</li><li class="nq">In my own words: …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l05-lsfigs"><div class="src"><div class="k">Listen to the source</div><p class="quote">They worked in gangs of a hundred thousand men, each gang for three months.</p>
+<p class="prov">Herodotus, <i>Histories</i> 2.124, trans. A. D. Godley (Loeb, 1920), as revised by the Perseus Digital Library</p>
+<p class="small"><b>In plain English (a paraphrase):</b> Herodotus says the workers were split into big teams, and each team worked for three months.</p></div><figure class="figure short"><img src="images/u5l05-herodotus-greek-manuscript-vatican.jpg" alt="Herodotus’s Histories in Greek, copied in the 15th century (Vatican Library, Vat. gr. 122, parts of folios 41 and 122). In each margin, words the copyist left out of the line are written in" loading="lazy"><figcaption>Herodotus’s Histories in Greek, copied in the 15th century (Vatican Library, Vat. gr. 122, parts of folios 41 and 122). In each margin, words the copyist left out of the line are written in — <span class="cr">Biblioteca Apostolica Vaticana, Vat. gr. 122 (reproduction on Wikimedia Commons) · Public domain</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">The source tells us that the workers worked in teams, and each team worked for three months. <span class="small">(Any answer in the student’s own words that says what the source tells us, using <i>source</i> and <i>workers</i>, is a good answer. Herodotus reports what he was told: this is what the source says, not proof that it happened.)</span></p></div></div>
+  </div>
 </div>
 </section>
 

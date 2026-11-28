@@ -834,6 +834,33 @@ html.read .u5l15-credits{min-height:75vh;}
   html:not(.read) .u5l15-dense .u5l15-moves td{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
   html:not(.read) .u5l15-dense .u5l15-verdicts td{font-size:calc(var(--fs-body)*.72);}
 }
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l15-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l15-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l15-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l15-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l15-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+.u5l15-lsfigs .figure figcaption .cr{white-space:normal;}
+@media (max-width:900px){ .u5l15-lsfigs{grid-template-columns:1fr;} .u5l15-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l15-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l15-ls .u5l15-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l15-ls .u5l15-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l15-ls .u5l15-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+/* ---- coverage fix 29 Nov 2026: Life Skills cards */
+.u5l15-lscards{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:0; padding:0; list-style:none;}
+.u5l15-lscards li{border:2px solid var(--deep); border-radius:10px; padding:.5em .7em; background:var(--surface); font-size:calc(var(--fs-body)*.95); line-height:1.3;}
+.u5l15-lscards li b{display:block; color:var(--deep); font-size:.8em; letter-spacing:.05em; text-transform:uppercase; margin-bottom:.15em;}
+@media (max-width:900px){ .u5l15-lscards{grid-template-columns:1fr;} }
+@media (max-height:820px){ html:not(.read) .u5l15-lscards li{font-size:calc(var(--fs-body)*.74); padding:.35em .55em;} }
+
+.u5l15-lsfigs{grid-template-columns:minmax(0,1fr);}
+.u5l15-lscards{grid-template-columns:1fr 1fr;}
 </style>
 </head>
 <body>
@@ -1340,6 +1367,22 @@ html.read .u5l15-credits{min-height:75vh;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: two views: which do you agree with?" data-kind="practice">
+<div class="wrap u5l15-ls u5l15-dense">
+  <p class="eyebrow">Life Skills · AH-LS-09 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: two views: which do you agree with?</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Read the two views.</li><li>Say what each person thinks.</li><li>Say which one you agree with, and why.</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l15-lsbank"><span>think</span><span>because</span><span>view</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">Lehner thinks … Hawass thinks …</li><li class="nq">I agree with … because …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l15-lsfigs"><ol class="u5l15-lscards"><li><b>View 1 · Lehner, an Egyptologist</b><span class="nq">… it may not have been entirely coercion, but it seems that everybody owed a labor tax.</span> <span class="small">NOVA Online, <i>Who Built the Pyramids?</i> (page dated 1997)</span></li><li><b>View 2 · Hawass, an Egyptologist</b><span class="nq">I really believe there were permanent workmen who were working for the king. They were paid by the king.</span> <span class="small">NOVA Online, <i>Who Built the Pyramids?</i> (page dated 1997)</span></li></ol><p class="small"><b>In plain English (paraphrases):</b> Lehner thinks it may not have been only force: everyone owed the king some work, like a tax. Hawass thinks the king had permanent workmen, and paid them.</p></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">Lehner thinks everyone owed the king some work, like a tax. Hawass thinks the king had permanent workmen who were paid. <b>I agree with</b> Lehner <b>because</b> he is careful and says <span class="nq">‘it seems’</span>. <span class="small">(Either choice is a good answer if the student gives a reason and uses <i>think</i> and <i>because</i>. In their full interviews both men say that skilled workmen were kept on while others served in turns, so saying both are partly right is a good answer too.)</span></p></div></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u5l15-dense u5l15-credits">
   <p class="eyebrow">Sources and credits</p>
@@ -1347,7 +1390,7 @@ html.read .u5l15-credits{min-height:75vh;}
   <div class="cols c2">
     <div class="card quiet u5l15-cite"><div class="k">Written sources</div>
       <p class="small">NESA, <a href="https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary"><i>Glossary of key words</i></a> (the definition of <i>justify</i>, quoted word for word). NESA, <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p>
-      <p class="small">Quoted briefly and used for facts: D. Weiss, <a href="https://archaeology.org/issues/july-august-2022/features/egypt-wadi-el-jarf-port-papyri/">“Journeys of the Pyramid Builders”</a>, <i>Archaeology</i>, July/August 2022; M. Lehner, interview in <a href="https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/">“Who Built the Pyramids?”</a>, NOVA Online (PBS), page dated 4 February 1997. Facts: <a href="https://aeraweb.org/projects/lost-city/">Ancient Egypt Research Associates, “The Lost City of the Pyramids (Heit el-Ghurab)”</a>; <a href="https://egymonuments.gov.eg/en/monuments/workers-town-and-cemetery/">Egypt’s Ministry of Tourism and Antiquities, “Workers’ Town and Cemetery”</a>; P. Tallet and G. Marouard, “The Harbor of Khufu on the Red Sea Coast at Wadi al-Jarf, Egypt”, <i>Near Eastern Archaeology</i> 77(1) (2014), <a href="https://doi.org/10.5615/neareastarch.77.1.0004">doi:10.5615/neareastarch.77.1.0004</a>; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126">Herodotus, <i>Histories</i> 2.124</a>, A. D. Godley’s translation (Loeb, 1920–22), as revised by the Perseus Digital Library (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>); <a href="https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/">Livius.org, “ABC 3 (Fall of Nineveh Chronicle)”</a>; A. Sinha et al., “Role of climate in the rise and fall of the Neo-Assyrian Empire”, <i>Science Advances</i> 5(11) (2019), <a href="https://doi.org/10.1126/sciadv.aax6656">doi:10.1126/sciadv.aax6656</a> (open access). The conclusion, the answers, the hinge, the finds, the exercises and the models are written for this lesson. Pages checked on 27 November 2026.</p></div>
+      <p class="small">Quoted briefly and used for facts: D. Weiss, <a href="https://archaeology.org/issues/july-august-2022/features/egypt-wadi-el-jarf-port-papyri/">“Journeys of the Pyramid Builders”</a>, <i>Archaeology</i>, July/August 2022; M. Lehner and Z. Hawass, interviews in <a href="https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/">“Who Built the Pyramids?”</a>, NOVA Online (PBS), page dated 4 February 1997. Facts: <a href="https://aeraweb.org/projects/lost-city/">Ancient Egypt Research Associates, “The Lost City of the Pyramids (Heit el-Ghurab)”</a>; <a href="https://egymonuments.gov.eg/en/monuments/workers-town-and-cemetery/">Egypt’s Ministry of Tourism and Antiquities, “Workers’ Town and Cemetery”</a>; P. Tallet and G. Marouard, “The Harbor of Khufu on the Red Sea Coast at Wadi al-Jarf, Egypt”, <i>Near Eastern Archaeology</i> 77(1) (2014), <a href="https://doi.org/10.5615/neareastarch.77.1.0004">doi:10.5615/neareastarch.77.1.0004</a>; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126">Herodotus, <i>Histories</i> 2.124</a>, A. D. Godley’s translation (Loeb, 1920–22), as revised by the Perseus Digital Library (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>); <a href="https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/">Livius.org, “ABC 3 (Fall of Nineveh Chronicle)”</a>; A. Sinha et al., “Role of climate in the rise and fall of the Neo-Assyrian Empire”, <i>Science Advances</i> 5(11) (2019), <a href="https://doi.org/10.1126/sciadv.aax6656">doi:10.1126/sciadv.aax6656</a> (open access). The conclusion, the answers, the hinge, the finds, the exercises and the models are written for this lesson. Pages checked on 27 November 2026.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>

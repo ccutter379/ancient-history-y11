@@ -720,7 +720,7 @@ html:not(.read) .read-only{display:none !important;}
 .u6l11-grid td{height:3.2em;}
 @media (max-height:820px){
   html:not(.read) .u6l11-three img{max-height:36vh;}
-  html:not(.read) .u6l11-dense .u6l11-revrow .figure img{max-height:16vh;}
+  html:not(.read) .u6l11-dense .u6l11-revrow .figure img{max-height:13vh;}
   html:not(.read) .u6l11-dense .u6l11-revrow .quote.sm, html:not(.read) .u6l11-dense .u6l11-revrow .body{font-size:calc(var(--fs-body)*.66); line-height:1.3;}
   html:not(.read) .u6l11-dense .u6l11-revrow .src .prov{font-size:calc(var(--fs-body)*.62);}
   html:not(.read) .u6l11-dense .u6l11-grid{font-size:calc(var(--fs-body)*.7);}
@@ -733,6 +733,39 @@ html:not(.read) .read-only{display:none !important;}
 
 /* the evidence sheet: a little air between the separate quotations */
 .u6l11-dense .src .quote.sm + .quote.sm{margin-top:.45em;}
+
+/* Life Skills task slide */
+.u6l11-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u6l11-lsbank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.05em .75em;
+  background:var(--w-keyterm); font-size:calc(var(--fs-body)*.9); font-weight:600;}
+.u6l11-lsq{font-size:calc(var(--fs-body)*1.08); font-weight:600;}
+.u6l11-lsdense .split > *, .u6l11-lsdense .stack > *{min-width:0;}
+@media (max-height:820px){
+  html:not(.read) .u6l11-lsdense{gap:9px;}
+  html:not(.read) .u6l11-lsdense h2{font-size:calc(var(--fs-h2)*.82);}
+  html:not(.read) .u6l11-lsdense .body, html:not(.read) .u6l11-lsdense .quote.sm{font-size:calc(var(--fs-body)*.8); line-height:1.4;}
+  html:not(.read) .u6l11-lsbank span{font-size:calc(var(--fs-body)*.74);}
+}
+
+/* coverage fix: room for the verse line on relief B */
+@media (max-height:820px){
+  html:not(.read) .u6l11-dense .u6l11-revrow .figure img{max-height:13vh;}
+}
+@media (max-height:820px){
+  html:not(.read) .u6l11-dense.u6l11-tight .u6l11-revrow ~ .split .note .body{font-size:calc(var(--fs-body)*.64) !important; line-height:1.32 !important;}
+}
+@media (max-height:820px){
+  html:not(.read) .u6l11-lsdense .u6l11-lsq{font-size:calc(var(--fs-body)*.85);}
+  html:not(.read) .u6l11-lsdense .src .body.small, html:not(.read) .u6l11-lsdense .src .prov{font-size:calc(var(--fs-body)*.66); line-height:1.3;}
+  html:not(.read) .u6l11-lsdense .src .quote.sm{font-size:calc(var(--fs-body)*.72);}
+  html:not(.read) .u6l11-lsdense .card .body{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u6l11-lsdense .figure img{max-height:30vh;}
+}
+@media (max-height:820px){
+  html:not(.read) .u6l11-lsdense .note .body{font-size:calc(var(--fs-body)*.68) !important; line-height:1.3 !important;}
+  html:not(.read) .u6l11-lsdense .u6l11-lsbank{margin:0;}
+  html:not(.read) .u6l11-lsdense .stack{gap:6px;}
+}
 </style>
 </head>
 <body>
@@ -892,27 +925,28 @@ html:not(.read) .read-only{display:none !important;}
       <div class="src"><div class="k">A · two freed men</div>
         <p class="quote sm">On the left are the rods and axes used in the ceremony of freeing a slave.</p>
         <p class="body small">Names with “P · L” (freedman of Publius); the last word that survives is <i>patrono</i>: “made [this tombstone] to [his] patron”.</p>
-        <p class="prov">Publius Licinius Philonicus and Publius Licinius Demetrius · Roman, about 30–10 BCE · Villa Muti, Frascati · British Museum, GR 1954,1214.1 · gallery label as transcribed on Commons</p></div>
+        <p class="prov">Philonicus and Demetrius · about 30–10 BCE · BM GR 1954,1214.1</p></div>
     </div>
     <div class="stack">
       <figure class="figure"><img src="images/u6l11-relief-b.jpg" alt="Relief B: a man and a woman standing close together between two columns of Latin verse" loading="lazy"></figure>
       <div class="src"><div class="k">B · a freed husband and wife</div>
         <p class="quote sm">This is one of the earliest reliefs to commemorate the legitimate marriage of former slaves.</p>
         <p class="body small">Both names include “L. l.”, freed by a Lucius Aurelius; he is a butcher (<i>lanius</i>), and she calls him her fellow freedman (<i>conleibertus</i>).</p>
-        <p class="prov">Aurelius Hermia and Aurelia Philematium · Rome, about 80 BCE · a tomb by the Via Nomentana · British Museum, GR 1867,0508.55 · gallery label as transcribed on Commons</p></div>
+        <p class="quote sm">In life I was named Aurelia Philematium <span class="ed">[“Little Kiss”]</span>, a woman chaste and modest, knowing not the crowd, faithful to her man.</p>
+        <p class="prov">Hermia and Philematium · about 80 BCE · BM GR 1867,0508.55 · verse: <i>CIL</i> VI 9499, Warmington (Loeb 1940)</p></div>
     </div>
     <div class="stack">
       <figure class="figure"><img src="images/u6l11-relief-c.jpg" alt="Relief C: two heads and shoulders in round frames of leaves, a man and a woman, with three lines of capital letters below" loading="lazy"></figure>
       <div class="src"><div class="k">C · a patron and his freedwoman</div>
         <p class="quote sm">The relief was dedicated by two freedmen in recognition of their patron’s merit.</p>
         <p class="body small">Antistia Plutia’s name includes “L. l.”: a freedwoman, and, the label says, Sarculo’s wife.</p>
-        <p class="prov">Lucius Antistius Sarculo and Antistia Plutia · Roman, about 30–10 BCE · found in Rome · British Museum, GR 1858,0819.2 · gallery label as transcribed on Commons</p></div>
+        <p class="prov">Sarculo and Plutia · about 30–10 BCE · BM GR 1858,0819.2</p></div>
     </div>
   </div>
   <p class="small credline">Images: APK (CC BY 4.0) · Marie-Lan Nguyen (CC BY 2.5) · APK (CC BY 4.0). Full details on the last slide.</p>
   <div class="split" style="--cols:1fr 1.5fr">
     <p class="qprompt reveal">How do the people who made or paid for these reliefs choose to be seen, and why? And what can’t they show?</p>
-    <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">They choose to be seen by name, as portraits, with signs of freedom and standing: in A, as the museum label reads them, the rods and axes of the freeing ceremony and the tools of a smith and a carpenter, probably their trades; in B as a couple “shown as Roman citizens”; in C as dedicators honouring their patron and patroness. The tombs give no reasons: probably pride in freedom, work and marriage, and loyalty to a patron. They cannot show how others saw them, or people too poor for a carved tomb.</p></div>
+    <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">They choose to be seen by name, as portraits, with signs of freedom and standing: in A, as the museum label reads them, the rods and axes of the freeing ceremony and the tools of a smith and a carpenter, probably their trades; in B as a couple “shown as Roman citizens”, and the wife, in the verse, as “chaste and modest” (spoken in her name; author unknown); in C as dedicators honouring their patron and patroness. The tombs give no reasons: probably pride in freedom, work and marriage, and loyalty to a patron. They cannot show how others saw them, or people too poor for a carved tomb.</p></div>
   </div>
 </div>
 </section>
@@ -1120,11 +1154,12 @@ html:not(.read) .read-only{display:none !important;}
       <p class="quote sm">On the left are the rods and axes used in the ceremony of freeing a slave.</p>
       <p class="quote sm">… made [this tombstone] to [his] patron.</p>
       <p class="quote sm">The couple are shown as Roman citizens, …</p>
+      <p class="quote sm">In life I was named Aurelia Philematium <span class="ed">[“Little Kiss”]</span>, a woman chaste and modest, knowing not the crowd, faithful to her man.</p>
       <p class="quote sm">The relief was dedicated by two freedmen in recognition of their patron’s merit.</p>
-      <p class="prov">Relief A (about 30–10 BCE, GR 1954,1214.1) and its inscription, as translated on ancientrome.ru · relief B (about 80 BCE, GR 1867,0508.55) · relief C (about 30–10 BCE, GR 1858,0819.2) · labels as transcribed on Commons</p>
+      <p class="prov">Relief A (about 30–10 BCE, GR 1954,1214.1) and its inscription, as translated on ancientrome.ru · relief B (about 80 BCE, GR 1867,0508.55) and the verse on it (<i>CIL</i> VI 9499, trans. Warmington, Loeb 1940; spoken in the wife’s name, author unknown) · relief C (about 30–10 BCE, GR 1858,0819.2) · labels as transcribed on Commons</p>
     </div>
   </div>
-  <p class="small">Whose voices are these? Lawyers, owners and historians, and the people who paid for the tombs. No source on this sheet gives the words of a person still enslaved.</p>
+  <p class="small">Whose voices are these? Lawyers, owners and historians, and the people who paid for the tombs. No source on this sheet gives the words of a person still enslaved; the verse is spoken in a freedwoman’s name, but we do not know who composed it.</p>
 </div>
 </section>
 
@@ -1252,6 +1287,8 @@ html:not(.read) .read-only{display:none !important;}
         <p class="body">A student wrote about the Senate in the Pedanius case: <span class="nq">“Cassius won the vote, so the Senate agreed with him.”</span> List what is missing, move by move.</p></div>
       <div class="src reveal" data-veil="Write yours first — then show what a fixed sentence needs"><div class="k">What a fixed sentence needs · written for this lesson</div>
         <p class="quote sm model">It needs to say who tells us (Tacitus, writing long afterwards, who composed Cassius’s speech); to say what Tacitus actually says (the side that voted for execution prevailed), not that the speech won it; to concede the counter-view (pity was voiced) instead of ignoring it; and to carry a degree, not “agreed”.</p></div>
+      <div class="src reveal" data-veil="Write yours first — then show a model sentence"><div class="k">A model sentence · written for this lesson · Seneca, Epistle 47</div>
+        <p class="quote sm model">The case against the judgement that Epistle 47 challenged slavery rests on Bradley’s argument (1989, p. 102) that Seneca “did not reach the point of calling for an end to slavery”, but Seneca does write of enslaved people “Nay, rather they are men” (47.1), so the letter challenged how owners should see them, if not the institution.</p></div>
     </div>
     <div class="stack">
       <div class="card accent"><div class="k">Exercise 2 · Write a concession</div>
@@ -1307,6 +1344,37 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: what each side gained from freeing" data-kind="practice">
+<div class="wrap u6l11-dense u6l11-lsdense">
+  <p class="eyebrow">Life Skills · AH-LS-07 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: what each side gained from freeing</h2>
+  <div class="split" style="--cols:.8fr 1.2fr">
+    <div class="stack">
+      <figure class="figure contain"><img src="images/u6l11-relief-b.jpg" alt="Funerary relief of a freed husband and wife, Aurelius Hermia and Aurelia Philematium, with a verse epitaph, from a tomb by the Via Nomentana, Rome, about 80 BCE; British Museum, 1867,0508.55" loading="lazy"><figcaption>Funerary relief of a freed husband and wife, Aurelius Hermia and Aurelia Philematium, with a verse epitaph, from a tomb by the Via Nomentana, Rome, about 80 BCE; British Museum, 1867,0508.55 — <span class="cr">Photo: Marie-Lan Nguyen · CC BY 2.5</span></figcaption></figure>
+    </div>
+    <div class="stack">
+      <p class="u6l11-lsq">Look at the picture: a freed husband and wife. Read the two cards. Then finish the sentence.</p>
+      <div class="card accent"><div class="k">Finish the sentence</div>
+        <p class="body"><span class="nq">“The owner gained …, and the freed person gained …”</span></p></div>
+      <div class="split" style="--cols:1fr 1fr">
+        <div class="src"><div class="k">Card 1 · the owner</div>
+          <p class="body small"><b>Paraphrase:</b> freed staff were usually expected to keep working for their old owner.</p>
+          <p class="quote sm">… freed staff as a rule were expected to remain in their patron’s service …</p>
+          <p class="prov">Mouritsen, in George (ed.) 2013, p. 60 · “staff” and “patron” are his words</p></div>
+        <div class="src"><div class="k">Card 2 · the freed person</div>
+          <p class="body small"><b>Paraphrase:</b> a person freed in the proper legal way became a Roman citizen.</p>
+          <p class="quote sm">… becomes a citizen of Rome …</p>
+          <p class="prov">Gaius, <i>Institutes</i> 1.17 · trans. E. Poste (1904)</p></div>
+      </div>
+      <div class="u6l11-lsbank"><span>freed</span><span>citizen</span><span>owner</span><span>patron</span><span>work</span></div>
+      <p class="body">Use at least two words from the bank. Start with: <span class="nq">“The owner gained a …”</span></p>
+      <p class="body"><b>You can say it, type it, or tell a helper who writes it down.</b></p>
+      <div class="note reveal" data-veil="Try it first — then show a sample answer"><p class="body"><b>Check.</b> A sample answer: <span class="nq">“The owner usually gained a worker who stayed in his service, and the freed person could gain citizenship.”</span> Yours is fine if it uses two words from the bank and matches the cards. The sample says “usually” and “could” because citizenship depended on the freeing meeting the law’s conditions (Gaius 1.17–1.18, slide 8), and staff were expected to stay “as a rule”.</p></div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u6l11-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1314,7 +1382,7 @@ html:not(.read) .read-only{display:none !important;}
   <div class="cols c2">
     <div class="card quiet u6l11-cite"><div class="k">Written sources</div>
       <p class="small">Gaius, <i>Institutes</i> 1.17, 1.18, 1.42–1.44: trans. E. Poste, <i>Gai Institutiones or Institutes of Roman Law by Gaius</i>, 4th edn, rev. E. A. Whittuck (Oxford: Clarendon Press, 1904, public domain), <a href="https://archive.org/details/gaiinstitutiones00gaiuuoft">archive.org</a>. Pliny the Younger, <i>Letters</i> 8.16: trans. W. Melmoth, revised by W. M. L. Hutchinson (Loeb Classical Library, 1915, public domain), <a href="https://archive.org/details/letterswithengli02plinuoft">archive.org</a>. Pliny the Elder, <i>Natural History</i> 33.134: trans. J. Bostock and H. T. Riley (1855, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=33:chapter=47">Perseus Digital Library</a> (Perseus text CC BY-SA 3.0 US). Tacitus, <i>Annals</i> 14.42 and 14.45: trans. A. J. Church and W. J. Brodribb (1876, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=14:chapter=42">Perseus Digital Library</a>. Seneca, <i>Epistle</i> 47.1 (practice): trans. R. M. Gummere (Loeb Classical Library, 1917, public domain), <a href="https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_47">Wikisource</a> (text CC BY-SA 4.0). Review: Cato 59.1 and Varro 1.17 (Hooper and Ash, Loeb 1934), Columella 1.6.3 (Ash, Loeb 1941) and Strabo 14.5.2 (Jones, Loeb 1929), all on <a href="https://penelope.uchicago.edu/Thayer/E/Roman/home.html">LacusCurtius</a> (public domain).</p>
-      <p class="small">Modern historians, quoted briefly: H. Mouritsen, <span class="nq">“Slavery and Manumission in the Roman Elite: A Study of the Columbaria of the Volusii and the Statilii”</span>, pp. 53 and 60, and M. George, Introduction, p. 7, in M. George (ed.), <i>Roman Slavery and Roman Material Culture</i> (Toronto: University of Toronto Press, 2013); K. R. Bradley, <i>Slavery and Rebellion in the Roman World, 140 B.C.–70 B.C.</i> (Indiana University Press, 1989), p. 102. Gallery labels of the three reliefs, as transcribed on Wikimedia Commons by Mike Peel (CC BY-SA 4.0), and the record of the first relief on ancientrome.ru. The NESA <i>Glossary of key words</i> (definitions quoted word for word).</p></div>
+      <p class="small">Modern historians, quoted briefly: H. Mouritsen, <span class="nq">“Slavery and Manumission in the Roman Elite: A Study of the Columbaria of the Volusii and the Statilii”</span>, pp. 53 and 60, and M. George, Introduction, p. 7, in M. George (ed.), <i>Roman Slavery and Roman Material Culture</i> (Toronto: University of Toronto Press, 2013); K. R. Bradley, <i>Slavery and Rebellion in the Roman World, 140 B.C.–70 B.C.</i> (Indiana University Press, 1989), p. 102. The verse on the Hermia and Philematium relief (<i>CIL</i> VI 9499): trans. E. H. Warmington, <i>Remains of Old Latin</i> vol. 4 (Loeb Classical Library, 1940), as published at <a href="https://www.attalus.org/docs/cil/epitaph.html">attalus.org</a>. Gallery labels of the three reliefs, as transcribed on Wikimedia Commons by Mike Peel (CC BY-SA 4.0), and the record of the first relief on ancientrome.ru. The NESA <i>Glossary of key words</i> (definitions quoted word for word).</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>

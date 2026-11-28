@@ -793,6 +793,34 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u5l06-dense .cornell .cq, html:not(.read) .u5l06-dense .cornell .nts{font-size:calc(var(--fs-body)*.74); padding:.32em .75em;}
   html:not(.read) .u5l06-dense .u5l06-bank span{font-size:calc(var(--fs-body)*.7);}
 }
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l06-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l06-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l06-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l06-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l06-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+.u5l06-lsfigs .figure figcaption .cr{white-space:normal;}
+@media (max-width:900px){ .u5l06-lsfigs{grid-template-columns:1fr;} .u5l06-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l06-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l06-ls .u5l06-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l06-ls .u5l06-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l06-ls .u5l06-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+/* ---- coverage fix 29 Nov 2026: Life Skills cards */
+.u5l06-lscards{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:0; padding:0; list-style:none;}
+.u5l06-lscards li{border:2px solid var(--deep); border-radius:10px; padding:.5em .7em; background:var(--surface); font-size:calc(var(--fs-body)*.95); line-height:1.3;}
+.u5l06-lscards li b{display:block; color:var(--deep); font-size:.8em; letter-spacing:.05em; text-transform:uppercase; margin-bottom:.15em;}
+@media (max-width:900px){ .u5l06-lscards{grid-template-columns:1fr;} }
+@media (max-height:820px){ html:not(.read) .u5l06-lscards li{font-size:calc(var(--fs-body)*.74); padding:.35em .55em;} }
+
+.u5l06-lsfigs{grid-template-columns:minmax(0,1fr);}
+.u5l06-lscards{grid-template-columns:1fr 1fr;}
+.u5l06-ls .tbl td{border:1px dashed var(--rule); height:2.2em;}
 </style>
 </head>
 <body>
@@ -1178,7 +1206,8 @@ html:not(.read) .read-only{display:none !important;}
           <li>Turn your annotated source list into reference entries, using your citation card.</li>
           <li>Put the entries in alphabetical order, and write the in-text citation for each.</li>
           <li>Keep researching, and log every search.</li>
-        </ol></div>
+        </ol>
+        <p class="small"><b>Targets for this block:</b> an entry for every source you keep, two cited sentences, and at least three new log entries.</p></div>
       <div class="card quiet"><div class="k">Check each entry against the card</div>
         <p class="body">Right kind of pattern? Author or organisation, year or n.d., title, where, URL or DOI and the date viewed? Italics on whole works only?</p></div>
     </div>
@@ -1304,6 +1333,22 @@ html:not(.read) .read-only{display:none !important;}
     <li>Where does the citation go in a cited paraphrase?
       <span class="sol reveal">Before the full stop, after a signal phrase and the idea in your own words.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: write the author and title of two sources" data-kind="practice">
+<div class="wrap u5l06-ls u5l06-dense">
+  <p class="eyebrow">Life Skills · AH-LS-12 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: write the author and title of two sources</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Use two of your own sources, or the two source cards.</li><li>Fill in the template: the <b>author</b> and the <b>title</b> of each.</li><li>Say why it matters to name them.</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l06-lsbank"><span>author</span><span>title</span><span>source</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">I name the author so …</li><li class="nq">I name the title so …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l06-lsfigs"><ol class="u5l06-lscards"><li><b>Source 1</b>Herodotus wrote a book called <i>The Histories</i>.</li><li><b>Source 2</b>D. Weiss wrote an article called <span class="nq">‘Journeys of the Pyramid Builders’</span> in <i>Archaeology</i> magazine in 2022.</li></ol><div class="tbl-scroll"><table class="tbl compact"><tr><th></th><th>Author (who made it)</th><th>Title</th></tr><tr><td>Source 1</td><td>&nbsp;</td><td>&nbsp;</td></tr><tr><td>Source 2</td><td>&nbsp;</td><td>&nbsp;</td></tr></table></div></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body"><b>Source 1:</b> author, Herodotus; title, <i>The Histories</i>. <b>Source 2:</b> author, D. Weiss; title, <span class="nq">‘Journeys of the Pyramid Builders’</span>. <b>Why name them:</b> so other people can find the source and check it, and so the person who made it gets the credit.</p></div></div>
+  </div>
 </div>
 </section>
 

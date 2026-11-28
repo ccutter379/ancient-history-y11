@@ -784,6 +784,31 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u1l03-tight .quote.sm{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
   html:not(.read) .u1l03-tight .stack{gap:7px;}
 }
+
+/* ---- Methods of analysis: then -> now (coverage fix, 29 November 2026) */
+.u1l03-thentab td:first-child{font-weight:700; white-space:normal; min-width:9.5em;}
+.u1l03-thentab td:first-child span{display:block; font-weight:400; color:var(--slate); font-style:italic;}
+.u1l03-thentab td b{display:block; font-family:var(--mono); color:var(--deep);}
+.u1l03-then .small{margin:0;}
+
+/* ---- Life Skills task slide (coverage fix, 29 November 2026) */
+.u1l03-ls-pics{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(8px,1vw,14px);}
+.u1l03-ls-pics figure{position:relative; margin:0; background:var(--surface); border:1px solid var(--rule); border-radius:10px;
+  overflow:hidden; box-shadow:var(--shadow);}
+.u1l03-ls-pics img, .u1l03-ls-pics svg{display:block; width:100%; height:19vh; object-fit:cover;}
+.u1l03-ls-pics figcaption{padding:.4em .6em .5em; font-size:calc(var(--fs-body)*.78); line-height:1.3; font-weight:700; color:var(--deep);}
+.u1l03-ls-pics .l{position:absolute; top:6px; left:6px; z-index:1; width:1.6em; height:1.6em; border-radius:50%; background:var(--solid);
+  color:#fff; display:grid; place-items:center; font-weight:700; font-size:calc(var(--fs-body)*.72); box-shadow:0 0 0 2px #fff;}
+@media (max-width:900px){
+  .u1l03-ls-pics img, .u1l03-ls-pics svg{height:auto; aspect-ratio:4/3;}
+}
+
+/* Lake Mungo slide: room for the new citation line on a short projector */
+@media (max-height:820px){
+  html:not(.read) .u1l03-dense .u1l03-dna .quote.sm{font-size:calc(var(--fs-body)*.84); line-height:1.38; margin:.15em 0;}
+  html:not(.read) .u1l03-dense .u1l03-dna .body{font-size:calc(var(--fs-body)*.82); line-height:1.36;}
+  html:not(.read) .u1l03-dense .u1l03-dna .small{font-size:calc(var(--fs-body)*.64); margin:.1em 0; line-height:1.3;}
+}
 </style>
 </head>
 <body>
@@ -862,7 +887,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
     </div>
   </div>
-  <p class="small u1l03-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u1l03-syl"><b>Syllabus outcomes:</b> AH-11-01 explains continuity and change in the ancient world · AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts · AH-11-08 plans and conducts historical investigations and presents conclusions, using evidence from a range of sources (here: framing an inquiry question). <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -911,6 +936,8 @@ html:not(.read) .read-only{display:none !important;}
       <tr><td>radiocarbon dating</td><td>Dating once-living (organic) material, such as wood, bone or charcoal, by measuring how much carbon-14 has decayed.</td></tr>
       <tr><td>dendrochronology</td><td>Dating wood by matching its pattern of tree rings to a known sequence.</td></tr>
       <tr><td>thermoluminescence</td><td>Dating fired material, such as pottery, by measuring energy stored since it was last heated.</td></tr>
+      <tr><th>Scientific analysis</th><th>Meaning</th></tr>
+      <tr><td>forensic examination</td><td>Examining remains or objects in great detail with scientific methods of the kind used to investigate a death or a crime, such as CT scanning and DNA analysis.</td></tr>
     </table></div>
   </div>
 </div>
@@ -1000,7 +1027,7 @@ html:not(.read) .read-only{display:none !important;}
   <p class="eyebrow">3 · Science and cross-checking · I do — fill in the CT scan and DNA rows of your methods matrix</p>
   <h2>Science on people: Tutankhamun’s CT scan and DNA</h2>
   <div class="cols c2">
-    <div class="card accent"><div class="k">CT scan · January 2005</div>
+    <div class="card accent"><div class="k">CT scan · January 2005 · forensic examination</div>
       <ul class="body">
         <li>A CT scanner takes X-ray ‘slices’ through a body without cutting it: about 1,900 images of the king, whose mummy had already been unwrapped and damaged by Howard Carter’s team in the 1920s.</li>
         <li>No evidence of a blow to the back of the head, or of other foul play: a popular murder theory lost its main support.</li>
@@ -1028,7 +1055,7 @@ html:not(.read) .read-only{display:none !important;}
   <p class="eyebrow">3 · Science and cross-checking · I do — think aloud</p>
   <h2>Cross-checking a date and a DNA claim: Lake Mungo</h2>
   <p class="u1l03-ack"><b>Lake Mungo is on the Country of the Paakantyi (Barkindji), Ngiyampaa and Mutthi Mutthi peoples.</b> Mungo Lady and Mungo Man, buried on the lake’s shore, are their Ancestors, and both have been returned to Country (in 1992 and 2017). Out of respect, this site shows no photographs of the Ancestral Remains or the burial places. Learn more from the <a href="https://education.nsw.gov.au/teaching-and-learning/curriculum/hsie/planning-programming-and-assessing-hsie-7-10/virtual-excursions-hsie/lake-mungo-virtual-excursion">Lake Mungo virtual excursion</a>, made with representatives of these three peoples, and from <a href="https://www.nationalparks.nsw.gov.au/conservation-programs/mungo-national-park-joint-management-program">Mungo National Park’s joint management program</a>.</p>
-  <div class="split" style="--cols:1.15fr 1fr">
+  <div class="split" style="--cols:.9fr 1.25fr">
     <div class="stack">
       <p class="qprompt">How old are the burials? The early estimates were far apart.</p>
       <ol class="u1l03-tl">
@@ -1045,10 +1072,36 @@ html:not(.read) .read-only{display:none !important;}
     <div class="stack">
       <div class="note reveal u1l03-dna" data-code="counter"><div class="k">A DNA claim tested</div><p class="body">In 2001 a team reported ancient DNA from Mungo Man that seemed to challenge the ‘Out of Africa’ model of human origins. In 2016 another team tested the same remains with newer methods and reported:</p>
         <p class="quote sm">… the Mungo Man (WLH3) sample contained no Aboriginal Australian DNA.</p>
+        <p class="small">Heupink et al., ‘Ancient mtDNA sequences from the First Australians revisited’, <i>PNAS</i> 113 (2016)</p>
         <p class="body">They found only modern European DNA: contamination. None of his own DNA was found in the sample, so the 2001 result could not be repeated.</p></div>
       <div class="note reveal" data-code="judgement"><div class="k">Why cross-check?</div><p class="body">Every method has weak points: uranium can seep in and out of bone, and modern DNA can contaminate a sample. A result is trusted when independent checks agree with each other and with the order of the layers.</p></div>
     </div>
   </div>
+</div>
+</section>
+
+<section class="slide" data-sec="3 · Science and cross-checking" data-title="Methods of analysis: then → now" data-kind="notes">
+<div class="wrap u1l03-dense u1l03-then">
+  <p class="eyebrow">3 · Science and cross-checking · I do · 2 minutes · continuity and change</p>
+  <h2>How have the methods of analysis changed?</h2>
+  <div class="tbl-scroll"><table class="tbl compact u1l03-thentab">
+    <tr><th>Question</th><th>Then</th><th>Later</th><th>Now</th></tr>
+    <tr class="reveal"><td>Where is it? <span>survey</span></td>
+      <td><b>1906</b> Stonehenge is photographed from a balloon, one of the earliest aerial photographs of a site</td>
+      <td><b>2005</b> a lidar survey of the Stonehenge landscape is published: new sites found</td>
+      <td><b>2010–2014</b> magnetometry over more than 12 km² and radar: 17 previously unknown monuments</td></tr>
+    <tr class="reveal"><td>How old is it? <span>dating</span></td>
+      <td><b>1890</b> Petrie uses the pottery in each layer to date it (Lesson 2)</td>
+      <td><b>1949</b> Willard Libby develops radiocarbon dating: a date in years for once-living material</td>
+      <td><b>Today</b> radiocarbon results are calibrated against tree rings and given as a range</td></tr>
+    <tr class="reveal"><td>What happened to this person? <span>forensic examination</span></td>
+      <td><b>1925</b> Tutankhamun’s mummy is unwrapped and examined over nine days · <b>1968</b> an X-ray shows a bone fragment in the skull</td>
+      <td><b>2005</b> a CT scan: no evidence of a blow to the head</td>
+      <td><b>2010</b> a DNA study identifies his parents and finds signs of malaria</td></tr>
+  </table></div>
+  <p class="small">Sources: Gaffney, <i>The Conversation</i> (2014) · Bewley, Crutchley and Shell, <i>Antiquity</i> 79 (2005) · University of Birmingham (2014) · Nobel Prize Outreach, “Willard F. Libby – Facts” · Oxford Radiocarbon Accelerator Unit · Griffith Institute, Tutankhamun Spatial Archive · NPR, 9 March 2005 · Hawass et al., <i>JAMA</i> (2010). Full references are on the last slide.</p>
+  <p class="qprompt reveal">What has changed, and what has stayed the same?</p>
+  <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body"><b>Changed:</b> the tools reach further (from above, under the ground, inside a body, into its DNA), and dates come in years, as ranges. <b>Stayed the same:</b> every result is a clue to be tested and cross-checked, not proof (Durrington Walls, Lake Mungo).</p></div>
 </div>
 </section>
 
@@ -1066,6 +1119,8 @@ html:not(.read) .read-only{display:none !important;}
       <div class="nts reveal">organic only (not stone, metal, pottery) <span class="sep">·</span> dates when it was alive, not when used <span class="sep">·</span> a range, calibrated with tree rings <span class="sep">·</span> back to c. 50,000 years</div></div>
     <div class="row"><div class="cq">Explain why the Lake Mungo dates were cross-checked.</div>
       <div class="nts reveal">early estimates far apart (Mungo Lady c. 20–26,000 by radiocarbon; Mungo Man c. 30,000 to c. 62,000) → grave fill + sand it was dug into + layers over it dated separately and agreed → both c. 40,000 years <span class="sep">·</span> 2001 DNA claim could not be repeated (2016: contamination)</div></div>
+    <div class="row"><div class="cq">Explain how methods of analysis have changed since 1906.</div>
+      <div class="nts reveal">survey: 1906 balloon photo → 2005 airborne lidar → 2010–14 magnetometry + radar across the ground <span class="sep">·</span> dating: 1949 radiocarbon → calibrated ranges <span class="sep">·</span> a body: 1925 unwrapped → 1968 X-ray → 2005 CT (forensic) → 2010 DNA <span class="sep">·</span> same: results are clues, tested + cross-checked</div></div>
   </div>
 </div>
 </section>
@@ -1275,7 +1330,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide mid" data-sec="Close" data-title="Exit ticket" data-kind="intro">
 <div class="wrap">
-  <p class="eyebrow">Exit ticket · 4 minutes · before you leave</p>
+  <p class="eyebrow">Exit ticket · 3 minutes · before you leave</p>
   <h2>One sentence</h2>
   <div class="card accent"><div class="k">Finish it</div><p class="lead nq">“The best method for dating a wooden beam is … because …”</p></div>
   <div class="note reveal" data-code="evidence" data-veil="Show what a strong answer includes"><div class="k">A strong answer includes</div><p class="body">a method that suits wood (dendrochronology is best; radiocarbon also works but gives a wider range) · a reason tied to the material: its tree rings can be matched to a dated ring sequence · and, for a stronger answer, a limitation: too few rings, a missing last ring, or a reused beam.</p></div>
@@ -1339,14 +1394,53 @@ html:not(.read) .read-only{display:none !important;}
     <li>What is the difference between relative and absolute dating?
       <span class="sol reveal">Relative dating puts things in order (stratigraphy, typology); absolute dating gives a date in years, usually as a range (radiocarbon, dendrochronology, thermoluminescence).</span></li>
     <li>Give two limitations of radiocarbon dating.
-      <span class="sol reveal">Any two: organic material only · it dates when the organism was alive, not when the material was used · it gives a range that must be calibrated · it reaches back only about 50,000 years.</span></li>
+      <span class="sol reveal">Any two: organic material only · it dates life, not use · a range that must be calibrated · back only about 50,000 years.</span></li>
     <li>What did the 2005 CT scan and the 2010 DNA study add to what we know about Tutankhamun?
       <span class="sol reveal">No evidence of a blow to the head; a broken left thigh bone; his parents identified among the royal mummies; signs of malaria, suggested with bone disease as the most likely cause of death (still debated).</span></li>
     <li>Why were the Lake Mungo dates cross-checked, and what was the result?
-      <span class="sol reveal">Early estimates were far apart: radiocarbon put Mungo Lady at about 20,000–26,000 years, and estimates for Mungo Man ranged from about 30,000 to about 62,000 years. Dating the grave fill, the sand the grave was dug into and the layers over it gave agreeing results: both burials about 40,000 years. The 2001 DNA claim could not be repeated in 2016.</span></li>
+      <span class="sol reveal">Early estimates were far apart (Mungo Lady about 20,000–26,000 years; Mungo Man about 30,000 to 62,000). Dates for the grave fill, the sand around it and the layers over it agreed: both burials about 40,000 years. The 2001 DNA claim could not be repeated in 2016.</span></li>
     <li>Can a radar scan prove what lies underground? Explain.
       <span class="sol reveal">No. It records echoes that people interpret; results must be repeated and tested by digging (Durrington Walls, Tutankhamun’s tomb).</span></li>
+    <li>How have methods of analysis changed since 1906, and what has stayed the same?
+      <span class="sol reveal">Tools reach further: balloon photo (1906) → lidar (2005) → magnetometry and radar (2010–14); pottery (1890) → radiocarbon (1949) → calibrated ranges; Tutankhamun unwrapped (1925) → X-ray (1968) → CT (2005) → DNA (2010). Same: every result is a clue to be tested and cross-checked.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: which method dates it?" data-kind="practice">
+<div class="wrap u1l03-dense u1l03-ls">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: which method dates it?</h2>
+  <div class="split" style="--cols:1.15fr 1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Step 1 · Match each find to the method that dates it</div></div>
+      <div class="u1l03-ls-pics">
+        <figure><span class="l">A</span><img src="images/u1l03-tree-rings-bald-cypress.jpg" alt="A slice of wood showing many thin rings"><figcaption>a piece of wood</figcaption></figure>
+        <figure><span class="l">B</span>
+          <svg viewBox="0 0 160 110" role="img" aria-label="Drawing of three black lumps of charcoal"><rect width="160" height="110" fill="var(--surface-2)"/><path d="M22,78 L40,48 L66,44 L78,70 L56,90 Z" fill="#2b2b2b"/><path d="M70,84 L88,52 L116,50 L124,80 L98,96 Z" fill="#3a3a3a"/><path d="M104,46 L116,28 L136,32 L140,52 L122,58 Z" fill="#1f1f1f"/></svg>
+          <figcaption>charcoal from a fire</figcaption></figure>
+        <figure><span class="l">C</span>
+          <svg viewBox="0 0 160 110" role="img" aria-label="Drawing of a clay pot with a round body and a narrow neck"><rect width="160" height="110" fill="var(--surface-2)"/><path d="M64,16 L96,16 L92,30 Q122,40 124,68 Q124,98 80,98 Q36,98 36,68 Q38,40 68,30 Z" fill="#b5651d"/><path d="M52,60 Q80,70 108,60" fill="none" stroke="#7a3f10" stroke-width="3"/></svg>
+          <figcaption>a clay pot, fired in a kiln</figcaption></figure>
+      </div>
+      <p class="small credline">Images: James St. John (CC BY 2.0). Full details on the last slide.</p>
+      <p class="small">B and C are drawings made for this lesson.</p>
+      <div class="note reveal" data-code="evidence" data-veil="Try it first — then check"><div class="k">Check</div>
+        <p class="body"><b>A</b> wood → tree rings (radiocarbon also works) · <b>B</b> charcoal → radiocarbon · <b>C</b> pot → thermoluminescence. <b>Sample sentence:</b> <span class="nq">“Charcoal can be dated by radiocarbon dating, because it was once alive.”</span></p></div>
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">The three methods</div>
+        <ol class="body">
+          <li><b>tree rings</b>: match the rings in wood to a dated pattern</li>
+          <li><b>radiocarbon dating</b>: dates things that were once alive</li>
+          <li><b>thermoluminescence</b>: dates when clay was last heated</li>
+        </ol></div>
+      <div class="card accent"><div class="k">Step 2 · Say the method’s name aloud</div>
+        <p class="body nq">Start with: “Charcoal can be dated by … because it was once …”</p>
+        <div class="bank" aria-label="Word bank"><span>tree rings</span><span>radiocarbon</span><span>thermoluminescence</span><span>alive</span></div></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+  </div>
 </div>
 </section>
 
@@ -1360,7 +1454,8 @@ html:not(.read) .read-only{display:none !important;}
       <p class="small">Kristin Romey, <a href="https://www.nationalgeographic.com/science/article/king-tut-tutankhamun-tomb-radar-results-science">‘It’s Official: Tut’s Tomb Has No Hidden Chambers After All’</a>, <i>National Geographic</i>, 6 May 2018, quoting the 2018 radar report (© National Geographic; quoted briefly). Jo Marchant, ‘Is this Nefertiti’s tomb? Radar clues reignite debate over hidden chambers’, <i>Nature</i> 578 (2020): 497–498.</p>
       <p class="small">Z. Hawass et al., ‘Ancestry and pathology in King Tutankhamun’s family’, <i>JAMA</i> 303 (2010): 638–647, <a href="https://pubmed.ncbi.nlm.nih.gov/20159872/">abstract</a> (© American Medical Association; quoted briefly). CT scan: Associated Press, 8 March 2005; <i>National Geographic</i>, 1 December 2006.</p>
       <p class="small">Lake Mungo: J. M. Bowler et al., <i>Nature</i> 421 (2003): 837–840 (<a href="https://pubmed.ncbi.nlm.nih.gov/12594511/">abstract</a>); A. Thorne et al., <i>Journal of Human Evolution</i> 36 (1999): 591–612; G. J. Adcock et al., <i>PNAS</i> 98 (2001): 537–542; T. H. Heupink et al., <i>PNAS</i> 113 (2016): 6892–6897 (<a href="https://pubmed.ncbi.nlm.nih.gov/27274055/">abstract</a>; © the authors; quoted briefly); J. M. Olley et al., <i>Quaternary Science Reviews</i> 25 (2006): 2469–2474; T. Pietsch et al., <i>Journal of Quaternary Science</i> 34 (2019): 662–673.</p>
-      <p class="small">Survey: University of Birmingham news (10 September 2014; 7 September 2015); Chris Gaffney, <i>The Conversation</i> (15 September 2014); <i>Current Archaeology</i> 320 (2016); M. Bewley et al., <i>Antiquity</i> 79 (2005). Dating: G. Duller, <i>Luminescence Dating</i> (English Heritage, 2008); Oxford Tree-Ring Laboratory (Baltimore, USA), ‘Sampling procedures’ (page now offline; archived copy, 13 September 2024).</p>
+      <p class="small">Survey: University of Birmingham news (10 September 2014; 7 September 2015); Chris Gaffney, <i>The Conversation</i> (15 September 2014); <i>Current Archaeology</i> 320 (2016); R. H. Bewley, S. P. Crutchley and C. A. Shell, <i>New light on an ancient landscape: lidar survey in the Stonehenge World Heritage Site</i>, <i>Antiquity</i> 79 (2005): 636–647. Dating: G. Duller, <i>Luminescence Dating</i> (English Heritage, 2008); Oxford Tree-Ring Laboratory (Baltimore, USA), ‘Sampling procedures’ (page now offline; archived copy, 13 September 2024).</p>
+      <p class="small">Then → now and ‘forensic’: Nobel Prize Outreach, <a href="https://www.nobelprize.org/prizes/chemistry/1960/libby/facts/">‘Willard F. Libby – Facts’</a>; Griffith Institute, Tutankhamun Spatial Archive, <a href="https://tutankhamun.griffith.ox.ac.uk/stories/unwrapping-tutankhamuns-mummified-body-november-1925">‘The Unwrapping of Tutankhamun’s mummified body, November 1925’</a>; NPR, <a href="https://www.npr.org/2005/03/09/4273700/head-blow-did-not-kill-king-tut-ct-scan-suggests">‘Head Blow Did Not Kill King Tut, CT Scan Suggests’</a> (9 March 2005); <a href="https://dictionary.cambridge.org/dictionary/english/forensic">Cambridge Dictionary, ‘forensic’</a>.</p>
       <p class="small">Teacher resources (class notebook): <i>Lake Mungo and Australia’s Ancient Past</i>; <i>Introduction to Archaeology</i>. Lake Mungo information shared with Community: NSW Department of Education, Lake Mungo virtual excursion; NSW National Parks and Wildlife Service, Mungo National Park.</p>
 </div>
     <div class="stack">

@@ -685,6 +685,14 @@ html:not(.read) .read-only{display:none !important;}
   color:#fff; font-weight:700; margin-right:.35em; font-size:.85em; vertical-align:.08em;}
 .u3l02-cardfig .figure img{max-height:30vh;}
 .u3l02-think{font-weight:700; color:var(--deep);}
+.u3l02-ans{margin:.3em 0 0; font-weight:400; color:var(--ink);}
+
+/* Life Skills task: four picture cards */
+.u3l02-lsgrid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(8px,1.2vw,18px);}
+.u3l02-lscard{margin:0; background:var(--surface); border:1px solid var(--rule); border-top:5px solid var(--bright); border-radius:10px; overflow:hidden; box-shadow:var(--shadow);}
+.u3l02-lscard img{display:block; width:100%; height:18vh; object-fit:cover; background:var(--surface-2);}
+.u3l02-lscard figcaption{padding:.4em .7em .5em; display:flex; gap:.5em; align-items:baseline; font-size:calc(var(--fs-body)*.8); line-height:1.3;}
+.u3l02-lscard b{font-family:var(--disp); color:var(--deep); font-size:1.2em;}
 
 /* hinge options a little smaller */
 .u3l02-hinge li{font-size:calc(var(--fs-body)*.86); line-height:1.36;}
@@ -735,6 +743,8 @@ html:not(.read) .read-only{display:none !important;}
 .u3l02-wf .model{font-size:calc(var(--fs-body)*.92); line-height:1.45;}
 
 @media (max-width:900px){
+  .u3l02-lsgrid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .u3l02-lscard img{height:auto; aspect-ratio:4/3;}
   .u3l02-pair, .u3l02-sl, .u3l02-cols{grid-template-columns:1fr;}
   .u3l02-pair img{height:auto; aspect-ratio:4/3;}
   .u3l02-reps img{height:auto; aspect-ratio:4/3;}
@@ -743,6 +753,8 @@ html:not(.read) .read-only{display:none !important;}
 
 /* short projectors (e.g. 1366 × 768): the busiest slides tighten up */
 @media (max-height:820px){
+  html:not(.read) .u3l02-dense .rq{font-size:calc(var(--fs-body)*.7); gap:.3em; line-height:1.32;}
+  html:not(.read) .u3l02-dense .rq .sol{padding:.08em 0 .08em .6em; margin-top:.12em;}
   html:not(.read) .u3l02-dense{gap:10px;}
   html:not(.read) .u3l02-dense h2{font-size:calc(var(--fs-h2)*.86);}
   html:not(.read) .u3l02-dense .quote.sm{font-size:calc(var(--fs-body)*.74); line-height:1.4;}
@@ -916,7 +928,7 @@ html:not(.read) .read-only{display:none !important;}
 <div class="wrap u3l02-dense">
   <p class="eyebrow">1 · Ötzi: preserved by ice · I do — the map</p>
   <h2>Four people, four find-spots</h2>
-  <div class="split" style="--cols:1.35fr .9fr">
+  <div class="split" style="--cols:1.05fr 1fr">
     <figure class="diagram u3l02-mapfig"><svg class="u3l02-svg u3l02-map" viewBox="0 0 1000 757" role="img" aria-label="Map of north-western Europe. Ötzi was found at the Tisenjoch pass in the Alps, on the border between Austria and Italy, and is kept today in Bolzano, Italy. Tollund Man and Grauballe Man were found in bogs near Silkeborg in Denmark and are kept in Silkeborg and at Moesgaard near Aarhus. Lindow Man was found at Lindow Moss in north-west England and is kept in London.">
 <defs><clipPath id="u3l02-clip"><rect x="0" y="0" width="1000" height="757" rx="12"/></clipPath></defs>
 <rect class="u3l02-sea" x="0" y="0" width="1000" height="757" rx="12"/>
@@ -996,6 +1008,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
       <p class="qprompt">Who found them, and what did the finders first think?</p>
       <div class="note reveal" data-code="analysis" data-veil="Think first — then show the pattern"><div class="k">The pattern</div><p class="body">All four were found by chance, by hikers or peat cutters, not archaeologists, and each was at first thought to be a possible <b>recent death</b>: a climber’s accident, a murder, a missing local man. Watch what that did to the evidence.</p></div>
+      <div class="note reveal" data-code="counter" data-veil="Show the contrast: not always by chance"><div class="k">Found by chance, or exhumed on purpose?</div><p class="body"><b>Exhumed:</b> at Stonehenge, archaeologists dug up the cremated remains of up to 58 people in 1919–26, reburied remains from many pits together in one pit in 1935, and reopened that pit in 2008 (Snoeck et al. 2018). A planned dig can be recorded, but it still changes the evidence.</p></div>
     </div>
   </div>
 </div>
@@ -1062,7 +1075,7 @@ html:not(.read) .read-only{display:none !important;}
             <li>cause unknown: the coat’s sleeves did not survive (the museum does not say why)</li>
           </ul></div>
       </div>
-      <p class="qprompt reveal">A 2022 study (Pilø et al., <i>The Holocene</i>) looked again at the broken objects. Why does it matter <i>who</i> or <i>what</i> broke them?</p>
+      <p class="qprompt reveal">A 2023 study (Pilø et al., <i>The Holocene</i>) looked again at the broken objects. Why does it matter <i>who</i> or <i>what</i> broke them?</p>
       <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Because damage can be misread as evidence. Broken objects were once used to argue that Ötzi had been fighting before he fled; the study argues they were “probably broken by typical postdepositional processes on glacial archaeological sites, and not, as previously claimed, during conflict” (post-depositional = after they were left there). Historians must ask: life, death, the ice, or the people who found him?</p></div>
     </div>
     <div class="u3l02-reps">
@@ -1083,7 +1096,7 @@ html:not(.read) .read-only{display:none !important;}
     <tr class="reveal"><td>Temperature</td><td>glacier cold; once out of the ice, he began to decompose</td><td class="u3l02-later">from your expert card</td></tr>
     <tr class="reveal"><td>Water</td><td>frozen: the body slowly dried out (dehydrated)</td><td class="u3l02-later">…</td></tr>
     <tr class="reveal"><td>Acid</td><td>no bog acid, so the bones kept their minerals</td><td class="u3l02-later">…</td></tr>
-    <tr class="reveal"><td>Oxygen</td><td>not sealed off from the air as in a bog: cold and drying, not a lack of oxygen, slowed decay; Pilø et al. (2022, <i>The Holocene</i>) argue the gully was probably exposed again and again</td><td class="u3l02-later">…</td></tr>
+    <tr class="reveal"><td>Oxygen</td><td>not sealed off from the air as in a bog: cold and drying, not a lack of oxygen, slowed decay; Pilø et al. (2023, <i>The Holocene</i>) argue the gully was probably exposed again and again</td><td class="u3l02-later">…</td></tr>
     <tr class="reveal"><td>What survives</td><td>skin, organs and bones; clothing and tools of wood, leather, grass, copper and flint</td><td class="u3l02-later">…</td></tr>
     <tr class="reveal"><td>What is lost</td><td>body fluids; some clothing and objects damaged by melting ice and, in 1991, by the recovery</td><td class="u3l02-later">…</td></tr>
   </table></div>
@@ -1104,7 +1117,7 @@ html:not(.read) .read-only{display:none !important;}
     <div class="row"><div class="cq">Explain how the recovery changed the evidence.</div>
       <div class="nts reveal">left hip + clothing damaged <span class="sep">·</span> souvenirs taken <span class="sep">·</span> no archaeologist as he was freed → where things lay not recorded; some evidence lost for good</div></div>
     <div class="row"><div class="cq">Assess: was all the damage caused by people?</div>
-      <div class="nts reveal">no: snow and ice probably broke some objects too (Pilø et al. 2022) → ask: life, death, ice, or finders?</div></div>
+      <div class="nts reveal">no: snow and ice probably broke some objects too (Pilø et al. 2023) → ask: life, death, ice, or finders?</div></div>
   </div>
 </div>
 </section>
@@ -1141,14 +1154,14 @@ html:not(.read) .read-only{display:none !important;}
     <div class="u3l02-cardfig"><figure class="figure contain"><img src="images/u3l02-tollund-man-find-site.jpg" alt="A wooden post marks the place in Bjældskovdal bog where Tollund Man was found in 1950" loading="lazy"><figcaption>A wooden post marks the place in Bjældskovdal bog where Tollund Man was found in 1950 — <span class="cr">Photo: Nils Jepsen · CC BY-SA 4.0</span></figcaption></figure></div>
     <div class="u3l02-cols">
       <div class="u3l02-case">
-        <div class="u3l02-blk"><span class="u3l02-lab">Where and when found</span><p>Saturday 6 May 1950, Bjældskovdal bog, about 10 km west of Silkeborg. Two brothers, Viggo and Emil Højgaard, and Viggo’s wife Grethe were cutting peat for fuel, 2½ m down. <b>They thought they had found the victim of a recent murder</b> and called the police.</p></div>
+        <div class="u3l02-blk"><span class="u3l02-lab">Where and when found</span><p>Saturday 6 May 1950, Bjældskovdal bog, about 10 km west of Silkeborg. Two brothers, Viggo and Emil Højgård, and Viggo’s wife Grethe were cutting peat for fuel, 2½ m down. <b>They thought they had found the victim of a recent murder</b> and called the police.</p></div>
         <div class="u3l02-blk"><span class="u3l02-lab">Who and when</span><p>A man of about 30–40 who was hanged, most likely between 405 and 380 BCE (radiocarbon).</p></div>
         <div class="u3l02-blk"><span class="u3l02-lab">Condition</span><p>Lying as if asleep, <b>his head and face very well preserved</b>, wearing a sheepskin cap and a leather belt, with a leather rope round his neck. The side facing up had begun to decay; <b>his arms and hands were almost skeletonised, partly ruined by the peat digging</b>.</p></div>
       </div>
       <div class="u3l02-case">
         <div class="u3l02-blk"><span class="u3l02-lab">Why preserved</span><p>Waterlogged peat; the museum says the acid in the bog “has a tanning effect”.</p></div>
         <div class="u3l02-blk"><span class="u3l02-lab">How removed</span><p><b>Lifted in the block of peat he lay in</b> and taken to the National Museum in Copenhagen, where a conservator dug him out and doctors examined him. <b>Only the head (with a foot and a finger) was conserved</b>, in wax; it shrank about 12%. The museum: “Unfortunately the body was not preserved but dried out, leaving hardly more than the bones.” Silkeborg later made a replica body for display.</p></div>
-        <div class="u3l02-blk"><span class="u3l02-lab">Think</span><p class="u3l02-think">Which evidence was lost after 1950, not in the bog?</p></div>
+        <div class="u3l02-blk veil-parts" data-veil="Think first — then show an answer"><span class="u3l02-lab">Think</span><div><p class="u3l02-think">Which evidence was lost after 1950, not in the bog?</p><p class="u3l02-ans vp reveal">Most of his body: only the head (with a foot and a finger) was conserved, and the rest “dried out, leaving hardly more than the bones”. His arms and hands had also been partly ruined by the peat digging.</p></div></div>
       </div>
     </div>
   </div>
@@ -1169,7 +1182,7 @@ html:not(.read) .read-only{display:none !important;}
     <div class="u3l02-case">
       <div class="u3l02-blk"><span class="u3l02-lab">How removed</span><p>Glob had him <b>carefully dug out</b> to be studied and kept. About 18,000 people queued to see him in Aarhus before the scientists began; mould appeared on his skin. Doctors removed his liver, stomach and intestines; dentists took out his teeth, which were lost for a time and shrank: <b>he is toothless today</b>.</p></div>
       <div class="u3l02-blk"><span class="u3l02-lab">Conserved</span><p><b>Kept whole, and tanned for 18 months in a bath of oak bark and water</b>: “Grauballe Man is now leather”, said his conservator. UV and infrared images later showed <b>patches of skin filled with painted wax</b>; his broken leg had been neatly repaired.</p></div>
-      <div class="u3l02-blk"><span class="u3l02-lab">Think</span><p class="u3l02-think">How do the 1950s repairs affect what scientists can see today?</p></div>
+      <div class="u3l02-blk veil-parts" data-veil="Think first — then show an answer"><span class="u3l02-lab">Think</span><div><p class="u3l02-think">How do the 1950s repairs affect what scientists can see today?</p><p class="u3l02-ans vp reveal">Patches of his skin are painted wax, and the tanning is now part of his body, so scientists must tell Iron Age changes from conservation. Only UV and infrared images showed where the wax was.</p></div></div>
     </div>
   </div>
 </div>
@@ -1190,7 +1203,7 @@ html:not(.read) .read-only{display:none !important;}
       <div class="u3l02-case">
         <div class="u3l02-blk"><span class="u3l02-lab">Why preserved</span><p>The British Museum: “the acidic, oxygen-free conditions slowed down the rate at which the body decayed”.</p></div>
         <div class="u3l02-blk"><span class="u3l02-lab">How removed</span><p>The county archaeologist, Rick Turner, <b>cut out a block of peat about 3 m by 2 m</b> around the body. Radiocarbon dating took 11 days to show it was not a police matter. At the British Museum the body was <b>kept cool, sprayed with cold water and dug out of the peat slowly</b>; “After extensive testing, <b>freeze-drying</b> was selected.”</p></div>
-        <div class="u3l02-blk"><span class="u3l02-lab">Think</span><p class="u3l02-think">What did the machine take that no scientist can get back?</p></div>
+        <div class="u3l02-blk veil-parts" data-veil="Think first — then show an answer"><span class="u3l02-lab">Think</span><div><p class="u3l02-think">What did the machine take that no scientist can get back?</p><p class="u3l02-ans vp reveal">Part of his body: it had gone through the peat machinery before anyone knew he was there. A thigh found nearby “may be the remains of his missing leg”, so even that is uncertain.</p></div></div>
       </div>
     </div>
   </div>
@@ -1285,6 +1298,8 @@ html:not(.read) .read-only{display:none !important;}
       <div class="nts reveal">Tollund Man: peat cutters 1950 (thought a murder) → peat block → Copenhagen → only head conserved, body dried out → replica</div></div>
     <div class="row"><div class="cq">Explain how conservation changed the evidence.</div>
       <div class="nts reveal">Tollund: body not conserved, dried out after 1950 <span class="sep">·</span> Grauballe: kept whole but tanned, wax repairs, teeth removed and shrunken <span class="sep">·</span> Lindow: freeze-dried; machine took part</div></div>
+    <div class="row"><div class="cq">Contrast remains found by chance with remains exhumed on purpose.</div>
+      <div class="nts reveal">chance: Ötzi (hikers, 1991), bog bodies (peat cutters) → first thought recent deaths, no archaeologist at first <span class="sep">·</span> exhumed: Stonehenge cremations dug up by archaeologists 1919–26, remains from many pits reburied together in one pit 1935, that pit reopened 2008 (Snoeck et al. 2018) → a planned dig, but the evidence still changed</div></div>
   </div>
 </div>
 </section>
@@ -1436,6 +1451,8 @@ html:not(.read) .read-only{display:none !important;}
       <span class="sol reveal">True <span class="why">— for example Ötzi’s hip (a drill, 1991) and Grauballe Man’s teeth (removed, mislaid, and too shrunken to put back).</span></span></li>
     <li><span class="n">6</span><span>The ice took the minerals out of Ötzi’s bones.</span>
       <span class="sol no reveal">False <span class="why">— his bones kept their minerals; it was his soft tissue that dried out.</span></span></li>
+    <li><span class="n">7</span><span>Human remains are only ever found by chance.</span>
+      <span class="sol no reveal">False <span class="why">— archaeologists dug up the Stonehenge cremations on purpose in 1919–26, reburied remains from many pits in one pit in 1935, and reopened that pit in 2008.</span></span></li>
   </ol>
 </div>
 </section>
@@ -1454,7 +1471,7 @@ html:not(.read) .read-only{display:none !important;}
         <p class="quote sm model">Only Tollund Man’s head was conserved, so his face survives but the rest of his body dried out, leaving little soft tissue for later science. Grauballe Man was conserved whole by tanning, so far more of him survives, but the tanning, wax filler and repairs are now part of his body and must be told apart from what happened in the Iron Age.</p></div>
     </div>
     <div class="stack">
-      <div class="card quiet"><div class="k">3 · Extension · the border</div><p class="body">Ötzi was found on the border and claimed by both Austria and Italy. Explain how the place of discovery shaped who owns and cares for him.</p></div>
+      <div class="card accent"><div class="k">3 · Ownership · the border</div><p class="body">Ötzi was found on the border and claimed by both Austria and Italy. Explain how the place of discovery shaped who owns and cares for him.</p></div>
       <div class="src reveal" data-veil="Show a model answer"><div class="k">A model · written for this lesson</div>
         <p class="quote sm model">Ötzi lay so close to the border that police from both Austria and Italy were called, and he was taken first to Innsbruck in Austria. A survey on 2 October 1991 then placed the find-spot 92.56 metres inside Italy, along a border drawn in 1922 when deep snow hid the true watershed. Scientists in Innsbruck kept studying him for the time being, but since 1998 he has been kept in Bolzano, in the South Tyrol Museum of Archaeology, which belongs to the province. The exact find-spot therefore decided which country could claim him, where he is displayed and who cares for him.</p></div>
       <div class="card"><div class="k">4 · Who acted? Active or passive</div><p class="body">Here who acted matters. Rewrite in the active voice: <span class="nq">“On 20 September 1991 a pneumatic drill was used, and Ötzi’s left hip was damaged.”</span></p></div>
@@ -1482,7 +1499,37 @@ html:not(.read) .read-only{display:none !important;}
       <span class="sol reveal">Tollund Man: only the head was conserved; Grauballe Man: tanned and repaired, teeth removed and shrunken; Lindow Man: part of the body lost to the peat machinery.</span></li>
     <li>Why does it matter that the finders first thought these were recent deaths?
       <span class="sol reveal">For Ötzi, Tollund Man and Lindow Man the police were called. Ötzi’s recovery was run by police and a forensic scientist, so no archaeologist was there as he was freed: where things lay was not recorded, and he was damaged. The bog bodies were passed to archaeologists sooner.</span></li>
+    <li>What is the difference between remains found by chance and remains exhumed on purpose?
+      <span class="sol reveal">Found by chance: nobody planned it, for example the hikers who found Ötzi in 1991. Exhumed on purpose: archaeologists dug up the Stonehenge cremations in 1919–26 (remains from many pits were reburied in one pit in 1935, and that pit was reopened in 2008). A planned dig can be recorded as it happens, but it still changes the evidence.</span></li>
+    <li>Why could both Austria and Italy claim Ötzi?
+      <span class="sol reveal">He lay close to the border, so police from both countries were called; a survey on 2 October 1991 placed the find-spot 92.56 metres inside Italy, and since 1998 he has been kept in Bolzano.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: ice or bog?" data-kind="practice">
+<div class="wrap u3l02-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: ice or bog?</h2>
+  <div class="u3l02-lsgrid">
+    <figure class="u3l02-lscard"><img src="images/u3l02-tisenjoch-find-site-view.jpg" alt="A high mountain pass of rock and snow, with a red dot marking a place"><figcaption><b>1</b><span>The Tisenjoch pass, in the Alps</span></figcaption></figure>
+    <figure class="u3l02-lscard"><img src="images/u3l02-bjaeldskovdal-bog.jpg" alt="A bog with heather, small birch trees and a wooden walkway"><figcaption><b>2</b><span>Bjældskovdal bog, Denmark</span></figcaption></figure>
+    <figure class="u3l02-lscard"><img src="images/u3l02-tisenjoch-stone-pyramid.jpg" alt="A stone pyramid on a rocky mountain ridge, with Alpine peaks behind"><figcaption><b>3</b><span>A stone marker in the mountains</span></figcaption></figure>
+    <figure class="u3l02-lscard"><img src="images/u3l02-lindow-moss-peat-workings.jpg" alt="Dark, wet peat ground with puddles and tyre tracks, and trees along the horizon"><figcaption><b>4</b><span>Peat workings at Lindow Moss, England</span></figcaption></figure>
+  </div>
+  <div class="split" style="--cols:1.1fr 1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body"><li>Look at the four picture cards. They are places where people were found.</li><li>Sort them: which are <b>ice</b> and which are <b>bog</b>?</li><li>Say one thing that ice kept, and one thing that a bog kept.</li></ol></div>
+      <div class="bank" aria-label="Word bank"><span>ice</span><span>bog</span><span>cold</span><span>wet</span><span>skin</span><span>bones</span></div>
+      <p class="small"><b>Start with:</b> <span class="nq">“Ice kept …”</span> · <span class="nq">“A bog kept …”</span></p>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="note reveal" data-code="evidence" data-veil="Sort first — then show the check"><div class="k">Check</div>
+      <p class="body"><b>Ice:</b> 1 and 3. <b>Bog:</b> 2 and 4.</p>
+      <p class="body"><b>A sample answer:</b> <span class="nq">“Ice kept Ötzi’s body, bones and tools. A bog kept skin and hair.”</span></p></div>
+  </div>
+  <p class="small credline">Images: Mai-Sachme (CC BY-SA 4.0) · Nils Jepsen (CC BY-SA 4.0) · Tigerente (CC BY-SA 4.0) · Roger Gittins (CC BY-SA 2.0). Full details on the last slide.</p>
 </div>
 </section>
 
@@ -1492,7 +1539,7 @@ html:not(.read) .read-only{display:none !important;}
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u3l02-cite"><div class="k">Written sources</div>
-      <p class="small">Ötzi: South Tyrol Museum of Archaeology, Bolzano, <a href="https://www.iceman.it/en/oetzi/the-discovery">“The Discovery”</a>, <a href="https://www.iceman.it/en/oetzi/the-body">“The body”</a>, <a href="https://www.iceman.it/en/oetzi/clothing">“Ötzi’s clothing”</a>, <a href="https://www.iceman.it/en/oetzi/equipment">“The Iceman’s equipment”</a> and <a href="https://www.iceman.it/en/oetzi/the-iceman">“Ötzi The Iceman”</a>; L. Jaroff, <a href="https://content.time.com/time/subscriber/article/0,33009,976856-2,00.html">“Stone Age Iceman”</a>, <i>Time</i>, 26 October 1992; W. A. Murphy et al., “The Iceman: discovery and imaging”, <i>Radiology</i> 226 (2003), <a href="https://pubmed.ncbi.nlm.nih.gov/12601185/">abstract</a>; L. Pilø et al., “Ötzi, 30 years on”, <i>The Holocene</i> 33 (2023), <a href="https://doi.org/10.1177/09596836221126133">doi:10.1177/09596836221126133</a> (CC BY-NC 4.0).</p>
+      <p class="small">Ötzi: South Tyrol Museum of Archaeology, Bolzano, <a href="https://www.iceman.it/en/oetzi/the-discovery">“The Discovery”</a>, <a href="https://www.iceman.it/en/oetzi/the-body">“The body”</a>, <a href="https://www.iceman.it/en/oetzi/clothing">“Ötzi’s clothing”</a>, <a href="https://www.iceman.it/en/oetzi/equipment">“The Iceman’s equipment”</a> and <a href="https://www.iceman.it/en/oetzi/the-iceman">“Ötzi The Iceman”</a>; L. Jaroff, <a href="https://content.time.com/time/subscriber/article/0,33009,976856-2,00.html">“Stone Age Iceman”</a>, <i>Time</i>, 26 October 1992; W. A. Murphy et al., “The Iceman: discovery and imaging”, <i>Radiology</i> 226 (2003), <a href="https://pubmed.ncbi.nlm.nih.gov/12601185/">abstract</a>; L. Pilø et al., “Ötzi, 30 years on: A reappraisal of the depositional and post-depositional history of the find”, <i>The Holocene</i> 33 (1) (2023), 112–125 (online 7 November 2022), <a href="https://doi.org/10.1177/09596836221126133">doi:10.1177/09596836221126133</a> (CC BY-NC 4.0).</p>
       <p class="small">Bog bodies: Museum Silkeborg, <a href="https://www.museumsilkeborg.dk/tollund-man-and-elling-woman">“Tollund Man and Elling Woman”</a> and its Tollund Man pages (<a href="https://museumsilkeborg.dk/the-discovery-of-tollund-man">discovery</a>, <a href="https://museumsilkeborg.dk/what-did-tollund-man-look-like-when-he-was-found">condition</a>, <a href="https://museumsilkeborg.dk/preservation-of-tollund-man">preservation</a>, <a href="https://museumsilkeborg.dk/the-latest-news-about-tollund-man">latest news</a>); Moesgaard Museum, <a href="https://moesgaardmuseum.dk/en/exhibitions/current-exhibitions/iron-age-exhibition/the-grauballe-man">“The Grauballe Man”</a> and its earlier Grauballe Man pages (Internet Archive, 2020–22); British Museum, <a href="https://www.britishmuseum.org/collection/object/H_1984-1002-1">Lindow Man, 1984,1002.1</a>, highlight text and “Conserving the Lindow Man” (Internet Archive, 2015).</p>
       <p class="small">J. Levine, <a href="https://www.smithsonianmag.com/science-nature/europe-bog-bodies-reveal-secrets-180962770/">“Europe’s Famed Bog Bodies Are Starting to Reveal Their Secrets”</a>, <i>Smithsonian</i>, May 2017; D. Sammut and C. Craig, <a href="https://www.sciencehistory.org/stories/magazine/bodies-in-the-bog-the-lindow-mysteries/">“Bodies in the Bog: The Lindow Mysteries”</a>, <i>Distillations</i> (Science History Institute), 23 July 2019; K. J. Wu, <a href="https://www.pbs.org/wgbh/nova/article/archaeologists-find-new-way-determine-sex-cremated-individuals/">“Archaeologists Find New Way to Determine Sex of Cremated Individuals”</a>, NOVA, 30 January 2019.</p>
       <p class="small">Quotations are short extracts for teaching, credited here; the model answers, the completed grids, the summary and the two diagrams were made for this lesson. Map data: <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> (public domain).</p></div>

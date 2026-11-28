@@ -729,6 +729,33 @@ html:not(.read) .read-only{display:none !important;}
 /* phones: let grid columns shrink below their widest table, and let table headings wrap */
 .u7l04-dense .split > *, .u7l04-dense .stack > *, .u7l04-dense .cols > *{min-width:0;}
 .u7l04-ovprl th, .u7l04-dqt th{white-space:normal;}
+
+/* ---- Life Skills task slide */
+.u7l04-lspics{display:grid; grid-template-columns:repeat(var(--n,2),minmax(0,1fr)); gap:clamp(8px,1vw,14px); margin:0;}
+.u7l04-lspics figure{margin:0;}
+.u7l04-lspics img{display:block; width:100%; height:30vh; object-fit:contain; background:var(--surface-2); border-radius:10px;}
+.u7l04-lspics figcaption{font-size:var(--fs-chrome); color:var(--slate); margin-top:.3em; line-height:1.3;}
+.u7l04-lspics figcaption b{color:var(--deep);}
+.u7l04-lsbank{display:flex; flex-wrap:wrap; gap:.4em; margin-bottom:.3em;}
+.u7l04-lsbank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.1em .7em;
+  background:var(--w-keyterm); font-size:calc(var(--fs-body)*.9); font-weight:600;}
+.u7l04-lsbank.words span{border-radius:8px; color:var(--ink); border-color:var(--rule); background:var(--surface); font-weight:600;}
+.u7l04-ls .u7l04-lspics + *{margin-top:.2em;}
+@media (max-width:900px){ .u7l04-lspics img{height:auto; max-height:34vh;} }
+@media (max-height:820px){
+  html:not(.read) .u7l04-dense.u7l04-ls{gap:8px;}
+  html:not(.read) .u7l04-dense.u7l04-ls h2{font-size:calc(var(--fs-h2)*.8);}
+  html:not(.read) .u7l04-ls .u7l04-lspics img{height:22vh;}
+  html:not(.read) .u7l04-ls .u7l04-lspics figcaption{font-size:calc(var(--fs-chrome)*.88); margin-top:.15em;}
+  html:not(.read) .u7l04-ls .u7l04-lsbank span{font-size:calc(var(--fs-body)*.72); padding:.05em .6em;}
+  html:not(.read) .u7l04-dense.u7l04-ls .card{padding:8px 14px;}
+  html:not(.read) .u7l04-dense.u7l04-ls .src{padding:8px 14px;}
+  html:not(.read) .u7l04-dense.u7l04-ls .src .quote.sm{font-size:calc(var(--fs-body)*.66); line-height:1.32;}
+  html:not(.read) .u7l04-dense.u7l04-ls .src .body, html:not(.read) .u7l04-dense.u7l04-ls .src .prov{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
+  html:not(.read) .u7l04-dense.u7l04-ls .card .body, html:not(.read) .u7l04-dense.u7l04-ls .note .body{font-size:calc(var(--fs-body)*.7); line-height:1.32;}
+  html:not(.read) .u7l04-dense.u7l04-ls .note{padding:.35em .8em;}
+  html:not(.read) .u7l04-dense.u7l04-ls .stack{gap:8px;}
+}
 </style>
 </head>
 <body>
@@ -1272,6 +1299,30 @@ html:not(.read) .read-only{display:none !important;}
     <li>Which verbs say how a source presents something?
       <span class="sol reveal">Presents … as, portrays, claims, mocks: not “says”. Use the present tense for what a source does.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: what does Medea complain about?" data-kind="practice">
+<div class="wrap u7l04-dense u7l04-ls">
+  <p class="eyebrow">Life Skills · AH-LS-07 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: what does Medea complain about?</h2>
+  <div class="split" style="--cols:1fr 1fr">
+    <div class="stack">
+      <div class="u7l04-lspics" style="--n:1"><figure><img src="images/u7l04-terracotta-statuette-of-an-actor.jpg" alt="A small terracotta figure of a standing actor in a long draped costume and a hood, wearing a mask with a wide grin, one hand raised to the cheek" loading="lazy"><figcaption><b>A clay actor</b> · a clay figure of an actor, Greek, late 5th–early 4th century BCE</figcaption></figure></div>
+      <p class="small credline">Images: The Met (CC0 1.0). Full details on the last slide.</p>
+      <div class="src"><div class="k">The source in plain English · a paraphrase, not the original</div><p class="body">Medea, a wife in a play, says women are the unluckiest of all living things. A wife has to pay a very high price to get a husband, and she cannot easily leave him, because divorce is shameful for a woman.</p>
+        <p class="quote sm">“Of all things that have life and sense we women are the most hapless creatures; …”</p><p class="prov">Euripides, <i>Medea</i> 230–251 · Medea speaking to the Chorus · trans. E. P. Coleridge (1891) · the paraphrase above is ours</p></div>
+      
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Read the plain-English box. Who is speaking in the play?</li><li>Who wrote these words for her?</li><li>Finish the sentence: <span class="nq">“Medea says a wife … her husband. A man wrote this.”</span></li></ol></div>
+      
+      <div class="card quiet sm"><div class="k">Word bank</div><div class="u7l04-lsbank"><span>marriage</span><span>husband</span><span>wife</span><span>Euripides</span></div><ul class="body"><li><span class="nq">“Medea complains that a wife … her husband.”</span></li><li><span class="nq">“A man wrote her words, so …”</span></li></ul><p class="body"><b>You can say it, type it, or tell a helper who writes it down.</b></p></div>
+    </div>
+  </div>
+  <div class="veil-parts" data-veil="Try it first — then show the check">
+    <div class="note vp reveal" data-code="evidence"><div class="k">Check</div><p class="body">A sample answer: <span class="nq">“Medea says a wife cannot easily leave her husband, because divorce is shameful for women. A man, Euripides, wrote this.”</span> Medea is a character; Euripides, a man, put the words in her mouth. Accept any true sentence that says what she complains about and that a man wrote it.</p></div>
+  </div>
 </div>
 </section>
 

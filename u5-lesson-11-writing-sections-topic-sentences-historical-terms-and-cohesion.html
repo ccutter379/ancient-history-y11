@@ -833,6 +833,38 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u5l11-dense .u5l11-was{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
   html:not(.read) .u5l11-dense .u5l11-rq{font-size:calc(var(--fs-body)*.64);}
 }
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l11-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l11-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l11-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l11-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l11-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+.u5l11-lsfigs .figure figcaption .cr{white-space:normal;}
+@media (max-width:900px){ .u5l11-lsfigs{grid-template-columns:1fr;} .u5l11-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l11-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l11-ls .u5l11-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l11-ls .u5l11-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l11-ls .u5l11-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+/* ---- coverage fix 29 Nov 2026: Life Skills cards */
+.u5l11-lscards{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:0; padding:0; list-style:none;}
+.u5l11-lscards li{border:2px solid var(--deep); border-radius:10px; padding:.5em .7em; background:var(--surface); font-size:calc(var(--fs-body)*.95); line-height:1.3;}
+.u5l11-lscards li b{display:block; color:var(--deep); font-size:.8em; letter-spacing:.05em; text-transform:uppercase; margin-bottom:.15em;}
+@media (max-width:900px){ .u5l11-lscards{grid-template-columns:1fr;} }
+@media (max-height:820px){ html:not(.read) .u5l11-lscards li{font-size:calc(var(--fs-body)*.74); padding:.35em .55em;} }
+
+.u5l11-lsfigs{grid-template-columns:1fr 1fr;}
+.u5l11-lscards{grid-column:1 / -1; grid-template-columns:repeat(4,1fr);}
+@media (max-width:900px){ .u5l11-lscards{grid-template-columns:1fr 1fr;} }
+@media (max-height:820px){ html:not(.read) .u5l11-ls .u5l11-lsfigs .figure img{max-height:16vh;} html:not(.read) .u5l11-ls .figure figcaption{font-size:calc(var(--fs-chrome)*.8);} }
+
+.u5l11-lscards{grid-column:auto; grid-template-columns:repeat(2,1fr);}
+@media (max-height:820px){ html:not(.read) .u5l11-ls .u5l11-lsfigs .figure img{max-height:20vh;} }
 </style>
 </head>
 <body>
@@ -913,7 +945,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
     </div>
   </div>
-  <p class="small u5l11-syl"><b>Syllabus outcomes:</b> AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-11 communicates information about the past using historical terms and concepts · AH-LS-12 participates in a historical investigation.</p>
+  <p class="small u5l11-syl"><b>Syllabus outcomes:</b> AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts · AH-11-08 plans and conducts historical investigations and presents conclusions, using evidence from a range of sources. <b>Life Skills:</b> AH-LS-11 communicates information about the past using historical terms and concepts · AH-LS-12 participates in a historical investigation.</p>
 </div>
 </section>
 
@@ -963,6 +995,7 @@ html:not(.read) .read-only{display:none !important;}
       <tr><td>Significance</td><td>The importance of something, judged for a particular purpose.</td></tr>
       <tr><td>Causation</td><td>The causes of an event or development, and what followed from them.</td></tr>
       <tr><td>Continuity / change</td><td>What stays the same over time / what becomes different.</td></tr>
+      <tr><td>Perspective</td><td>NESA: <span class="nq">‘A point of view from which historical events, problems and issues can be analysed’</span>, such as the view of an individual or group in the past.</td></tr>
     </table></div>
   </div>
 </div>
@@ -998,7 +1031,7 @@ html:not(.read) .read-only{display:none !important;}
     <div class="u5l11-page">
       <p class="u5l11-rq">The class question (closed): How far does the evidence support Herodotus’s account of who built the Great Pyramid?</p>
       <p class="u5l11-rh"><span class="match" data-step="m1">3 · The crews worked in organised groups, probably as a duty owed to the king</span></p>
-      <p class="quote sm model u5l11-rp" data-booklet="model"><span class="match" data-step="m2">This limit</span> <span class="match" data-step="m3">on the town’s date gives Merer’s papyri more weight for Khufu’s reign:</span> <span class="match" data-step="m4">they suggest that the crews worked in organised groups, probably as a duty owed to the king.</span> Papyri found at Wadi al-Jarf, from late in Khufu’s reign, include accounts of regular food deliveries and the daily logbook of the inspector Merer, which records his men carrying limestone from the Tura quarries to Giza (Tallet and Marouard 2014). Weiss (2022), reporting Tallet’s reading, describes Merer’s unit, or phyle, as about 40 men, one of four in a larger team, so the crews seem to have worked in organised groups. Herodotus’s gangs that served for three months at a time (Herodotus 2.124) fit service in turns, and Lehner judges that “it seems that everybody owed a labor tax”, although “it may not have been entirely coercion” (Lehner 1997). The service was therefore probably a duty owed to the king, but not necessarily a harsh one: Weiss (2022) notes that it is hard to say whether the quarry workers and stone-lifters were treated as well as Merer’s boatmen.</p>
+      <p class="quote sm model u5l11-rp" data-booklet="model"><span class="match" data-step="m2">This limit</span> <span class="match" data-step="m3">on the town’s date gives Merer’s papyri more weight for Khufu’s reign:</span> <span class="match" data-step="m4">they suggest that the crews worked in organised groups, probably as a duty owed to the king.</span> Papyri found at Wadi al-Jarf, from late in Khufu’s reign, include accounts of regular food deliveries and the daily logbook of the inspector Merer, which records his men carrying limestone from the Tura quarries to Giza (Tallet and Marouard 2014). Weiss (2022), reporting Tallet’s reading, describes Merer’s unit, or phyle, as about 40 men, one of four in a larger team, so the crews seem to have worked in organised groups. Herodotus’s gangs that served for three months at a time (Herodotus 2.124) fit service in turns, and Lehner judges that “it seems that everybody owed a labor tax”, although “it may not have been entirely coercion” (Lehner 1997). Hawass is more definite: “I really believe there were permanent workmen who were working for the king. They were paid by the king”, while other workmen “come and work in rotation” (Hawass 1997). Lehner draws the same line more cautiously: there “must have been a cadre of very seasoned laborers”, and “the people who rotated in and out were those doing all the different raw labor” (Lehner 1997). The two Egyptologists therefore agree on skilled workmen beside crews serving in turns, and differ mainly in how sure they are. The service was therefore probably a duty owed to the king, but not necessarily a harsh one: Weiss (2022) notes that it is hard to say whether the quarry workers and stone-lifters were treated as well as Merer’s boatmen.</p>
     </div>
     <div class="u5l11-keyside">
       <p class="mq reveal" data-c="m1" data-hl="[data-step=m1]"><span class="sw"></span><span><b>Claim heading:</b> unchanged from last lesson. The thesis’s own hedge, <i>probably</i>, is carried into it</span></p>
@@ -1029,6 +1062,26 @@ html:not(.read) .read-only{display:none !important;}
   <div class="split" style="--cols:1fr 1fr">
     <p class="qprompt">What do the four fixes have in common?</p>
     <div class="note reveal" data-code="judgement" data-veil="Answer first — then show the answer"><p class="body"><b>Each term has one exact meaning.</b> Using it for something else makes the claim wrong, even when the rest of the sentence is right. Check the term against its definition before you write it.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-sec="1 · Claims, links and terms" data-title="Fix the concept" data-kind="notes">
+<div class="wrap u5l11-dense">
+  <p class="eyebrow">1 · Claims, links and terms · I do — a historical concept misused: spot it, then fix it · 2 minutes · then cold call</p>
+  <h2>Fix the concept</h2>
+  <p class="small">Each sentence is an invented example, written for this lesson, about the class model. The fixes use NESA’s glossary wording.</p>
+  <div data-veil="Decide first — then show the fixes">
+    <div class="tbl-scroll"><table class="tbl compact u5l11-fix">
+      <tr><th>The sentence · one concept is misused</th><th>The fix</th></tr>
+      <tr><td><span class="nq">‘Merer’s papyri are significant because they are old.’</span></td><td class="reveal"><b>Significance is the importance attributed to something, by someone, for a purpose.</b> NESA: <span class="nq">‘The importance attributed to a particular aspect of the past such as an individual or event.’</span> Say for whom and for what: for historians of how the crews were organised, the papyri matter because they are a logbook from Khufu’s own reign (<i>‘very well dated to the end of Khufu’s reign’</i>, Tallet and Marouard 2014).</td></tr>
+      <tr><td><span class="nq">‘AERA links the town to three kings, so nothing changed between their reigns.’</span></td><td class="reveal"><b>Continuity and change must be shown, not assumed.</b> NESA: <span class="nq">‘Aspects of the past that have remained the same over a period of time or have changed over time.’</span> AERA’s link may suggest one continuing arrangement, the crown supplying its crews, but it does not show that nothing else changed. Name what stayed the same, and what the evidence for each reign cannot show.</td></tr>
+      <tr><td><span class="nq">‘Herodotus’s perspective is that he was wrong.’</span></td><td class="reveal"><b>A perspective is a point of view, not a verdict.</b> NESA: <span class="nq">‘A point of view from which historical events, problems and issues can be analysed’</span>. Herodotus’s is that of a Greek writer of about 430 BCE who reports what Egyptians told him (<i>‘They said …’</i>); the question is how far that view is supported, which comes after.</td></tr>
+    </table></div>
+  </div>
+  <div class="split" style="--cols:1fr 1fr">
+    <p class="qprompt">What do the three fixes have in common?</p>
+    <div class="note reveal" data-code="judgement" data-veil="Answer first — then show the answer"><p class="body"><b>A concept is a tool for asking a question, not a label for a conclusion.</b> Use it with its meaning: for whom and for what (significance), what stayed and what changed (continuity and change), whose view (perspective).</p></div>
   </div>
 </div>
 </section>
@@ -1291,6 +1344,23 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: match three terms to pictures" data-kind="practice">
+<div class="wrap u5l11-ls u5l11-dense">
+  <p class="eyebrow">Life Skills · AH-LS-11 · AH-LS-12 · during the You do</p>
+  <h2>Life Skills task: match three terms to pictures</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the two pictures and the word card.</li><li>Match each of the three terms to a picture or card.</li><li>Use one term in a spoken sentence.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l11-lsbank"><span>primary source</span><span>representation</span><span>provenance</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">The … is a … because …</li><li class="nq">This tells us where it came from: …</li></ul></div>
+      <ol class="u5l11-lscards"><li><b>Term 1</b>primary source</li><li><b>Term 2</b>representation</li><li><b>Term 3</b>provenance</li><li><b>Where it was found</b>Lisht North, in The Met’s excavations, 1920–22</li></ol>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l11-lsfigs"><figure class="figure short"><img src="images/u5l03-relief-with-king-khufus-cattle-met.jpg" alt="A museum database result: a limestone relief with King Khufu’s cattle, dated by The Met to his reign (about 2551–2528 BCE in The Met’s dating), found re-used at Lisht North in The Met’s excavations, 1920–22 (The Met, 22.1.3a, b)" loading="lazy"><figcaption>A museum database result: a limestone relief with King Khufu’s cattle, dated by The Met to his reign (about 2551–2528 BCE in The Met’s dating), found re-used at Lisht North in The Met’s excavations, 1920–22 (The Met, 22.1.3a, b) — <span class="cr">The Metropolitan Museum of Art, Rogers Fund and Edward S. Harkness Gift, 1922 · CC0 1.0</span></figcaption></figure><figure class="figure short"><img src="images/u5l07-poynter-israel-in-egypt-1867.jpg" alt="Israel in Egypt, a Victorian history painting by Edward Poynter, 1867 (oil on canvas, Guildhall Art Gallery, London), named after the Bible’s story of the Israelites in Egypt: a crowd hauls a colossal lion statue on a wheeled platform while overseers with whips and sticks drive them on, with a pyramid in the distance" loading="lazy"><figcaption>Israel in Egypt, a Victorian history painting by Edward Poynter, 1867 (oil on canvas, Guildhall Art Gallery, London), named after the Bible’s story of the Israelites in Egypt: a crowd hauls a colossal lion statue on a wheeled platform while overseers with whips and sticks drive them on, with a pyramid in the distance — <span class="cr">Painting: Edward Poynter (1836–1919), reproduced via the Art Renewal Center · Public domain</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · the answer</div><p class="body"><b>Primary source:</b> the relief, dated by The Met to Khufu’s own reign. <b>Representation:</b> the painting, a Victorian painter’s picture of the past. <b>Provenance:</b> the card that says where the relief was found. <span class="small">A sentence such as <i>The relief is a primary source because it comes from Khufu’s own time</i> is a good answer.</span></p></div></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u5l11-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1298,12 +1368,12 @@ html:not(.read) .read-only{display:none !important;}
   <div class="cols c2">
     <div class="card quiet u5l11-cite"><div class="k">Written sources</div>
       <p class="small">Herodotus, <i>Histories</i> 2.124 and 2.125: A. D. Godley’s translation (Loeb, 1920), as revised by the <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>). NESA, <i>Glossary of key words</i> (<a href="https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary">nsw.gov.au</a>). NESA, <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p>
-      <p class="small">Facts: <a href="https://aeraweb.org/projects/lost-city/">Ancient Egypt Research Associates, “The Lost City of the Pyramids (Heit el-Ghurab)”</a>; <a href="https://egymonuments.gov.eg/en/monuments/workers-town-and-cemetery/">Egypt’s Ministry of Tourism and Antiquities, “Workers’ Town and Cemetery”</a>; P. Tallet and G. Marouard, “The Harbor of Khufu on the Red Sea Coast at Wadi al-Jarf, Egypt”, <i>Near Eastern Archaeology</i> 77(1) (2014), pp. 4–14, <a href="https://doi.org/10.5615/neareastarch.77.1.0004">doi:10.5615/neareastarch.77.1.0004</a>; D. Weiss, <a href="https://archaeology.org/issues/july-august-2022/features/egypt-wadi-el-jarf-port-papyri/">“Journeys of the Pyramid Builders”</a>, <i>Archaeology</i> (July/August 2022); M. Lehner, in <a href="https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/">“Who Built the Pyramids?”</a>, NOVA Online (page dated 4 February 1997); <a href="https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/">Livius.org, “ABC 3 (Fall of Nineveh Chronicle)”</a>; A. Sinha et al., “Role of climate in the rise and fall of the Neo-Assyrian Empire”, <i>Science Advances</i> 5(11) (2019), <a href="https://doi.org/10.1126/sciadv.aax6656">doi:10.1126/sciadv.aax6656</a> (open access; used briefly). The two model sections are Lesson 10’s; the headings, topic sentences and exercises are written for this lesson. Every page was checked on 27 November 2026.</p></div>
+      <p class="small">Facts: <a href="https://aeraweb.org/projects/lost-city/">Ancient Egypt Research Associates, “The Lost City of the Pyramids (Heit el-Ghurab)”</a>; <a href="https://egymonuments.gov.eg/en/monuments/workers-town-and-cemetery/">Egypt’s Ministry of Tourism and Antiquities, “Workers’ Town and Cemetery”</a>; P. Tallet and G. Marouard, “The Harbor of Khufu on the Red Sea Coast at Wadi al-Jarf, Egypt”, <i>Near Eastern Archaeology</i> 77(1) (2014), pp. 4–14, <a href="https://doi.org/10.5615/neareastarch.77.1.0004">doi:10.5615/neareastarch.77.1.0004</a>; D. Weiss, <a href="https://archaeology.org/issues/july-august-2022/features/egypt-wadi-el-jarf-port-papyri/">“Journeys of the Pyramid Builders”</a>, <i>Archaeology</i> (July/August 2022); M. Lehner and Z. Hawass, interviews in <a href="https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/">“Who Built the Pyramids?”</a>, NOVA Online (page dated 4 February 1997); <a href="https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/">Livius.org, “ABC 3 (Fall of Nineveh Chronicle)”</a>; A. Sinha et al., “Role of climate in the rise and fall of the Neo-Assyrian Empire”, <i>Science Advances</i> 5(11) (2019), <a href="https://doi.org/10.1126/sciadv.aax6656">doi:10.1126/sciadv.aax6656</a> (open access; used briefly). The two model sections are Lesson 10’s; the headings, topic sentences and exercises are written for this lesson. Every page was checked on 27 November 2026.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
-        <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>
+        <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA. NESA, <i>Ancient History 11–12 (2024) Syllabus Support</i>, Glossary (definitions quoted word for word).</p></div>
       <div class="card quiet u5l11-cite"><div class="k">Images</div>
-        <ul class="small credits"><li><b>The Great Pyramid of Giza, built for King Khufu (Kheops in Herodotus)</b> · Photo: Nina Aldin Thune · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a> · <a href="https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg">source</a></li><li><b>Clay tablet with part of the Babylonian Chronicle, the years 616–609 BCE (British Museum, 1896,0409.6)</b> · Photo: Zunkir · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Fall_of_Nineveh_Chronicle_BM_21901.jpg">source</a></li></ul>
+        <ul class="small credits"><li><b>The Great Pyramid of Giza, built for King Khufu (Kheops in Herodotus)</b> · Photo: Nina Aldin Thune · <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a> · <a href="https://commons.wikimedia.org/wiki/File:Kheops-Pyramid.jpg">source</a></li><li><b>Clay tablet with part of the Babylonian Chronicle, the years 616–609 BCE (British Museum, 1896,0409.6)</b> · Photo: Zunkir · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Fall_of_Nineveh_Chronicle_BM_21901.jpg">source</a></li><li><b>Relief fragment with King Khufu’s cattle, limestone, reign of Khufu (The Met, 22.1.3a, b)</b> · The Metropolitan Museum of Art, Rogers Fund and Edward S. Harkness Gift, 1922 · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://www.metmuseum.org/art/collection/search/543890">source</a></li><li><b>Israel in Egypt, a painting by Edward Poynter, 1867 (Guildhall Art Gallery, London)</b> · Painting: Edward Poynter (1836–1919), reproduced via the Art Renewal Center · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a> · <a href="https://commons.wikimedia.org/wiki/File:1867_Edward_Poynter_-_Israel_in_Egypt.jpg">source</a></li></ul>
         <p class="small">All images are public domain or openly licensed, and were resized or cropped for the web. Each is shared under the licence shown.</p></div>
     </div>
   </div>

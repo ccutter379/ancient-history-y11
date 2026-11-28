@@ -716,6 +716,33 @@ html:not(.read) .read-only{display:none !important;}
 
 /* phones: let grid columns shrink below their widest table */
 .u7l03-dense .split > *, .u7l03-dense .stack > *, .u7l03-dense .cols > *{min-width:0;}
+
+/* ---- Life Skills task slide */
+.u7l03-lspics{display:grid; grid-template-columns:repeat(var(--n,2),minmax(0,1fr)); gap:clamp(8px,1vw,14px); margin:0;}
+.u7l03-lspics figure{margin:0;}
+.u7l03-lspics img{display:block; width:100%; height:30vh; object-fit:contain; background:var(--surface-2); border-radius:10px;}
+.u7l03-lspics figcaption{font-size:var(--fs-chrome); color:var(--slate); margin-top:.3em; line-height:1.3;}
+.u7l03-lspics figcaption b{color:var(--deep);}
+.u7l03-lsbank{display:flex; flex-wrap:wrap; gap:.4em; margin-bottom:.3em;}
+.u7l03-lsbank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.1em .7em;
+  background:var(--w-keyterm); font-size:calc(var(--fs-body)*.9); font-weight:600;}
+.u7l03-lsbank.words span{border-radius:8px; color:var(--ink); border-color:var(--rule); background:var(--surface); font-weight:600;}
+.u7l03-ls .u7l03-lspics + *{margin-top:.2em;}
+@media (max-width:900px){ .u7l03-lspics img{height:auto; max-height:34vh;} }
+@media (max-height:820px){
+  html:not(.read) .u7l03-dense.u7l03-ls{gap:8px;}
+  html:not(.read) .u7l03-dense.u7l03-ls h2{font-size:calc(var(--fs-h2)*.8);}
+  html:not(.read) .u7l03-ls .u7l03-lspics img{height:22vh;}
+  html:not(.read) .u7l03-ls .u7l03-lspics figcaption{font-size:calc(var(--fs-chrome)*.88); margin-top:.15em;}
+  html:not(.read) .u7l03-ls .u7l03-lsbank span{font-size:calc(var(--fs-body)*.72); padding:.05em .6em;}
+  html:not(.read) .u7l03-dense.u7l03-ls .card{padding:8px 14px;}
+  html:not(.read) .u7l03-dense.u7l03-ls .src{padding:8px 14px;}
+  html:not(.read) .u7l03-dense.u7l03-ls .src .quote.sm{font-size:calc(var(--fs-body)*.66); line-height:1.32;}
+  html:not(.read) .u7l03-dense.u7l03-ls .src .body, html:not(.read) .u7l03-dense.u7l03-ls .src .prov{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
+  html:not(.read) .u7l03-dense.u7l03-ls .card .body, html:not(.read) .u7l03-dense.u7l03-ls .note .body{font-size:calc(var(--fs-body)*.7); line-height:1.32;}
+  html:not(.read) .u7l03-dense.u7l03-ls .note{padding:.35em .8em;}
+  html:not(.read) .u7l03-dense.u7l03-ls .stack{gap:8px;}
+}
 </style>
 </head>
 <body>
@@ -1241,6 +1268,30 @@ html:not(.read) .read-only{display:none !important;}
     <li>What does <i>account for</i> ask, and what do because, but and so each add?
       <span class="sol reveal">NESA: account for means ‘state reasons for, report on.’ Here, reasons from the writer’s context. Because adds a reason, but a limit, and so a result.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: whose view is it?" data-kind="practice">
+<div class="wrap u7l03-dense u7l03-ls">
+  <p class="eyebrow">Life Skills · AH-LS-07 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: whose view is it?</h2>
+  <div class="split" style="--cols:1fr 1fr">
+    <div class="stack">
+      <div class="u7l03-lspics" style="--n:1"><figure><img src="images/u7l03-grave-stele-young-woman-and-servant.jpg" alt="A tall marble grave relief: a young woman in a long robe stands, and a smaller servant looks up at her, holding up a box" loading="lazy"><figcaption><b>A woman and her servant</b> · an Athenian grave stele, about 400–390 BCE</figcaption></figure></div>
+      <p class="small credline">Images: The Met (CC0 1.0). Full details on the last slide.</p>
+      <div class="src"><div class="k">The source in plain English · a paraphrase, not the original</div><p class="body">Ischomachus, a rich Athenian in a book by Xenophon, says it is more respectable for a woman to stay inside the house than to work in the fields.</p>
+        <p class="quote sm">“Thus, to the woman it is more honourable to stay indoors than to abide in the fields, …”</p><p class="prov">Xenophon, <i>Oeconomicus</i> 7.30 · Ischomachus speaking, as Socrates reports it · trans. E. C. Marchant (Loeb, 1923) · the paraphrase above is ours</p></div>
+      
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Read the plain-English box. Who is speaking?</li><li>What does he think a wife should do?</li><li>Finish the sentence, then add: <span class="nq">“This is a man’s view.”</span></li></ol></div>
+      
+      <div class="card quiet sm"><div class="k">Word bank</div><div class="u7l03-lsbank"><span>wife</span><span>house</span><span>man’s view</span><span>opinion</span></div><ul class="body"><li><span class="nq">“Ischomachus thought a wife should … ”</span></li><li><span class="nq">“This is a man’s view because …”</span></li></ul><p class="body"><b>You can say it, type it, or tell a helper who writes it down.</b></p></div>
+    </div>
+  </div>
+  <div class="veil-parts" data-veil="Try it first — then show the check">
+    <div class="note vp reveal" data-code="evidence"><div class="k">Check</div><p class="body">A sample answer: <span class="nq">“Ischomachus thought a wife should stay in the house. This is a man’s view.”</span> Ischomachus is a man in a book written by another man, Xenophon, so the words are a man’s opinion, not a woman’s own. Accept any answer that gives what he thought and says that a man said it.</p></div>
+  </div>
 </div>
 </section>
 

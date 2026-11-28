@@ -734,6 +734,18 @@ html:not(.read) .read-only{display:none !important;}
 .u3l06-iq{font-weight:700; font-size:calc(var(--fs-body)*.92); line-height:1.35;}
 .u3l06-iq span{color:var(--deep);}
 
+/* cold call on slide 7; example rows on slide 6; Life Skills task cards */
+.u3l06-cold{margin-top:.4em; display:flex; flex-direction:column; gap:.4em;}
+.u3l06-eg6 .body{font-size:calc(var(--fs-body)*.74); line-height:1.34;}
+.u3l06-eg6 .k{font-size:calc(var(--fs-body)*.82); margin-bottom:.15em;}
+.u3l06-eg6{padding:.4em .8em;}
+.u3l06-lscards{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(8px,1vw,14px);}
+.u3l06-lsc{position:relative; display:flex; flex-direction:column; gap:.15em; padding:.5em .7em .55em 2.4em; background:var(--surface); border:1px solid var(--rule); border-radius:10px; box-shadow:var(--shadow); font-size:calc(var(--fs-body)*.74); line-height:1.32;}
+.u3l06-lsc .n{position:absolute; left:.55em; top:.5em; width:1.5em; height:1.5em; border-radius:50%; background:var(--solid); color:#fff; display:grid; place-items:center; font-weight:700; font-size:.85em;}
+.u3l06-lsc b{color:var(--deep); font-family:var(--disp); font-size:1.08em;}
+.u3l06-lsc i{color:var(--slate); font-size:.9em;}
+@media (max-width:900px){ .u3l06-lscards{grid-template-columns:1fr;} }
+
 /* phones (Read mode) */
 @media (max-width:900px){
   .u3l06-eg, .u3l06-issues, .u3l06-two{grid-template-columns:1fr;}
@@ -886,7 +898,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
     </div>
   </div>
-  <p class="small u3l06-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-09 identifies different interpretations of the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u3l06-syl"><b>Syllabus outcomes:</b> AH-11-04 accounts for the different perspectives of individuals and groups in their historical context · AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-09 identifies different interpretations of the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -962,6 +974,8 @@ html:not(.read) .read-only{display:none !important;}
       <div class="card accent"><div class="k">While you listen · a 2-minute extract</div>
         <table class="u3l06-listen" aria-label="Listening grid"><tr><th>Who speaks?</th><th>What should happen to her?</th><th>Why?</th></tr>
           <tr><td>1</td><td></td><td></td></tr><tr><td>2</td><td></td><td></td></tr><tr><td>3</td><td></td><td></td></tr></table></div>
+      <div class="note reveal u3l06-eg6" data-code="evidence" data-veil="Listen first — then show example rows from published sources"><div class="k">Example rows · published sources, not the podcast</div>
+        <p class="body"><b>1 · The school</b> (reportedly): return her to Egypt or give her to a Sydney museum, but it “was reportedly rebuffed” (Live Science, 2024). <b>2 · Jennifer Mann</b>, forensic sculptor: show a reconstruction beside her, because “It takes the emphasis off the human remains” (Live Science, 2024). <b>3 · Dr Melanie Pitkin</b>, curator, Chau Chak Wing Museum (about museums in general): “We have become so accustomed to seeing them on show that we often forget they once belonged to living people” (University of Sydney, 2024). Your extract may have other speakers: check that each row says who, what and why.</p></div>
       <p class="u3l06-respect"><b>She was a person.</b> Use respectful words, such as ‘mummified person’. This page shows no photograph of her: we do not need one to think about what should happen to her.</p>
     </div>
   </div>
@@ -976,9 +990,13 @@ html:not(.read) .read-only{display:none !important;}
     <div class="u3l06-iss reveal"><span class="k">Consent</span><span class="q">Can the dead agree?</span><span class="a">She could not agree to being taken from Egypt, given away or put on show.</span></div>
     <div class="u3l06-iss reveal"><span class="k">Dignity</span><span class="q">Is she treated as a person?</span><span class="a">Her head, separated from her body, has been kept at a school for about a century, and shown in a glass case in its library.</span></div>
     <div class="u3l06-iss reveal"><span class="k">Invasive analysis</span><span class="q">Should we cut or sample remains to learn more?</span><span class="a">Her face was rebuilt from CT scans and a 3D-printed copy of her skull: a non-invasive method.</span></div>
-    <div class="u3l06-iss reveal"><span class="k">Public display</span><span class="q">Should she be on show, and how?</span><span class="a">A glass case and a plaque. In 2024 the plan was to show her beside sculptures of how her face was rebuilt, which, says the sculptor, “takes the emphasis off the human remains”.</span></div>
+    <div class="u3l06-iss reveal"><span class="k">Public display</span><span class="q">Should she be on show, and how?</span><span class="a">A glass case and a plaque. In 2024 the plan was to show her beside sculptures of how her face was rebuilt, which, says the forensic sculptor Jennifer Mann (Live Science, 2024), “takes the emphasis off the human remains”.</span></div>
     <div class="u3l06-iss reveal"><span class="k">Ownership</span><span class="q">Who owns her: the school, Egypt, or no one?</span><span class="a">Given to the school about 1915, but who gave her, and how she left Egypt, are uncertain.</span></div>
     <div class="u3l06-iss reveal"><span class="k">Storage and sale</span><span class="q">Where should she be kept? Could she ever be bought or sold?</span><span class="a">One account says a local doctor may have bought her as a medical student in Scotland; a Sydney museum reportedly would not take her.</span></div>
+  </div>
+  <div class="u3l06-cold">
+    <p class="qprompt reveal"><b>Cold call · invasive analysis, Lesson 2.</b> Doctors removed Grauballe Man’s liver, stomach and intestines to study them, and dentists took out his teeth, which were lost for a time. Was that justified?</p>
+    <div class="note reveal" data-code="judgement" data-veil="Think first — then show a model answer"><p class="body"><b>It can be argued both ways.</b> For: the autopsy let researchers identify his last meal, and his museum says the decision “was probably not taken lightly”. Against: he could not consent, the teeth were “lost for some time” and he is “toothless to this day”, and today CT scans can re-examine a skull and leg without cutting, which was not possible in 1952. The test is whether a less invasive method could have answered the question at the time.</p></div>
   </div>
 </div>
 </section>
@@ -1256,8 +1274,8 @@ html:not(.read) .read-only{display:none !important;}
   <h2>The strongest argument on the other side</h2>
   <div class="split" style="--cols:1.2fr 1fr">
     <div class="stack">
-      <div class="card accent"><div class="k">Exit ticket</div><p class="lead nq">“The strongest argument on the other side is … because …”</p></div>
-      <div class="note reveal" data-code="evidence" data-veil="Show what a strong answer includes"><div class="k">A strong answer includes</div><p class="body">whose argument it is, named precisely (Colwell; Jenkins, as reported by Kennedy; a group such as Honouring the Ancient Dead) · the evidence it rests on · why it is strong, or what would make you change your mind.</p></div>
+      <div class="card accent"><div class="k">Exit ticket · two sentences</div><p class="lead nq">1 · “The strongest argument on the other side is … because …”</p><p class="lead nq">2 · “The school’s claim to the Grafton head is … but Egypt’s possible claim is … because …”</p></div>
+      <div class="note reveal" data-code="evidence" data-veil="Show what a strong answer includes"><div class="k">A strong answer includes</div><p class="body">1 · whose argument it is, named precisely (Colwell; Jenkins, as reported by Kennedy; a group such as Honouring the Ancient Dead) · the evidence it rests on · why it is strong, or what would make you change your mind. &nbsp;2 · ownership: the school holds her as a gift of about 1915 and has used her to teach, but who gave her and how she left Egypt are uncertain; Egypt, or Egyptian communities, may claim a say, and the school’s attempts to return her reportedly failed; neither claim has been shown to rest on her consent.</p></div>
       <p class="small"><b>Next lesson:</b> repatriation and Aboriginal Ancestral Remains, and your paragraph back with one strength and one next step.</p>
     </div>
     <div class="card quiet sm"><div class="k">First, check your paragraph against our checklist · circle one move to improve</div>
@@ -1336,7 +1354,33 @@ html:not(.read) .read-only{display:none !important;}
       <span class="sol reveal">On Britain’s bog bodies: Colwell says a repatriation movement has not really happened and treats them as acceptable to show; Kennedy reports reburial requests from minority groups and the removal of Worsley Man’s head from display. Both partly: the demand is small (Jenkins says so too), but one museum acted on it; there are no returns on the United States scale.</span></li>
     <li>Name the five moves of an argument paragraph, and what the Evaluate move must do.
       <span class="sol reveal">Judge, Evidence, Analyse, Evaluate, Resolve. The Evaluate gives the rival view at its strongest, then weighs its limits with modality.</span></li>
+    <li>Was it justified to remove Grauballe Man’s organs and teeth for study? Give one reason on each side.
+      <span class="sol reveal">For: the autopsy identified his last meal, and his museum says the decision “was probably not taken lightly”. Against: he could not consent, his teeth were lost for some time and shrank, and today CT scans can re-examine a skull and leg without cutting, which was not possible in 1952. The less invasive the method that can answer the question, the easier it is to justify.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: sort the stakeholder cards" data-kind="practice">
+<div class="wrap u3l06-dense">
+  <p class="eyebrow">Life Skills · AH-LS-09 · AH-LS-11 · during the You do · no picture of the head is shown</p>
+  <h2>Life Skills task: who wants what for the head in the library?</h2>
+  <div class="u3l06-lscards">
+    <div class="u3l06-lsc"><span class="n">1</span><b>Grafton High School</b><span>Reportedly tried to send her back to Egypt, or give her to a Sydney museum. <i>Live Science, 2024</i></span></div>
+    <div class="u3l06-lsc"><span class="n">2</span><b>Jennifer Mann · forensic sculptor</b><span>Show a face rebuilt from scans beside her: “It takes the emphasis off the human remains.” <i>Live Science, 2024</i></span></div>
+    <div class="u3l06-lsc"><span class="n">3</span><b>Chau Chak Wing Museum</b><span>In 2024 it removed unwrapped Egyptian body parts from display. <i>University of Sydney, 2024</i></span></div>
+    <div class="u3l06-lsc"><span class="n">4</span><b>Tiffany Jenkins · sociologist</b><span>Restricting display will “penalise the millions of people who enjoy learning from the display of human remains.” <i>Times Higher Education, 2010</i></span></div>
+  </div>
+  <div class="split" style="--cols:1.1fr 1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body"><li>Sort the four cards into piles: <b>keep showing</b> · <b>show differently</b> · <b>stop showing or send back</b>.</li><li>Choose <b>display</b> or <b>don’t display</b> for the head. Give one reason.</li><li>Name one person or group who disagrees.</li></ol></div>
+      <div class="bank" aria-label="Word bank"><span>display</span><span>send back</span><span>consent</span><span>learn</span><span>respect</span><span>museum</span></div>
+      <p class="small"><b>Start with:</b> <span class="nq">“I think … because …”</span> · <span class="nq">“… disagrees because …”</span><br>You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="note reveal" data-code="evidence" data-veil="Sort first — then show the check"><div class="k">Check</div>
+      <p class="body"><b>Keep showing:</b> 4. <b>Show differently:</b> 2. <b>Stop showing or send back:</b> 1 and 3.</p>
+      <p class="body"><b>A sample answer:</b> <span class="nq">“I think she should not be on show, because she could not agree to it. Tiffany Jenkins disagrees, because she says people enjoy learning from displays.”</span> Any choice is fine if the reason uses a card.</p></div>
+  </div>
 </div>
 </section>
 
@@ -1346,7 +1390,7 @@ html:not(.read) .read-only{display:none !important;}
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u3l06-cite"><div class="k">Written sources</div>
-      <p class="small"><b>The case:</b> ABC Radio National, <i>Stuff the British Stole</i>, <a href="https://www.abc.net.au/listen/programs/stuff-the-british-stole/the-head-in-the-library/102505376">‘The Head in the Library’</a> (Marc Fennell, 28 June 2023; with CBC Podcasts), episode page and audio, © ABC, quoted briefly. T. Metcalfe, <a href="https://www.livescience.com/archaeology/ancient-egyptians/see-stunning-reconstruction-of-ancient-egyptian-mummy-that-languished-at-an-australian-high-school-for-a-century">Live Science</a>, 9 May 2024, © Future US, quoted briefly.</p>
+      <p class="small"><b>The case:</b> ABC Radio National, <i>Stuff the British Stole</i>, <a href="https://www.abc.net.au/listen/programs/stuff-the-british-stole/the-head-in-the-library/102505376">‘The Head in the Library’</a> (Marc Fennell, 28 June 2023; with CBC Podcasts), episode page and audio, © ABC, quoted briefly. Tom Metcalfe, <a href="https://www.livescience.com/archaeology/ancient-egyptians/see-stunning-reconstruction-of-ancient-egyptian-mummy-that-languished-at-an-australian-high-school-for-a-century">Live Science</a>, 9 May 2024, © Future US, quoted briefly (it quotes the forensic sculptor Jennifer Mann). The ABC and Live Science pages may carry photographs of the head or of her reconstruction; none is shown here.</p>
       <p class="small"><b>The two articles:</b> Chip Colwell, <a href="https://www.atlasobscura.com/articles/displaying-native-american-remains"><i>The Long Ethical Arc of Displaying Human Remains</i></a>, <i>Atlas Obscura</i>, 16 November 2017, checked against the <a href="http://web.archive.org/web/20171119044144/https://www.atlasobscura.com/articles/displaying-native-american-remains">Internet Archive copy</a>, © Atlas Obscura, quoted briefly. Maev Kennedy, <i class="nq">Museums avoid displaying human remains ‘out of respect’</i>, <i>The Guardian</i>, 25 October 2010 (paraphrased); Tiffany Jenkins’s words as also printed in <a href="https://www.timeshighereducation.com/node/76038"><i>Times Higher Education</i></a>, 4 November 2010, quoted briefly. The English Heritage survey figure as reported by Kennedy and by <a href="https://blogs.ucl.ac.uk/researchers-in-museums/2017/03/28/should-human-remains-be-displayed-in-museums">UCL’s museum blog</a> (2017).</p>
       <p class="small"><b>The museum:</b> The University of Sydney, <a href="https://www.sydney.edu.au/news-opinion/news/2024/04/04/museum-removes-ancient-body-parts-from-display.html">‘Museum removes Egyptian body parts from galleries’</a>, 4 April 2024, and the Chau Chak Wing Museum’s <a href="https://www.sydney.edu.au/museum/our-research/human-remains.html">human remains research page</a>, © The University of Sydney, quoted briefly. Colwell’s post: Publishers Weekly (2017); The Colorado Sun (2019).</p>
       <p class="small">The stakeholder map, grids, model paragraphs and summaries were written for this lesson.</p></div>

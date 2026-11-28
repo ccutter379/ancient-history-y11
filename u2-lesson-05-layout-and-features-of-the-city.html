@@ -795,6 +795,13 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
    not the shared .code span, which switches on the colour legend over the foot of the slide) */
 .u2l05-verb{color:var(--c-directive); background:var(--w-directive); box-shadow:inset 0 0 0 2px var(--c-directive);
   border-radius:4px; padding:0 .18em;}
+
+/* Life Skills slide */
+.u2l05-lsgrid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(6px,.8vw,12px);}
+.u2l05-lsgrid figure{position:relative; margin:0;}
+.u2l05-lsgrid img{display:block; width:100%; height:15vh; object-fit:cover; border-radius:8px; box-shadow:var(--shadow);}
+.u2l05-lsl{position:absolute; top:5px; left:5px; width:1.7em; height:1.7em; border-radius:50%; background:var(--solid); color:#fff; display:grid; place-items:center; font-weight:700; z-index:1;}
+@media (max-width:900px){ .u2l05-lsgrid{grid-template-columns:repeat(2,minmax(0,1fr));} .u2l05-lsgrid img{height:auto; aspect-ratio:4/3;} }
 </style>
 </head>
 <body>
@@ -835,7 +842,7 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
 <section class="slide" data-sec="Lesson 5" data-title="Review: Lessons 1–4" data-kind="intro practice">
 <div class="wrap u2l05-dense">
   <p class="eyebrow">Review · books closed · 6 minutes · press K for the timer</p>
-  <h2>Five questions from Lessons 1–4</h2>
+  <h2>Six questions from Lessons 1–4</h2>
   <ol class="rq" data-answers>
     <li>Why does it matter that Persepolis was built in Fars (Pārsa)?
       <span class="sol reveal">Fars was the homeland of the Persians and of the Achaemenid royal family, so the new capital tied the king’s power to his own people’s land (Cyrus’s capital, Pasargadae, was nearby too).</span></li>
@@ -847,6 +854,8 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
       <span class="sol reveal">Herzfeld (1931–34): uncovered the Apadana’s eastern stairway; his team found the gold and silver foundation tablets (found by his architect Krefter) and the Fortification Tablets, both in 1933. Schmidt (1935–39): excavated the Treasury; took aerial photographs; published <i>Persepolis</i> I–III.</span></li>
     <li>Writing · fix this sentence: <span class="nq">“The big terrace was made on the mountain.”</span> Use expanded noun groups, and name who acted.
       <span class="sol reveal">For example: <span class="nq">“Darius’s builders made a raised stone terrace of about 450 × 300 metres, partly cut from a spur of Kuh-e Rahmat.”</span> The noun group now carries checkable evidence (raised, stone, the size, the spur), and the active voice names who made it.</span></li>
+    <li>Ecbatana (Lesson 2): whose capital was it before Cyrus took it, and why do we know so little about it?
+      <span class="sol reveal">The capital of the Medes, which Cyrus took in about 550 BCE. Most of the ancient city lies under modern Hamadan, and the digs at Tepe Hegmataneh have found little that can be firmly dated to the Median city, so historians rely mostly on Greek writers such as Herodotus, who wrote about 120 years later.</span></li>
   </ol>
   <p class="cue">Mark your own answers in a different colour. Which question did you find hardest?</p>
 </div>
@@ -924,7 +933,7 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
 </section>
 
 <section class="slide" data-sec="1 · The terrace" data-title="The terrace at a glance" data-kind="notes">
-<div class="wrap">
+<div class="wrap u2l05-dense">
   <p class="eyebrow">1 · The terrace · I do</p>
   <h2>A city built on a platform</h2>
   <div class="split" style="--cols:1.05fr 1fr">
@@ -935,6 +944,7 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
         <li class="reveal"><b>When:</b> begun about 518 BCE by Darius I; later kings kept adding buildings until the 330s BCE</li>
         <li class="reveal"><b>Under it:</b> a network of channels and tunnels cut into the rock to carry away rainwater</li>
         <li class="reveal"><b>Around it:</b> walls and towers, especially on the east, facing the mountain</li>
+        <li class="reveal"><b>Kings (names and dates only):</b> Darius I 522–486 · Xerxes I 486–465 · Artaxerxes I 465–424 · Darius II 423–404 · Artaxerxes II 404–358 · Artaxerxes III 358–338 · Arses 338–336 · Darius III 336–330 BCE. Darius I, who began the terrace, and Darius III, the last Achaemenid king, are two different men, about 150 years apart.</li>
       </ul>
       <div class="note reveal" data-code="analysis"><div class="k">Our walk</div><p class="body">We will follow the entrance built under Xerxes, up the stairway in the north-west. Before that, the main way in was probably from the south.</p></div>
     </div>
@@ -1129,7 +1139,7 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
         <figure><img src="images/u2l05-treasury-and-harem-from-south-east.jpg" alt="The low excavated stone foundations of a very large building, seen from a hillside, with a long modern building behind" loading="lazy"></figure>
         <div><p class="t">6 · The Treasury</p>
           <p><span class="lab saw">Most visitors probably never saw:</span> the Treasury, one of Darius I’s first buildings, in the south-east corner beside what Schmidt called the garrison quarters and the towered wall; storerooms along the south, out of sight of the palaces.</p>
-          <p><span class="lab">Its place:</span> behind walls, away from the halls. Once Xerxes moved the entrance to the north-west, it lay at the back of the terrace.</p></div>
+          <p><span class="lab">Its place:</span> behind walls, away from the halls. Once the main entrance was the north-west stairway, it lay at the back of the terrace.</p></div>
       </div>
       <p class="small credline">Images: Bernard Gagnon (CC BY-SA 4.0) · Bernard Gagnon (CC BY-SA 4.0). Full details on the last slide.</p>
     </div>
@@ -1307,7 +1317,7 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
         <li><span class="u2l05-sw def"></span><span><b>Defence (red outline)</b><span class="u2l05-which vp reveal">10 walls and towers on the east and north; a line of towers on the mountain crest; the mountain itself behind</span></span></li>
         <li><span class="u2l05-sw har"></span><span><b>Striped: depends on the interpretation</b><span class="u2l05-which vp reveal">8 the so-called ‘Harem’: residence? storage? (more on it next)</span></span></li>
       </ol>
-      <div class="note vp reveal" data-code="judgement"><div class="k">What the zones suggest</div><p class="body">Once Xerxes moved the entrance to the north-west, the further a visitor went from the stairway, the more private the space: public halls first, the king’s palaces behind them, and his wealth at the back, beside the walls.</p></div>
+      <div class="note vp reveal" data-code="judgement"><div class="k">What the zones suggest</div><p class="body">Once the main entrance was the north-west stairway, the further a visitor went from the stairway, the more private the space: public halls first, the king’s palaces behind them, and his wealth at the back, beside the walls.</p></div>
     </div>
   </div>
 </div>
@@ -1550,6 +1560,76 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
     <li>What is a geophysical survey, and what has it suggested about the city on the plain?
       <span class="sol reveal">Mapping what lies underground with instruments, without digging; surveys suggest the city was spread out in separate sectors, probably among gardens and fields.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: match the photos to the plan" data-kind="practice">
+<div class="wrap u2l05-dense">
+  <p class="eyebrow">Life Skills · AH-LS-05 · AH-LS-06 · during the You do</p>
+  <h2>Life Skills task: match the photos to the plan</h2>
+  <div class="split" style="--cols:.8fr 1.2fr; align-items:start">
+    <figure class="u2l05-planfig"><svg class="u2l05-plan u2l05-blankplan" viewBox="0 0 1180 1030" role="img" aria-label="A simplified plan of the Persepolis terrace with eleven numbered features and no names: a stairway on the west edge, a gate, two large square halls, smaller buildings to the south, a large building in the south-east, a wall along the east edge and a tomb on the mountain to the east.">
+<rect class="u2l05-plain" x="0" y="0" width="1180" height="1030"/>
+<path class="u2l05-mtn" d="M840,0 L1180,0 L1180,1030 L1040,1030 L1030,830 L1020,745 L976,560 L918,418 L876,248 L840,80 Z"/>
+<text class="u2l05-ctx" x="1100.0" y="144.6"><tspan x="1100.0" dy="0.0">Kuh-e</tspan><tspan x="1100.0" dy="30.8">Rahmat</tspan></text>
+<text class="u2l05-ctx sm" x="1100.0" y="236.0"><tspan x="1100.0" dy="0.0">(mountain)</tspan></text>
+<text class="u2l05-ctx" x="90.0" y="555.5"><tspan x="90.0" dy="0.0">the plain:</tspan><tspan x="90.0" dy="29.7">the city,</tspan><tspan x="90.0" dy="29.7">mostly</tspan><tspan x="90.0" dy="29.7">unexcavated</tspan></text>
+<polygon class="u2l05-terrace" points="190.0,100.0 280.0,62.0 495.0,48.0 710.0,40.0 830.0,78.0 872.0,250.0 915.0,420.0 972.0,565.0 1018.0,750.0 1028.0,832.0 812.0,958.0 495.0,1004.0 390.0,800.0 316.0,700.0 262.0,470.0 282.0,418.0 254.0,238.0"/>
+<g class="u2l05-north"><path d="M55,92 l-16,38 l16,-10 l16,10 Z"/><text x="55" y="76">N</text></g>
+<text class="u2l05-ctx sm u2l05-start" x="16" y="1016">simplified · not to scale · terrace about 450 × 300 m</text>
+<polygon class="u2l05-b minor" points="478.4,679.7 574.6,652.1 601.6,746.3 505.4,773.9"/>
+<polygon class="u2l05-b minor" points="448.7,861.2 531.4,837.5 551.3,906.8 468.6,930.5"/>
+<polygon class="u2l05-b minor" points="642.2,255.0 680.6,244.0 687.8,269.0 649.4,280.0"/>
+<polygon class="u2l05-b" points="200.2,249.7 244.4,237.0 291.8,402.3 247.6,415.0"/>
+<polygon class="u2l05-b" points="293.5,273.3 362.7,253.5 382.5,322.7 313.3,342.5"/>
+<polygon class="u2l05-b" points="320.3,449.0 556.7,381.2 615.7,587.0 379.3,654.8"/>
+<polygon class="u2l05-b" points="649.9,439.2 830.7,387.4 878.1,552.8 697.3,604.6"/>
+<polygon class="u2l05-b" points="614.5,603.6 678.0,585.4 699.5,660.4 636.0,678.6"/>
+<polygon class="u2l05-b" points="391.6,684.8 474.3,661.1 502.4,759.2 419.7,782.9"/>
+<polygon class="u2l05-b" points="517.1,816.4 644.0,780.0 674.9,887.6 548.0,924.0"/>
+<polygon class="u2l05-b" points="776.0,624.2 974.0,567.4 1028.0,755.8 830.0,812.6"/>
+<polygon class="u2l05-b" points="722.0,612.0 800.0,600.0 818.0,845.0 810.0,938.0 670.0,950.0 662.0,862.0 738.0,852.0"/>
+<polyline class="u2l05-steps" points="213.4,254.2 256.4,404.1"/>
+<polyline class="u2l05-steps" points="235.6,247.9 278.6,397.8"/>
+<polyline class="u2l05-wall" points="710.0,60.0 830.0,92.0 866.0,252.0 907.0,420.0 962.0,562.0 1006.0,742.0"/>
+<polygon class="u2l05-tower" points="738.9,63.8 756.2,58.9 761.1,76.2 743.8,81.1"/>
+<polygon class="u2l05-tower" points="828.9,153.8 846.2,148.9 851.1,166.2 833.8,171.1"/>
+<polygon class="u2l05-tower" points="844.9,223.8 862.2,218.9 867.1,236.2 849.8,241.1"/>
+<polygon class="u2l05-tower" points="874.9,323.8 892.2,318.9 897.1,336.2 879.8,341.1"/>
+<polygon class="u2l05-tower" points="900.9,423.8 918.2,418.9 923.1,436.2 905.8,441.1"/>
+<polygon class="u2l05-tower" points="928.9,493.8 946.2,488.9 951.1,506.2 933.8,511.1"/>
+<polygon class="u2l05-tower" points="956.9,573.8 974.2,568.9 979.1,586.2 961.8,591.1"/>
+<polygon class="u2l05-tower" points="976.9,653.8 994.2,648.9 999.1,666.2 981.8,671.1"/>
+<polygon class="u2l05-tower" points="990.9,723.8 1008.2,718.9 1013.1,736.2 995.8,741.1"/>
+<polyline class="u2l05-outer" points="970.0,120.0 1055.0,260.0 1110.0,420.0 1140.0,600.0 1150.0,780.0"/>
+<rect class="u2l05-tomb" x="1033.0" y="329.0" width="44" height="32" rx="3"/>
+<g class="u2l05-badge"><circle cx="246.0" cy="326.0" r="21"/><text x="246.0" y="335.0">1</text></g>
+<g class="u2l05-badge"><circle cx="338.0" cy="298.0" r="21"/><text x="338.0" y="307.0">2</text></g>
+<g class="u2l05-badge"><circle cx="468.0" cy="518.0" r="21"/><text x="468.0" y="527.0">3</text></g>
+<g class="u2l05-badge"><circle cx="764.0" cy="496.0" r="21"/><text x="764.0" y="505.0">4</text></g>
+<g class="u2l05-badge"><circle cx="657.0" cy="632.0" r="21"/><text x="657.0" y="641.0">5</text></g>
+<g class="u2l05-badge"><circle cx="447.0" cy="722.0" r="21"/><text x="447.0" y="731.0">6</text></g>
+<g class="u2l05-badge"><circle cx="596.0" cy="852.0" r="21"/><text x="596.0" y="861.0">7</text></g>
+<g class="u2l05-badge"><circle cx="750.0" cy="760.0" r="21"/><text x="750.0" y="769.0">8</text></g>
+<g class="u2l05-badge"><circle cx="902.0" cy="690.0" r="21"/><text x="902.0" y="699.0">9</text></g>
+<g class="u2l05-badge"><circle cx="898.0" cy="380.0" r="21"/><text x="898.0" y="389.0">10</text></g>
+<g class="u2l05-badge"><circle cx="1055.0" cy="345.0" r="21"/><text x="1055.0" y="354.0">11</text></g>
+</svg><figcaption>Simplified plan drawn for this lesson (not to scale)</figcaption></figure>
+    <div class="stack">
+      <div class="u2l05-lsgrid">
+        <figure><span class="u2l05-lsl">A</span><img src="images/u2l05-treasury-and-harem-from-south-east.jpg" alt="The low excavated stone foundations of a very large building, seen from a hillside, with a long modern building behind"></figure>
+        <figure><span class="u2l05-lsl">B</span><img src="images/u2l05-apadana-columns.jpg" alt="A very tall stone column of the Apadana with a carved top; in the distance, two columns and the stone doorways of the Gate of All Nations"></figure>
+        <figure><span class="u2l05-lsl">C</span><img src="images/u2l05-great-double-stairway.jpg" alt="One flight of a broad stone stairway with very low steps, climbing a high wall of huge stone blocks"></figure>
+        <figure><span class="u2l05-lsl">D</span><img src="images/u2l05-gate-of-all-nations.jpg" alt="Two huge stone gateway figures of winged bulls with bearded human heads, with tall columns between them"></figure>
+      </div>
+      <p class="small credline">Images: Bernard Gagnon (CC BY-SA 4.0) · Bernard Gagnon (CC BY-SA 4.0) · A. Davey (CC BY 2.0) · 4009dayton (CC BY-SA 4.0). Full details on the last slide.</p>
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body"><li>Find each photo’s building on the plan, by its number.</li><li>Pick one building. Say what it was used for.</li></ol></div>
+      <div class="bank u2l05-sm" aria-label="Word bank"><span>stairway</span><span>Gate of All Nations</span><span>Apadana</span><span>Treasury</span></div>
+      <p class="body">Start with: <span class="nq">“The … was used for …”</span> <span class="small">You can say it, type it, or tell a helper who writes it down.</span></p>
+      <div class="note reveal" data-code="evidence" data-veil="Try it first — then show a check"><div class="k">Check</div><p class="body"><b>A</b> Treasury (9) · <b>B</b> Apadana (3) · <b>C</b> great double stairway (1) · <b>D</b> Gate of All Nations (2). <b>Sample:</b> The Apadana was a great audience hall, where the king probably received the representatives of his empire.</p></div>
+    </div>
+  </div>
 </div>
 </section>
 

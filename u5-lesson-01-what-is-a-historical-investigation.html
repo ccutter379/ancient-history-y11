@@ -712,6 +712,39 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u5l01-dense .prac{gap:6px;}
   html:not(.read) .u5l01-dense .cornell .cq, html:not(.read) .u5l01-dense .cornell .nts{font-size:calc(var(--fs-body)*.76); padding:.35em .8em;}
 }
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l01-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l01-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l01-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l01-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l01-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+@media (max-height:820px){
+  html:not(.read) .u5l01-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l01-ls .u5l01-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l01-ls .u5l01-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l01-ls .u5l01-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+/* ---- coverage fix 29 Nov 2026: question shapes */
+.u5l01-shapes td:first-child{width:19%;}
+.u5l01-shapes td:nth-child(2){width:25%;}
+.u5l01-shapes .u5l01-tag{display:inline-block; margin-left:.3em; border:1px solid var(--c-keyterm); color:var(--c-keyterm); background:var(--w-keyterm); border-radius:999px; padding:0 .55em; font-size:.82em; font-weight:700;}
+.u5l01-shapes tr.u5l01-cc td{background:var(--tint);}
+@media (max-width:900px){ .u5l01-shapes td:first-child, .u5l01-shapes td:nth-child(2){width:auto;} }
+@media (max-height:820px){ html:not(.read) .u5l01-dense .u5l01-shapes{font-size:calc(var(--fs-body)*.66);} }
+.u5l01-hinges h2{font-size:calc(var(--fs-h2)*.72); margin:0 0 .3em;}
+@media (max-width:900px){ .u5l01-hinges{display:block;} }
+@media (max-height:820px){
+  html:not(.read) .u5l01-dense .tbl.compact.u5l01-shapes{font-size:calc(var(--fs-body)*.6);}
+  html:not(.read) .u5l01-dense .tbl.compact.u5l01-shapes td{padding:.25em .5em;}
+  html:not(.read) .u5l01-dense .u5l01-hinges h2{font-size:calc(var(--fs-h2)*.6);}
+  html:not(.read) .u5l01-dense .u5l01-hinges .opts li{font-size:calc(var(--fs-body)*.72); padding:.35em .6em;}
+}
+
+@media (max-width:900px){ .u5l01-lsfigs{grid-template-columns:1fr;} .u5l01-lsfigs .figure.short img{height:auto; max-height:240px;} }
 </style>
 </head>
 <body>
@@ -880,19 +913,38 @@ html:not(.read) .read-only{display:none !important;}
 <div class="wrap u5l01-dense">
   <p class="eyebrow">1 · What is an investigation? · I do — where a topic can come from · then cold call</p>
   <h2>Where can a topic come from? The syllabus lists eight areas</h2>
+  <p class="small">The examples show the kind of question each area asks. They are not topics to choose.</p>
   <ol class="u5l01-areas">
-    <li>aspects of an ancient society as revealed through sources<span class="u5l01-met">Met this year: what the Fortification Tablets reveal about Persepolis</span></li>
+    <li>aspects of an ancient society as revealed through sources<span class="u5l01-met">Met this year: what the Vindolanda tablets reveal about life at a Roman fort</span></li>
     <li>the causes and impacts of a historical event<span class="u5l01-met">Met this year: why the revolt of 60 or 61 CE happened</span></li>
     <li>the role of a significant historical individual<span class="u5l01-met">Met this year: the roles of Boudicca and Suetonius Paulinus</span></li>
-    <li>the significance of a historical development<span class="u5l01-met">Met this year: Darius reorganises the satrapies and fixes tribute</span></li>
-    <li>tracing the development of an aspect of the ancient past over time through a thematic approach<span class="u5l01-met">Met this year: royal building from Pasargadae to Persepolis</span></li>
-    <li>the analysis of a historical debate, controversy or representation of the past<span class="u5l01-met">Met this year: was the burning of Persepolis deliberate or drunken?</span></li>
+    <li>the significance of a historical development<span class="u5l01-met">Met this year: ‘Romanisation’ in Roman Britain</span></li>
+    <li>tracing the development of an aspect of the ancient past over time through a thematic approach<span class="u5l01-met">Met this year: how far life in southern Britain changed after 43 CE</span></li>
+    <li>the analysis of a historical debate, controversy or representation of the past<span class="u5l01-met">Met this year: Boudicca: client queen, ally or rebel?</span></li>
     <li>the contribution of a historical site or archaeological evidence to our understanding of the past<span class="u5l01-met">Met this year: what the ruins of Camulodunum, Londinium and Verulamium show</span></li>
     <li>an interpretation or representation of an individual, group or event<span class="u5l01-met">Met this year: Boudicca in the Victorian period</span></li>
   </ol>
   <div class="split" style="--cols:1fr 1fr">
     <p class="qprompt">Boudicca’s revolt appears under areas 2, 3, 7 and 8. How can one topic fit more than one area?</p>
     <div class="note reveal" data-code="judgement" data-veil="Answer first — then show the answer"><p class="body">The question decides the area, not the topic. <i>Why did the revolt happen?</i> is causes (2); <i>How important was Boudicca’s leadership?</i> is an individual’s role (3); <i>What do the ruined towns show about the revolt?</i> is a site’s contribution (7); <i>Why did the Victorians make her a heroine?</i> is a representation (8).</p></div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-sec="1 · What is an investigation?" data-title="Question shapes for four topic areas" data-kind="notes">
+<div class="wrap u5l01-dense">
+  <p class="eyebrow">1 · What is an investigation? · I do — one question shape for each of four areas · then cold call</p>
+  <h2>Four topic areas, four question shapes</h2>
+  <div class="tbl-scroll"><table class="tbl compact u5l01-shapes">
+    <tr><th>Topic area</th><th>Question shape</th><th>Sub-questions to ask</th><th>The shape filled in · to show the pattern, not to choose</th></tr>
+    <tr><td><b>3</b> the role of a significant historical individual</td><td>How important was <i>[person]</i>’s role in <i>[event or development]</i>?</td><td>What did they do? · What did others do? · What difference did it make? · How far do the sources agree?</td><td>How important was Suetonius Paulinus’s role in ending Boudicca’s revolt?</td></tr>
+    <tr><td><b>4</b> the significance of a historical development</td><td>How significant was <i>[development]</i> for <i>[a group, a place or a later field of study]</i>?</td><td>What changed? · Who was affected, and how? · Who judged it significant, and why? · How lasting was it?</td><td>How significant was the decipherment of the Rosetta Stone’s hieroglyphs for the study of ancient Egypt?</td></tr>
+    <tr class="u5l01-cc"><td><b>5</b> tracing the development of an aspect of the ancient past over time <span class="u5l01-tag">continuity and change</span></td><td>How far did <i>[an aspect]</i> change between <i>[an early point]</i> and <i>[a later point]</i>?</td><td>What was it like at the start? · What was it like at the end? · What changed, what stayed the same, and why?</td><td>How far did life in southern Britain change between the Roman conquest of 43 CE and Boudicca’s revolt of 60 or 61 CE?</td></tr>
+    <tr><td><b>8</b> an interpretation or representation of an individual, group or event</td><td>How and why was <i>[a person, group or event]</i> represented as <i>[…]</i> by <i>[a maker]</i> in <i>[a time]</i>?</td><td>Who made it, when, and for whom? · What does it show, and what does it leave out? · How does it differ from the evidence of the time?</td><td>How and why did the Victorians represent Boudicca as a heroine?</td></tr>
+  </table></div>
+  <div class="split" style="--cols:1fr 1fr">
+    <p class="qprompt">You want to know whether the way one city fed itself changed over four hundred years. Which area and which shape fit? What is your first sub-question?</p>
+    <div class="note reveal" data-code="judgement" data-veil="Answer first — then show the answer"><p class="body">Area 5, tracing change over time: <i>How far did … change between … and …?</i> The first sub-question asks what it was like at the start. The same interest could also fit area 4, if the question asked how significant one change was: the question decides the area.</p></div>
   </div>
 </div>
 </section>
@@ -919,6 +971,7 @@ html:not(.read) .read-only{display:none !important;}
         <div class="k">And one rule · Year 12 is off limits</div>
         <p class="quote sm">The investigation must not overlap with or duplicate significantly any option to be attempted in the Year 12 Ancient History or History Extension courses.</p>
         <p class="prov">NESA, <i>Ancient History 11–12 Syllabus</i> (2024), p. 46</p>
+        <p class="small"><b>Off limits:</b> the Year 12 core (the Cities of Vesuvius) and any Year 12 option your teacher names.</p>
       </div>
     </div>
   </div>
@@ -1091,7 +1144,8 @@ html:not(.read) .read-only{display:none !important;}
           <li>Deconstruct one with the frame from the Writing focus.</li>
           <li>Under it, list three things you would need to find out to answer it.</li>
           <li>Partner check: can your partner see how someone could answer it differently?</li>
-        </ol></div>
+        </ol>
+        <p class="small"><b>Off limits:</b> the Year 12 core (the Cities of Vesuvius) and any Year 12 option your teacher names.</p></div>
       <div class="cols c2">
         <div class="card quiet sm"><div class="k">Support</div><p class="body">Use the question-ladder sheet and these stems:</p>
           <div class="u5l01-bank"><span>Why did …?</span><span>How far …?</span><span>How significant …?</span><span>To what extent …?</span></div></div>
@@ -1116,17 +1170,34 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Close" data-title="Hinge: the strongest investigation question" data-kind="practice">
 <div class="wrap u5l01-dense">
-  <p class="eyebrow">Check for understanding · hinge question · 3 minutes · hold up your A, B, C or D card on <span class="nq">“3, 2, 1, show”</span></p>
-  <h2>Which is the strongest investigation question?</h2>
-  <div class="veil-parts" data-veil="Vote first — then show the answer">
-    <ol class="opts">
-      <li><span class="n">A</span><span>How far were the Nazca lines the finest art of the ancient world?</span></li>
-      <li><span class="n">B</span><span>What shapes do the Nazca lines show to someone flying above them?</span></li>
-      <li id="u5l01-hqC"><span class="n">C</span><span>Why did the Nazca people make the lines across the desert floor?</span></li>
-      <li><span class="n">D</span><span>Did the Nazca people make the lines to track the movement of stars?</span></li>
-    </ol>
-    <i class="reveal" data-mark="#u5l01-hqC" hidden></i>
-    <div class="note vp reveal" data-code="evidence"><div class="k">C: it asks for explanations the evidence could support in different ways</div><p class="body"><b>A</b> uses a judgement stem, but no source can measure <i>finest</i> without criteria, and the whole ancient world is far too broad. <b>B</b> asks for a description. <b>D</b> is closed: yes or no (reopen it with <i>How far …?</i>). Only <b>C</b> passes all three tests.</p></div>
+  <p class="eyebrow">Check for understanding · two hinge votes · 3 minutes · hold up your A, B, C or D card on <span class="nq">“3, 2, 1, show”</span></p>
+  <div class="split u5l01-hinges" style="--cols:1fr 1fr">
+    <div class="stack">
+      <h2>Vote 1: which is the strongest investigation question?</h2>
+      <div class="veil-parts" data-veil="Vote first — then show the answer">
+        <ol class="opts">
+          <li><span class="n">A</span><span>How far were the Nazca lines the finest art of the ancient world?</span></li>
+          <li><span class="n">B</span><span>What shapes do the Nazca lines show to someone flying above them?</span></li>
+          <li id="u5l01-hqC"><span class="n">C</span><span>Why did the Nazca people make the lines across the desert floor?</span></li>
+          <li><span class="n">D</span><span>Did the Nazca people make the lines to track the movement of stars?</span></li>
+        </ol>
+        <i class="reveal" data-mark="#u5l01-hqC" hidden></i>
+        <div class="note vp reveal" data-code="evidence"><div class="k">C: it asks for explanations the evidence could support in different ways</div><p class="body"><b>A</b> uses a judgement stem, but no source can measure <i>finest</i> without criteria, and the whole ancient world is far too broad. <b>B</b> asks for a description. <b>D</b> is closed: yes or no (reopen it with <i>How far …?</i>). Only <b>C</b> passes all three tests.</p></div>
+      </div>
+    </div>
+    <div class="stack">
+      <h2>Vote 2: which question breaks the syllabus rule about Year 12?</h2>
+      <div class="veil-parts" data-veil="Vote first — then show the answer">
+        <ol class="opts">
+          <li><span class="n">A</span><span>How far did the Roman army shape daily life at one fort in northern Britain?</span></li>
+          <li id="u5l01-hqR"><span class="n">B</span><span>How far did the eruption of 79 CE change daily life in the towns buried by Vesuvius?</span></li>
+          <li><span class="n">C</span><span>How significant was the decipherment of the Rosetta Stone’s hieroglyphs for the study of ancient Egypt?</span></li>
+          <li><span class="n">D</span><span>How far did Wheeler’s box-grid method improve on Petrie’s way of recording a dig?</span></li>
+        </ol>
+        <i class="reveal" data-mark="#u5l01-hqR" hidden></i>
+        <div class="note vp reveal" data-code="evidence"><div class="k">B: the towns buried by Vesuvius are the Year 12 core</div><p class="body">The rule: the investigation “must not overlap with or duplicate significantly any option to be attempted in the Year 12 Ancient History or History Extension courses.” The core is the Cities of Vesuvius. A, C and D are clear of the core; your teacher names any Year 12 option you must also avoid.</p></div>
+      </div>
+    </div>
   </div>
 </div>
 </section>
@@ -1259,13 +1330,29 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: choose a picture and ask a question" data-kind="practice">
+<div class="wrap u5l01-ls u5l01-dense">
+  <p class="eyebrow">Life Skills · AH-LS-12 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: choose a picture and ask a question</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the two pictures.</li><li>Choose one picture.</li><li>Say one ‘why’ or ‘how’ question about it.</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l01-lsbank"><span>source</span><span>question</span><span>why</span><span>how</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">I want to find out why …</li><li class="nq">My question is: how …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l01-lsfigs"><figure class="figure short"><img src="images/u5l01-herodotus-bust-met.jpg" alt="A Roman marble bust of Herodotus, inscribed with his name in Greek, 2nd century CE: The Met says it copies a Greek statue probably made in the first half of the 4th century BCE, after his death, so it is probably not a likeness from life; The Met, 91.8" loading="lazy"><figcaption>A Roman marble bust of Herodotus, inscribed with his name in Greek, 2nd century CE: The Met says it copies a Greek statue probably made in the first half of the 4th century BCE, after his death, so it is probably not a likeness from life; The Met, 91.8 — <span class="cr">Photo: The Metropolitan Museum of Art · CC0 1.0</span></figcaption></figure><figure class="figure short"><img src="images/u5l01-great-pyramid-giza.jpg" alt="The Great Pyramid at Giza, built for King Khufu, whom Herodotus calls Kheops; visitors at its base give the scale" loading="lazy"><figcaption>The Great Pyramid at Giza, built for King Khufu, whom Herodotus calls Kheops; visitors at its base give the scale — <span class="cr">Photo: Nina Aldin Thune · CC BY 2.5</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">I chose the bust. My question is: why did Herodotus write about Egypt? A source I could use is his book. <span class="small">(Any ‘why’ or ‘how’ question about the picture, using <i>source</i> and <i>question</i> correctly, is a good answer.)</span></p></div></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u5l01-dense">
   <p class="eyebrow">Sources and credits</p>
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u5l01-cite"><div class="k">Written sources</div>
-      <p class="small">Herodotus, <i>Histories</i> 2.124: A. D. Godley’s translation (Loeb, 1920), as revised by the <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=124">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>). NESA, <i>Ancient History 11–12 Syllabus</i> (2024), p. 46, and NESA, <i>Glossary of key words</i> (definitions quoted word for word).</p>
+      <p class="small">Herodotus, <i>Histories</i> 2.124: A. D. Godley’s translation (Loeb, 1920), as revised by the <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=124">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>). NESA, <i>Ancient History 11–12 Syllabus</i> (2024), p. 46, and NESA, <i>Glossary of key words</i> (definitions quoted word for word). The question-shapes slide also draws on NESA, <i>Ancient History 11–12 Syllabus Support</i> (2024), Glossary (significance; notes only), and on the Year 11 content in Units 1 and 4 of this site.</p>
       <p class="small">Facts: Ancient Egypt Research Associates, <a href="https://aeraweb.org/projects/lost-city/"><span class="nq">“The Lost City of the Pyramids”</span></a> and <a href="https://aeraweb.org/khufus-30-year-jubilee/"><span class="nq">“Khufu’s 30-year jubilee”</span></a>; Egypt’s Ministry of Tourism and Antiquities, <a href="https://egymonuments.gov.eg/en/monuments/workers-town-and-cemetery/"><span class="nq">“Workers’ Town and Cemetery”</span></a>; P. Tallet, <i>Les papyrus de la mer Rouge I: le « journal de Merer » (Papyrus Jarf A et B)</i> (IFAO, 2017), as cited by AERA; The Metropolitan Museum of Art, <a href="https://www.metmuseum.org/art/collection/search/245829">Marble bust of Herodotos, 91.8</a>. The Connect model: Tacitus, <i>Annals</i> 14.31, trans. A. J. Church and W. J. Brodribb (1876), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=14:chapter=31">Perseus</a> (CC BY-SA 3.0 US).</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>

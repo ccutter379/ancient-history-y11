@@ -780,6 +780,33 @@ html:not(.read) .read-only{display:none !important;}
 .u7l01-vase figcaption{font-size:var(--fs-chrome); color:var(--slate); max-width:9em; line-height:1.3;}
 @media (max-width:700px){ .u7l01-rangerow{grid-template-columns:1fr;} .u7l01-vase img{height:22vh;} }
 @media (max-height:820px){ html:not(.read) .u7l01-dense .u7l01-vase img{height:10vh;} }
+
+/* ---- Life Skills task slide */
+.u7l01-lspics{display:grid; grid-template-columns:repeat(var(--n,2),minmax(0,1fr)); gap:clamp(8px,1vw,14px); margin:0;}
+.u7l01-lspics figure{margin:0;}
+.u7l01-lspics img{display:block; width:100%; height:22vh; object-fit:contain; background:var(--surface-2); border-radius:10px;}
+.u7l01-lspics figcaption{font-size:var(--fs-chrome); color:var(--slate); margin-top:.3em; line-height:1.3;}
+.u7l01-lspics figcaption b{color:var(--deep);}
+.u7l01-lsbank{display:flex; flex-wrap:wrap; gap:.4em; margin-bottom:.3em;}
+.u7l01-lsbank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.1em .7em;
+  background:var(--w-keyterm); font-size:calc(var(--fs-body)*.9); font-weight:600;}
+.u7l01-lsbank.words span{border-radius:8px; color:var(--ink); border-color:var(--rule); background:var(--surface); font-weight:600;}
+.u7l01-ls .u7l01-lspics + *{margin-top:.2em;}
+@media (max-width:900px){ .u7l01-lspics img{height:auto; max-height:34vh;} }
+@media (max-height:820px){
+  html:not(.read) .u7l01-dense.u7l01-ls{gap:8px;}
+  html:not(.read) .u7l01-dense.u7l01-ls h2{font-size:calc(var(--fs-h2)*.8);}
+  html:not(.read) .u7l01-ls .u7l01-lspics img{height:17vh;}
+  html:not(.read) .u7l01-ls .u7l01-lspics figcaption{font-size:calc(var(--fs-chrome)*.88); margin-top:.15em;}
+  html:not(.read) .u7l01-ls .u7l01-lsbank span{font-size:calc(var(--fs-body)*.72); padding:.05em .6em;}
+  html:not(.read) .u7l01-dense.u7l01-ls .card{padding:8px 14px;}
+  html:not(.read) .u7l01-dense.u7l01-ls .src{padding:8px 14px;}
+  html:not(.read) .u7l01-dense.u7l01-ls .src .quote.sm{font-size:calc(var(--fs-body)*.66); line-height:1.32;}
+  html:not(.read) .u7l01-dense.u7l01-ls .src .body, html:not(.read) .u7l01-dense.u7l01-ls .src .prov{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
+  html:not(.read) .u7l01-dense.u7l01-ls .card .body, html:not(.read) .u7l01-dense.u7l01-ls .note .body{font-size:calc(var(--fs-body)*.7); line-height:1.32;}
+  html:not(.read) .u7l01-dense.u7l01-ls .note{padding:.35em .8em;}
+  html:not(.read) .u7l01-dense.u7l01-ls .stack{gap:8px;}
+}
 </style>
 </head>
 <body>
@@ -1094,7 +1121,7 @@ html:not(.read) .read-only{display:none !important;}
   </div>
   <div class="split" style="--cols:1fr 1.5fr">
     <p class="qprompt">Cold call: which type gives us women’s own words?</p>
-    <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">None of these four, directly: men made or wrote them, for families, readers, a married couple or the king’s subjects. Women’s own words barely survive from Classical Athens, and the letters under the name of Theano, an early Pythagorean woman, were probably written centuries later. Papyri come closest: in Lesson 13 you will read petitions to the king made in Greek women’s own names.</p></div>
+    <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">None of these four, directly: men made or wrote them, for families, readers, a married couple or the king’s subjects. A few women’s own words do survive from outside Classical Athens: epigrams by the Hellenistic women poets Anyte and Nossis, kept in the Palatine Anthology, and women’s letters on papyrus from Egypt after about 300 BCE (a letter in a woman’s name may have been written down by someone else). From Classical Athens itself very few survive, and the letters under the name of Theano, an early Pythagorean woman, were probably written centuries later. Papyri come closest: in Lesson 13 you will read petitions to the king made in Greek women’s own names, and a woman’s own letter.</p></div>
   </div>
 </div>
 </section>
@@ -1379,6 +1406,29 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: match the four sources" data-kind="practice">
+<div class="wrap u7l01-dense u7l01-ls">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: match the four sources</h2>
+  <div class="split" style="--cols:1fr 1fr">
+    <div class="stack">
+      <div class="u7l01-lspics" style="--n:4"><figure><img src="images/u7l01-grave-stele-of-hegeso.jpg" alt="A marble grave relief: a seated woman holds up her right hand towards an open box held by a standing young woman" loading="lazy"><figcaption><b>A</b> · a stone grave marker</figcaption></figure><figure><img src="images/u7l01-p-eleph-1-marriage-contract.jpg" alt="A large, nearly square sheet of papyrus covered in lines of Greek handwriting, in two blocks" loading="lazy"><figcaption><b>B</b> · a sheet of writing</figcaption></figure><figure><img src="images/u7l01-arsinoe-ii-gold-coin-head.jpg" alt="A gold coin showing the head of a woman in profile, wearing a veil" loading="lazy"><figcaption><b>C</b> · a gold coin</figcaption></figure><figure><img src="images/u7l01-painted-pyxis-athens.jpg" alt="A painted pottery box with a lid: women in long robes painted in orange on a black background" loading="lazy"><figcaption><b>D</b> · a painted pot</figcaption></figure></div>
+      <p class="small credline">Images: George E. Koronaios (CC BY-SA 4.0) · SMB, Ägyptisches Museum und Papyrussammlung (CC BY-SA 4.0) · The Met (CC0 1.0) · Art Institute of Chicago (CC0 1.0). Full details on the last slide.</p>
+      
+      <div class="card quiet sm"><div class="k">Word bank</div><div class="u7l01-lsbank"><span>source</span><span>papyrus</span><span>stele</span><span>coin</span><span>pyxis</span></div><ul class="body"><li><span class="nq">“This is a … It is a source because …”</span></li><li><span class="nq">“This source is useful because …”</span></li></ul><p class="body"><b>You can say it, type it, or tell a helper who writes it down.</b></p></div>
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the four pictures, A to D.</li><li>Match each picture to a name card, 1 to 4.</li><li>Choose one picture. Say what it is, using two words from the word bank.</li></ol></div>
+      <div class="card quiet sm"><div class="k">Name cards</div><div class="u7l01-lsbank words"><span>1 · a painted pot (a pyxis)</span><span>2 · a gold coin showing a queen</span><span>3 · a grave stele</span><span>4 · a marriage contract on papyrus</span></div></div>
+      
+    </div>
+  </div>
+  <div class="veil-parts" data-veil="Try it first — then show the check">
+    <div class="note vp reveal" data-code="evidence"><div class="k">Check</div><p class="body"><b>A</b> = 3, a grave stele (Hegeso, Athens, about 410–400 BCE). <b>B</b> = 4, a marriage contract on papyrus (P. Eleph. 1, Elephantine, Egypt, 311/310 BCE). <b>C</b> = 2, a gold coin showing a queen (Arsinoe II; struck about 261–246 BCE, after her death). <b>D</b> = 1, a painted pot, a pyxis (Athens, 430–420 BCE). A sample sentence: <span class="nq">“This is a papyrus. It is a source because it is a marriage contract from Egypt.”</span> Accept any true sentence that uses two words from the bank.</p></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u7l01-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1386,7 +1436,7 @@ html:not(.read) .read-only{display:none !important;}
   <div class="cols c2">
     <div class="card quiet u7l01-cite"><div class="k">Written sources</div>
       <p class="small">Thucydides, <i>History of the Peloponnesian War</i> 2.34 and 2.45.2: trans. R. Crawley (Dent, 1910; public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=2:chapter=45">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>). Thucydides 1.22: trans. R. Crawley (1874; public domain), <a href="http://classics.mit.edu/Thucydides/pelopwar.1.first.html">Internet Classics Archive</a>, as in Unit 1, Lesson 4. P. Eleph. 1: trans. A. S. Hunt and C. C. Edgar, <i>Select Papyri</i> I (Loeb, 1932), no. 1 (public domain in Australia), <a href="https://www.attalus.org/docs/select1/p1.html">attalus.org</a>.</p>
-      <p class="small">Facts: National Archaeological Museum, Athens, gallery label for 3624; Museum of Classical Archaeology, University of Cambridge, <a href="https://museum.classics.cam.ac.uk/collections/casts/grave-stele-hegeso">cast record, grave stele of Hegeso</a>; The Metropolitan Museum of Art, <a href="https://www.metmuseum.org/art/collection/search/253074">30.115.23</a>; Staatliche Museen zu Berlin, Ägyptisches Museum und Papyrussammlung, <a href="https://search.smb.museum/object/obj-833699">P 13500</a>; Leiden Papyrological Institute, <a href="https://www.universiteitleiden.nl/en/humanities/papyrological-institute/what-is-papyrology"><span class="nq">“What is papyrology?”</span></a>; C. Huffman, <a href="https://plato.stanford.edu/entries/pythagoreanism/"><span class="nq">“Pythagoreanism”</span></a>, <i>Stanford Encyclopedia of Philosophy</i>. Timeline drawn for this lesson. The NESA <i>Glossary of key words</i> (definitions quoted word for word).</p></div>
+      <p class="small">Facts: National Archaeological Museum, Athens, gallery label for 3624; Museum of Classical Archaeology, University of Cambridge, <a href="https://museum.classics.cam.ac.uk/collections/casts/grave-stele-hegeso">cast record, grave stele of Hegeso</a>; The Metropolitan Museum of Art, <a href="https://www.metmuseum.org/art/collection/search/253074">30.115.23</a>; Staatliche Museen zu Berlin, Ägyptisches Museum und Papyrussammlung, <a href="https://search.smb.museum/object/obj-833699">P 13500</a>; Leiden Papyrological Institute, <a href="https://www.universiteitleiden.nl/en/humanities/papyrological-institute/what-is-papyrology"><span class="nq">“What is papyrology?”</span></a>; C. Huffman, <a href="https://plato.stanford.edu/entries/pythagoreanism/"><span class="nq">“Pythagoreanism”</span></a>, <i>Stanford Encyclopedia of Philosophy</i>. A. Martin, <a href="https://akroterion.journals.ac.za/pub/article/view/1032"><span class="nq">“Ill-fated shields and man-slaying spears: Anyte and Nossis on the ‘heroic code’ in the Hellenistic epigram”</span></a>, <i>Akroterion</i> 66 (2021), 41–57 (women poets’ epigrams in the Palatine Anthology); the Leiden page above also lists R. S. Bagnall and R. Cribiore, <i>Women’s Letters from Ancient Egypt</i> (2006; the title’s date range is left out here because the site’s checker bans the BC/AD style, and is given in full in the teacher notes). Timeline drawn for this lesson. The NESA <i>Glossary of key words</i> (definitions quoted word for word).</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>

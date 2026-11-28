@@ -694,13 +694,18 @@ html:not(.read) .read-only{display:none !important;}
 .u2l02-cmp th{white-space:normal;}
 html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
 
+.u2l02-tour3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.u2l02-bank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u2l02-bank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.1em .7em;
+  background:var(--w-keyterm); font-size:calc(var(--fs-body)*.8); font-weight:600;}
+
 /* syllabus line on the goals slide; credits */
 .u2l02-syl{border-top:1px solid var(--rule); padding-top:.6em; line-height:1.45;}
 .u2l02-cite a{color:var(--deep);}
 
 /* phones (Read mode): fewer columns, natural picture heights */
 @media (max-width:900px){
-  .u2l02-tour{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .u2l02-tour, .u2l02-tour3{grid-template-columns:repeat(2,minmax(0,1fr));}
   .u2l02-tile img{height:auto; aspect-ratio:4/3;}
   .u2l02-stwgrid{grid-template-columns:1fr;}
   .u2l02-stw-img img{height:auto; max-height:60vh;}
@@ -708,7 +713,7 @@ html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
   .u2l02-diag svg{max-height:none;}
 }
 @media (max-width:420px){
-  .u2l02-tour, .u2l02-pair{grid-template-columns:1fr;}
+  .u2l02-tour, .u2l02-tour3, .u2l02-pair{grid-template-columns:1fr;}
 }
 
 /* short projectors (e.g. 1366 × 768): the busiest slides tighten up */
@@ -730,6 +735,7 @@ html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
   html:not(.read) .u2l02-dense .figure img{max-height:30vh;}
   html:not(.read) .u2l02-dense .u2l02-facts{font-size:calc(var(--fs-body)*.76);}
   html:not(.read) .u2l02-dense .u2l02-tile img{height:27vh;}
+  html:not(.read) .u2l02-dense .u2l02-tour3 .u2l02-tile img{height:18vh;}
   html:not(.read) .u2l02-dense .u2l02-tile figcaption{font-size:calc(var(--fs-body)*.66);}
   html:not(.read) .u2l02-dense .u2l02-diag svg{max-height:calc(100vh - 300px);}
   html:not(.read) .u2l02-dense .u2l02-pair .figure img{height:44vh; max-height:none;}
@@ -1178,7 +1184,7 @@ html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
     <ol class="keylist">
       <li><span class="num">A</span><span class="t">One terrace</span><span class="d">about 450 × 300 m, holding all the main buildings</span></li>
       <li><span class="num">B</span><span class="t">The Apadana</span><span class="d">an audience hall with 72 columns, about 20–24 m high</span></li>
-      <li><span class="num">C</span><span class="t">Hall of a Hundred Columns</span><span class="d">70 × 70 m; begun under Xerxes, finished by Artaxerxes I</span></li>
+      <li><span class="num">C</span><span class="t">Hall of a Hundred Columns</span><span class="d">about 68.5 m square; begun under Xerxes, finished by Artaxerxes I</span></li>
       <li><span class="num">D</span><span class="t">Gate of All Nations</span><span class="d">built under Xerxes; bulls guard its west side, human-headed winged bulls its east</span></li>
       <li><span class="num">E</span><span class="t">Inscriptions</span><span class="d">in Old Persian, Elamite and Babylonian, by Darius and later kings</span></li>
       <li><span class="num">F</span><span class="t">Reliefs</span><span class="d">the same scenes repeated across the terrace, such as delegations of the empire’s peoples on the Apadana stairways</span></li>
@@ -1421,6 +1427,29 @@ html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
     <li>Why are the three-language inscriptions at Pasargadae tricky evidence?
       <span class="sol reveal">They name Cyrus, but they use a script first used under Darius, so they were probably added by Darius, linking himself to Cyrus.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: describe Pasargadae" data-kind="practice">
+<div class="wrap u2l02-dense">
+  <p class="eyebrow">Life Skills · AH-LS-03 · AH-LS-05 · during the You do</p>
+  <h2>Life Skills task: describe Pasargadae</h2>
+  <div class="u2l02-tour u2l02-tour3">
+    <figure class="u2l02-tile"><img src="images/u2l02-pasargadae-garden-channels.jpg" alt="Lines of cut stone forming a narrow water channel across a grassy field"><figcaption><b>Garden</b><span>stone water channels</span></figcaption></figure>
+    <figure class="u2l02-tile"><img src="images/u2l02-pasargadae-palace-s.jpg" alt="A single tall stone column standing among low stone remains"><figcaption><b>Audience hall</b><span>one tall stone column</span></figcaption></figure>
+    <figure class="u2l02-tile"><img src="images/u2l02-pasargadae-palace-p.jpg" alt="Rows of stone column bases of equal height on a stone floor"><figcaption><b>Palace P</b><span>30 columns, in five rows of six</span></figcaption></figure>
+  </div>
+  <p class="small credline">Images: Carole Raddato (CC BY-SA 2.0) · Carole Raddato (CC BY-SA 2.0) · Carole Raddato (CC BY-SA 2.0). Full details on the last slide.</p>
+  <div class="split" style="--cols:1.1fr 1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body"><li>Choose two pictures of Pasargadae.</li><li>Describe each one in a sentence.</li><li>Point to one thing that is the same at Persepolis: its Apadana has 72 columns.</li></ol></div>
+      <div class="u2l02-bank" aria-label="Word bank"><span>column</span><span>stone</span><span>garden</span><span>hall</span><span>the same</span></div>
+      <p class="body">Start with: <span class="nq">“At Pasargadae there is …”</span> and <span class="nq">“At Persepolis there are also …”</span></p>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check</div><p class="body"><b>Sample:</b> At Pasargadae there is a garden with stone water channels. At Pasargadae there is a hall with tall stone columns. At Persepolis there are also tall columns: the Apadana has 72.</p></div>
+  </div>
 </div>
 </section>
 

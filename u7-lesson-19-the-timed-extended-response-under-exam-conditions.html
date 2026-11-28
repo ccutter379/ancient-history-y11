@@ -738,6 +738,20 @@ html:not(.read) .read-only{display:none !important;}
 
 /* the last slide is short: give Read mode room to scroll the one before it to the top */
 html.read .u7l19-last{min-height:100vh;}
+
+/* ---- 29 November 2026: the Life Skills slide */
+.u7l19-ls3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(8px,1.2vw,16px);}
+.u7l19-lsp{margin:0;}
+.u7l19-lsp img{display:block; width:100%; max-height:22vh; object-fit:contain; background:var(--surface-2); border-radius:8px;}
+.u7l19-lsp figcaption{font-size:calc(var(--fs-chrome)*.9); color:var(--slate); margin-top:.3em; line-height:1.3;}
+.u7l19-bank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u7l19-bank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.1em .7em; background:var(--w-keyterm); font-size:calc(var(--fs-body)*.8); font-weight:600;}
+@media (max-width:900px){ .u7l19-ls3{grid-template-columns:repeat(3,minmax(0,1fr));} .u7l19-lsp img{max-height:16vh;} }
+@media (max-height:820px){
+  html:not(.read) .u7l19-dense .u7l19-lsp img{max-height:15vh;}
+  html:not(.read) .u7l19-dense .src .body, html:not(.read) .u7l19-dense .card .body{font-size:calc(var(--fs-body)*.74); line-height:1.36;}
+  html:not(.read) .u7l19-dense .src .quote.sm{font-size:calc(var(--fs-body)*.74);}
+}
 </style>
 </head>
 <body>
@@ -918,7 +932,7 @@ html.read .u7l19-last{min-height:100vh;}
         <li class="reveal"><span class="num">2</span><span class="t">Choose one question</span><span class="d">Choose the one you can support with the most precise evidence from our unit (department advice).</span></li>
         <li class="reveal"><span class="num">3</span><span class="t">Hold it in your head</span><span class="d">Pens down. You will write your deconstruction and your plan in the plan time that follows.</span></li>
       </ol>
-      <p class="small">NESA’s 2027 HSC student guide says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).” So practise it today: think only. In the plan time, write your deconstruction, then your plan.</p>
+      <p class="small">NESA’s HSC student guide (<i>HSC Rules and Procedures</i>) says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).” So practise it today: think only. In the plan time, write your deconstruction, then your plan.</p>
     </div>
     <div class="stack">
       <div class="card accent sm"><div class="k">Your two questions</div>
@@ -1070,7 +1084,7 @@ html.read .u7l19-last{min-height:100vh;}
   <h2>True or false? Justify your answer</h2>
   <ol class="tf" data-answers>
     <li><span class="n">1</span><span>In HSC reading time you may underline words on the paper, as long as you don’t use a highlighter.</span>
-      <span class="sol no reveal">False <span class="why">— NESA’s 2027 HSC student guide says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).”</span></span></li>
+      <span class="sol no reveal">False <span class="why">— NESA’s HSC student guide (<i>HSC Rules and Procedures</i>) says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).”</span></span></li>
     <li><span class="n">2</span><span>Today, reading time was for choosing and deconstructing a question, and the plan was written in the five minutes after it.</span>
       <span class="sol reveal">True <span class="why">— you thought in reading time and wrote your deconstruction and plan as part of your writing time.</span></span></li>
     <li><span class="n">3</span><span>In 37 minutes of writing, the introduction should be finished by minute 5 and the conclusion should have the last 5 minutes.</span>
@@ -1139,20 +1153,59 @@ html.read .u7l19-last{min-height:100vh;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: how Greek women’s lives were shown" data-kind="practice">
+<div class="wrap prac u7l19-dense">
+  <p class="eyebrow">Life Skills · AH-LS-06 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: how Greek women’s lives were shown</h2>
+  <div class="split" style="--cols:1fr 1.1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body">
+          <li>Look at the three pictures. Read the three cards.</li>
+          <li>Write or say <b>two or three sentences</b> about Greek women’s lives, one for each setting: Athens and Egypt.</li>
+          <li>Use the words <b>papyrus</b>, <b>queen</b> and <b>guardian</b>.</li>
+        </ol>
+        <p class="small">You can say it, type it, or tell a helper who writes it down.</p></div>
+      <div class="u7l19-ls3">
+        <figure class="u7l19-lsp"><img src="images/u7l05-grave-relief-seated-woman-and-attendant.jpg" alt="A marble grave relief of a seated woman looking at something in her raised hand, with a standing attendant holding a box" loading="lazy"><figcaption><b>A</b> · a grave stone, Athens</figcaption></figure>
+        <figure class="u7l19-lsp"><img src="images/u7l13-p-eleph-1-papyrus.jpg" alt="A sheet of papyrus covered in rows of Greek capital letters in dark ink" loading="lazy"><figcaption><b>B</b> · a papyrus, Egypt</figcaption></figure>
+        <figure class="u7l19-lsp"><img src="images/u7l15-gold-octadrachm-veiled-head.jpg" alt="A gold coin showing the veiled head of a woman wearing a diadem, in profile" loading="lazy"><figcaption><b>C</b> · a gold coin, Egypt</figcaption></figure>
+      </div>
+      <p class="small credline">Images: George E. Koronaios (CC BY-SA 4.0) · SMB, Ägyptisches Museum und Papyrussammlung (CC BY-SA 4.0) · The Met (CC0 1.0). Full details on the last slide.</p>
+      <div class="card quiet sm"><div class="k">Word bank and starters</div>
+        <div class="u7l19-bank"><span>papyrus</span><span>queen</span><span>guardian</span><span>Athens</span><span>Egypt</span></div>
+        <p class="body"><span class="nq">“In Athens, a woman …”</span> · <span class="nq">“In Egypt, a woman …”</span></p></div>
+    </div>
+    <div class="stack">
+      <div class="card quiet"><div class="k">Card 1 · Athens</div>
+        <p class="body"><b>Plain English (a paraphrase):</b> in Athens a woman’s legal guardian (a kyrios) was her father, then her husband, and he acted for her in law. A grave stone shows a woman sitting still (Hegeso).</p></div>
+      <div class="src"><div class="k">Card 2 · a papyrus from Egypt, 221–220 BCE</div>
+        <p class="body"><b>Plain English (a paraphrase):</b> a Greek woman, Demetria, lends money. Her guardian is named with her.</p>
+        <p class="quote sm">Demetria daughter of Apollodotus, Cyrenaean, with her guardian Apollophanes</p>
+        <p class="prov">Select Papyri I 65, trans. A. S. Hunt and C. C. Edgar (Loeb, 1932)</p></div>
+      <div class="card quiet"><div class="k">Card 3 · a queen</div>
+        <p class="body"><b>Plain English (a paraphrase):</b> a gold coin made after the queen Arsinoe II died has her head and name on it (the Met: about 261–246 BCE).</p></div>
+      <div class="note reveal" data-code="judgement" data-veil="Try it first — then show what counts"><div class="k">Check</div>
+        <p class="body">Any sentences with <b>papyrus</b>, <b>queen</b> and <b>guardian</b> and a fact from a card are right. <b>A sample:</b> A papyrus shows a Greek woman lending money with her guardian. A queen’s head and name were put on a gold coin.</p></div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u7l19-dense u7l19-last">
   <p class="eyebrow">Sources and credits</p>
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u7l19-cite"><div class="k">Written sources</div>
-      <p class="small">NSW Education Standards Authority (NESA), <a href="https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary"><i>Glossary of key words</i></a> (<i>assess</i>, quoted word for word), and NESA, <a href="https://www.nsw.gov.au/sites/default/files/2026-08/nesa-2027-hsc-rules-and-procedures-guide.pdf"><i>2027 Higher School Certificate Rules and Procedures: Student guide</i></a> (August 2026), p. 19, step 3 “Reading time” (quoted word for word).</p>
+      <p class="small">NSW Education Standards Authority (NESA), <a href="https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary"><i>Glossary of key words</i></a> (<i>assess</i>, quoted word for word), and NESA, <a href="https://www.nsw.gov.au/sites/default/files/2026-08/nesa-2027-hsc-rules-and-procedures-guide.pdf"><i>Higher School Certificate Rules and Procedures: Student guide</i></a> (2027 edition) (August 2026), p. 19, step 3 “Reading time” (quoted word for word).</p>
       <p class="small">Connect: <i>P. Eleph.</i> 1 (311/310 BCE) and <i>Select Papyri</i> I 65 (221–220 BCE): trans. A. S. Hunt and C. C. Edgar, <i>Select Papyri</i> I (Loeb Classical Library, 1932), as on <a href="https://www.attalus.org/docs/select1/p1.html">attalus.org</a> (<i>P. Eleph.</i> 1) and <a href="https://www.attalus.org/docs/select1/p65.html">attalus.org</a> (I 65). <i>P. Enteux.</i> 22 (Nikaia, 218 BCE): the English on <a href="https://www.attalus.org/docs/enteuxeis.html">attalus.org</a>, <i>Enteuxeis: Greek petitions to the king</i> (translator not named), from O. Guéraud, <i>Enteuxeis</i> (1931). <i>P. Enteux.</i> 82 (= <i>Select Papyri</i> II 269; Philista, about 221 BCE): Hunt and Edgar (Loeb, 1934), on <a href="https://www.attalus.org/docs/select2/p269.html">attalus.org</a>. Apollonia’s loans: Katelijn Vandorpe, “Archive of Dryton, Apollonia and Descendants”, <a href="https://www.trismegistos.org/arch/archives/pdf/74.pdf">Trismegistos Archives</a> (2011).</p>
       <p class="small">In the notes: the Chremonides decree (IG II³ 1 912), trans. Sean Byrne, <a href="https://www.atticinscriptions.com/inscription/IGII31/912">Attic Inscriptions Online</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>); S. Caneva, <i>Historia</i> 62.3 (2013), <a href="https://orbi.uliege.be/bitstream/2268/111695/1/Historia2013_3_280-322_Caneva.pdf">open copy</a>. The thesis on Arsinoe II, the plan clock, the time checks and the minutes inside them are written for this lesson, from Lessons 12 to 18; the time checks and the plan’s steps are the program’s.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>
       <div class="card quiet u7l19-cite"><div class="k">Images</div>
-        <ul class="small credits"><li><b>Map of Ptolemaic Egypt about 270 BCE (Ancient World Mapping Center)</b> · Map by Tom Elliott, Ancient World Mapping Center (uploaded by Awmcstaff) · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Ptolemaic_Egypt,_circa_270_BCE.pdf">source</a></li></ul>
+        <ul class="small credits"><li><b>Map of Ptolemaic Egypt about 270 BCE (Ancient World Mapping Center)</b> · Map by Tom Elliott, Ancient World Mapping Center (uploaded by Awmcstaff) · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Ptolemaic_Egypt,_circa_270_BCE.pdf">source</a></li><li><b>Grave stele of Hegeso, Athens, about 410–400 BCE (National Archaeological Museum, Athens, 3624)</b> · Photo: George E. Koronaios · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:The_Grave_Stele_of_Hegeso_(5th_cent._B.C.)_at_the_National_Archaeological_Museum_on_3_April_2018.jpg">source</a></li><li><b>P. Eleph. 1, a Greek marriage contract on papyrus, Elephantine, 311/310 BCE (Berlin, P 13500)</b> · Photo: Staatliche Museen zu Berlin, Ägyptisches Museum und Papyrussammlung · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Papyrus_Berlin_13500_(recto).jpg">source</a></li><li><b>Gold octadrachm with a veiled queen's head, Ptolemaic, about 261–246 BCE (Metropolitan Museum of Art, 30.115.23)</b> · Photo: The Metropolitan Museum of Art · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://www.metmuseum.org/art/collection/search/253074">source</a></li></ul>
         <p class="small">The map is openly licensed and was resized for the web. It is shared under the licence shown.</p></div>
     </div>
   </div>

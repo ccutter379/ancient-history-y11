@@ -712,6 +712,19 @@ html:not(.read) .read-only{display:none !important;}
 .u3l07-wf .opts li{font-size:calc(var(--fs-body)*.8); line-height:1.34; padding:.4em .75em;}
 .u3l07-wf .model{font-size:calc(var(--fs-body)*.92); line-height:1.45;}
 
+/* Acknowledgement of Country on the title slide; Life Skills task cards */
+.u3l07-ackc{border-left:6px solid var(--c-evidence); background:var(--w-evidence); border-radius:0 10px 10px 0; padding:.4em .9em; font-size:calc(var(--fs-body)*.78); line-height:1.4;}
+.u3l07-ackc .k{font-weight:700; color:var(--c-evidence); font-size:.85em; letter-spacing:.05em; text-transform:uppercase; margin-bottom:.15em;}
+.u3l07-ackc p{margin:.2em 0;}
+.u3l07-ackp{color:var(--slate); font-size:.86em;}
+.u3l07-lscards{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(8px,1vw,14px);}
+.u3l07-lsq{display:grid; grid-template-columns:1fr 1fr 1.6fr; gap:clamp(8px,1vw,14px);}
+.u3l07-lsc{position:relative; display:flex; flex-direction:column; gap:.1em; padding:.45em .7em .5em 2.4em; background:var(--surface); border:1px solid var(--rule); border-radius:10px; box-shadow:var(--shadow); font-size:calc(var(--fs-body)*.76); line-height:1.32;}
+.u3l07-lsc .n{position:absolute; left:.55em; top:.45em; width:1.5em; height:1.5em; border-radius:50%; background:var(--solid); color:#fff; display:grid; place-items:center; font-weight:700; font-size:.85em;}
+.u3l07-lsc b{color:var(--deep); font-family:var(--disp); font-size:1.1em;}
+.u3l07-lsc.q{justify-content:center;}
+@media (max-width:900px){ .u3l07-lscards, .u3l07-lsq{grid-template-columns:1fr;} }
+
 /* phones (Read mode) */
 @media (max-width:900px){
   .u3l07-tl{grid-template-columns:1fr; grid-template-rows:none; grid-auto-flow:row;}
@@ -722,6 +735,9 @@ html:not(.read) .read-only{display:none !important;}
 
 /* short projectors (e.g. 1366 × 768): the busiest slides tighten up */
 @media (max-height:820px){
+  html:not(.read) .u3l07-dense .u3l07-lsc{font-size:calc(var(--fs-body)*.66); padding:.28em .6em .32em 2.2em;}
+  html:not(.read) .u3l07-dense .u3l07-lscards, html:not(.read) .u3l07-dense .u3l07-lsq{gap:.4em;}
+  html:not(.read) .u3l07-dense .u3l07-lsc.q{padding-top:.4em;}
   html:not(.read) .u3l07-dense{gap:8px;}
   html:not(.read) .u3l07-dense h2{font-size:calc(var(--fs-h2)*.82);}
   html:not(.read) .u3l07-dense .quote.sm{font-size:calc(var(--fs-body)*.72); line-height:1.38;}
@@ -833,6 +849,9 @@ html:not(.read) .read-only{display:none !important;}
       <h1>Repatriation and Aboriginal Ancestral Remains</h1>
       <p class="lead">Why does bringing Ancestors home matter, and whose voices should we hear when we tell the story?</p>
       <p class="u3l07-warn">Aboriginal and Torres Strait Islander readers are advised that this lesson contains the names and words of people who have died. It has no images of Ancestral Remains or of the places where they were buried.</p>
+      <div class="u3l07-ackc"><div class="k">Acknowledgement of Country · read aloud before the lesson</div>
+        <p class="nq">I would like to acknowledge that we meet on the homelands of the Gumbaynggirr people who are the Ongoing Custodians of this land. I pay respect to Elders past and present and emerging of the Gumbaynggirr nation and extend that respect to other Aboriginal and Torres Strait Islander people here today.</p>
+        <p class="u3l07-ackp">Adapted from the NSW Department of Education’s “Specific acknowledgement”, with [insert name] replaced by Gumbaynggirr: <i>Acknowledgement of and Welcome to Country</i>, education.nsw.gov.au (the Department says there is no “set” wording).</p></div>
       <p class="small">Year 11 Ancient History · Present with → or space · Read on a phone with <b>R</b></p>
     </div>
     <div class="u3l07-cover"><figure class="figure contain"><img src="images/u3l07-national-museum-of-australia.jpg" alt="The National Museum of Australia on Acton Peninsula, Canberra, across Lake Burley Griffin (2019)" loading="lazy"><figcaption>The National Museum of Australia on Acton Peninsula, Canberra, across Lake Burley Griffin (2019) — <span class="cr">Photo: Dietmar Rabich / Wikimedia Commons · CC BY-SA 4.0</span></figcaption></figure></div>
@@ -883,7 +902,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
     </div>
   </div>
-  <p class="small u3l07-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-09 identifies different interpretations of the past.</p>
+  <p class="small u3l07-syl"><b>Syllabus outcomes:</b> AH-11-03 explains the role and significance of forces, features, events, individuals and groups in shaping the past · AH-11-04 accounts for the different perspectives of individuals and groups in their historical context · AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-09 identifies different interpretations of the past.</p>
 </div>
 </section>
 
@@ -1370,6 +1389,36 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: put the return in order" data-kind="practice">
+<div class="wrap u3l07-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-09 · during the You do · words only: no pictures</p>
+  <h2>Life Skills task: put the return in order, and match the words</h2>
+  <div class="u3l07-lscards">
+    <div class="u3l07-lsc"><span class="n">1</span><b>2015</b><span>The ANU agreed to hand back Mungo Man and the other Ancestors, and apologised.</span></div>
+    <div class="u3l07-lsc"><span class="n">2</span><b>1968</b><span>Mungo Lady’s remains were found at Lake Mungo. An ANU team took her to Canberra.</span></div>
+    <div class="u3l07-lsc"><span class="n">3</span><b>November 2017</b><span>Mungo Man and about 100 other Ancestors travelled home from Canberra.</span></div>
+    <div class="u3l07-lsc"><span class="n">4</span><b>1992</b><span>Mungo Lady was returned to Lake Mungo.</span></div>
+  </div>
+  <div class="u3l07-lsq">
+    <div class="u3l07-lsc q"><span class="n">A</span><span>“We should be the custodians.”</span></div>
+    <div class="u3l07-lsc q"><span class="n">B</span><span>“… to put him in his resting place.”</span></div>
+    <div class="u3l07-lsc q"><span class="n">C</span><span>For a long time, doctors and scientists collected Ancestors to study them, and many were kept in museums and universities. <i>(a paraphrase; the Australian Government, Office for the Arts, says Ancestors were collected “for ‘scientific’ research”)</i></span></div>
+  </div>
+  <div class="split" style="--cols:1.1fr 1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body"><li>Put cards 1–4 in order, earliest first.</li><li>Match words A and B to their speakers: <b>Michael Young</b> (ABC News, 2017) and <b>Joan Slade</b> (ABC News, 2017).</li><li>Say why the Traditional Owners asked for Mungo Man’s return, using one of their sentences.</li></ol></div>
+      <div class="bank" aria-label="Word bank"><span>Ancestors</span><span>returned</span><span>Country</span><span>custodians</span><span>apologised</span><span>home</span></div>
+      <p class="small"><b>Start with:</b> <span class="nq">“… said …”</span> · <span class="nq">“They asked for … because …”</span><br>You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="note reveal" data-code="evidence" data-veil="Order and match first — then show the check"><div class="k">Check</div>
+      <p class="body"><b>Order:</b> 2 (1968) · 4 (1992) · 1 (2015) · 3 (November 2017).</p>
+      <p class="body"><b>Speakers:</b> A is Michael Young; B is Joan Slade.</p>
+      <p class="body"><b>A sample answer:</b> <span class="nq">“Michael Young said, ‘We should be the custodians.’ He said Aboriginal people need to bring their Ancestors home and take care of them.”</span> Card C shows why they were away: doctors and scientists once collected Ancestors for study.</p></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u3l07-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1377,8 +1426,8 @@ html:not(.read) .read-only{display:none !important;}
   <div class="cols c2">
     <div class="card quiet u3l07-cite"><div class="k">Written sources</div>
       <p class="small">News reports, quoted briefly with each speaker named (not linked, because their pages show photographs; wording checked 25 November 2026): NITV News (SBS NITV), “Mungo Man: Australia’s oldest human begins his final journey home”, 15 November 2017 · SBS News (AAP), “Mungo Man home to original resting place”, 17 November 2017 · Isabella Higgins, “Mungo Man returned to ancestral home where he died 40,000 years ago”, ABC News, 17 November 2017 · SBS NITV, “Mungo Man finally home with his ancestors”, 18 November 2017 · NITV <i>The Point</i> (SBS NITV), “Ancient remains to be reburied at Lake Mungo, ending decades-long campaign”, 11 April 2022 · National Indigenous Times (AAP), “Elders reveal distress at sudden, secret Mungo Man burials”, 1 June 2022 · SBS NITV (AAP), “Burial of Mungo Man and Mungo Lady can continue, court rules”, 28 March 2025 · Sam McKeith (AAP), “Court tosses last-ditch bid to block Mungo Man reburial”, National Indigenous Times, 29 March 2025. © the publishers.</p>
-      <p class="small">Official pages: NSW Environment and Heritage, <a href="https://www.environment.nsw.gov.au/topics/heritage/aboriginal-cultural-heritage/repatriation-program/willandra-lakes-ancestral-remains-reburial">“Willandra Lakes ancestral remains reburial”</a> and <a href="https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/protected-areas/world-heritage-listed-areas/world-heritage-area-advisory-committees/willandra-lakes-region-world-heritage-aboriginal-advisory-group">“Willandra Lakes Region World Heritage Aboriginal Advisory Group”</a>; NSW National Parks, <a href="https://www.nationalparks.nsw.gov.au/conservation-programs/mungo-national-park-joint-management-program">“Mungo National Park joint management program”</a>; Australian Government, Office for the Arts, <a href="https://www.arts.gov.au/what-we-do/cultural-heritage/indigenous-repatriation">“Indigenous Repatriation”</a>; U.S. National Park Service, <a href="https://www.nps.gov/subjects/nagpra/frequently-asked-questions.htm">“Native American Graves Protection and Repatriation Act”</a>, Frequently Asked Questions (public domain).</p>
-      <p class="small">Court decision: <i>Kelly v Minister for the Environment and Water</i> [2025] FCA 264 (Federal Court of Australia, 28 March 2025), as reported above. Dating of Mungo Lady and Mungo Man: J. M. Bowler et al., <i>Nature</i> 421 (2003), as in Unit 1, Lesson 3.</p>
+      <p class="small">Official pages: NSW Environment and Heritage, <a href="https://www.environment.nsw.gov.au/topics/heritage/aboriginal-cultural-heritage/repatriation-program/willandra-lakes-ancestral-remains-reburial">“Willandra Lakes ancestral remains reburial”</a> and <a href="https://www.environment.nsw.gov.au/topics/parks-reserves-and-protected-areas/protected-areas/world-heritage-listed-areas/world-heritage-area-advisory-committees/willandra-lakes-region-world-heritage-aboriginal-advisory-group">“Willandra Lakes Region World Heritage Aboriginal Advisory Group”</a>; NSW National Parks, <a href="https://www.nationalparks.nsw.gov.au/conservation-programs/mungo-national-park-joint-management-program">“Mungo National Park joint management program”</a>; Australian Government, Office for the Arts, <a href="https://www.arts.gov.au/what-we-do/cultural-heritage/indigenous-repatriation">“Indigenous Repatriation”</a> (its page carries its own warning for Aboriginal and Torres Strait Islander readers); U.S. National Park Service, <a href="https://www.nps.gov/subjects/nagpra/frequently-asked-questions.htm">“Native American Graves Protection and Repatriation Act”</a>, Frequently Asked Questions (public domain).</p>
+      <p class="small">Court decision: <i>Kelly v Minister for the Environment and Water</i> [2025] FCA 264 (Federal Court of Australia, 28 March 2025), as reported above. Acknowledgement of Country: NSW Department of Education, <i>Acknowledgement of and Welcome to Country</i>, education.nsw.gov.au (the “Specific acknowledgement” template, adapted). Dating of Mungo Lady and Mungo Man: J. M. Bowler et al., <i>Nature</i> 421 (2003), as in Unit 1, Lesson 3.</p>
       <p class="small">Review answers: Lessons 1–6 of this unit and their sources, including the South Tyrol Museum of Archaeology (iceman.it); N. H. Nielsen et al., <i>Antiquity</i> 95 (2021) and <i>Radiocarbon</i> 60 (2018); Tacitus, <i>Germania</i> 12, trans. A. J. Church and W. J. Brodribb (1868, revised 1877).</p>
       <p class="small">Teacher resource: <i>Lake Mungo and Australia’s Ancient Past</i> (class notebook), checked against the sources above. The model paragraph, model notes, examples and summary were written for this lesson.</p></div>
     <div class="stack">

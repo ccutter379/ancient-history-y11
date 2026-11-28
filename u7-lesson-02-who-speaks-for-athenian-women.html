@@ -731,6 +731,33 @@ html:not(.read) .read-only{display:none !important;}
 /* phones: let grid columns shrink below their widest table, and let table headings wrap */
 .u7l02-dense .split > *, .u7l02-dense .stack > *, .u7l02-dense .cols > *{min-width:0;}
 .u7l02-ovprl th, .u7l02-dqt th{white-space:normal;}
+
+/* ---- Life Skills task slide */
+.u7l02-lspics{display:grid; grid-template-columns:repeat(var(--n,2),minmax(0,1fr)); gap:clamp(8px,1vw,14px); margin:0;}
+.u7l02-lspics figure{margin:0;}
+.u7l02-lspics img{display:block; width:100%; height:30vh; object-fit:contain; background:var(--surface-2); border-radius:10px;}
+.u7l02-lspics figcaption{font-size:var(--fs-chrome); color:var(--slate); margin-top:.3em; line-height:1.3;}
+.u7l02-lspics figcaption b{color:var(--deep);}
+.u7l02-lsbank{display:flex; flex-wrap:wrap; gap:.4em; margin-bottom:.3em;}
+.u7l02-lsbank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.1em .7em;
+  background:var(--w-keyterm); font-size:calc(var(--fs-body)*.9); font-weight:600;}
+.u7l02-lsbank.words span{border-radius:8px; color:var(--ink); border-color:var(--rule); background:var(--surface); font-weight:600;}
+.u7l02-ls .u7l02-lspics + *{margin-top:.2em;}
+@media (max-width:900px){ .u7l02-lspics img{height:auto; max-height:34vh;} }
+@media (max-height:820px){
+  html:not(.read) .u7l02-dense.u7l02-ls{gap:8px;}
+  html:not(.read) .u7l02-dense.u7l02-ls h2{font-size:calc(var(--fs-h2)*.8);}
+  html:not(.read) .u7l02-ls .u7l02-lspics img{height:24vh;}
+  html:not(.read) .u7l02-ls .u7l02-lspics figcaption{font-size:calc(var(--fs-chrome)*.88); margin-top:.15em;}
+  html:not(.read) .u7l02-ls .u7l02-lsbank span{font-size:calc(var(--fs-body)*.72); padding:.05em .6em;}
+  html:not(.read) .u7l02-dense.u7l02-ls .card{padding:8px 14px;}
+  html:not(.read) .u7l02-dense.u7l02-ls .src{padding:8px 14px;}
+  html:not(.read) .u7l02-dense.u7l02-ls .src .quote.sm{font-size:calc(var(--fs-body)*.66); line-height:1.32;}
+  html:not(.read) .u7l02-dense.u7l02-ls .src .body, html:not(.read) .u7l02-dense.u7l02-ls .src .prov{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
+  html:not(.read) .u7l02-dense.u7l02-ls .card .body, html:not(.read) .u7l02-dense.u7l02-ls .note .body{font-size:calc(var(--fs-body)*.7); line-height:1.32;}
+  html:not(.read) .u7l02-dense.u7l02-ls .note{padding:.35em .8em;}
+  html:not(.read) .u7l02-dense.u7l02-ls .stack{gap:8px;}
+}
 </style>
 </head>
 <body>
@@ -1258,6 +1285,30 @@ html:not(.read) .read-only{display:none !important;}
     <li>What are the four moves of a 5-mark usefulness answer?
       <span class="sol reveal">Provenance phrase → value for the question → limitation → judgement: reliable for … but not for … because …</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: what does the painted box show?" data-kind="practice">
+<div class="wrap u7l02-dense u7l02-ls">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: what does the painted box show?</h2>
+  <div class="split" style="--cols:1fr 1fr">
+    <div class="stack">
+      <div class="u7l02-lspics" style="--n:1"><figure><img src="images/u7l02-red-figure-pyxis-women-at-home.jpg" alt="A painted pottery box with a lid: three women in long robes painted in orange on a black background" loading="lazy"><figcaption><b>A painted pot</b> · a pyxis, Athens, 430–420 BCE</figcaption></figure></div>
+      <p class="small credline">Images: Art Institute of Chicago (CC0 1.0). Full details on the last slide.</p>
+      <div class="src"><div class="k">The source in plain English · a paraphrase, not the original</div><p class="body">The museum says nine women are painted all the way round this box. It says they are probably in the part of a house kept for women, and that boxes like this probably held personal things.</p>
+        <p class="quote sm">“The women are presumably in the gynaikeion or women’s quarters, …”</p><p class="prov">Art Institute of Chicago, description of the red-figure pyxis 1892.126a-b (Athens, 430–420 BCE) · the paraphrase above is ours</p></div>
+      
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the vase. What do you see?</li><li>Read the museum’s words (the plain-English box).</li><li>Finish the sentence: <span class="nq">“This vase shows women … so it tells us …”</span></li></ol></div>
+      
+      <div class="card quiet sm"><div class="k">Word bank</div><div class="u7l02-lsbank"><span>household</span><span>women</span><span>vase</span><span>painter</span><span>lyre</span></div><ul class="body"><li><span class="nq">“This vase shows women … so it tells us …”</span></li><li><span class="nq">“This vase is useful because it shows …”</span></li></ul><p class="body"><b>You can say it, type it, or tell a helper who writes it down.</b></p></div>
+    </div>
+  </div>
+  <div class="veil-parts" data-veil="Try it first — then show the check">
+    <div class="note vp reveal" data-code="evidence"><div class="k">Check</div><p class="body">A sample answer: <span class="nq">“This vase shows women with a lyre, probably in their household, so it tells us how a painter imagined women.”</span> The museum says “presumably”, so it is a careful guess about where the women are. Accept any true sentence that uses two words from the bank and says what the vase shows.</p></div>
+  </div>
 </div>
 </section>
 

@@ -852,6 +852,28 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
   html:not(.read) .u7l15-dense .u7l15-facts.tbl.compact{font-size:calc(var(--fs-body)*.64);}
   html:not(.read) .u7l15-dense .u7l15-pair{font-size:calc(var(--fs-body)*.7);}
 }
+
+/* ---- 29 November 2026: four historians' cards, the key and the Life Skills slide */
+.u7l15-hist:has(.u7l15-hc:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr));}
+.u7l15-ls2{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(8px,1.2vw,16px);}
+.u7l15-lsp{margin:0;}
+.u7l15-lsp img{display:block; width:100%; max-height:22vh; object-fit:contain; background:var(--surface-2); border-radius:8px;}
+.u7l15-lsp figcaption{font-size:calc(var(--fs-chrome)*.9); color:var(--slate); margin-top:.3em; line-height:1.3;}
+@media (max-width:900px){ .u7l15-hist:has(.u7l15-hc:nth-child(4)){grid-template-columns:1fr;} .u7l15-lsp img{max-height:16vh;} }
+@media (max-height:820px){
+  html:not(.read) .u7l15-dense .u7l15-lsp img{max-height:16vh;}
+  html:not(.read) .u7l15-dense .src .body{font-size:calc(var(--fs-body)*.74); line-height:1.36;}
+  html:not(.read) .u7l15-dense .src .quote.sm{font-size:calc(var(--fs-body)*.74);}
+  html:not(.read) .u7l15-dense .u7l15-keyt{font-size:calc(var(--fs-body)*.64);}
+}
+@media (max-height:820px){
+  html:not(.read) .u7l15-dense .u7l15-hist:has(.u7l15-hc:nth-child(4)) .u7l15-hc{font-size:calc(var(--fs-body)*.62); padding:.3em .55em;}
+  html:not(.read) .u7l15-dense .u7l15-hist:has(.u7l15-hc:nth-child(4)) .u7l15-hc .ext{padding:.2em .5em;}
+}
+@media (max-height:820px){
+  html:not(.read) .u7l15-dense .u7l15-hist:has(.u7l15-hc:nth-child(4)) .u7l15-hc{font-size:calc(var(--fs-body)*.58);}
+  html:not(.read) .u7l15-dense .u7l15-hist:has(.u7l15-hc:nth-child(4)) ~ .qprompt{font-size:calc(var(--fs-body)*.74); margin:.2em 0;}
+}
 </style>
 </head>
 <body>
@@ -933,7 +955,7 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
       </ul>
     </div>
   </div>
-  <p class="small u7l15-syl"><b>Syllabus outcomes:</b> AH-11-02 proposes ideas about the varying causes and effects of events and developments · AH-11-03 explains the role and significance of forces, features, events, individuals and groups in shaping the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-06 investigates people, events or developments of the ancient world · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u7l15-syl"><b>Syllabus outcomes:</b> AH-11-02 proposes ideas about the varying causes and effects of events and developments · AH-11-03 explains the role and significance of forces, features, events, individuals and groups in shaping the past · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-06 investigates people, events or developments of the ancient world · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -1099,7 +1121,7 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
 
 <section class="slide" data-sec="2 · We do: the cards, the grid and the decree" data-title="We do: the significance grid" data-kind="notes">
 <div class="wrap u7l15-dense">
-  <p class="eyebrow">2 · We do · in pairs · 3 minutes · one card may fill only some cells: write “not shown” when it does not</p>
+  <p class="eyebrow">2 · We do · in pairs · 2 minutes · one card may fill only some cells: write “not shown” when it does not · then the facts</p>
   <h2>Significance for whom, and for how long?</h2>
   <div class="split" style="--cols:1.5fr 1fr">
     <div class="stack">
@@ -1127,14 +1149,31 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
 </div>
 </section>
 
+<section class="slide" data-sec="2 · We do: the cards, the grid and the decree" data-title="We do: the significance grid, checked" data-kind="notes">
+<div class="wrap u7l15-dense">
+  <p class="eyebrow">2 · We do · 1 minute · check the facts in your grid · a fact from the card, not a verdict</p>
+  <h2>The grid’s facts, card by card</h2>
+  <div data-veil="Fill in your grid first — then show the facts">
+  <div class="tbl-scroll"><table class="tbl compact u7l15-g6 u7l15-keyt">
+    <tr><th>Card</th><th>For the dynasty</th><th>For later queens</th><th>For Greek women</th><th>How long</th></tr>
+    <tr class="reveal"><td>A · coin</td><td>Struck under Ptolemy II, with her name on it: the dynasty put her name on its gold</td><td>Not shown</td><td>A Greek legend naming a woman, ‘of Arsinoe Philadelphos’</td><td>Struck about 261–246 BCE, after she died (270 or 268 BCE)</td></tr>
+    <tr class="reveal"><td>B · vase</td><td>Her head on an object the Met dates 278–270 BCE, in her lifetime</td><td>Not shown</td><td>Not shown</td><td>In her own years</td></tr>
+    <tr class="reveal"><td>C · decree</td><td>King Ptolemy’s concern for Greek freedom “in accordance with the predilection … both of his ancestors and of his sister”</td><td>Pomeroy reports Macurdy’s remark that this was “the first time among the Macedonians that the political policy of a woman was recorded in a public document” (1984, p. 18)</td><td>Not shown: a queen, named by Athens</td><td>269/8 or 268/7 BCE; AIO: “we do not know if this mention of her is posthumous”</td></tr>
+    <tr class="reveal"><td>D · poem</td><td>A court poet’s song names “the daughter of Berenice, even Arsinoe”, as the festival’s giver</td><td>Not shown</td><td>The festival is watched by two Syracusan women living in Alexandria</td><td>About the 270s BCE, in her lifetime</td></tr>
+  </table></div>
+  </div>
+  <p class="small">A cell is a fact from a card, with “not shown” where the card is silent. <b>How significant she was, and for whom</b>, is for you to judge: it is your 8-mark answer.</p>
+</div>
+</section>
+
 <section class="slide" data-sec="2 · We do: the cards, the grid and the decree" data-title="We do: the decree debate and the historians" data-kind="notes">
 <div class="wrap u7l15-dense">
-  <p class="eyebrow">2 · We do · 4 minutes · does “of his sister” show her policy, or a queen’s prestige? · three historians’ views, attributed</p>
+  <p class="eyebrow">2 · We do · 4 minutes · does “of his sister” show her policy, or a queen’s prestige? · four historians’ views, attributed</p>
   <h2>A powerful queen, or a queen’s prestige?</h2>
   <div class="u7l15-hist">
     <div class="u7l15-hc">
-      <p class="who">H1 · Tarn (1913), with Macurdy (1932) and Pomeroy (1984)</p>
-      <p>Caneva (2013) says a picture of Arsinoe as a very powerful court schemer dominated much twentieth-century writing, and lists these three historians among its supporters.</p>
+      <p class="who">H1 · Tarn (1913) and Macurdy (1932), as Caneva reports them</p>
+      <p>Caneva (2013) says a picture of Arsinoe as a very powerful court schemer dominated much twentieth-century writing, and lists Tarn and Macurdy among its supporters.</p>
       <p class="short"><b>In short:</b> Tarn read her as promoting a plan to drive the Macedonian king Antigonos Gonatas from his throne. Their own pages were not seen: this is Caneva’s account.</p>
     </div>
     <div class="u7l15-hc">
@@ -1148,9 +1187,15 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
       <p class="ext">She sides more with Stanley Burstein’s sceptical view on the image of Arsinoë as a ‘tigress queen’, but warns against rewriting her as a “sort of royal housewife” (144).</p>
       <p class="short"><b>In short:</b> Bartels’s words about Carney; her own book was not seen.</p>
     </div>
+    <div class="u7l15-hc">
+      <p class="who">H4 · Sarah Pomeroy (1984), her own pages</p>
+      <p><i>Women in Hellenistic Egypt</i> (Schocken, 1984), pp. 17–19. Caneva lists her with the older picture; her own pages weigh both sides.</p>
+      <p class="ext">“On the score of strength of personality alone, Arsinoë appears to have had the advantage” (p. 17), but “The written evidence, in contrast, supports Burstein’s view” (p. 18); “Relying on Greek sources alone, it is impossible for a modern historian to evaluate the extent of Arsinoë’s influence …”, yet her Egyptian title of king “is likely to be an indication of Arsinoë’s special power” (p. 19).</p>
+      <p class="short"><b>In short:</b> her own words: unsure on the Greek evidence, but the Egyptian evidence leads her to “special power”.</p>
+    </div>
   </div>
-  <p class="qprompt">Pairs: using card C and the three views, argue one reading of “of his sister”, and say what would test it.</p>
-  <div class="note reveal" data-code="judgement" data-veil="Argue first — then show what to listen for"><div class="k">Listen for (note form, not an answer)</div>
+  <p class="qprompt">Pairs: using card C and the four views, argue one reading of “of his sister”, and say what would test it.</p>
+  <div class="note reveal u7l15-tight" data-code="judgement" data-veil="Argue first — then show what to listen for"><div class="k">Listen for (the success criteria, not an answer)</div>
     <ul class="body">
       <li>A <b>reading of the clause</b>: her own policy, or a courtesy to a king and his dynasty.</li>
       <li><b>Evidence for it</b>: the clause’s wording, the date (AIO: we do not know whether she was already dead), who wrote it and why.</li>
@@ -1259,7 +1304,7 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
         <p class="body">Read your answer through with a different-coloured pen. Circle your <b>degree word</b> in the first sentence and in the last: are they the same? Underline your <b>criterion</b> in both. Tick each point you can find, then add one missing point in the margin.</p></div>
       <p class="qprompt">Cold call: which degree word and criterion did you open with, and does your last sentence match them?</p>
     </div>
-    <div class="note reveal" data-code="judgement" data-veil="Check yours first — then show what a strong answer includes"><div class="k">A strong answer includes (note form, not a model)</div>
+    <div class="note reveal u7l15-tight" data-code="judgement" data-veil="Check yours first — then show what a strong answer includes"><div class="k">A strong answer includes (the success criteria)</div>
       <ul class="body">
         <li><b>A degree and a criterion</b> in the first sentence, not yes or no.</li>
         <li><b>Evidence for and against</b>, each piece with its date and maker, Greek and Egyptian evidence named as such.</li>
@@ -1268,6 +1313,9 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
         <li><b>The same degree and criterion</b> in the last sentence.</li>
       </ul></div>
   </div>
+  <div class="src reveal" data-veil="Read it after you write — then show a model on a different question"><div class="k">A model · written for this lesson · on a different woman (Aspasia, Lessons 10–11)</div>
+    <p class="body"><b>Assess the significance of Aspasia of Miletus. (8 marks)</b></p>
+    <p class="quote sm model" data-booklet="model">Judged by what the evidence shows she did, Aspasia was significant only to a limited extent. The nearest source to her lifetime, Aristophanes’s <i>Acharnians</i> (425 BCE), is a comedy that jokes about “the house of Aspasia”, which shows she was known, not what she did. Plutarch, writing about five centuries later, says only that “the woman had the reputation of associating with many Athenians as a teacher of rhetoric”, a reputation, not a fact. Wallace calls the picture of her as Pericles’s wise counsellor “a parody”, and Henry says “We can say remarkably little about Aspasia of Miletus”, as Wallace quotes her. Against this, Glenn argues that she belongs in the history of rhetoric, but that is a claim about her later place, not about her deeds. So, judged by what she did, her significance was only to a limited extent.</p></div>
 </div>
 </section>
 
@@ -1317,7 +1365,7 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U7 L15 · Arsinoe II</b></span><span>2 · The historians</span></div>
     <div class="row"><div class="cq">What are the two pictures of her power?</div>
-      <div class="nts reveal">older: a very powerful court figure (Caneva lists Tarn 1913, Macurdy 1932, Pomeroy 1984) <span class="sep">·</span> revisionist: Burstein 1982 reduces her role <span class="sep">·</span> Carney 2013 (via Bartels): closer to Burstein on the ‘tigress queen’, but warns against a “sort of royal housewife”</div></div>
+      <div class="nts reveal">older: a very powerful court figure (Caneva lists Tarn 1913, Macurdy 1932) <span class="sep">·</span> Pomeroy 1984, pp. 18–19: the Greek written evidence supports Burstein, but her Egyptian title suggests “special power” <span class="sep">·</span> revisionist: Burstein 1982 reduces her role <span class="sep">·</span> Carney 2013 (via Bartels): closer to Burstein on the ‘tigress queen’, but warns against a “sort of royal housewife”</div></div>
     <div class="row"><div class="cq">What does “of his sister” allow?</div>
       <div class="nts reveal">her policy, or a courtesy tied to her cult <span class="sep">·</span> an Athenian decree, 269/8 or 268/7 BCE <span class="sep">·</span> AIO: we do not know whether she was already dead</div></div>
     <div class="row"><div class="cq">Why is the evidence so hard to use?</div>
@@ -1403,7 +1451,7 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
       <div class="src"><div class="k">Source · Jens Bartels on Carney’s biography</div>
         <p class="quote sm">From then onward we possess ample evidence for Arsinoë, but it only concerns royal self-representation and sometimes the reactions of people under Ptolemaic rule.</p>
         <p class="prov">Jens Bartels, review of Elizabeth Donnelly Carney, <i>Arsinoë of Egypt and Macedon: A Royal Life</i> (Oxford University Press, 2013), <i>Bryn Mawr Classical Review</i> 2013.09.54 · “then” = her marriage to Ptolemy II, around 276/275 BCE · his words; Carney’s book was not seen</p></div>
-      <div class="note reveal u7l15-tight" data-code="judgement" data-veil="Write first — then show what a strong answer includes"><div class="k">A strong answer includes (note form, not a model)</div>
+      <div class="note reveal u7l15-tight" data-code="judgement" data-veil="Write first — then show what a strong answer includes"><div class="k">A strong answer includes (the success criteria)</div>
         <ul class="body">
           <li>The <b>older picture</b> and the <b>newer one</b>, each attributed and through whom you know it.</li>
           <li>A <b>change in the question</b>: from how powerful she was to what the evidence can show.</li>
@@ -1433,6 +1481,42 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
     <li>Name two parts of her cult, and say which evidence is Egyptian.
       <span class="sol reveal">The Sibling Gods with Ptolemy II; her own cult, probably begun after her death, with a kanephoros named in dates (Greek, 221–220 BCE). The stelae of Mendes and Sais and the Egyptian-style statue are Egyptian evidence.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: why Arsinoe II was remembered" data-kind="practice">
+<div class="wrap prac u7l15-dense">
+  <p class="eyebrow">Life Skills · AH-LS-06 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: why Arsinoe II was remembered</h2>
+  <div class="split" style="--cols:1fr 1.1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body">
+          <li>Look at the two pictures and read the two cards.</li>
+          <li>Say <b>why Arsinoe II was remembered</b>.</li>
+          <li>Use the words <b>queen</b> and <b>goddess</b>.</li>
+        </ol>
+        <p class="small">You can say it, type it, or tell a helper who writes it down.</p></div>
+      <div class="u7l15-ls2">
+        <figure class="u7l15-lsp"><img src="images/u7l15-gold-octadrachm-veiled-head.jpg" alt="A gold coin showing the veiled head of a woman wearing a diadem, in profile" loading="lazy"><figcaption><b>A</b> · a gold coin, after her death</figcaption></figure>
+        <figure class="u7l15-lsp"><img src="images/u7l15-faience-vase-fragment-arsinoe-ii.jpg" alt="A small blue-green fragment of a vase with a woman’s head in profile" loading="lazy"><figcaption><b>B</b> · a vase piece, in her lifetime</figcaption></figure>
+      </div>
+      <p class="small credline">Images: The Met (CC0 1.0) · The Met (CC0 1.0). Full details on the last slide.</p>
+      <div class="card quiet sm"><div class="k">Word bank and starters</div>
+        <div class="u7l15-bank"><span>queen</span><span>goddess</span><span>coin</span><span>remembered</span></div>
+        <p class="body"><span class="nq">“Arsinoe II was remembered because …”</span></p></div>
+    </div>
+    <div class="stack">
+      <div class="card quiet"><div class="k">Card 1 · the pictures</div>
+        <p class="body"><b>Plain English (a paraphrase):</b> a gold coin was made after she died, with her head and name on it. A small vase piece was made while she was alive, with her head on it. The Met museum gives both dates.</p></div>
+      <div class="src"><div class="k">Card 2 · a date in a legal paper, 221–220 BCE</div>
+        <p class="body"><b>Plain English (a paraphrase):</b> about fifty years after she died, a loan in Egypt was dated by the woman who carried the basket for her cult.</p>
+        <p class="quote sm">the kanephoros of Arsinoe Philadelphus being Aristomache daughter of Ptolemaeus</p>
+        <p class="prov">Select Papyri I 65, trans. A. S. Hunt and C. C. Edgar (Loeb, 1932) · a kanephoros = a basket-bearer</p></div>
+      <div class="note reveal" data-code="judgement" data-veil="Try it first — then show a sample answer"><div class="k">Check</div>
+        <p class="body"><b>A sample answer:</b> Arsinoe II was remembered as a queen and as a goddess, because her cult went on for about fifty years after she died, and a coin was made with her name on it.</p></div>
+    </div>
+  </div>
 </div>
 </section>
 

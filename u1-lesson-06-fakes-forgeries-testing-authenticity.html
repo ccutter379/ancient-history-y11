@@ -772,6 +772,35 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
   html:not(.read) .u1l06-tight .note{padding:.35em .8em;}
   html:not(.read) .u1l06-tight .note .body{font-size:calc(var(--fs-body)*.7); line-height:1.3;}
 }
+
+/* ---- Coverage fix (29 November 2026): inline citations, the restored-objects note and the Life Skills slide */
+.u1l06-from{font-family:var(--ui); font-size:.82em; color:var(--slate); font-style:normal; font-weight:400;}
+.u1l06-lscards{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(8px,1vw,14px);}
+.u1l06-lscard{position:relative; margin:0; background:var(--surface); border:1px solid var(--rule); border-radius:10px; overflow:hidden;
+  display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); align-items:stretch;}
+.u1l06-lscard img{display:block; width:100%; height:100%; min-height:9vh; max-height:19vh; object-fit:cover; background:var(--surface-2);}
+.u1l06-lscard .l{position:absolute; top:6px; left:6px; width:1.6em; height:1.6em; border-radius:50%; background:var(--solid); color:#fff;
+  display:grid; place-items:center; font-weight:700; font-size:.9em;}
+.u1l06-lscard figcaption{padding:.5em .7em; font-size:calc(var(--fs-body)*.82); line-height:1.35;}
+.u1l06-lscard figcaption b{display:block; color:var(--deep); font-size:1.08em;}
+.u1l06-lstxt{display:flex; align-items:center; justify-content:center; background:var(--tint); padding:.5em .5em .5em 2.2em; min-height:9vh;
+  font-family:var(--disp); font-weight:700; font-size:calc(var(--fs-body)*.95); color:var(--deep); text-align:center;}
+@media (max-width:900px){
+  .u1l06-lscards{grid-template-columns:1fr;}
+  .u1l06-lscard{grid-template-columns:1fr;}
+  .u1l06-lscard img{max-height:none; aspect-ratio:4/3;}
+}
+@media (max-height:820px){
+  html:not(.read) .u1l06-ls .u1l06-lscard figcaption{font-size:calc(var(--fs-body)*.62); padding:.35em .55em;}
+  html:not(.read) .u1l06-ls .u1l06-lscard img{max-height:14vh;}
+  html:not(.read) .u1l06-ls .u1l06-lstxt{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u1l06-ls .bank span{font-size:calc(var(--fs-body)*.64);}
+  html:not(.read) .u1l06-ls .tbl.compact{font-size:calc(var(--fs-body)*.62);}
+}
+@media (max-height:820px){
+  html:not(.read) .u1l06-dense .u1l06-restored .body{font-size:calc(var(--fs-body)*.66); line-height:1.3;}
+  html:not(.read) .u1l06-dense .u1l06-restored{margin-top:-.2em;}
+}
 </style>
 </head>
 <body>
@@ -848,7 +877,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
       </ul>
     </div>
   </div>
-  <p class="small u1l06-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u1l06-syl"><b>Syllabus outcomes:</b> AH-11-02 proposes ideas about the varying causes and effects of events and developments · AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -908,6 +937,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
   <p class="eyebrow">1 · Why fakes matter · I do — re-teach · 2 minutes · last lesson’s weakest review question</p>
   <h2>Re-teach: the review question most of us missed</h2>
   <p class="cue">Answer it from memory first. Then press on to the item your class found hardest: each one links to today.</p>
+  <p class="small"><i>Example feedback: your teacher will update this after marking.</i></p>
   <div class="u1l06-reteach veil-parts" data-veil="Try them from memory first — then show the re-teach notes">
     <div class="u1l06-rt"><span class="k">Source types</span><span class="q">Name a type of source, with an example.</span>
       <span class="a vp reveal">Texts, inscriptions, petroglyphs, iconography, artefacts, sites, human remains. An inscription: the Rosetta Stone. <span class="lk"><b>Today:</b> a forger can fake any of them.</span></span></div>
@@ -948,6 +978,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
         <li class="reveal"><span class="num">5</span><span class="t">Provenance research</span><span class="d">Trace its ownership back to a findspot. Limit: documents can be forged too.</span></li>
       </ol>
       <p class="cue reveal" data-veil="Show the answer: which test would miss it?">Which test would miss a fake made from genuinely old material? Scientific dating: the material really is old. Tool marks, provenance research and the find’s context (where and how it was found) could catch it.</p>
+      <div class="note reveal u1l06-restored" data-code="analysis"><div class="k">Is a restored object authentic?</div><p class="body"><b>Genuine does not mean untouched.</b> Ask which parts are ancient and which were added. <b>The ‘Standard of Ur’:</b> its panels came from a royal tomb at Ur, but the wooden mount they are fixed on today rests on Woolley’s suggestion, and “the arrangement of the inlays on the end panels is speculative”. <span class="u1l06-from">(British Museum, 1928,1010.3)</span></p></div>
     </div>
   </div>
 </div>
@@ -968,7 +999,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
       </ul>
       <p class="qprompt">Why did it fool experts for about 40 years?</p>
       <div class="note reveal" data-code="analysis" data-veil="Think first — then show four reasons"><div class="k">Four reasons</div>
-        <p class="body"><b>It matched what they expected:</b> a big brain with an ape-like jaw. <b>National pride:</b> “British scientists were desperate to prove that Britain had also played its part in the story of human evolution.” <b>Expert authority:</b> the museum’s own Keeper of Geology backed it. <b>Few could check:</b> “very few scientists were given the opportunity to study the original specimens”: most worked from casts, so few could examine the real teeth, and the fluorine test was not improved and widely used until the 1940s.</p></div>
+        <p class="body"><b>It matched what they expected:</b> a big brain with an ape-like jaw. <b>National pride:</b> “British scientists were desperate to prove that Britain had also played its part in the story of human evolution.” <span class="u1l06-from">(Geological Society of London, “Discussion on the Piltdown Skull, 1915”)</span> <b>Expert authority:</b> the museum’s own Keeper of Geology backed it. <b>Few could check:</b> “very few scientists were given the opportunity to study the original specimens” <span class="u1l06-from">(Natural History Museum, news report, 10 August 2016)</span>: most worked from casts, so few could examine the real teeth, and the fluorine test was not improved and widely used until the 1940s.</p></div>
     </div>
   </div>
 </div>
@@ -989,7 +1020,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
     <p class="u1l06-quote reveal">“The forgery of Piltdown man fooled many palaeoanthropologists for 40 years …” <span class="prov">I. De Groote et al., <i>Royal Society Open Science</i>, 2016 · palaeoanthropologists = scientists who study human origins</span></p>
     <div class="stack">
       <p class="qprompt reveal">How certain is the verdict? Which part is still uncertain?</p>
-      <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Certain that it is a forgery: several independent tests agree. Less certain who did it and why: most likely Dawson, but the Museum’s Chris Stringer says “we still don't know for sure what Dawson's motivation was”.</p></div>
+      <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Certain that it is a forgery: several independent tests agree. Less certain who did it and why: most likely Dawson, but the Museum’s Chris Stringer says “we still don't know for sure what Dawson's motivation was” <span class="u1l06-from">(Natural History Museum, news report, 10 August 2016)</span>.</p></div>
     </div>
   </div>
 </div>
@@ -1015,13 +1046,13 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="2 · Authentication lab" data-title="Authentication lab: how it works" data-kind="notes">
 <div class="wrap u1l06-dense">
-  <p class="eyebrow">2 · Authentication lab · We do — case-card jigsaw · 25 minutes · press K for the timer</p>
+  <p class="eyebrow">2 · Authentication lab · We do — case-card jigsaw · 20 minutes · press K for the timer</p>
   <h2>Authentication lab: four cases, one grid</h2>
   <div class="split" style="--cols:.8fr 1.4fr">
     <div class="stack">
       <ol class="keylist u1l06-steps">
-        <li><span class="num">1</span><span class="t">Expert groups · 10 min</span><span class="d">Read your case card aloud. Fill in your row of the grid. Decide: how certain is the verdict, and why?</span></li>
-        <li><span class="num">2</span><span class="t">Home groups · 12 min</span><span class="d">One expert from each case. Teach your case; everyone fills in all four rows.</span></li>
+        <li><span class="num">1</span><span class="t">Expert groups · 8 min</span><span class="d">Read your case card aloud. Fill in your row of the grid. Decide: how certain is the verdict, and why?</span></li>
+        <li><span class="num">2</span><span class="t">Home groups · 8 min</span><span class="d">One expert from each case. Teach your case; everyone fills in all four rows.</span></li>
         <li><span class="num">3</span><span class="t">Whole class · 3 min</span><span class="d">Which verdict is least certain, and why?</span></li>
       </ol>
       <div class="card quiet sm"><div class="k">Support</div><p class="body">The highlighted sentences on your card are the key ones. Your grid already has the Claim column filled in.</p></div>
@@ -1084,12 +1115,12 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
   <h2><span class="u1l06-cardtag">C</span>The ‘Gospel of Jesus’s Wife’ papyrus</h2>
   <div class="u1l06-cols">
     <div class="u1l06-case">
-      <div class="u1l06-blk"><span class="u1l06-lab">The claim</span><p>On 18 September 2012, at a conference of Coptic scholars in Rome, the Harvard historian Karen L. King announced <b>a scrap of papyrus, about 4 × 8 cm, written in Coptic</b> (the form of the Egyptian language used by Egypt’s Christians). One line reads “Jesus said to them, my wife”. King gave it its name as a label; she stressed it did not show that the historical Jesus was married.</p></div>
-      <div class="u1l06-blk"><span class="u1l06-lab">The first tests (2014)</span><p><b>Radiocarbon dating placed the papyrus between 659 and 859 CE</b>; tests on the ink matched ancient carbon inks. Harvard reported: “None of the testing has produced any evidence that the fragment is a modern fabrication or forgery.”</p></div>
+      <div class="u1l06-blk"><span class="u1l06-lab">The claim</span><p>On 18 September 2012, at a conference of Coptic scholars in Rome, the Harvard historian Karen L. King announced <b>a scrap of papyrus, about 4 × 8 cm, written in Coptic</b> (the form of the Egyptian language used by Egypt’s Christians). One line reads “Jesus said to them, my wife” <span class="u1l06-from">(Harvard Gazette, 2014)</span>. King gave it its name as a label; she stressed it did not show that the historical Jesus was married.</p></div>
+      <div class="u1l06-blk"><span class="u1l06-lab">The first tests (2014)</span><p><b>Radiocarbon dating placed the papyrus between 659 and 859 CE</b>; tests on the ink matched ancient carbon inks. Harvard reported: “None of the testing has produced any evidence that the fragment is a modern fabrication or forgery.” <span class="u1l06-from">(Harvard Gazette, 10 April 2014)</span></p></div>
     </div>
     <div class="u1l06-case">
-      <div class="u1l06-blk"><span class="u1l06-lab">The doubts</span><p>Critics pointed to errors in its Coptic grammar. <b>Its words look like a patchwork of phrases from the Gospel of Thomas</b>, apparently copied from a 2002 PDF edition, <b>including a typing error in that edition</b>. A Gospel of John fragment from the same owner, in the same hand and ink, was “clearly copied from Herbert Thompson's 1924 publication”.</p></div>
-      <div class="u1l06-blk"><span class="u1l06-lab">Provenance</span><p>In 2016 the journalist Ariel Sabar investigated where the papyrus had come from and who owned it. After reading his report, <b>King said: “It tips the balance towards forgery.”</b> Sabar later told the story in his book <i>Veritas</i> (2020).</p></div>
+      <div class="u1l06-blk"><span class="u1l06-lab">The doubts</span><p>Critics pointed to errors in its Coptic grammar. <b>Its words look like a patchwork of phrases from the Gospel of Thomas</b>, apparently copied from a 2002 PDF edition, <b>including a typing error in that edition</b>. A Gospel of John fragment from the same owner, in the same hand and ink, was “clearly copied from Herbert Thompson's 1924 publication”. <span class="u1l06-from">(Christian Askeland, <i>New Testament Studies</i> 61.3, 2015)</span></p></div>
+      <div class="u1l06-blk"><span class="u1l06-lab">Provenance</span><p>In 2016 the journalist Ariel Sabar investigated where the papyrus had come from and who owned it. After reading his report, <b>King said: “It tips the balance towards forgery.”</b> <span class="u1l06-from">(Ariel Sabar, <i>The Atlantic</i>, 2016)</span> Sabar later told the story in his book <i>Veritas</i> (2020).</p></div>
       <div class="u1l06-blk"><span class="u1l06-lab">Think</span><p>The science dated the papyrus. <b>Did it date the writing?</b></p></div>
     </div>
   </div>
@@ -1103,12 +1134,12 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
   <div class="u1l06-cols">
     <div class="u1l06-case">
       <div class="u1l06-blk"><span class="u1l06-lab">The claim</span><p>A secluded valley at Llygadwy, Powys, with <b>a natural spring full of finds</b> (hundreds of Roman coins, jewellery, statuettes, carved stone heads), a standing stone, a ‘Neolithic tomb’, a ‘Norman tower’ and a ‘chapel’: all on one landowner’s property. Time Team came to test it.</p></div>
-      <div class="u1l06-blk"><span class="u1l06-lab">The doubts</span><p>Local archaeologists were so doubtful that none would appear on the programme. A Neolithic expert: “It looks right, but the fact that a monument this big has seemingly gone unrecorded I find puzzling.”</p></div>
-      <div class="u1l06-blk"><span class="u1l06-lab">The verdict</span><p><b>A ‘salted’ site</b>, Time Team concluded, faked in two periods: <b>a folly tower of the 1800s</b>, when, the programme suggests, a local rector had a hand in placing many of the finds; and <b>a fake ‘tomb’, standing stone, sword and some finds, put there after 1992</b>. The presenter suggested the finds must have come from other sites: “Now they can tell us nothing.”</p></div>
+      <div class="u1l06-blk"><span class="u1l06-lab">The doubts</span><p>Local archaeologists were so doubtful that none would appear on the programme. The Neolithic expert Jodie Lewis: “It looks right, but the fact that a monument this big has seemingly gone unrecorded I find puzzling.” <span class="u1l06-from">(Channel 4, <i>Time Team</i>, programme page, 2001)</span></p></div>
+      <div class="u1l06-blk"><span class="u1l06-lab">The verdict</span><p><b>A ‘salted’ site</b>, Time Team concluded, faked in two periods: <b>a folly tower of the 1800s</b>, when, the programme suggests, a local rector had a hand in placing many of the finds; and <b>a fake ‘tomb’, standing stone, sword and some finds, put there after 1992</b>. The presenter, Tony Robinson, suggested the finds must have come from other sites: “Now they can tell us nothing.” <span class="u1l06-from">(Channel 4, <i>Time Team</i>, 2001)</span></p></div>
     </div>
     <div class="u1l06-case">
       <div class="u1l06-blk"><span class="u1l06-lab">The tests</span><p><b>Excavation:</b> the ‘tomb’ stones were set far too shallow, with modern china and clay pipe in a stone hole. <b>Comparison:</b> the Roman coins were almost all from about 300 CE onwards; at other sacred springs they are mostly 1st and 2nd century. <b>Patina:</b> finds were stained different colours, as if from different soils, and a statuette’s symbol was cut through its old green patina. <b>Maps and building:</b> the ‘tower’ had 19th-century mortar, coal and iron slag in its foundations, a fireplace never used, and was not on the 1844 tithe map: a Victorian folly. <b>Stratigraphy:</b> a genuine Iron Age sword lay on top of barbed wire less than 20 years old, <b>so it must have been buried after the wire</b>, within the last 20 years. Time Team concluded it went in after service cables were laid nearby in 1992.</p></div>
-      <div class="u1l06-blk"><span class="u1l06-lab">The lesson</span><p>Mick Aston: two key ideas, <b>stratigraphy and context</b>. “If they're not in the right context, they can't tell us about the people living on that site.”</p></div>
+      <div class="u1l06-blk"><span class="u1l06-lab">The lesson</span><p>The archaeologist Mick Aston: two key ideas, <b>stratigraphy and context</b>. “If they're not in the right context, they can't tell us about the people living on that site.” <span class="u1l06-from">(Channel 4, <i>Time Team</i>, programme page, 2001)</span></p></div>
     </div>
   </div>
 </div>
@@ -1116,7 +1147,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="2 · Authentication lab" data-title="Home groups: the completed grid" data-kind="notes">
 <div class="wrap u1l06-dense">
-  <p class="eyebrow">2 · Authentication lab · We do — home groups · 10 minutes · each expert teaches their case</p>
+  <p class="eyebrow">2 · Authentication lab · We do — home groups · 8 minutes · each expert teaches their case</p>
   <h2>Home groups: complete the grid for all four cases</h2>
   <div class="tbl-scroll" data-veil="Share first — then show one completed grid"><table class="tbl compact u1l06-grid">
     <tr><th>Case</th><th>Claim</th><th>Who doubted it, and why?</th><th>Methods used</th><th>Verdict</th><th>How certain?</th></tr>
@@ -1126,6 +1157,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
     <tr class="reveal"><td>D · Llygadwy</td><td>an ancient sacred spring with prehistoric and Norman monuments</td><td>local archaeologists; Time Team’s experts</td><td>excavation and stratigraphy · comparison with other springs · patina · maps · barbed wire under 20 years old</td><td>salted (Time Team): a 19th-century folly tower, plus a fake tomb, standing stone and finds planted, some after 1992</td><td>certain it was faked; less certain who did it, when and why</td></tr>
   </table></div>
   <p class="cue reveal">Check your row: does your “How certain?” column give a reason?</p>
+  <p class="small">Quotations in the grid: Getty Research Institute, CONA record 700006605 (“about 530 BCE or modern forgery”); Karen King in Ariel Sabar, <i>The Atlantic</i>, 2016 (“tips the balance towards forgery”).</p>
 </div>
 </section>
 
@@ -1136,7 +1168,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
   <div class="split" style="--cols:1.25fr .75fr">
     <div class="stack">
       <p class="qprompt">Choose one case. Give the evidence on both sides, and say why the experts cannot settle it.</p>
-      <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><div class="k">A model answer</div><p class="body">The Getty kouros. The museum that owns it still dates it “about 530 BCE or modern forgery”. Against it: its provenance letters were forged, a similar fake torso exists, and its surface test can be faked. For it: no test has proved it modern, and its odd features “may be due more to our limited knowledge of Greek sculpture in this period”. Forged papers prove the provenance false, not the statue.</p></div>
+      <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><div class="k">A model answer</div><p class="body">The Getty kouros. The museum that owns it still dates it “about 530 BCE or modern forgery”. Against it: its provenance letters were forged, a similar fake torso exists, and its surface test can be faked. For it: no test has proved it modern, and its odd features “may be due more to our limited knowledge of Greek sculpture in this period” (J. Paul Getty Museum, object description). Forged papers prove the provenance false, not the statue.</p></div>
       <div class="note reveal" data-code="evidence" data-veil="Then show the most certain verdict"><div class="k">The most certain verdict?</div><p class="body">Llygadwy: the site was faked. Its sword lay on top of modern barbed wire, so it was buried after the wire was put there (a terminus post quem); Time Team concluded after 1992. Authentication can be close to certain, but some cases stay contested.</p></div>
     </div>
     <div class="u1l06-tallfig"><figure class="figure contain"><img src="images/u1l06-getty-kouros.jpg" alt="The Getty kouros: a marble statue of a standing youth, just over 2 metres tall, bought by the J. Paul Getty Museum in 1985 and dated by the Museum about 530 BCE or modern forgery (85.AA.40)" loading="lazy"><figcaption>The Getty kouros: a marble statue of a standing youth, just over 2 metres tall, bought by the J. Paul Getty Museum in 1985 and dated by the Museum about 530 BCE or modern forgery (85.AA.40) — <span class="cr">Photo: J. Paul Getty Museum · CC0 1.0</span></figcaption></figure></div>
@@ -1215,7 +1247,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="3 · You do: short answer" data-title="You do: the short answer">
 <div class="wrap u1l06-dense u1l06-tight">
-  <p class="eyebrow">3 · You do · 13 minutes · press K for the timer · write in full sentences</p>
+  <p class="eyebrow">3 · You do · 15 minutes · press K for the timer · write in full sentences</p>
   <h2>Short answer: how do historians test authenticity?</h2>
   <div class="split" style="--cols:1fr 1.1fr">
     <div class="stack">
@@ -1317,6 +1349,8 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
       <span class="sol no reveal">False <span class="why">— it lay on modern barbed wire, so it was buried recently: out of context.</span></span></li>
     <li><span class="n">6</span><span>Provenance means where an object was found and its history of ownership since.</span>
       <span class="sol reveal">True <span class="why">— without it, an object loses its context and may be a fake.</span></span></li>
+    <li><span class="n">7</span><span>A restored object cannot be authentic.</span>
+      <span class="sol no reveal">False <span class="why">— it can be genuine and still hold modern work: the ‘Standard of Ur’ panels are ancient, but the mount they are fixed on today is a restoration.</span></span></li>
   </ol>
 </div>
 </section>
@@ -1367,6 +1401,42 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: real, fake or not sure?" data-kind="practice">
+<div class="wrap u1l06-dense u1l06-ls">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: real, fake or not sure?</h2>
+  <div class="split" style="--cols:.8fr 1.4fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body">
+          <li>Look at the four cards.</li>
+          <li>Put each card in a pile: <b>real</b> · <b>fake</b> · <b>not sure</b>.</li>
+          <li>Say one reason for each card. Use the word bank.</li></ol></div>
+      <div class="bank" aria-label="Word bank"><span>forgery</span><span>authentic</span><span>tool marks</span><span>modern solder</span><span>experts disagree</span></div>
+      <div class="card quiet sm"><div class="k">Sentence starters</div>
+        <p class="body"><span class="nq">This one is a forgery because …</span><br><span class="nq">This one is authentic, but …</span></p></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack">
+    <div class="u1l06-lscards">
+      <figure class="u1l06-lscard"><span class="l">A</span><img src="images/u1l06-tiara-of-saitaphernes.jpg" alt="A gold crown with bands of small figures"><figcaption><b>A gold tiara</b>Bought by the Louvre in 1896. Experts found modern tool marks and hidden modern solder.</figcaption></figure>
+      <figure class="u1l06-lscard"><span class="l">B</span><img src="images/standard-of-ur-war-side.jpg" alt="A panel inlaid with rows of small figures"><figcaption><b>The ‘Standard of Ur’</b>Found in a royal tomb at Ur. The wooden mount it is fixed on today is new.</figcaption></figure>
+      <figure class="u1l06-lscard"><span class="l">C</span><img src="images/u1l06-getty-kouros.jpg" alt="A marble statue of a standing young man"><figcaption><b>A marble statue</b>The museum’s record says “about 530 BCE or modern forgery”. <span class="u1l06-mini">Plain English (paraphrase): the museum cannot say whether it is old or new. Quotation: Getty Research Institute, CONA 700006605.</span></figcaption></figure>
+      <figure class="u1l06-lscard"><span class="l">D</span><div class="u1l06-lstxt">Piltdown Man</div><figcaption><b>A skull and jaw</b>Scratches under the microscope showed the teeth had been filed. The jaw came from an ape.</figcaption></figure>
+    </div>
+    <p class="small credline">Images: Munro 1906 (Public domain) · BabelStone (CC BY-SA 3.0) · Getty Museum (CC0 1.0). Full details on the last slide.</p>
+  <div class="tbl-scroll" data-veil="Sort first — then show the check"><table class="tbl compact">
+    <tr><th>Card</th><th>Pile</th><th>A sample reason</th></tr>
+    <tr class="reveal"><td>A · tiara</td><td>fake</td><td>It is a forgery: the experts found modern tool marks and modern solder.</td></tr>
+    <tr class="reveal"><td>B · ‘Standard of Ur’</td><td>real</td><td>It is authentic: the panels were found in a tomb. The mount is new.</td></tr>
+    <tr class="reveal"><td>C · marble statue</td><td>not sure</td><td>Experts disagree, so the museum does not say if it is old or new.</td></tr>
+    <tr class="reveal"><td>D · Piltdown Man</td><td>fake</td><td>It is a forgery: the teeth had been filed (tool marks), and the jaw was an ape’s.</td></tr>
+  </table></div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u1l06-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1378,6 +1448,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
       <p class="small">Kouros: J. Paul Getty Museum, <a href="https://www.getty.edu/art/collection/object/103VNP">object record 85.AA.40</a> (metadata CC0; description text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>); Getty Research Institute, <a href="https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700006605">CONA record 700006605</a>; N. Brodie, <a href="https://traffickingculture.org/encyclopedia/case-studies/getty-kouros/">“Getty Kouros”</a>, Trafficking Culture (2012).</p>
       <p class="small">Papyrus: J. Beasley, <a href="https://news.harvard.edu/gazette/story/2014/04/papyrus-fragment-put-to-test/">“Papyrus fragment put to test”</a>, <i>Harvard Gazette</i>, 10 April 2014; A. Sabar, <i>The Atlantic</i>, 16 June 2016, <a href="https://historynewsnetwork.org/article/163131">excerpt on History News Network</a>; A. Bernhard and C. Askeland, <i>New Testament Studies</i> 61.3 (2015), abstracts at <a href="https://www.cambridge.org/core/journals/new-testament-studies/article/abs/gospel-of-jesus-wife-textual-evidence-of-modern-forgery/37179F1DF24076249C570DD1F4D897BE">Cambridge Core</a>; further reading: A. Sabar, <i>Veritas</i> (Doubleday, 2020).</p>
       <p class="small">Llygadwy: Channel 4, <i>Time Team</i>, <i>A Celtic Spring</i>, Llygadwy (first shown 21 January 2001), <a href="https://web.archive.org/web/20110227044755/http://www.channel4.com/history/microsites/T/timeteam/archive/2001llyg.html">programme web page</a> (Internet Archive copy).</p>
+      <p class="small">Restored objects: British Museum, <a href="https://artsandculture.google.com/asset/the-standard-of-ur/7gGnYlXZRuvAAA">“The Standard of Ur” (1928,1010.3)</a>, object description on Google Arts &amp; Culture.</p>
       <p class="small">Quotations are short extracts for teaching, credited here; the model answers, the completed grid and the summary were written for this lesson.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus and program</div>

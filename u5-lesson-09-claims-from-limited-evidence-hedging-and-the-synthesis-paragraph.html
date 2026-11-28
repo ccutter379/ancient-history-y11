@@ -737,6 +737,32 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u5l09-dense .u5l09-lab li{font-size:calc(var(--fs-body)*.74);}
   html:not(.read) .u5l09-dense .u5l09-citeas{font-size:calc(var(--fs-body)*.7);}
 }
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l09-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l09-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l09-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l09-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l09-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+.u5l09-lsfigs .figure figcaption .cr{white-space:normal;}
+@media (max-width:900px){ .u5l09-lsfigs{grid-template-columns:1fr;} .u5l09-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l09-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l09-ls .u5l09-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l09-ls .u5l09-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l09-ls .u5l09-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+/* ---- coverage fix 29 Nov 2026: Life Skills cards */
+.u5l09-lscards{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:0; padding:0; list-style:none;}
+.u5l09-lscards li{border:2px solid var(--deep); border-radius:10px; padding:.5em .7em; background:var(--surface); font-size:calc(var(--fs-body)*.95); line-height:1.3;}
+.u5l09-lscards li b{display:block; color:var(--deep); font-size:.8em; letter-spacing:.05em; text-transform:uppercase; margin-bottom:.15em;}
+@media (max-width:900px){ .u5l09-lscards{grid-template-columns:1fr;} }
+@media (max-height:820px){ html:not(.read) .u5l09-lscards li{font-size:calc(var(--fs-body)*.74); padding:.35em .55em;} }
+
+.u5l09-lsfigs{grid-template-columns:minmax(0,1fr);}
 </style>
 </head>
 <body>
@@ -817,7 +843,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
     </div>
   </div>
-  <p class="small u5l09-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u5l09-syl"><b>Syllabus outcomes:</b> AH-11-02 proposes ideas about the varying causes and effects of events and developments · AH-11-04 accounts for the different perspectives of individuals and groups in their historical context · AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -950,7 +976,7 @@ html:not(.read) .read-only{display:none !important;}
       <li class="vp reveal"><span><b>Judge:</b> answers the sub-question with a degree (largely, partly) and one hedge.</span></li>
       <li class="vp reveal"><span><b>Evidence:</b> two or more sources, each named, attributed with an accurate verb and cited (author–date).</span></li>
       <li class="vp reveal"><span><b>Analyse:</b> says what the sources show together, with a precise verb (<i>suggests</i>, <i>indicates</i>), never <i>proves</i>.</span></li>
-      <li class="vp reveal"><span><b>Evaluate:</b> names what the evidence cannot show (a gap, a later date, one team, sources that are not independent).</span></li>
+      <li class="vp reveal"><span><b>Evaluate:</b> names what the evidence cannot show (a gap, a later date, one team, sources that are not independent), and weighs any historian’s view you cite against the evidence.</span></li>
       <li class="vp reveal"><span><b>Resolve:</b> a refined judgement at the same degree, with no new evidence.</span></li>
       <li class="vp reveal"><span><b>Own words:</b> paraphrase, not patchwriting; present tense for what sources say, past tense for what happened.</span></li>
     </ol>
@@ -1220,6 +1246,22 @@ html:not(.read) .read-only{display:none !important;}
     <li>What does ‘on present evidence’ tell the reader, and what does it not do?
       <span class="sol reveal">That the claim rests on the sources so far and could change with new evidence. It does not replace the hedge: the claim still needs one.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: finish a sentence about two sources" data-kind="practice">
+<div class="wrap u5l09-ls u5l09-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: finish a sentence about two sources</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Read the two source cards.</li><li>Finish the sentence: <span class="nq">‘I think … because the sources show …’</span></li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l09-lsbank"><span>evidence</span><span>probably</span><span>sources</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">I think … because the sources show …</li><li class="nq">This is only probably true, because …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l09-lsfigs"><ol class="u5l09-lscards"><li><b>Source 1 · Herodotus (in plain English)</b>Writing about 430 BCE, he says the workers worked in gangs of a hundred thousand men, each gang for three months.</li><li><b>Source 2 · AERA (in plain English)</b>A research team that has dug at Giza since 1988. It says the crown built a town there with bakeries and kitchens.</li></ol></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">I think the crown probably organised the workers, because the sources show gangs that each worked for three months, and a town with bakeries and kitchens. <span class="small">(Any sentence that finishes <i>I think … because the sources show …</i> with a claim that the two cards support, and uses two of the words, is a good answer. A careful claim says <i>probably</i> or <i>may</i>, because two sources do not prove it.)</span></p></div></div>
+  </div>
 </div>
 </section>
 

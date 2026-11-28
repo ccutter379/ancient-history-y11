@@ -796,6 +796,33 @@ html:not(.read) .read-only{display:none !important;}
 /* the last slide is short: give it room so a link to the slide before it can scroll to the top (Read mode) */
 html.read .u5l13-credits{min-height:75vh;}
 
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l13-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l13-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l13-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l13-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l13-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+.u5l13-lsfigs .figure figcaption .cr{white-space:normal;}
+@media (max-width:900px){ .u5l13-lsfigs{grid-template-columns:1fr;} .u5l13-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l13-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l13-ls .u5l13-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l13-ls .u5l13-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l13-ls .u5l13-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+/* ---- coverage fix 29 Nov 2026: example label */
+.u5l13-exlabel{margin:.1em 0 .3em; color:var(--slate); font-style:italic;}
+.u5l13-lsfigs{display:none;}
+.u5l13-exlabel{font-size:.8em;}
+@media (max-height:820px){
+  html:not(.read) .u5l13-dense .u5l13-exlabel{margin:0 0 .1em; font-size:calc(var(--fs-body)*.62);}
+  html:not(.read) .u5l13-dense .u5l13-chk td{padding:.22em .6em;}
+  html:not(.read) .u5l13-dense .u5l13-chk{font-size:calc(var(--fs-body)*.64);}
+}
+
 /* the same dark rules for a dark device (added by build_lesson.device_dark_twins) */
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .u5l13-pt{color:var(--ground);}
@@ -938,6 +965,7 @@ html.read .u5l13-credits{min-height:75vh;}
 <div class="wrap u5l13-dense">
   <p class="eyebrow">1 · Whole-class feedback · 2 minutes · the three most common strengths</p>
   <h2>What worked in the section drafts</h2>
+  <p class="small u5l13-exlabel"><b>Example feedback:</b> your teacher will update this after marking.</p>
   <div class="split" style="--cols:1.2fr 1fr">
     <div class="stack">
       <div class="card accent"><div class="k"><span class="u5l13-pt">J</span>A topic sentence with a degree and one hedge</div>
@@ -957,7 +985,7 @@ html.read .u5l13-credits{min-height:75vh;}
           <li><span><span class="u5l13-pt">J</span><b>Judge:</b> answers the sub-question with a degree (largely, partly) and one hedge.</span></li>
           <li><span><span class="u5l13-pt">Ev</span><b>Evidence:</b> two or more sources, each named, attributed with an accurate verb and cited (author–date).</span></li>
           <li><span><span class="u5l13-pt">A</span><b>Analyse:</b> says what the sources show together, with a precise verb (<i>suggests</i>, <i>indicates</i>), never <i>proves</i>.</span></li>
-          <li><span><span class="u5l13-pt">Evl</span><b>Evaluate:</b> names what the evidence cannot show (a gap, a later date, one team, sources that are not independent).</span></li>
+          <li><span><span class="u5l13-pt">Evl</span><b>Evaluate:</b> names what the evidence cannot show (a gap, a later date, one team, sources that are not independent), and weighs any historian’s view you cite against the evidence.</span></li>
           <li><span><span class="u5l13-pt">R</span><b>Resolve:</b> a refined judgement at the same degree, with no new evidence.</span></li>
           <li><span><span class="u5l13-pt">O</span><b>Own words:</b> paraphrase, not patchwriting; present tense for what sources say, past tense for what happened.</span></li>
         </ol></div>
@@ -971,9 +999,10 @@ html.read .u5l13-credits{min-height:75vh;}
 <div class="wrap u5l13-dense">
   <p class="eyebrow">1 · Whole-class feedback · 4 minutes · the three most common next steps · before → after · we fix one live</p>
   <h2>Next steps: Evaluate, Resolve and Own words</h2>
+  <p class="small u5l13-exlabel"><b>Example feedback:</b> your teacher will update this after marking.</p>
   <p class="small">Every <b>Before</b> is an invented sentence, written for this lesson, on the class question about Herodotus and the Great Pyramid.</p>
   <div class="u5l13-ns veil-parts" data-veil="Fix it first — then show one way">
-    <div class="u5l13-nsk"><span class="u5l13-pt">Evl</span><span><b>Evaluate: name a real limit</b><span class="d">what the evidence cannot show; weigh it, don’t dismiss it</span></span></div>
+    <div class="u5l13-nsk"><span class="u5l13-pt">Evl</span><span><b>Evaluate: name a real limit</b><span class="d">what the evidence cannot show, or how far a historian’s view holds; weigh it, don’t dismiss it</span></span></div>
     <div class="u5l13-ba">
       <p><span class="l">Before</span><span class="nq">The Ministry’s page might be biased, so we can’t trust it.</span></p>
       <div class="vp reveal"><p><span class="l after">After</span><span class="nq">However, the Ministry places the town’s workers in the reigns of Khafre and Menkaure, so its evidence that the state kept them healthy may not apply to Khufu’s crews.</span></p>
@@ -1052,23 +1081,24 @@ html.read .u5l13-credits{min-height:75vh;}
   <p class="eyebrow">2 · I do · build the model report’s reference-list check, both ways · then cold call</p>
   <h2>Check the list against the citations, and the citations against the list</h2>
   <div class="tbl-scroll"><table class="tbl compact u5l13-chk">
-    <tr><th>In the text, in the order the report first cites it</th><th>Entry in the reference list (alphabetical, entries 1–6)</th><th>Both ways</th></tr>
-    <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">(Herodotus 2.124) · (Herodotus 2.125)</span></td><td data-label="In the list"><span class="u5l13-ent nq">2 · Herodotus (1920) <i>The Histories</i>, trans. A. D. Godley, as revised by the Perseus Digital Library, viewed [date], URL</span></td><td class="u5l13-tk">✓</td></tr>
-    <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">(Lehner 1997)</span></td><td data-label="In the list"><span class="u5l13-ent nq">3 · Lehner, M. (1997) ‘Interview with Mark Lehner’, in ‘Who Built the Pyramids?’, NOVA Online, 4 February, viewed [date], URL</span></td><td class="u5l13-tk">✓</td></tr>
+    <tr><th>In the text, in the order the report first cites it</th><th>Entry in the reference list (alphabetical, entries 1–7)</th><th>Both ways</th></tr>
+    <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">(Herodotus 2.124) · (Herodotus 2.125)</span></td><td data-label="In the list"><span class="u5l13-ent nq">3 · Herodotus (1920) <i>The Histories</i>, trans. A. D. Godley, as revised by the Perseus Digital Library, viewed [date], URL</span></td><td class="u5l13-tk">✓</td></tr>
+    <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">(Lehner 1997)</span></td><td data-label="In the list"><span class="u5l13-ent nq">4 · Lehner, M. (1997) ‘Interview with Mark Lehner’, in ‘Who Built the Pyramids?’, NOVA Online, 4 February, viewed [date], URL</span></td><td class="u5l13-tk">✓</td></tr>
     <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">(Ancient Egypt Research Associates n.d.)</span></td><td data-label="In the list"><span class="u5l13-ent nq">1 · Ancient Egypt Research Associates (n.d.) ‘The Lost City of the Pyramids (Heit el-Ghurab)’, AERA, viewed [date], URL</span></td><td class="u5l13-tk">✓</td></tr>
-    <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">(Ministry of Tourism and Antiquities (Egypt) n.d.)</span></td><td data-label="In the list"><span class="u5l13-ent nq">4 · Ministry of Tourism and Antiquities (Egypt) (n.d.) ‘Workers’ Town and Cemetery’, Discover Egypt’s Monuments, viewed [date], URL</span></td><td class="u5l13-tk">✓</td></tr>
-    <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">(Tallet and Marouard 2014)</span></td><td data-label="In the list"><span class="u5l13-ent nq">5 · Tallet, P. and Marouard, G. (2014) ‘The Harbor of Khufu on the Red Sea Coast at Wadi al-Jarf, Egypt’, <i>Near Eastern Archaeology</i>, 77(1), pp. 4–14. DOI</span></td><td class="u5l13-tk">✓</td></tr>
-    <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">Weiss (2022)</span></td><td data-label="In the list"><span class="u5l13-ent nq">6 · Weiss, D. (2022) ‘Journeys of the Pyramid Builders’, <i>Archaeology</i>, July/August, viewed [date], URL</span></td><td class="u5l13-tk">✓</td></tr>
+    <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">(Ministry of Tourism and Antiquities (Egypt) n.d.)</span></td><td data-label="In the list"><span class="u5l13-ent nq">5 · Ministry of Tourism and Antiquities (Egypt) (n.d.) ‘Workers’ Town and Cemetery’, Discover Egypt’s Monuments, viewed [date], URL</span></td><td class="u5l13-tk">✓</td></tr>
+    <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">(Tallet and Marouard 2014)</span></td><td data-label="In the list"><span class="u5l13-ent nq">6 · Tallet, P. and Marouard, G. (2014) ‘The Harbor of Khufu on the Red Sea Coast at Wadi al-Jarf, Egypt’, <i>Near Eastern Archaeology</i>, 77(1), pp. 4–14. DOI</span></td><td class="u5l13-tk">✓</td></tr>
+    <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">Weiss (2022)</span></td><td data-label="In the list"><span class="u5l13-ent nq">7 · Weiss, D. (2022) ‘Journeys of the Pyramid Builders’, <i>Archaeology</i>, July/August, viewed [date], URL</span></td><td class="u5l13-tk">✓</td></tr>
+    <tr class="reveal"><td data-label="In the text"><span class="u5l13-cite-in nq">(Hawass 1997)</span></td><td data-label="In the list"><span class="u5l13-ent nq">2 · Hawass, Z. (1997) ‘Interview with Zahi Hawass’, in ‘Who Built the Pyramids?’, NOVA Online, 4 February, viewed [date], URL</span></td><td class="u5l13-tk">✓</td></tr>
   </table></div>
   <div class="split" style="--cols:1.05fr .95fr">
     <div class="card accent"><div class="k">The check, both ways</div>
       <ol class="body">
         <li>Every <b>in-text citation</b> has an entry: same name, same year (an ancient text has book and chapter, no year).</li>
-        <li>Every <b>entry</b> is cited at least once in the text. Six sources cited, six entries.</li>
+        <li>Every <b>entry</b> is cited at least once in the text. Seven sources cited, seven entries.</li>
         <li>One style, <b>author–date</b>, in Lesson 6’s forms, in alphabetical order.</li>
       </ol></div>
     <div class="stack">
-      <p class="qprompt">Cold call: a student’s list has a seventh entry that no sentence cites. What should they do?</p>
+      <p class="qprompt">Cold call: a student’s list has an eighth entry that no sentence cites. What should they do?</p>
       <div class="note reveal" data-code="evidence" data-veil="Answer first — then show the answer"><p class="body"><b>Delete it, or cite it where they used it.</b> The list holds only the sources cited in the text. A source read but not used stays on the annotated source list and in the log; one never read should not be listed at all.</p></div>
     </div>
   </div>
@@ -1130,7 +1160,7 @@ html.read .u5l13-credits{min-height:75vh;}
       <li><span><span class="u5l13-pt">J</span><b>Judge:</b> answers the sub-question with a degree (largely, partly) and one hedge.</span></li>
       <li><span><span class="u5l13-pt">Ev</span><b>Evidence:</b> two or more sources, each named, attributed with an accurate verb and cited (author–date).</span></li>
       <li><span><span class="u5l13-pt">A</span><b>Analyse:</b> says what the sources show together, with a precise verb (<i>suggests</i>, <i>indicates</i>), never <i>proves</i>.</span></li>
-      <li><span><span class="u5l13-pt">Evl</span><b>Evaluate:</b> names what the evidence cannot show (a gap, a later date, one team, sources that are not independent).</span></li>
+      <li><span><span class="u5l13-pt">Evl</span><b>Evaluate:</b> names what the evidence cannot show (a gap, a later date, one team, sources that are not independent), and weighs any historian’s view you cite against the evidence.</span></li>
       <li><span><span class="u5l13-pt">R</span><b>Resolve:</b> a refined judgement at the same degree, with no new evidence.</span></li>
       <li><span><span class="u5l13-pt">O</span><b>Own words:</b> paraphrase, not patchwriting; present tense for what sources say, past tense for what happened.</span></li>
     </ol></div>
@@ -1316,6 +1346,22 @@ html.read .u5l13-credits{min-height:75vh;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: say your conclusion and name its source" data-kind="practice">
+<div class="wrap u5l13-ls u5l13-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: say your conclusion and name its source</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Think about what you found out.</li><li>Say your conclusion in one sentence.</li><li>Name the source that supports it.</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l13-lsbank"><span>conclusion</span><span>source</span><span>because</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">My conclusion is that …</li><li class="nq">The source that supports it is …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body"><span class="nq">My conclusion is that the crown probably organised the workers. The source that supports it is the AERA page about the workers’ town.</span> <span class="small">(Any one-sentence conclusion that a named source supports, said using <i>conclusion</i> and <i>source</i>, is a good answer. The sample is about the class topic, not the student’s own.)</span></p></div></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u5l13-dense u5l13-credits">
   <p class="eyebrow">Sources and credits</p>
@@ -1323,7 +1369,7 @@ html.read .u5l13-credits{min-height:75vh;}
   <div class="cols c2">
     <div class="card quiet u5l13-cite"><div class="k">Written sources</div>
       <p class="small">NESA, <a href="https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary"><i>Glossary of key words</i></a> (the definition of <i>investigate</i>). NESA, <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p>
-      <p class="small">Facts: <a href="https://egymonuments.gov.eg/en/monuments/workers-town-and-cemetery/">Egypt’s Ministry of Tourism and Antiquities, “Workers’ Town and Cemetery”</a> (one sentence, quoted briefly); <a href="https://aeraweb.org/projects/lost-city/">Ancient Egypt Research Associates, “The Lost City of the Pyramids (Heit el-Ghurab)”</a>; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126">Herodotus, <i>Histories</i> 2.124–125</a>, A. D. Godley’s translation (Loeb, 1920–22), as revised by the Perseus Digital Library (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>); P. Tallet and G. Marouard, “The Harbor of Khufu on the Red Sea Coast at Wadi al-Jarf, Egypt”, <i>Near Eastern Archaeology</i> 77(1) (2014), <a href="https://doi.org/10.5615/neareastarch.77.1.0004">doi:10.5615/neareastarch.77.1.0004</a>; D. Weiss, “Journeys of the Pyramid Builders”, <i>Archaeology</i>, July/August 2022; Mark Lehner, interview in NOVA Online, “Who Built the Pyramids?” (page dated 1997); <a href="https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/">Livius.org, “ABC 3 (Fall of Nineveh Chronicle)”</a>; A. Sinha et al., “Role of climate in the rise and fall of the Neo-Assyrian Empire”, <i>Science Advances</i> 5(11) (2019), <a href="https://doi.org/10.1126/sciadv.aax6656">doi:10.1126/sciadv.aax6656</a> (open access). The strengths, next-step extracts, examples, exercises and models are invented or written for this lesson. Every page was checked on 27 November 2026.</p></div>
+      <p class="small">Facts: <a href="https://egymonuments.gov.eg/en/monuments/workers-town-and-cemetery/">Egypt’s Ministry of Tourism and Antiquities, “Workers’ Town and Cemetery”</a> (one sentence, quoted briefly); <a href="https://aeraweb.org/projects/lost-city/">Ancient Egypt Research Associates, “The Lost City of the Pyramids (Heit el-Ghurab)”</a>; <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126">Herodotus, <i>Histories</i> 2.124–125</a>, A. D. Godley’s translation (Loeb, 1920–22), as revised by the Perseus Digital Library (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>); P. Tallet and G. Marouard, “The Harbor of Khufu on the Red Sea Coast at Wadi al-Jarf, Egypt”, <i>Near Eastern Archaeology</i> 77(1) (2014), <a href="https://doi.org/10.5615/neareastarch.77.1.0004">doi:10.5615/neareastarch.77.1.0004</a>; D. Weiss, “Journeys of the Pyramid Builders”, <i>Archaeology</i>, July/August 2022; Mark Lehner and Zahi Hawass, interviews in NOVA Online, “Who Built the Pyramids?” (page dated 1997); <a href="https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/">Livius.org, “ABC 3 (Fall of Nineveh Chronicle)”</a>; A. Sinha et al., “Role of climate in the rise and fall of the Neo-Assyrian Empire”, <i>Science Advances</i> 5(11) (2019), <a href="https://doi.org/10.1126/sciadv.aax6656">doi:10.1126/sciadv.aax6656</a> (open access). The strengths, next-step extracts, examples, exercises and models are invented or written for this lesson. Every page was checked on 27 November 2026.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>

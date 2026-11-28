@@ -732,6 +732,20 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u6l03-dense .checks label{font-size:calc(var(--fs-body)*.78);}
   html:not(.read) .u6l03-dense .u6l03-bank span{font-size:calc(var(--fs-body)*.7);}
 }
+
+/* Life Skills task slide (coverage fix, 29 Nov 2026) */
+.u6l03-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u6l03-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u6l03-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint); font-weight:700;}
+.u6l03-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u6l03-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+@media (max-height:820px){
+  html:not(.read) .u6l03-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u6l03-ls .u6l03-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u6l03-ls .u6l03-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u6l03-ls .u6l03-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+@media (max-width:900px){ .u6l03-lsfigs{grid-template-columns:1fr;} .u6l03-lsfigs .figure img{height:auto; max-height:240px;} }
 </style>
 </head>
 <body>
@@ -812,7 +826,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
     </div>
   </div>
-  <p class="small u6l03-syl"><b>Syllabus outcomes:</b> AH-11-02 proposes ideas about the varying causes and effects of events and developments · AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u6l03-syl"><b>Syllabus outcomes:</b> AH-11-02 proposes ideas about the varying causes and effects of events and developments · AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -922,9 +936,34 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="1 · The problem of numbers" data-title="Who owned enslaved people? Beyond the elite" data-kind="notes">
+<div class="wrap u6l03-dense">
+  <p class="eyebrow">1 · The problem of numbers · I do — who owned enslaved people? · 2 minutes</p>
+  <h2>Who owned enslaved people? Not only the elite</h2>
+  <div class="split" style="--cols:1.15fr 1fr">
+    <div class="stack">
+      <div class="src">
+        <div class="k">Source · a deed of sale from London</div>
+        <p class="quote sm">Vegetus, assistant slave of Montanus the slave of the August Emperor and sometime assistant slave of Iucundus, has bought and received by mancipium the girl Fortunata, or by whatever name she is known, by nationality a Diablintian, from Albicianus <span class="ed">[…]</span> for six hundred denarii.</p>
+        <p class="prov">Wooden writing tablet found at 1 Poultry, London, dated by context to 80–120 CE: <i>Roman Inscriptions of Britain online</i>, Brit. 34.22, after R. S. O. Tomlin, <i>Britannia</i> 34 (2003), pp. 41–51 · English as printed by RIB Online. A Diablintian: a member of the Diablintes people from northern France (London Museum)</p>
+      </div>
+      <div class="card quiet u6l03-hist"><div class="k">Two modern historians</div>
+        <p class="body">Morley (2011, p. 279): <span class="nq">“However, the elite were by no means the only free Romans to make use of slave agents …”</span> and a slave could gain the chance “… or even to buy slaves to work on his behalf”.</p>
+        <p class="body">Gardner (2011, p. 421), on the <i>peculium</i> (money or property lent to an enslaved person to run a business): it “had to be specifically allocated by the master to a separate account, and remained his property.”</p></div>
+    </div>
+    <div class="stack">
+      <p class="qprompt">Who bought Fortunata, who owned him, and what does the deed show about who held enslaved people?</p>
+      <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">The buyer, Vegetus, was himself an enslaved man: an ‘assistant slave’ of Montanus, who was an enslaved servant of the emperor. So the deed shows that an enslaved man, not a member of the elite, could buy an enslaved girl. Gardner’s rule warns that money lent to an enslaved person remained the owner’s property, so the deed cannot tell us who owned Fortunata in law, and it is one deed: it cannot tell us how common this was.</p></div>
+      <p class="qprompt reveal">Why does this matter for counting enslaved people?</p>
+      <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Any estimate has to include people held at many levels of society, not only on great estates and in senators’ houses.</p></div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="1 · The problem of numbers" data-title="Notes: the problem of numbers" data-kind="notes">
 <div class="wrap u6l03-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint · I do · 2 minutes · cue: what kind of number?</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint · I do · 1½ minutes · cue: what kind of number?</p>
   <h2>The problem of numbers</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U6 L3 · How many?</b></span><span>the problem of numbers</span></div>
@@ -1158,7 +1197,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Close" data-title="Check: too weak, about right or too strong?" data-kind="intro">
 <div class="wrap u6l03-dense">
-  <p class="eyebrow">Check · gesture vote · 4 minutes · one finger too weak · two about right · three too strong</p>
+  <p class="eyebrow">Check · gesture vote · 3½ minutes · one finger too weak · two about right · three too strong</p>
   <h2>Too weak, about right, or too strong?</h2>
   <div class="veil-parts u6l03-votes" data-veil="Vote first — then show the answers">
     <div class="u6l03-claim">
@@ -1266,13 +1305,65 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: an estimate and what it rests on" data-kind="practice">
+<div class="wrap u6l03-ls u6l03-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: an estimate and what it rests on</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the two kinds of bar: an older estimate and Scheidel’s estimate.</li><li>Say what the bars show about how many people in Italy were enslaved.</li><li>Finish the sentence with two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u6l03-lsbank"><span>estimate</span><span>evidence</span><span>enslaved</span><span>not sure</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">Historians think about … people in Italy were enslaved, but they are not sure because …</li><li class="nq">An estimate is …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u6l03-lsfigs"><figure class="diagram u6l03-chartfig"><svg class="u6l03-svg u6l03-chart" viewBox="0 0 760 330" role="img" aria-label="Three estimates of the share of Roman Italy’s population that was enslaved: Brunt (1971) 3 million of 7.5 million, 40 per cent; Hopkins (1978) 2 million of 6 million, about a third; Scheidel (2011) 1 to 1.5 million, some 15 to 25 per cent at the peak.">
+<rect class="u6l03-ground" x="0" y="0" width="760" height="330" rx="10"/>
+<text class="u6l03-ax-title" x="250" y="26">Share of Italy’s population enslaved (per cent)</text>
+<line class="u6l03-grid u6l03-zero" x1="250.0" y1="40" x2="250.0" y2="256"/>
+<text class="u6l03-tick" x="250.0" y="278" text-anchor="middle">0%</text>
+<line class="u6l03-grid" x1="344.8" y1="40" x2="344.8" y2="256"/>
+<text class="u6l03-tick" x="344.8" y="278" text-anchor="middle">10%</text>
+<line class="u6l03-grid" x1="439.6" y1="40" x2="439.6" y2="256"/>
+<text class="u6l03-tick" x="439.6" y="278" text-anchor="middle">20%</text>
+<line class="u6l03-grid" x1="534.4" y1="40" x2="534.4" y2="256"/>
+<text class="u6l03-tick" x="534.4" y="278" text-anchor="middle">30%</text>
+<line class="u6l03-grid" x1="629.2" y1="40" x2="629.2" y2="256"/>
+<text class="u6l03-tick" x="629.2" y="278" text-anchor="middle">40%</text>
+<line class="u6l03-grid" x1="724.0" y1="40" x2="724.0" y2="256"/>
+<text class="u6l03-tick" x="724.0" y="278" text-anchor="middle">50%</text>
+<g class="u6l03-row"><title>Brunt (1971): 3 million enslaved of 7.5 million, 40 per cent, end of the 1st century BCE (as Bradley 1989 reports)</title>
+<text class="u6l03-who" x="236" y="67" text-anchor="end">Brunt (1971)</text>
+<text class="u6l03-fig" x="236" y="90" text-anchor="end">3 million of 7.5 million</text>
+<path class="u6l03-bar" d="M250.0,52.0 H625.2 Q629.2,52.0 629.2,56.0 V84.0 Q629.2,88.0 625.2,88.0 H250.0 Z"/>
+<text class="u6l03-val" x="639.2" y="77">40%</text>
+</g>
+<g class="u6l03-row"><title>Hopkins (1978): 2 million enslaved of 6 million, about a third, end of the 1st century BCE (as Bradley 1989 reports)</title>
+<text class="u6l03-who" x="236" y="147" text-anchor="end">Hopkins (1978)</text>
+<text class="u6l03-fig" x="236" y="170" text-anchor="end">2 million of 6 million</text>
+<path class="u6l03-bar" d="M250.0,132.0 H562.0 Q566.0,132.0 566.0,136.0 V164.0 Q566.0,168.0 562.0,168.0 H250.0 Z"/>
+<text class="u6l03-val" x="576.0" y="157">about a third</text>
+</g>
+<g class="u6l03-row"><title>Scheidel (2011): 1–1.5 million enslaved, some 15–25 per cent, at the peak (his model)</title>
+<text class="u6l03-who" x="236" y="227" text-anchor="end">Scheidel (2011)</text>
+<text class="u6l03-fig" x="236" y="250" text-anchor="end">1–1.5 million, at the peak</text>
+<path class="u6l03-bar" d="M250.0,212.0 H392.2 Q392.2,212.0 392.2,212.0 V248.0 Q392.2,248.0 392.2,248.0 H250.0 Z"/>
+<path class="u6l03-range" d="M394.2,212.0 H483.0 Q487.0,212.0 487.0,216.0 V244.0 Q487.0,248.0 483.0,248.0 H394.2 Z"/>
+<line class="u6l03-cap" x1="487.0" y1="206.0" x2="487.0" y2="254.0"/>
+<text class="u6l03-val" x="497.0" y="237">some 15–25%</text>
+</g>
+<text class="u6l03-note" x="250" y="314">Estimates, not counts. Scheidel gives a range: the pale part of his bar.</text>
+</svg><figcaption><span class="swipe">Swipe sideways to see the whole chart. </span>Three estimates of the share of Roman Italy’s population that was enslaved: Hopkins and Brunt as Bradley (1989) reports them; Scheidel (2011). Drawn for this lesson.</figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">Historians think about 15 to 40 in every 100 people in Italy were enslaved, but they are not sure because we have no count, only estimates. <span class="small">(Use the numbers on your bar picture. Any sentence that says the bars are estimates, not counts, and uses <i>estimate</i> and <i>evidence</i> correctly, is a good answer.)</span></p></div></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u6l03-dense">
   <p class="eyebrow">Sources and credits</p>
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u6l03-cite"><div class="k">Written sources</div>
-      <p class="small">Pliny the Elder, <i>Natural History</i> 33.135: trans. J. Bostock and H. T. Riley (1855, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=33:chapter=47">Perseus Digital Library</a> (Perseus text CC BY-SA 3.0 US). Tacitus, <i>Annals</i> 14.42–43: trans. A. J. Church and W. J. Brodribb (1876, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=14:chapter=43">Perseus Digital Library</a> (CC BY-SA 3.0 US). Gaius, <i>Institutes</i> 1.43 and 1.82: trans. E. Poste, rev. E. A. Whittuck (Oxford, 1904, public domain), <a href="https://archive.org/details/gaiinstitutiones00gaiuuoft">archive.org</a>. Strabo, <i>Geography</i> 14.5.2: trans. H. L. Jones (Loeb, vol. VI, 1929, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/14E*.html">LacusCurtius</a>.</p>
+      <p class="small">Roman Inscriptions of Britain online, <a href="https://romaninscriptionsofbritain.org/inscriptions/Brit.34.22">Brit. 34.22</a> (the London deed of sale; R. S. O. Tomlin, <i>Britannia</i> 34, 2003, pp. 41–51); London Museum, <a href="https://londonmuseum.org.uk/collections/v/object-523294/writing-tablet">writing tablet ONE94[18195]&lt;5160&gt;</a>. N. Morley, <span class="nq">“Slavery under the Principate”</span> (pp. 265–86), in K. Bradley and P. Cartledge (eds), <i>The Cambridge World History of Slavery</i>, vol. 1 (Cambridge University Press, 2011), quoted briefly (p. 279). Pliny the Elder, <i>Natural History</i> 33.135: trans. J. Bostock and H. T. Riley (1855, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=33:chapter=47">Perseus Digital Library</a> (Perseus text CC BY-SA 3.0 US). Tacitus, <i>Annals</i> 14.42–43: trans. A. J. Church and W. J. Brodribb (1876, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=14:chapter=43">Perseus Digital Library</a> (CC BY-SA 3.0 US). Gaius, <i>Institutes</i> 1.43 and 1.82: trans. E. Poste, rev. E. A. Whittuck (Oxford, 1904, public domain), <a href="https://archive.org/details/gaiinstitutiones00gaiuuoft">archive.org</a>. Strabo, <i>Geography</i> 14.5.2: trans. H. L. Jones (Loeb, vol. VI, 1929, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/14E*.html">LacusCurtius</a>.</p>
       <p class="small">Modern historians, quoted briefly: W. Scheidel, <span class="nq">“The Roman slave supply”</span>, and K. Bradley, <span class="nq">“Slavery in the Roman Republic”</span>, in K. Bradley and P. Cartledge (eds), <i>The Cambridge World History of Slavery</i>, vol. 1 (Cambridge University Press, 2011), pp. 287–310 and 241–64; K. R. Bradley, <i>Slavery and Rebellion in the Roman World</i> (Indiana University Press, 1989), pp. 19 and 146, reporting K. Hopkins, <i>Conquerors and Slaves</i> (1978) and P. A. Brunt, <i>Italian Manpower</i> (1971). The census frieze: the Louvre’s <a href="https://collections.louvre.fr/ark:/53355/cl010304645">collection record</a> (Ma 975), its Wikimedia Commons record and Wikipedia, <a href="https://en.wikipedia.org/wiki/Altar_of_Domitius_Ahenobarbus">“Altar of Domitius Ahenobarbus”</a>. Bar picture drawn for this lesson. The NESA <i>Glossary of key words</i> (definitions quoted word for word).</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>

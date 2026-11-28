@@ -762,6 +762,28 @@ html:not(.read) .u6l18-dense .u6l18-q.u6l18-qs{font-size:calc(var(--fs-body)*.95
   .u6l18-verbs td:first-child, .u6l18-verbs td:nth-child(2){width:auto;}
   .u6l18-grid td:first-child{width:auto;}
 }
+
+/* Life Skills task slide */
+.u6l18-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u6l18-lsbank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.05em .75em;
+  background:var(--w-keyterm); font-size:calc(var(--fs-body)*.9); font-weight:600;}
+.u6l18-lsq{font-size:calc(var(--fs-body)*1.08); font-weight:600;}
+.u6l18-lsdense .split > *, .u6l18-lsdense .stack > *{min-width:0;}
+@media (max-height:820px){
+  html:not(.read) .u6l18-lsdense{gap:9px;}
+  html:not(.read) .u6l18-lsdense h2{font-size:calc(var(--fs-h2)*.82);}
+  html:not(.read) .u6l18-lsdense .body, html:not(.read) .u6l18-lsdense .quote.sm{font-size:calc(var(--fs-body)*.8); line-height:1.4;}
+  html:not(.read) .u6l18-lsbank span{font-size:calc(var(--fs-body)*.74);}
+}
+
+/* coverage fix: paraphrase lines added to the Life Skills cards */
+@media (max-height:820px){
+  html:not(.read) .u6l18-lsdense .u6l18-lsq{font-size:calc(var(--fs-body)*.85);}
+  html:not(.read) .u6l18-lsdense .src .body.small, html:not(.read) .u6l18-lsdense .src .prov{font-size:calc(var(--fs-body)*.64); line-height:1.28;}
+  html:not(.read) .u6l18-lsdense .src .quote.sm{font-size:calc(var(--fs-body)*.7);}
+  html:not(.read) .u6l18-lsdense .note .body{font-size:calc(var(--fs-body)*.66) !important; line-height:1.3 !important;}
+  html:not(.read) .u6l18-lsdense .stack{gap:6px;}
+}
 </style>
 </head>
 <body>
@@ -849,7 +871,7 @@ html:not(.read) .u6l18-dense .u6l18-q.u6l18-qs{font-size:calc(var(--fs-body)*.95
       </ul>
     </div>
   </div>
-  <p class="small u6l18-syl"><b>Syllabus outcomes:</b> AH-11-02 proposes ideas about the varying causes and effects of events and developments · AH-11-03 explains the role and significance of forces, features, events, individuals and groups in shaping the past · AH-11-04 accounts for the different perspectives of individuals and groups in their historical context · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-04 recognises causes and effects of events or developments · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u6l18-syl"><b>Syllabus outcomes:</b> AH-11-01 explains continuity and change in the ancient world · AH-11-02 proposes ideas about the varying causes and effects of events and developments · AH-11-03 explains the role and significance of forces, features, events, individuals and groups in shaping the past · AH-11-04 accounts for the different perspectives of individuals and groups in their historical context · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-04 recognises causes and effects of events or developments · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -952,7 +974,7 @@ html:not(.read) .u6l18-dense .u6l18-q.u6l18-qs{font-size:calc(var(--fs-body)*.95
 <div class="wrap u6l18-dense">
   <p class="eyebrow">2 · Planning rounds · round 1 of 4 · 5 minutes: deconstruct 1 · plan 4 · press K, click 5, then Start</p>
   <div data-veil="Show question 1 (your teacher opens it in class)">
-    <h2><b>Evaluate</b> the view that enslaved people on farms were treated more harshly than those in city households, c. 200 BCE – 200 CE.</h2>
+    <h2><b>Evaluate</b> the view that enslaved women and children worked only in households, c. 200 BCE – 200 CE.</h2>
   </div>
   <div class="split" style="--cols:1.25fr .95fr">
     <div class="stack">
@@ -960,13 +982,13 @@ html:not(.read) .u6l18-dense .u6l18-q.u6l18-qs{font-size:calc(var(--fs-body)*.95
       <div class="veil-parts" data-veil="Check yours first — then show the answers">
         <dl class="u6l18-dq">
           <dt>Verb</dt><dd><span class="vp reveal"><b>evaluate</b>: NESA, ‘Make a judgement based on criteria. Determine the value of.’ Judge the view against criteria you name</span></dd>
-          <dt>Topic</dt><dd><span class="vp reveal">whether enslaved people on farms were treated more harshly than those in city households</span></dd>
-          <dt>Limits</dt><dd><span class="vp reveal">two settings, farms and city households · treatment · c. 200 BCE – 200 CE · the evidence you have studied</span></dd>
-          <dt>Do</dt><dd><span class="vp reveal">name your criteria (what counts as harsher?), judge the view against them with evidence from both settings, and weigh what the evidence cannot show</span></dd>
+          <dt>Topic</dt><dd><span class="vp reveal">whether the work of enslaved women and children was confined to households</span></dd>
+          <dt>Limits</dt><dd><span class="vp reveal">women and children, and where they worked · work, not treatment · c. 200 BCE – 200 CE · the evidence you have studied, and what it cannot show about children</span></dd>
+          <dt>Do</dt><dd><span class="vp reveal">name your criteria (what counts as a household, and as work?), judge the view against them with evidence for and against, and weigh what the evidence cannot show</span></dd>
         </dl>
       </div>
       <div class="card quiet sm"><div class="k">Planning is part of your writing time</div>
-        <p class="body">Write your plan on paper. In the HSC, reading time is for thinking only. NESA’s 2027 HSC student guide says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).”</p></div>
+        <p class="body">Write your plan on paper. In the HSC, reading time is for thinking only. NESA’s HSC student guide (<i>HSC Rules and Procedures</i>) says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).”</p></div>
     </div>
     <div class="stack">
       <div class="tbl-scroll"><table class="tbl compact u6l18-grid">
@@ -976,7 +998,7 @@ html:not(.read) .u6l18-dense .u6l18-q.u6l18-qs{font-size:calc(var(--fs-body)*.95
         <tr><td>One counter-view · 1<span class="hint">the strongest case against you</span></td><td></td></tr>
       </table></div>
       <div class="card quiet sm" data-veil="Show the Support frame (your teacher opens it in class)"><div class="k">Support</div><p class="body">Frame: <span class="nq">“Judged by [criterion], … is …, but …”</span> Your Writing toolkit (booklet pages 3–4): the directive verbs.</p></div>
-      <div class="note reveal" data-veil="Plan first — then show what to listen for"><div class="k">After the clock · cold call one verdict, one counter-view</div><p class="body">Listen for: a criterion named · a verdict against it · evidence from both settings · a counter-view that weighs.</p></div>
+      <div class="note reveal" data-veil="Plan first — then show what to listen for"><div class="k">After the clock · cold call one verdict, one counter-view</div><p class="body">Listen for: a criterion named · a verdict against it · evidence for the view and against it · a counter-view that weighs.</p></div>
     </div>
   </div>
 </div>
@@ -986,30 +1008,30 @@ html:not(.read) .u6l18-dense .u6l18-q.u6l18-qs{font-size:calc(var(--fs-body)*.95
 <div class="wrap u6l18-dense">
   <p class="eyebrow">2 · Planning rounds · round 2 of 4 · 5 minutes: deconstruct 1 · plan 4 · press K, click 5, then Start</p>
   <div data-veil="Show question 2 (your teacher opens it in class)">
-    <h2><b>Account for</b> the different perspectives on the murder of Pedanius Secundus.</h2>
+    <h2><b>Account for</b> the changes, and what stayed the same, in how people were enslaved between the Republic and the Principate, c. 200 BCE – 200 CE.</h2>
   </div>
   <div class="split" style="--cols:1.25fr .95fr">
     <div class="stack">
       <p class="qprompt">What does this question ask you to do? Check your deconstruction.</p>
       <div class="veil-parts" data-veil="Check yours first — then show the answers">
         <dl class="u6l18-dq">
-          <dt>Verb</dt><dd><span class="vp reveal"><b>account for</b>: NESA, ‘Account for – state reasons for, report on.’ Report each perspective and give reasons for it: reasons, not a degree</span></dd>
-          <dt>Topic</dt><dd><span class="vp reveal">the different perspectives on one murder</span></dd>
-          <dt>Limits</dt><dd><span class="vp reveal">one event: the murder of Pedanius Secundus, the city prefect, in 61 CE · more than one voice, and whose voice is missing · the evidence you have studied</span></dd>
-          <dt>Do</dt><dd><span class="vp reveal">report each perspective, give the reasons for it (the speaker’s position, purpose and audience), and say what the sources cannot tell us</span></dd>
+          <dt>Verb</dt><dd><span class="vp reveal"><b>account for</b>: NESA, ‘Account for – state reasons for, report on.’ Give the reasons for what changed and for what stayed the same: reasons, not a degree</span></dd>
+          <dt>Topic</dt><dd><span class="vp reveal">continuity and change in how people became enslaved (the supply of enslaved people): what was different, and what was not, in the Republic and under the emperors (the Principate)</span></dd>
+          <dt>Limits</dt><dd><span class="vp reveal">the ways people became enslaved, not how they were treated · two periods, the Republic and the Principate · one change and one continuity at least, each with a reason · the evidence you have studied, whose numbers are estimates</span></dd>
+          <dt>Do</dt><dd><span class="vp reveal">report what changed and what stayed the same between the periods, give the reason for each, and say how sure the evidence lets us be</span></dd>
         </dl>
       </div>
-      <p class="small">Plan on paper, in your writing time. <b>Planning only:</b> you will not write an introduction for this question, because earlier lessons have already weighed these perspectives.</p>
+      <p class="small">Plan on paper, in your writing time. <b>Continuity</b> is what stayed the same; <b>change</b> is what was different.</p>
     </div>
     <div class="stack">
       <div class="tbl-scroll"><table class="tbl compact u6l18-grid">
         <tr><th>Step</th><th>Your plan</th></tr>
-        <tr><td>Judgement · 1<span class="hint">your main reasons, in order</span></td><td></td></tr>
+        <tr><td>Judgement · 1<span class="hint">your main change, your main continuity, and why</span></td><td></td></tr>
         <tr><td>Three points + evidence · 2<span class="hint">writer, when, for whom</span></td><td></td></tr>
-        <tr><td>One counter-view · 1<span class="hint">the strongest other reason</span></td><td></td></tr>
+        <tr><td>One counter-view · 1<span class="hint">the strongest case that little changed, or that much did</span></td><td></td></tr>
       </table></div>
-      <div class="card quiet sm" data-veil="Show the Support frame (your teacher opens it in class)"><div class="k">Support</div><p class="body">Frame: <span class="nq">“The perspectives differ mainly because …, whereas …”</span></p></div>
-      <div class="note reveal" data-veil="Plan first — then show what to listen for"><div class="k">After the clock · cold call one thesis, one counter-view</div><p class="body">Listen for: reasons stated, not a degree · each perspective tied to a position or purpose · reasons in an order you could preview.</p></div>
+      <div class="card quiet sm" data-veil="Show the Support frame (your teacher opens it in class)"><div class="k">Support</div><p class="body">Frame: <span class="nq">“Between the Republic and the Principate, … changed because …, whereas … continued because …”</span></p></div>
+      <div class="note reveal" data-veil="Plan first — then show what to listen for"><div class="k">After the clock · cold call one thesis, one counter-view</div><p class="body">Listen for: reasons stated, not a degree · one change and one continuity, each tied to a period · hedges, because no ancient statistics exist.</p></div>
     </div>
   </div>
 </div>
@@ -1084,12 +1106,12 @@ html:not(.read) .u6l18-dense .u6l18-q.u6l18-qs{font-size:calc(var(--fs-body)*.95
 <section class="slide" data-sec="3 · Timed introductions" data-title="Timed introductions: two in eight minutes each">
 <div class="wrap u6l18-dense">
   <p class="eyebrow">3 · Timed introductions · 16 minutes · two introductions, 8 minutes each · press K, click 8, then Start · twice</p>
-  <h2>Choose two of questions 1, 3 and 4 and write an introduction for each</h2>
+  <h2>Choose two of the four questions and write an introduction for each</h2>
   <div class="split" style="--cols:1.1fr .9fr">
     <div class="stack">
       <div class="card accent"><div class="k">Everyone · one introduction · 8 minutes · 4–5 sentences</div>
         <ol class="body">
-          <li>Choose two of questions 1, 3 and 4 (question 2 is for planning only today). Copy the question and box the verb. If you can, choose two different verbs.</li>
+          <li>Choose two of the four questions. Copy the question and box the verb. If you can, choose two different verbs.</li>
           <li><b>Context first:</b> who, when and where, in expanded noun groups; limit a key term only if the question needs it.</li>
           <li><b>Then your thesis:</b> it answers the verb, and it names your reasons in the order your paragraphs would argue them.</li>
           <li>No sentence announcing the essay.</li>
@@ -1102,8 +1124,8 @@ html:not(.read) .u6l18-dense .u6l18-q.u6l18-qs{font-size:calc(var(--fs-body)*.95
       <div data-veil="Show your four questions (your teacher opens them in class)">
         <div class="card reveal"><div class="k">Your four questions</div>
           <ol class="u6l18-qlist">
-            <li><b>Evaluate</b> the view that enslaved people on farms were treated more harshly than those in city households, c. 200 BCE – 200 CE.</li>
-            <li><b>Account for</b> the different perspectives on the murder of Pedanius Secundus. <i>(Planning only.)</i></li>
+            <li><b>Evaluate</b> the view that enslaved women and children worked only in households, c. 200 BCE – 200 CE.</li>
+            <li><b>Account for</b> the changes, and what stayed the same, in how people were enslaved between the Republic and the Principate, c. 200 BCE – 200 CE.</li>
             <li><b>To what extent</b> did freedom change the lives of freed people?</li>
             <li><b>Assess</b> the causes of the slave wars, c. 140–70 BCE.</li>
           </ol></div>
@@ -1228,7 +1250,7 @@ html:not(.read) .u6l18-dense .u6l18-q.u6l18-qs{font-size:calc(var(--fs-body)*.95
     <li><span class="n">5</span><span>In a five-minute plan, the counter-view is the strongest case against your own judgement.</span>
       <span class="sol reveal">True <span class="why">— it is the last step of the plan: deconstruct, judgement, three points, evidence, one counter-view.</span></span></li>
     <li><span class="n">6</span><span>In HSC reading time you may underline or write notes on the exam paper.</span>
-      <span class="sol no reveal">False <span class="why">— NESA’s 2027 HSC student guide says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).”</span></span></li>
+      <span class="sol no reveal">False <span class="why">— NESA’s HSC student guide (<i>HSC Rules and Procedures</i>) says: “You must not write on or mark your exam in any way or use any equipment (including highlighters).”</span></span></li>
   </ol>
 </div>
 </section>
@@ -1283,13 +1305,43 @@ html:not(.read) .u6l18-dense .u6l18-q.u6l18-qs{font-size:calc(var(--fs-body)*.95
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: why did it happen?" data-kind="practice">
+<div class="wrap u6l18-dense u6l18-lsdense">
+  <p class="eyebrow">Life Skills · AH-LS-04 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: why did it happen?</h2>
+  <div class="split" style="--cols:1.2fr .8fr">
+    <div class="stack">
+      <p class="u6l18-lsq">Choose <b>one</b> question card. Read its source. Finish the sentence “… happened because …, so …”. Use the two words on your card.</p>
+      <div class="src"><div class="k">Card A · Cato’s sale list · words: owner, farm</div>
+        <p class="body small"><b>Paraphrase:</b> Cato tells an owner to sell an old or sick enslaved worker. <b>Question:</b> why?</p>
+        <p class="quote sm">… old tools, an old slave, a sickly slave …</p>
+        <p class="prov">Cato, <i>On Agriculture</i> 2.7 · trans. Hooper and Ash (Loeb, 1934)</p></div>
+      <div class="src"><div class="k">Card B · Spartacus and Rome · words: Spartacus, Rome</div>
+        <p class="body small"><b>Paraphrase:</b> Appian says no city joined Spartacus, only enslaved people, deserters and poor men. <b>Question:</b> why did he give up marching on Rome, on Appian’s account?</p>
+        <p class="quote sm">… no city had joined him, but only slaves, deserters, and riff-raff.</p>
+        <p class="prov">Appian, <i>Civil Wars</i> 1.117 · trans. H. White (Loeb, 1913) · “riff-raff” is the translator’s word</p></div>
+    </div>
+    <div class="stack">
+      <div class="src"><div class="k">Card C · the sale ticket · words: seller, ticket</div>
+        <p class="body small"><b>Paraphrase:</b> the sale rule says a seller must write down any illness or defect, and if a person ran away. <b>Question:</b> why?</p>
+        <p class="quote sm">… that it can be known exactly what disease or defect each one has, which one is a runaway or a vagabond …</p>
+        <p class="prov">The edict of the curule aediles, in Aulus Gellius, <i>Attic Nights</i> 4.2.1 · trans. J. C. Rolfe (Loeb, 1927)</p></div>
+      <div class="card accent"><div class="k">Finish the sentence</div>
+        <p class="body"><span class="nq">“… happened because …, so …”</span></p></div>
+      <p class="body"><b>You can say it, type it, or tell a helper who writes it down.</b></p>
+      <div class="note reveal" data-veil="Try it first — then show sample answers"><p class="body"><b>Check.</b> Samples, one per card. <b>A:</b> <span class="nq">“Cato lists an old slave among the things to sell because he writes for an owner who wants the farm to pay, so the owner sells whatever is no use.”</span> <b>B:</b> <span class="nq">“Spartacus gave up marching on Rome, on Appian’s account, because no city had joined him, so he did not think himself ready.”</span> <b>C:</b> <span class="nq">“A seller had to say if a person was a runaway because the edict wanted buyers to know each person’s defects, so the ticket had to list it.”</span> Any answer that names the reason in the source and uses its two words is correct.</p></div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u6l18-dense u6l18-last">
   <p class="eyebrow">Sources and credits</p>
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u6l18-cite"><div class="k">Written sources</div>
-      <p class="small">NSW Education Standards Authority (NESA), <i>Glossary of key words</i> (<i>account for</i>, <i>assess</i> and <i>evaluate</i>, quoted word for word), and NESA, <i>2027 Higher School Certificate Rules and Procedures: Student guide</i> (August 2026), p. 19, step 3 “Reading time” (quoted word for word).</p>
+      <p class="small">NSW Education Standards Authority (NESA), <i>Glossary of key words</i> (<i>account for</i>, <i>assess</i> and <i>evaluate</i>, quoted word for word), and NESA, <i>HSC Rules and Procedures: Student guide</i> (2027 edition), p. 19 (step 3, “Reading time”) (quoted word for word).</p>
       <p class="small">Strabo, <i>Geography</i> 7.7.3, trans. H. L. Jones (Loeb Classical Library, 1924), on LacusCurtius (public domain). Josephus, <i>The Jewish War</i> 6.420 (Whiston 6.9.3), trans. William Whiston (1895 printing), on the Perseus Digital Library (CC BY-SA 3.0 US). Walter Scheidel, “The Roman slave supply”, in K. Bradley and P. Cartledge (eds), <i>The Cambridge World History of Slavery</i>, vol. 1 (Cambridge University Press, 2011), pp. 294–5 (quoted briefly).</p>
       <p class="small">The four practice questions, the five-minute plan, the class checklist and the thesis frames come from this unit’s program and Lessons 8, 10, 13, 15 and 16. The worked example, the We do and the practice theses are written for this lesson.</p></div>
     <div class="stack">

@@ -640,7 +640,8 @@ html:not(.read) .read-only{display:none !important;}
 .u6l05-grid td:first-child{font-weight:700; white-space:nowrap;}
 .u6l05-grid-blank{table-layout:fixed;}
 .u6l05-grid-blank th{font-size:calc(var(--fs-body)*.58); padding:.5em .5em; letter-spacing:.01em; white-space:normal; overflow-wrap:break-word; vertical-align:bottom;}
-.u6l05-grid-blank th:first-child, .u6l05-grid-blank td:first-child{width:19%;}
+.u6l05-grid-blank th:first-child, .u6l05-grid-blank td:first-child{width:21%;}
+.u6l05-grid-blank td:first-child{white-space:normal;}
 .u6l05-grid-blank td.u6l05-fill{height:3.4em;}
 .u6l05-grid td.u6l05-fill{height:2.6em; background:var(--surface);}
 
@@ -704,6 +705,7 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u6l05-dense .u6l05-gloss{font-size:calc(var(--fs-body)*.7);}
   html:not(.read) .u6l05-dense .u6l05-ask{font-size:calc(var(--fs-body)*.74);}
   html:not(.read) .u6l05-dense .u6l05-grid{font-size:calc(var(--fs-body)*.68);}
+  html:not(.read) .u6l05-dense .u6l05-grid td{font-size:calc(var(--fs-body)*.6); padding:.26em .5em; line-height:1.25;}
   html:not(.read) .u6l05-dense .u6l05-dq{font-size:calc(var(--fs-body)*.72); padding:.35em .8em;}
   html:not(.read) .u6l05-dense .mq{font-size:calc(var(--fs-body)*.72);}
   html:not(.read) .u6l05-dense .tf li, html:not(.read) .u6l05-dense .rq{font-size:calc(var(--fs-body)*.74);}
@@ -714,6 +716,20 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u6l05-dense .u6l05-bank span{font-size:calc(var(--fs-body)*.7);}
   html:not(.read) .u6l05-dense .u6l05-theses .quote.sm{font-size:calc(var(--fs-body)*.72);}
 }
+
+/* Life Skills task slide (coverage fix, 29 Nov 2026) */
+.u6l05-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u6l05-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u6l05-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint); font-weight:700;}
+.u6l05-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u6l05-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+@media (max-height:820px){
+  html:not(.read) .u6l05-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u6l05-ls .u6l05-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u6l05-ls .u6l05-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u6l05-ls .u6l05-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+@media (max-width:900px){ .u6l05-lsfigs{grid-template-columns:1fr;} .u6l05-lsfigs .figure img{height:auto; max-height:240px;} }
 </style>
 </head>
 <body>
@@ -846,16 +862,16 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
-<section class="slide" data-sec="1 · The stations" data-title="Four stations, one grid" data-kind="notes">
+<section class="slide" data-sec="1 · The stations" data-title="Five stations, one grid" data-kind="notes">
 <div class="wrap u6l05-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> 1 · We do — station rotation in pairs · 1 minute to set up, then 3 minutes a station</p>
-  <h2>Four stations, one grid: complete the work-and-experience grid in your booklet</h2>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> 1 · We do — station rotation in pairs · ½ minute to set up, then 2½ minutes a station</p>
+  <h2>Five stations, one grid: complete the work-and-experience grid in your booklet</h2>
   <div class="split" style="--cols:.8fr 1.7fr">
     <ol class="keylist">
-      <li><span class="num">1</span><span class="t">Start at your station</span><span class="d">Mines, farms, towns or households. Pairs read the sources together.</span></li>
+      <li><span class="num">1</span><span class="t">Start at your station</span><span class="d">Mines, farms, towns, households, or women and children. Pairs read the sources together.</span></li>
       <li><span class="num">2</span><span class="t">Fill in that row</span><span class="d">Work · evidence · conditions · chance of freedom. Short phrases only.</span></li>
       <li><span class="num">3</span><span class="t">Evidence means a writer</span><span class="d">Name the source, who wrote it, and what kind of text it is.</span></li>
-      <li><span class="num">4</span><span class="t">Rotate at the timer</span><span class="d">Three minutes a station (press K, then click 3). If a source says nothing about freedom, write “not mentioned”.</span></li>
+      <li><span class="num">4</span><span class="t">Rotate at the timer</span><span class="d">Two and a half minutes a station (press K, click 3, and rotate when about ½ minute is left). If a source says nothing about freedom, write “not mentioned”.</span></li>
     </ol>
     <div class="tbl-scroll"><table class="tbl compact u6l05-grid u6l05-grid-blank">
       <tr><th>Station</th><th>Work</th><th>Evidence (who wrote it?)</th><th>Conditions</th><th>Chance of freedom</th></tr>
@@ -863,6 +879,7 @@ html:not(.read) .read-only{display:none !important;}
       <tr><td>2 · Farms</td><td class="u6l05-fill"></td><td class="u6l05-fill"></td><td class="u6l05-fill"></td><td class="u6l05-fill"></td></tr>
       <tr><td>3 · Towns</td><td class="u6l05-fill"></td><td class="u6l05-fill"></td><td class="u6l05-fill"></td><td class="u6l05-fill"></td></tr>
       <tr><td>4 · Households</td><td class="u6l05-fill"></td><td class="u6l05-fill"></td><td class="u6l05-fill"></td><td class="u6l05-fill"></td></tr>
+      <tr><td>5 · Women and children</td><td class="u6l05-fill"></td><td class="u6l05-fill"></td><td class="u6l05-fill"></td><td class="u6l05-fill"></td></tr>
     </table></div>
   </div>
 </div>
@@ -870,7 +887,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The stations" data-title="Station 1: mines" data-kind="notes">
 <div class="wrap u6l05-dense">
-  <p class="eyebrow">1 · We do · Station 1 of 4 · mines · 3 minutes · fill in the Mines row</p>
+  <p class="eyebrow">1 · We do · Station 1 of 5 · mines · 2½ minutes · fill in the Mines row</p>
   <h2>Station 1 · Mines: Diodorus on the silver mines of Spain</h2>
   <div class="u6l05-station">
     <div class="stack">
@@ -900,7 +917,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The stations" data-title="Station 2: farms" data-kind="notes">
 <div class="wrap u6l05-dense">
-  <p class="eyebrow">1 · We do · Station 2 of 4 · farms · 3 minutes · fill in the Farms row</p>
+  <p class="eyebrow">1 · We do · Station 2 of 5 · farms · 2½ minutes · fill in the Farms row</p>
   <h2>Station 2 · Farms: Cato’s lists and Columella’s reward</h2>
   <div class="u6l05-station">
     <div class="stack">
@@ -935,7 +952,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The stations" data-title="Station 3: towns" data-kind="notes">
 <div class="wrap u6l05-dense">
-  <p class="eyebrow">1 · We do · Station 3 of 4 · towns · 3 minutes · fill in the Towns row</p>
+  <p class="eyebrow">1 · We do · Station 3 of 5 · towns · 2½ minutes · fill in the Towns row</p>
   <h2>Station 3 · Towns: skilled work in Rome</h2>
   <div class="u6l05-station">
     <div class="stack">
@@ -965,7 +982,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The stations" data-title="Station 4: households" data-kind="notes">
 <div class="wrap u6l05-dense">
-  <p class="eyebrow">1 · We do · Station 4 of 4 · households · 3 minutes · fill in the Households row</p>
+  <p class="eyebrow">1 · We do · Station 4 of 5 · households · 2½ minutes · fill in the Households row</p>
   <h2>Station 4 · Households: sixteen assistants and a freedman</h2>
   <div class="u6l05-station">
     <div class="stack">
@@ -993,10 +1010,45 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="1 · The stations" data-title="Station 5: women and children" data-kind="notes">
+<div class="wrap u6l05-dense">
+  <p class="eyebrow">1 · We do · Station 5 of 5 · women and children · 2½ minutes · fill in the Women and children row</p>
+  <h2>Station 5 · Women and children: epitaphs and two historians</h2>
+  <div class="u6l05-station">
+    <div class="stack">
+      <div class="src">
+        <div class="k">Source · two epitaphs from the burial hall of an empress’s household</div>
+        <p class="quote sm">Gemina, the freedwoman of Augusta, the tirewoman, has given the urn to Irene, her freedwoman.</p>
+        <p class="prov">Epitaph on an urn for Irene, <i>CIL</i> VI 3994, Rome, the <i>columbarium</i> of Livia, about 14–40 CE: Gemina is a freed woman, and her job, <i>ornatrix</i>, is a hairdresser (‘tirewoman’) · trans. Olga Lyubimova (CC BY-SA 4.0). A second urn, <i>CIL</i> VI 4029, about 1–14 CE, names “Damalis, the mending seamstress of Livia”, who gave it to her husband Alexander</p>
+      </div>
+      <div class="src">
+        <div class="k">Source · an epitaph for a child</div>
+        <p class="quote sm model">To the spirits of the dead. Claudia Helpis made this monument for Veneria, her dearest home-born enslaved girl (<i>verna</i>). She lived 10 years, 5 months and 25 days.</p>
+        <p class="prov">Plain-English paraphrase (written for this lesson) of the Latin epitaph <i>CIL</i> VI 15459, a marble tablet from the Via Appia, Rome, 2nd century CE, as printed by Sebesta and McManus, <i>Feminae Romanae</i> (2021). A <i>verna</i> is a person born into slavery in the household</p>
+      </div>
+      <div class="src">
+        <div class="k">Source · two modern historians</div>
+        <p class="quote sm">Women are less commonly identified by occupational designations than men in trades and domestic service <span class="ed">[…]</span> but certain jobs <span class="ed">[…]</span> were normally filled by women, and female slaves are found in virtually all types of named occupation.</p>
+        <p class="prov">John Bodel (2011), p. 322 n. 18, summarising work by Susan Treggiari (1976, 1979). Lenski (2023, p. 96), drawing on Treggiari (1975), notes at least 49 kinds of enslaved worker in the empress Livia’s household, among them hairdressers (<i>ornatrices</i>)</p>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="card quiet"><div class="k">At this station</div>
+        <ol class="u6l05-ask">
+          <li>What work do the epitaphs give women, and what do they show about a child?</li>
+          <li>Whose voice is each source: who set up each stone, and who is the historian?</li>
+          <li>What chance of freedom is mentioned, and for whom?</li>
+        </ol>
+        <p class="body u6l05-gloss">Early finisher: Bodel says women are named by their jobs less often than men. What would that do to a grid of epitaphs?</p></div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="2 · Pulling it together" data-title="The completed grid" data-kind="notes">
 <div class="wrap u6l05-dense">
   <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> 2 · I do — check your grid, one row at a time · 2 minutes · correct in a second colour</p>
-  <h2>The work-and-experience grid: what the four stations show</h2>
+  <h2>The work-and-experience grid: what the five stations show</h2>
   <div data-veil="Fill in your grid first — then show the rows">
     <div class="tbl-scroll"><table class="tbl compact u6l05-grid u6l05-grid-blank">
       <tr><th>Station</th><th>Work</th><th>Evidence (who wrote it?)</th><th>Conditions</th><th>Chance of freedom</th></tr>
@@ -1004,6 +1056,7 @@ html:not(.read) .read-only{display:none !important;}
       <tr class="reveal"><td>Farms</td><td>Field labour, working the vines, teaming, herding; an overseer and a housekeeper over the labourers</td><td>Cato (about 160 BCE) and Columella (about 60–65 CE): owners advising owners, with models, not records</td><td>Rations set by season: the chain-gang’s bread rises from four to five pounds at vine work</td><td>Cato: none; Columella says mothers of three sons were exempt from work, of more, freed</td></tr>
       <tr class="reveal"><td>Towns</td><td>Skilled building and crafts: architects, builders, silversmiths, a goldsmith</td><td>Plutarch (probably early 2nd century CE), an outsider; a goldsmith’s epitaph set up by fellow enslaved people</td><td>Costly, trained property: Crassus ‘directed their education’. (Added: Bodel, 2011, training ‘raised the value of a slave’)</td><td>Plutarch: none mentioned; Hilarus was commemorated by ‘fellow-slaves’</td></tr>
       <tr class="reveal"><td>Households</td><td>Cooks, secretaries, a doctor, a buying agent; a reader and comic actor</td><td>An epitaph set up by sixteen enslaved assistants (Bodel); Pliny’s letter (late 1st or early 2nd century CE), an owner’s voice</td><td>Near the owner, who knows his skills and his health well. (Added: Bodel, 2011, household staff on call ‘at all hours of the night and day’)</td><td>Zosimus is Pliny’s ‘freedman’. (Added: Bradley, 2011, valued household staff ‘perhaps stood the best chance’)</td></tr>
+      <tr class="reveal"><td>Women and children</td><td>Women: a hairdresser (<i>ornatrix</i>) and a mending seamstress (<i>sarcinatrix</i>) in the empress Livia’s household. Children: no job is named for Veneria, aged 10. (Added: Bodel, 2011, ‘female slaves are found in virtually all types of named occupation’)</td><td>Epitaphs set up by a freedwoman (Gemina), a wife (Damalis) and Claudia Helpis (for Veneria); Bodel and Lenski, modern historians</td><td>Not described: the stones give names, jobs, an age and who paid. (Added: Bodel, 2011, women ‘less commonly identified by occupational designations than men’)</td><td>Gemina is a freedwoman; Veneria died still enslaved, a home-born <i>verna</i>, at ten; Damalis’s stone does not say</td></tr>
     </table></div>
   </div>
 </div>
@@ -1018,7 +1071,7 @@ html:not(.read) .read-only{display:none !important;}
       <li class="reveal"><span class="num">1</span><span class="t">Work</span><span class="d">What did the person do all day: dig, plough, build, cook, write, perform?</span></li>
       <li class="reveal"><span class="num">2</span><span class="t">Place</span><span class="d">Who was watching, and how near was the owner: overseers underground, a farm with an overseer, a workshop, a house?</span></li>
       <li class="reveal"><span class="num">3</span><span class="t">Skill</span><span class="d">How costly was the person to buy or train? Crassus ‘directed their education’; training ‘raised the value of a slave’ (Bodel).</span></li>
-      <li class="reveal"><span class="num">4</span><span class="t">Voice</span><span class="d">Whose words are these? Literary sources, Bodel says, ‘almost without exception’ ‘represent the circumstances of the upper classes’; of today’s sources, only the epitaphs were set up by enslaved people themselves.</span></li>
+      <li class="reveal"><span class="num">4</span><span class="t">Voice</span><span class="d">Whose words are these? Literary sources, Bodel says, ‘almost without exception’ ‘represent the circumstances of the upper classes’; of today’s sources, only the epitaphs were set up by enslaved or freed people themselves.</span></li>
     </ol>
     <div class="stack">
       <p class="qprompt">Which row of the grid rests on the weakest evidence, and why?</p>
@@ -1035,11 +1088,11 @@ html:not(.read) .read-only{display:none !important;}
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U6 L5 · From mines to the household</b></span><span>the work and the sources</span></div>
     <div class="row"><div class="cq">Describe the work in each place, with one source for each.</div>
-      <div class="nts reveal">mines: shafts, digging for silver seams (Diodorus 5.36, 5.38) <span class="sep">·</span> farms: overseer, housekeeper, labourers; chain-gang rations (Cato 10–11, 56) <span class="sep">·</span> towns: architects, builders, silversmiths (Plutarch, Crassus 2.4–6); Hilarus <span class="sep">·</span> households: Scurranus’s sixteen; Zosimus (Pliny 5.19)</div></div>
+      <div class="nts reveal">mines: shafts, digging for silver seams (Diodorus 5.36, 5.38) <span class="sep">·</span> farms: overseer, housekeeper, labourers; chain-gang rations (Cato 10–11, 56) <span class="sep">·</span> towns: architects, builders, silversmiths (Plutarch, Crassus 2.4–6); Hilarus <span class="sep">·</span> households: Scurranus’s sixteen; Zosimus (Pliny 5.19) <span class="sep">·</span> women and children: <i>ornatrix</i> Gemina and <i>sarcinatrix</i> Damalis (CIL VI 3994, 4029); Veneria, a <i>verna</i> aged 10 (CIL VI 15459)</div></div>
     <div class="row"><div class="cq">Whose voice does each source carry?</div>
-      <div class="nts reveal">Diodorus, Plutarch = outsiders <span class="sep">·</span> Cato, Columella, Pliny = owners <span class="sep">·</span> epitaphs = set up by enslaved people themselves (Bodel)</div></div>
+      <div class="nts reveal">Diodorus, Plutarch = outsiders <span class="sep">·</span> Cato, Columella, Pliny = owners <span class="sep">·</span> epitaphs = set up by enslaved or freed people themselves (Bodel); the women’s epitaphs too, and probably the child’s</div></div>
     <div class="row"><div class="cq">What can the grid not tell us?</div>
-      <div class="nts reveal">models and extreme cases, not typical lives <span class="sep">·</span> only 10% of Rome’s epitaphs name a job <span class="sep">·</span> in today’s sources, no first-hand account by a miner or a farm worker</div></div>
+      <div class="nts reveal">models and extreme cases, not typical lives <span class="sep">·</span> only 10% of Rome’s epitaphs name a job; women are named by job less often than men (Bodel) <span class="sep">·</span> in today’s sources, no first-hand account by a miner or a farm worker</div></div>
     <div class="row"><div class="cq">Why does the type of source matter for a judgement?</div>
       <div class="nts reveal">each row’s evidence is hedged differently: “probably”, <span class="nq">“on one owner’s account”</span> <span class="sep">·</span> a thesis must say how sure the evidence lets us be</div></div>
   </div>
@@ -1140,20 +1193,20 @@ html:not(.read) .read-only{display:none !important;}
       <div class="card accent">
         <div class="k">Write one sentence for each</div>
         <ol class="body">
-          <li>What work did enslaved people do, and in which places?</li>
+          <li>What work did enslaved people do, and in which places, including women and children?</li>
           <li>Whose voices do our sources carry, and what follows for the evidence?</li>
           <li>What makes a thesis arguable?</li>
         </ol>
       </div>
       <div class="src reveal" data-veil="Show a model summary">
         <div class="k">A model summary · written for this lesson</div>
-        <p class="quote sm model">Enslaved people dug silver in the mines of Spain (Diodorus 5.36–38), worked and supervised on farms (Cato 10, 11, 56), built and made things in towns (Plutarch, <i>Crassus</i> 2.4–6) and served in households such as Scurranus’s sixteen assistants and Pliny’s freedman Zosimus. Most of our sources are the words of owners or outsiders (Diodorus, Cato, Plutarch, Pliny), and only epitaphs such as Scurranus’s carry the assistants’ own voice, so every row of the grid needs a hedge. A thesis is arguable when someone could disagree with it and it names the reasons that would let a reader test it.</p>
+        <p class="quote sm model">Enslaved people dug silver in the mines of Spain (Diodorus 5.36–38), worked and supervised on farms (Cato 10, 11, 56), built and made things in towns (Plutarch, <i>Crassus</i> 2.4–6) and served in households such as Scurranus’s sixteen assistants and Pliny’s freedman Zosimus; women are named in jobs such as hairdresser and seamstress in an empress’s household, and a child of ten is mourned in an epitaph (CIL VI 3994, 4029, 15459). Most of our sources are the words of owners or outsiders (Diodorus, Cato, Plutarch, Pliny), and only epitaphs such as Scurranus’s carry the assistants’ own voice, so every row of the grid needs a hedge. A thesis is arguable when someone could disagree with it and it names the reasons that would let a reader test it.</p>
       </div>
     </div>
     <div class="card quiet">
       <div class="k">Your notes should now cover</div>
       <ul class="checks">
-        <li><label><input type="checkbox"> The grid: four places, four sources</label></li>
+        <li><label><input type="checkbox"> The grid: five settings, with a source for each</label></li>
         <li><label><input type="checkbox"> Whose voice each source carries</label></li>
         <li><label><input type="checkbox"> What the grid cannot show</label></li>
         <li><label><input type="checkbox"> The two tests for a thesis</label></li>
@@ -1214,6 +1267,8 @@ html:not(.read) .read-only{display:none !important;}
       <span class="sol no reveal">False <span class="why">— it is one owner, writing for publication and presenting his own kindness; Zosimus is already his freedman.</span></span></li>
     <li><span class="n">6</span><span>The sixteen assistants of Musicus Scurranus all had the same job.</span>
       <span class="sol no reveal">False <span class="why">— cooks, chamberlains, secretaries, a doctor, a buying agent and more; Secunda is ‘listed last and without any job title’ (Bodel, 2011).</span></span></li>
+    <li><span class="n">7</span><span>An epitaph from Livia’s household names a woman’s job, so every enslaved woman had a named job.</span>
+      <span class="sol no reveal">False <span class="why">— Gemina’s stone names her job as a hairdresser, but Bodel (2011, p. 322 n. 18) says women are ‘less commonly identified by occupational designations than men’, and Secunda has no title at all.</span></span></li>
   </ol>
 </div>
 </section>
@@ -1259,7 +1314,25 @@ html:not(.read) .read-only{display:none !important;}
       <span class="sol reveal">Could someone disagree? Does it name the reasons? Strong theses add a degree or hedge matched to the evidence, and often a concession (‘Although …’).</span></li>
     <li>What did Bradley (2011) say about the chances of freedom, and how sure was he?
       <span class="sol reveal">That household staff in valued roles ‘perhaps stood the best chance’ and rural and mining workers ‘probably the smallest chance’: hedged, because ‘the rate of manumission is unknown’.</span></li>
+    <li>What do epitaphs show about women’s and children’s lives, and what can’t they show?
+      <span class="sol reveal">Jobs such as hairdresser and seamstress in an empress’s household, and a child of ten, Veneria, mourned by Claudia Helpis (CIL VI 3994, 4029, 15459). They cannot show the conditions of the work, or how many women worked, because women are named by job less often than men (Bodel, 2011).</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: jobs and places" data-kind="practice">
+<div class="wrap u6l05-ls u6l05-dense">
+  <p class="eyebrow">Life Skills · AH-LS-05 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: jobs and places</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the picture of the water-lifting wheel. It comes from a mine.</li><li>Look at the picture of the building crane. It comes from a town. Read the household jobs: <b>cook</b>, <b>secretary</b>, <b>doctor</b>. They are jobs in a house.</li><li>Say a sentence about one job and one place. Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u6l05-lsbank"><span>cook</span><span>house</span><span>mine</span><span>town</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">An enslaved … worked in …</li><li class="nq">An enslaved cook worked in a …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u6l05-lsfigs"><figure class="figure contain"><img src="images/u6l05-noria-riotinto-huelva.jpg" alt="A restored Roman-period wooden wheel for lifting water out of a mine, from the Riotinto mines in Spain, found in 1928. Museo de Huelva" loading="lazy"><figcaption>A restored Roman-period wooden wheel for lifting water out of a mine, from the Riotinto mines in Spain, found in 1928. Museo de Huelva — <span class="cr">Photo: Ángel M. Felicísimo · CC BY 2.0</span></figcaption></figure><figure class="figure contain"><img src="images/u6l05-haterii-crane-relief.jpg" alt="Relief from the Tomb of the Haterii, a family of builders, Rome, early 2nd century CE: a temple-shaped tomb and, at the left, what the Vatican Museums describe as a crane used in building it, powered by a large wheel that they say was worked by enslaved people. Vatican Museums, Museo Gregoriano Profano" loading="lazy"><figcaption>Relief from the Tomb of the Haterii, a family of builders, Rome, early 2nd century CE: a temple-shaped tomb and, at the left, what the Vatican Museums describe as a crane used in building it, powered by a large wheel that they say was worked by enslaved people. Vatican Museums, Museo Gregoriano Profano — <span class="cr">Photo: Wilfredor · CC0 1.0</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">An enslaved cook worked in a house. <span class="small">(Any sentence that matches a job to a place the lesson has shown, such as a mine, a town or a house, and uses two bank words correctly, is a good answer. Household jobs such as cook, secretary and doctor come from the epitaph of Musicus Scurranus’s assistants.)</span></p></div></div>
+  </div>
 </div>
 </section>
 
@@ -1269,7 +1342,7 @@ html:not(.read) .read-only{display:none !important;}
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u6l05-cite"><div class="k">Written sources</div>
-      <p class="small">Diodorus of Sicily, <i>Library of History</i> 5.36–38: trans. C. H. Oldfather (Loeb, vol. III, 1939, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B*.html">LacusCurtius</a>. Cato, <i>On Agriculture</i> 10.1 and 56: trans. W. D. Hooper and H. B. Ash (Loeb, 1934, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cato/De_Agricultura/A*.html">LacusCurtius</a>. Columella, <i>On Agriculture</i> 1.8.19: trans. H. B. Ash (Loeb, vol. I, 1941, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Columella/de_Re_Rustica/1*.html">LacusCurtius</a>. Plutarch, <i>Life of Crassus</i> 2: trans. B. Perrin (Loeb, vol. III, 1916, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus*.html">LacusCurtius</a>. Pliny the Younger, <i>Letters</i> 5.19: trans. W. Melmoth, rev. W. M. L. Hutchinson (Loeb, vol. I, 1915, public domain), <a href="https://archive.org/details/letterswithengli01plinuoft">archive.org</a>. Strabo, <i>Geography</i> 14.5.2: trans. H. L. Jones (Loeb, vol. VI, 1929, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/14E*.html">LacusCurtius</a>.</p>
+      <p class="small">Epitaphs: <i>CIL</i> VI 3994 and 4029 as recorded, with translations by Olga Lyubimova (CC BY-SA 4.0), at <a href="https://ancientrome.ru/art/artworken/img.htm?id=4539">ancientrome.ru</a> (Gemina) and <a href="https://ancientrome.ru/art/artworken/img.htm?id=4507">ancientrome.ru</a> (Damalis); <i>CIL</i> VI 15459 as printed by J. Sebesta and B. F. McManus, <a href="https://feminaeromanae.org/vernae.html"><i>Feminae Romanae</i>, “Vernae”</a> (2021). J. Bodel (2011), p. 322 n. 18 (summarising S. Treggiari, “Jobs for Women”, <i>American Journal of Ancient History</i> 1 (1976)). N. Lenski, <span class="nq">“Slavery in the Roman Empire”</span> in D. A. Pargas and J. Schiel (eds), <i>The Palgrave Handbook of Global Slavery throughout History</i> (2023, open access), p. 96. Diodorus of Sicily, <i>Library of History</i> 5.36–38: trans. C. H. Oldfather (Loeb, vol. III, 1939, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/5B*.html">LacusCurtius</a>. Cato, <i>On Agriculture</i> 10.1 and 56: trans. W. D. Hooper and H. B. Ash (Loeb, 1934, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cato/De_Agricultura/A*.html">LacusCurtius</a>. Columella, <i>On Agriculture</i> 1.8.19: trans. H. B. Ash (Loeb, vol. I, 1941, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Columella/de_Re_Rustica/1*.html">LacusCurtius</a>. Plutarch, <i>Life of Crassus</i> 2: trans. B. Perrin (Loeb, vol. III, 1916, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus*.html">LacusCurtius</a>. Pliny the Younger, <i>Letters</i> 5.19: trans. W. Melmoth, rev. W. M. L. Hutchinson (Loeb, vol. I, 1915, public domain), <a href="https://archive.org/details/letterswithengli01plinuoft">archive.org</a>. Strabo, <i>Geography</i> 14.5.2: trans. H. L. Jones (Loeb, vol. VI, 1929, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/14E*.html">LacusCurtius</a>.</p>
       <p class="small">Modern historians, quoted briefly: J. Bodel, <span class="nq">“Slave labour and Roman society”</span> (pp. 311–36); K. Bradley, <span class="nq">“Slavery in the Roman Republic”</span> (pp. 241–64); N. Morley, <span class="nq">“Slavery under the Principate”</span> (pp. 265–86); and W. Scheidel, <span class="nq">“The Roman slave supply”</span> (pp. 287–310), all in K. Bradley and P. Cartledge (eds), <i>The Cambridge World History of Slavery</i>, vol. 1 (Cambridge University Press, 2011); K. R. Bradley, <i>Slavery and Rebellion in the Roman World</i> (Indiana University Press, 1989), p. 146, reporting K. Hopkins (1978) and P. A. Brunt (1971). Vatican Museums, <a href="https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-profano/Mausoleo-degli-Haterii.html"><span class="nq">“Mausoleum of the Haterii”</span></a> (the crane relief); Wikipedia, “Diodorus Siculus”, “Parallel Lives” and “Tomb of the Haterii” (dates and background). The NESA <i>Glossary of key words</i> (definitions quoted word for word).</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>

@@ -744,6 +744,33 @@ html:not(.read) .read-only{display:none !important;}
 /* grid columns may shrink below their widest table; table headings wrap */
 .u7l06-dense .split > *, .u7l06-dense .stack > *, .u7l06-dense .cols > *{min-width:0;}
 .u7l06-link th, .u7l06-dqt th{white-space:normal;}
+
+/* ---- Life Skills task slide */
+.u7l06-lspics{display:grid; grid-template-columns:repeat(var(--n,2),minmax(0,1fr)); gap:clamp(8px,1vw,14px); margin:0;}
+.u7l06-lspics figure{margin:0;}
+.u7l06-lspics img{display:block; width:100%; height:28vh; object-fit:contain; background:var(--surface-2); border-radius:10px;}
+.u7l06-lspics figcaption{font-size:var(--fs-chrome); color:var(--slate); margin-top:.3em; line-height:1.3;}
+.u7l06-lspics figcaption b{color:var(--deep);}
+.u7l06-lsbank{display:flex; flex-wrap:wrap; gap:.4em; margin-bottom:.3em;}
+.u7l06-lsbank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.1em .7em;
+  background:var(--w-keyterm); font-size:calc(var(--fs-body)*.9); font-weight:600;}
+.u7l06-lsbank.words span{border-radius:8px; color:var(--ink); border-color:var(--rule); background:var(--surface); font-weight:600;}
+.u7l06-ls .u7l06-lspics + *{margin-top:.2em;}
+@media (max-width:900px){ .u7l06-lspics img{height:auto; max-height:34vh;} }
+@media (max-height:820px){
+  html:not(.read) .u7l06-dense.u7l06-ls{gap:8px;}
+  html:not(.read) .u7l06-dense.u7l06-ls h2{font-size:calc(var(--fs-h2)*.8);}
+  html:not(.read) .u7l06-ls .u7l06-lspics img{height:21vh;}
+  html:not(.read) .u7l06-ls .u7l06-lspics figcaption{font-size:calc(var(--fs-chrome)*.88); margin-top:.15em;}
+  html:not(.read) .u7l06-ls .u7l06-lsbank span{font-size:calc(var(--fs-body)*.72); padding:.05em .6em;}
+  html:not(.read) .u7l06-dense.u7l06-ls .card{padding:8px 14px;}
+  html:not(.read) .u7l06-dense.u7l06-ls .src{padding:8px 14px;}
+  html:not(.read) .u7l06-dense.u7l06-ls .src .quote.sm{font-size:calc(var(--fs-body)*.66); line-height:1.32;}
+  html:not(.read) .u7l06-dense.u7l06-ls .src .body, html:not(.read) .u7l06-dense.u7l06-ls .src .prov{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
+  html:not(.read) .u7l06-dense.u7l06-ls .card .body, html:not(.read) .u7l06-dense.u7l06-ls .note .body{font-size:calc(var(--fs-body)*.7); line-height:1.32;}
+  html:not(.read) .u7l06-dense.u7l06-ls .note{padding:.35em .8em;}
+  html:not(.read) .u7l06-dense.u7l06-ls .stack{gap:8px;}
+}
 </style>
 </head>
 <body>
@@ -1322,6 +1349,29 @@ html:not(.read) .read-only{display:none !important;}
     <li>What is the difference between a sequence and a cause?
       <span class="sol reveal">A sequence says what came next (she married, then had sons); a cause says why: because …, which meant that …</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: put a woman’s life in order" data-kind="practice">
+<div class="wrap u7l06-dense u7l06-ls">
+  <p class="eyebrow">Life Skills · AH-LS-05 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: put a woman’s life in order</h2>
+  <div class="split" style="--cols:1fr 1fr">
+    <div class="stack">
+      <div class="u7l06-lspics" style="--n:2"><figure><img src="images/u7l06-loutrophoros-athens.jpg" alt="A tall painted vase with a man and a woman clasping hands, and two small winged figures above them" loading="lazy"><figcaption><b>A</b> · a wedding vase, Athens, about 400 BCE</figcaption></figure><figure><img src="images/u7l06-grave-stele-woman-holding-baby.jpg" alt="A fragment of a marble grave relief: a seated woman holding a baby on her lap" loading="lazy"><figcaption><b>B</b> · a grave marker, Athens, about 400–375 BCE</figcaption></figure></div>
+      <p class="small credline">Images: The Met (CC0 1.0) · The Met (CC0 1.0). Full details on the last slide.</p>
+      
+      <div class="card quiet sm"><div class="k">Word bank</div><div class="u7l06-lsbank"><span>wife</span><span>family</span><span>kyrios</span><span>dowry</span></div><ul class="body"><li><span class="nq">“A wife … in a family.”</span></li><li><span class="nq">“A bride … ”</span></li></ul><p class="body"><b>You can say it, type it, or tell a helper who writes it down.</b></p></div>
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Put the four word cards in order, from first to last.</li><li>Look at pictures A and B. Which card does each match?</li><li>Finish: <span class="nq">“A wife … in a family.”</span></li></ol></div>
+      <div class="card quiet sm"><div class="k">Word cards</div><div class="u7l06-lsbank words"><span>widow</span><span>bride</span><span>girl</span><span>wife and mother</span></div></div>
+      
+    </div>
+  </div>
+  <div class="veil-parts" data-veil="Try it first — then show the check">
+    <div class="note vp reveal" data-code="evidence"><div class="k">Check</div><p class="body">The order is <b>girl → bride → wife and mother → widow</b>. Picture <b>A</b> matches <b>bride</b> (the Met catalogues the subject as a wedding). Picture <b>B</b> matches <b>wife and mother</b> (a seated woman holds a baby). A sample sentence: <span class="nq">“A wife has children and runs the household. Her husband is her kyrios.”</span> Accept any true sentence that uses two words from the bank.</p></div>
+  </div>
 </div>
 </section>
 

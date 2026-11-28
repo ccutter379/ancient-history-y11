@@ -804,6 +804,19 @@ html.read .veil-parts[data-veil]:not(.unveiled) .u1l02-ans{display:none;}
   html:not(.read) .u1l02-tight .note{padding:.35em .8em;}
   html:not(.read) .u1l02-tight .note .body{font-size:calc(var(--fs-body)*.7); line-height:1.3;}
 }
+
+/* ---- Life Skills task slide (coverage fix, 29 November 2026): three picture cards */
+.u1l02-ls-pics{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(8px,1vw,14px);}
+.u1l02-ls-pics figure{position:relative; margin:0; border-radius:10px; overflow:hidden; box-shadow:var(--shadow); background:var(--surface-2);}
+.u1l02-ls-pics img{display:block; width:100%; height:17vh; object-fit:cover;}
+.u1l02-ls-pics .l{position:absolute; top:6px; left:6px; width:1.6em; height:1.6em; border-radius:50%; background:var(--solid);
+  color:#fff; display:grid; place-items:center; font-weight:700; font-size:calc(var(--fs-body)*.72); box-shadow:0 0 0 2px #fff;}
+html:not(.read) .u1l02-dense.u1l02-ls .u1l02-diag svg{max-height:38vh;}
+.u1l02-ls-pics img{height:17vh;}
+@media (max-width:900px){
+  .u1l02-ls-pics img{height:auto; aspect-ratio:4/3;}
+  .u1l02-ls .u1l02-diag svg{max-height:none;}
+}
 </style>
 </head>
 <body>
@@ -878,7 +891,7 @@ html.read .veil-parts[data-veil]:not(.unveiled) .u1l02-ans{display:none;}
       </ul>
     </div>
   </div>
-  <p class="small u1l02-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u1l02-syl"><b>Syllabus outcomes:</b> AH-11-01 explains continuity and change in the ancient world · AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-08 uses sources to form conclusions about the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -1082,7 +1095,9 @@ html.read .veil-parts[data-veil]:not(.unveiled) .u1l02-ans{display:none;}
         <li><b>Who and when:</b> the archaeologist Edward Harris invented it in 1973</li>
         <li><b>What:</b> a diagram of the order of every layer and feature on a site, latest at the top</li>
         <li><b>Why:</b> real sites are not a neat layer cake. Pits are dug down into older layers and walls are built on them, so “lower = older” is not enough on its own.</li>
+        <li><b>Why Wheeler’s grid was not enough:</b> its baulks gave <i>sections</i> (side views of the layers), and before 1973 “the stratigraphic paradigm for archaeology was the ‘section’ or ‘profile.’” But on a complex site a section cannot show the order of hundreds of layers: “sections are pictures through stratification, not statements of its stratigraphic sequence …”</li>
       </ul>
+      <p class="small">Edward C. Harris, harrismatrix.com, “About The Matrix” (Harris’s own site)</p>
       <p class="qprompt reveal" data-also="#hm-matrix">Which came first: the wall (2) or the pit (3 and 4)?</p>
       <p class="u1l02-model vp reveal"><b>Answer:</b> we can’t tell — they never touch. The matrix shows them as two branches: it records what we know, and what we don’t.</p>
     </div>
@@ -1466,11 +1481,13 @@ html.read .veil-parts[data-veil]:not(.unveiled) .u1l02-ans{display:none;}
       <div class="src reveal" data-veil="Show a model answer"><div class="k">A model · written for this lesson</div>
         <p class="quote sm model">Terminus post quem means <span class="nq">“the date after which”</span>: if a pot of a type first made in 200 CE is found in a pit that no later digging has disturbed, the pit cannot have been filled before 200 CE, although it could have been filled much later.</p></div>
       <div class="card accent"><div class="k">2 · Superposition</div><p class="body">Draw your own section of four layers with one find in each, and explain which find is oldest and why.</p></div>
+      <div class="src reveal" data-veil="Show a model section"><div class="k">A model on a different site · written for this lesson</div>
+        <p class="quote sm model">Section, top to bottom: Layer 1, turf and topsoil, with a modern coin · Layer 2, rubble, with a roof tile · Layer 3, ash and charcoal, with an iron nail · Layer 4, an earth floor, with a clay lamp. In undisturbed layers the lowest layer was laid down first, so the clay lamp in Layer 4 was buried first and is probably the oldest find; the modern coin in Layer 1 was buried last. The layers date when each find was buried, not when it was made.</p></div>
+    </div>
+    <div class="stack">
       <div class="card accent"><div class="k">3 · From describing to explaining</div><p class="body">Rewrite this describing sentence so that it explains, using <i>which meant that</i>: <span class="nq">“In the 1870s, Schliemann dug a huge trench through the mound at Hisarlik.”</span></p></div>
       <div class="src reveal" data-veil="Show a model sentence"><div class="k">A model · written for this lesson</div>
         <p class="quote sm model">In the 1870s, Schliemann cut a huge trench through the mound at Hisarlik to reach the city he believed was Homer’s Troy, which meant that the later layers above it were destroyed.</p></div>
-    </div>
-    <div class="stack">
       <div class="card quiet"><div class="k">4 · Extension</div><p class="body">Was Schliemann a pioneer or a destroyer? Write a two-sided judgement that shows the interpretation is contested.</p></div>
       <div class="src reveal" data-veil="Show a model paragraph"><div class="k">A model paragraph · written for this lesson</div>
         <p class="quote sm model">Schliemann can be seen as a pioneer, because his digging at Hisarlik in the 1870s showed that the mound held the ruins of several cities built one on top of another. However, he can also be seen as a destroyer: his workers cut a huge trench that destroyed much of the evidence for Troy’s later settlements, and he cut out ‘Priam’s Treasure’ without recording exactly how it lay, so historians still argue about whether it was a single find. His own reports are not reliable on this, since he later admitted that his wife was not there. On balance, he is best judged a pioneer whose methods destroyed much of what he found: he published his results within a year, but by the later standard that Pitt Rivers set out in 1887, that every detail should be recorded, he fell short. Historians who stress his discoveries call him a pioneer, and those who stress what his trench destroyed call him a destroyer, so the interpretation remains contested.</p></div>
@@ -1502,6 +1519,85 @@ html.read .veil-parts[data-veil]:not(.unveiled) .u1l02-ans{display:none;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: a dig and its layers" data-kind="practice">
+<div class="wrap u1l02-dense u1l02-ls">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: a dig and its layers</h2>
+  <div class="split" style="--cols:1fr 1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Step 1 · Which picture shows the oldest way of digging?</div>
+        <p class="body">Look at the three pictures. Point to the one from the 1870s.</p></div>
+      <div class="u1l02-ls-pics">
+        <figure><span class="l">A</span><img src="images/u1l02-context-sheets.jpg" alt="Filled-in forms with handwriting and small sketches"></figure>
+        <figure><span class="l">B</span><img src="images/u1l02-troy-schliemann-trench.jpg" alt="A huge trench cut through a grassy mound"></figure>
+        <figure><span class="l">C</span><img src="images/u1l02-total-station-boxgrove.jpg" alt="A person beside a surveying instrument on a red tripod"></figure>
+      </div>
+      <p class="small credline">Images: Mididoctors (Public domain) · Dosseman (CC BY-SA 4.0) · Midnightblueowl (CC BY-SA 3.0). Full details on the last slide.</p>
+      <div class="note reveal" data-code="evidence" data-veil="Try it first — then check"><div class="k">Check</div>
+    <p class="body"><b>Step 1:</b> B, the trench: Schliemann’s great trench at Hisarlik, dug in the 1870s. A (context sheets) and C (a total station) are how archaeologists record today. <b>Step 2:</b> pottery, Layer 5 · coin, Layer 4 · ash, Layer 3. A sample sentence: <span class="nq">“The pottery came from Layer 5. It was buried first, because the deepest layer is the oldest.”</span></p></div>
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Step 2 · Which layer did each find come from?</div>
+        <p class="body">Look at the layers. Say the layer for the <b>pottery</b>, the <b>coin</b> and the <b>ash</b>.</p>
+        <p class="body nq">Start with: “The coin came from Layer …”</p>
+        <div class="bank" aria-label="Word bank"><span>layer</span><span>find</span><span>oldest</span><span>pottery</span></div></div>
+      <figure class="u1l02-diag"><svg class="u1l02-lc" viewBox="0 0 840 590" role="img" aria-label="Section drawing of an invented site, drawn for this lesson. Six layers from the top: Layer 1, topsoil; Layer 2, rubble of stones and broken roof tiles; Layer 3, a burnt layer of ash and charcoal; Layer 4, an earth floor with a coin in it; Layer 5, dark soil with broken pottery; Layer 6, natural clay with no human finds.">
+<rect class="u1l02-s1" x="30" y="30" width="400" height="72"/>
+<path class="u1l02-s2" d="M30,102 C170,95 330,109 430,100 L430,202 L30,202 z"/>
+<path class="u1l02-s3" d="M30,202 C170,195 330,209 430,200 L430,264 L30,264 z"/>
+<path class="u1l02-s4" d="M30,264 C170,257 330,271 430,262 L430,332 L30,332 z"/>
+<path class="u1l02-s5" d="M30,332 C170,325 330,339 430,330 L430,440 L30,440 z"/>
+<path class="u1l02-s6" d="M30,440 C170,433 330,447 430,438 L430,540 L30,540 z"/>
+<ellipse class="u1l02-stone" cx="80" cy="122" rx="22" ry="13"/>
+<ellipse class="u1l02-stone" cx="150" cy="158" rx="28" ry="15"/>
+<ellipse class="u1l02-stone" cx="215" cy="128" rx="19" ry="12"/>
+<ellipse class="u1l02-stone" cx="280" cy="166" rx="24" ry="14"/>
+<ellipse class="u1l02-stone" cx="340" cy="128" rx="26" ry="14"/>
+<ellipse class="u1l02-stone" cx="400" cy="162" rx="20" ry="12"/>
+<ellipse class="u1l02-stone" cx="110" cy="184" rx="16" ry="9"/>
+<ellipse class="u1l02-stone" cx="370" cy="188" rx="18" ry="9"/>
+<rect class="u1l02-tile" x="170" y="134" width="40" height="9" rx="2" transform="rotate(-12 190 138)"/>
+<rect class="u1l02-tile" x="300" y="142" width="40" height="9" rx="2" transform="rotate(-12 320 146)"/>
+<rect class="u1l02-tile" x="230" y="180" width="40" height="9" rx="2" transform="rotate(-12 250 184)"/>
+<circle class="u1l02-ember" cx="64" cy="232" r="4"/>
+<circle class="u1l02-ember" cx="110" cy="218" r="4"/>
+<circle class="u1l02-ember" cx="156" cy="228" r="4"/>
+<circle class="u1l02-ember" cx="202" cy="238" r="4"/>
+<circle class="u1l02-ember" cx="248" cy="224" r="4"/>
+<circle class="u1l02-ember" cx="294" cy="234" r="4"/>
+<circle class="u1l02-ember" cx="340" cy="220" r="4"/>
+<circle class="u1l02-ember" cx="386" cy="230" r="4"/>
+<g id="ls-coin"><circle class="u1l02-coin" cx="120" cy="298" r="16"/><circle class="u1l02-coin-in" cx="120" cy="298" r="9"/></g>
+<path class="u1l02-sherd" transform="translate(110 372) rotate(-10)" d="M-24,0 Q0,-16 24,0 L18,8 Q0,-4 -18,8 z"/>
+<path class="u1l02-sherd" transform="translate(200 402) rotate(15)" d="M-24,0 Q0,-16 24,0 L18,8 Q0,-4 -18,8 z"/>
+<path class="u1l02-sherd" transform="translate(280 364) rotate(-25)" d="M-24,0 Q0,-16 24,0 L18,8 Q0,-4 -18,8 z"/>
+<path class="u1l02-sherd" transform="translate(380 394) rotate(8)" d="M-24,0 Q0,-16 24,0 L18,8 Q0,-4 -18,8 z"/>
+<rect class="u1l02-frame" x="30" y="30" width="400" height="510"/>
+<circle class="u1l02-badge" cx="56" cy="66.0" r="19"/><text class="u1l02-badgetx" x="56" y="74.0">1</text>
+<line class="u1l02-lead" x1="434" y1="66.0" x2="458" y2="66.0"/>
+<text class="u1l02-lab" x="466" y="62.0"><tspan class="u1l02-labn">Layer 1 · Topsoil</tspan></text><text class="u1l02-sub" x="466" y="90.0">modern soil and grass</text>
+<circle class="u1l02-badge" cx="56" cy="152.0" r="19"/><text class="u1l02-badgetx" x="56" y="160.0">2</text>
+<line class="u1l02-lead" x1="434" y1="152.0" x2="458" y2="152.0"/>
+<text class="u1l02-lab" x="466" y="148.0"><tspan class="u1l02-labn">Layer 2 · Rubble</tspan></text><text class="u1l02-sub" x="466" y="176.0">stones and roof tiles</text>
+<circle class="u1l02-badge" cx="56" cy="233.0" r="19"/><text class="u1l02-badgetx" x="56" y="241.0">3</text>
+<line class="u1l02-lead" x1="434" y1="233.0" x2="458" y2="233.0"/>
+<text class="u1l02-lab" x="466" y="229.0"><tspan class="u1l02-labn">Layer 3 · Burnt layer</tspan></text><text class="u1l02-sub" x="466" y="257.0">ash and charcoal</text>
+<circle class="u1l02-badge" cx="56" cy="298.0" r="19"/><text class="u1l02-badgetx" x="56" y="306.0">4</text>
+<line class="u1l02-lead" x1="434" y1="298.0" x2="458" y2="298.0"/>
+<text class="u1l02-lab" x="466" y="294.0"><tspan class="u1l02-labn">Layer 4 · Earth floor</tspan></text><text class="u1l02-sub" x="466" y="322.0">a coin</text>
+<circle class="u1l02-badge" cx="56" cy="386.0" r="19"/><text class="u1l02-badgetx" x="56" y="394.0">5</text>
+<line class="u1l02-lead" x1="434" y1="386.0" x2="458" y2="386.0"/>
+<text class="u1l02-lab" x="466" y="382.0"><tspan class="u1l02-labn">Layer 5 · Dark soil</tspan></text><text class="u1l02-sub" x="466" y="410.0">broken pottery</text>
+<circle class="u1l02-badge" cx="56" cy="490.0" r="19"/><text class="u1l02-badgetx" x="56" y="498.0">6</text>
+<line class="u1l02-lead" x1="434" y1="490.0" x2="458" y2="490.0"/>
+<text class="u1l02-lab" x="466" y="486.0"><tspan class="u1l02-labn">Layer 6 · Natural clay</tspan></text><text class="u1l02-sub" x="466" y="514.0">no human finds</text>
+</svg><figcaption>An invented site, drawn for this lesson</figcaption></figure>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u1l02-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1512,7 +1608,7 @@ html.read .veil-parts[data-veil]:not(.unveiled) .u1l02-ans{display:none;}
       <p class="small u1l02-vsm">A. Pitt Rivers, <i>Excavations in Cranborne Chase</i>, vol. I (1887), Preface, p. xvii (public domain); checked against <a href="https://archive.org/details/excavationsincra01pitt">the 1887 edition</a>.</p>
       <p class="small u1l02-vsm">W. M. Flinders Petrie, <i>Methods and Aims in Archaeology</i> (London, 1904), p. 17 (public domain); checked against <a href="https://archive.org/details/in.ernet.dli.2015.70301">the 1904 edition</a>.</p>
       <p class="small u1l02-vsm">Mortimer Wheeler, <i>Archaeology from the Earth</i> (Oxford: Clarendon Press, 1954), pp. 15, 63, 64, 182, and the Preface; checked against <a href="https://archive.org/details/in.gov.ignca.1711">the 1954 edition</a>.</p>
-      <p class="small u1l02-vsm">Facts: <a href="https://archaeology.org/travel/interactivemap-troy/troy-2.html">Archaeology magazine, “Troy II”</a> · <a href="https://www.smb.museum/en/whats-new/detail/150-years-since-heinrich-schliemann-uncovered-the-treasure-of-priamos-in-troy/">Staatliche Museen zu Berlin</a> · <a href="https://www.schliemann-museum.de/raum-5/sophia-die-wegbegleiterin/">Heinrich-Schliemann-Museum Ankershagen</a> · D. A. Traill, <i>Antiquity</i> 57 (1983) · D. F. Easton, ‘Priam’s Treasure’, <i>Anatolian Studies</i> 34 (1984) · <a href="https://www.harrismatrix.com/">harrismatrix.com</a> · <a href="https://heritageportal.buckinghamshire.gov.uk/theme/tbc588">Buckinghamshire Council Heritage Portal</a> · ARIADNE, <i>Photogrammetry: A Guide to Good Practice</i> (2023).</p>
+      <p class="small u1l02-vsm">Facts: <a href="https://archaeology.org/travel/interactivemap-troy/troy-2.html">Archaeology magazine, “Troy II”</a> · <a href="https://www.smb.museum/en/whats-new/detail/150-years-since-heinrich-schliemann-uncovered-the-treasure-of-priamos-in-troy/">Staatliche Museen zu Berlin</a> · <a href="https://www.schliemann-museum.de/raum-5/sophia-die-wegbegleiterin/">Heinrich-Schliemann-Museum Ankershagen</a> · D. A. Traill, <i>Antiquity</i> 57 (1983) · D. F. Easton, ‘Priam’s Treasure’, <i>Anatolian Studies</i> 34 (1984) · <a href="https://harrismatrix.com/about-the-matrix/">harrismatrix.com, “About The Matrix”</a> · Edward C. Harris, “Urban sites and the stratigraphic revolution in archaeology”, <i>Papers from the Institute of Archaeology</i> 23(1) (2013), <a href="http://dx.doi.org/10.5334/pia.439">doi:10.5334/pia.439</a> · <a href="https://heritageportal.buckinghamshire.gov.uk/theme/tbc588">Buckinghamshire Council Heritage Portal</a> · ARIADNE, <i>Photogrammetry: A Guide to Good Practice</i> (2023).</p>
       <p class="small u1l02-vsm">Teacher resources (class notebook): <i>Introduction to Archaeology</i>; Time Team <i>‘Llygadwy’</i> worksheet.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>

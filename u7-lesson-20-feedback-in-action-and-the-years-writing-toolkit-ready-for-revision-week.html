@@ -854,6 +854,20 @@ html:not(.read) .read-only{display:none !important;}
 .u7l20-m.wide{grid-column:1 / -1;}
 .u7l20-m .qs .wl{font-style:italic; color:var(--slate);}
 
+/* ---- 29 November 2026: the example-feedback label and the Life Skills slide */
+.u7l20-exfb{display:inline-block; margin:.1em 0 .3em; padding:.1em .7em; border:1px dashed var(--c-directive); border-radius:999px; font-family:var(--ui); font-size:var(--fs-chrome); color:var(--c-directive);}
+.u7l20-lsf{margin:0;}
+.u7l20-lsf img{display:block; width:100%; max-height:24vh; object-fit:contain; background:var(--surface-2); border-radius:8px;}
+.u7l20-lsf figcaption{font-size:calc(var(--fs-chrome)*.9); color:var(--slate); margin-top:.3em; line-height:1.3;}
+.u7l20-bank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u7l20-bank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.1em .7em; background:var(--w-keyterm); font-size:calc(var(--fs-body)*.8); font-weight:600;}
+@media (max-height:820px){
+  html:not(.read) .u7l20-dense .u7l20-lsf img{max-height:17vh;}
+  html:not(.read) .u7l20-dense .src .body{font-size:calc(var(--fs-body)*.74); line-height:1.36;}
+  html:not(.read) .u7l20-dense .src .quote.sm{font-size:calc(var(--fs-body)*.74);}
+  html:not(.read) .u7l20-dense .u7l20-exfb{font-size:calc(var(--fs-body)*.62); padding:0 .6em; margin:0;}
+}
+
 /* the same dark rules for a dark device (added by build_lesson.device_dark_twins) */
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .u7l20-check .num{color:var(--ground);}
@@ -998,6 +1012,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="1 · Whole-class feedback" data-title="Whole-class feedback: what worked" data-kind="notes">
 <div class="wrap u7l20-dense">
   <p class="eyebrow">1 · Whole-class feedback · 1½ minutes · the most common strengths</p>
+  <p class="u7l20-exfb"><b>Example feedback:</b> your teacher will update this after marking</p>
   <h2>What worked in the timed responses</h2>
   <div class="split" style="--cols:1.25fr 1fr">
     <div class="stack">
@@ -1032,6 +1047,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="1 · Whole-class feedback" data-title="Whole-class feedback: next steps 1–3" data-kind="notes">
 <div class="wrap u7l20-dense">
   <p class="eyebrow">1 · Whole-class feedback · 2¼ minutes · the most common next steps · before → after</p>
+  <p class="u7l20-exfb"><b>Example feedback:</b> your teacher will update this after marking</p>
   <h2>Next steps 1–3: the introduction, the thesis, the body paragraphs</h2>
   <p class="u7l20-q">Every <b>Before</b> is an invented sentence, written for this lesson, on a different question: <b>To what extent</b> was Arsinoe II a powerful queen?</p>
   <div class="u7l20-ns veil-parts" data-veil="Fix it first — then show one way">
@@ -1064,13 +1080,14 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="1 · Whole-class feedback" data-title="Whole-class feedback: next steps 4–6" data-kind="notes">
 <div class="wrap u7l20-dense">
   <p class="eyebrow">1 · Whole-class feedback · 2¼ minutes · the most common next steps · before → after</p>
+  <p class="u7l20-exfb"><b>Example feedback:</b> your teacher will update this after marking</p>
   <h2>Next steps 4–6: evidence, language, the conclusion</h2>
   <p class="u7l20-q">Every <b>Before</b> is an invented sentence, written for this lesson, on the same different question: Arsinoe II’s power.</p>
   <div class="u7l20-ns veil-parts" data-veil="Fix it first — then show one way">
     <div class="u7l20-nsk"><span class="u7l20-pt">4</span><span><b>Evidence: attribute every voice</b><span class="d">who says it, and through whom you know it</span></span></div>
     <div class="u7l20-ba">
       <p><span class="l">Before</span><span class="nq">Some historians say that Arsinoe II was a powerful queen.</span></p>
-      <div class="vp reveal"><p><span class="l after">After</span><span class="nq">Stefano Caneva (2013) reports that a picture of Arsinoe II as a very powerful court schemer dominated much twentieth-century writing, and lists Tarn (1913), Macurdy (1932) and Pomeroy (1984) among its supporters.</span></p>
+      <div class="vp reveal"><p><span class="l after">After</span><span class="nq">Stefano Caneva (2013) reports that a picture of Arsinoe II as a very powerful court schemer dominated much twentieth-century writing, and lists Tarn (1913) and Macurdy (1932) among its supporters.</span></p>
         <p class="u7l20-why"><b>Why it works:</b> it names the reporter and the year, gives the view to the historians who held it, and shows how you know it: through Caneva, not from their own pages.</p></div>
     </div>
   </div>
@@ -1228,7 +1245,7 @@ html:not(.read) .read-only{display:none !important;}
       <tr><td>16</td><td>OVPRL</td><td>Origin, Value, Purpose, Reliability, Limitations: the routine for judging any source, always for a question (the OVPRL routine on page 2 of your booklet).</td><td>four moves: a provenance phrase → value for the question → a limitation → a judgement: <i>reliable for … but not for … because …</i></td><td>5 marks: a developed paragraph</td></tr>
       <tr><td>17</td><td>the five moves</td><td>The order of a body paragraph that judges.</td><td>Judge → Evidence → Analyse → Evaluate → Resolve</td><td>one body paragraph; three of them in an extended response under time</td></tr>
       <tr><td>18</td><td>the thesis</td><td>The answer to the question, in one sentence: a degree and the main reasons, in order.</td><td>a judgement of degree that previews the argument by naming its main reasons; never <i>This essay will …</i></td><td>inside a 4–5-sentence introduction</td></tr>
-      <tr><td>19</td><td>time by marks</td><td>Minutes a mark = writing minutes ÷ total marks; the minutes for a question = its marks × minutes a mark.</td><td>our sample paper: 60 marks in 90 minutes, so 1.5 minutes a mark; the new-syllabus HSC paper (first set in 2028 — the one you will sit): 3 hours plus 10 minutes reading time (reading time is for thinking only)</td><td>department advice, not a NESA rule</td></tr>
+      <tr><td>19</td><td>time by marks</td><td>Minutes a mark = writing minutes ÷ total marks; the minutes for a question = its marks × minutes a mark.</td><td>our sample paper: 60 marks in 90 minutes, so 1.5 minutes a mark; the HSC paper for this syllabus: 3 hours plus 10 minutes reading time (reading time is for thinking only)</td><td>department advice, not a NESA rule</td></tr>
   </table></div>
   <p class="small">Use the OVPRL routine on page 2 of your booklet; the verbs and the paragraph frames are in Your Writing toolkit (booklet pages 3–4).</p>
 </div>
@@ -1552,6 +1569,39 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: how a source helped answer a question" data-kind="practice">
+<div class="wrap prac u7l20-dense">
+  <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: how a source helped answer a question</h2>
+  <div class="split" style="--cols:1fr 1.1fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div>
+        <ol class="body">
+          <li>Read the <b>question</b> and the <b>source</b> card.</li>
+          <li>Say one sentence about <b>how the source helps you answer the question</b>.</li>
+          <li>Use the words <b>source</b> and <b>evidence</b>.</li>
+        </ol>
+        <p class="small">You can say it, type it, or tell a helper who writes it down.</p></div>
+      <figure class="u7l20-lsf"><img src="images/u7l13-p-eleph-1-papyrus.jpg" alt="A sheet of papyrus covered in rows of Greek capital letters in dark ink" loading="lazy"><figcaption><b>A Greek papyrus</b> from Egypt</figcaption></figure>
+      <p class="small credline">Images: SMB, Ägyptisches Museum und Papyrussammlung (CC BY-SA 4.0). Full details on the last slide.</p>
+      <div class="card quiet sm"><div class="k">Word bank and starters</div>
+        <div class="u7l20-bank"><span>source</span><span>evidence</span><span>papyrus</span><span>guardian</span></div>
+        <p class="body"><span class="nq">“This source helps me answer the question because it is evidence that …”</span></p></div>
+    </div>
+    <div class="stack">
+      <div class="card quiet"><div class="k">The question</div>
+        <p class="body"><b>Could a Greek woman in Ptolemaic Egypt lend money?</b></p></div>
+      <div class="src"><div class="k">The source · a papyrus loan, 221–220 BCE</div>
+        <p class="body"><b>Plain English (a paraphrase):</b> a Greek woman, Demetria, lends 400 drachmas. Her guardian is named with her.</p>
+        <p class="quote sm">Demetria daughter of Apollodotus, Cyrenaean, with her guardian Apollophanes … has lent … 400 drachmas in copper money</p>
+        <p class="prov">Select Papyri I 65, trans. A. S. Hunt and C. C. Edgar (Loeb, 1932)</p></div>
+      <div class="note reveal" data-code="judgement" data-veil="Try it first — then show a sample answer"><div class="k">Check</div>
+        <p class="body"><b>A sample answer:</b> This source helps me answer the question because it is evidence that Demetria lent 400 drachmas, with her guardian named beside her.</p></div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u7l20-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1566,7 +1616,7 @@ html:not(.read) .read-only{display:none !important;}
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>
       <div class="card quiet u7l20-cite"><div class="k">Images</div>
-        <ul class="small credits"><li><b>Grave stele of Hegeso, Athens, about 410–400 BCE (National Archaeological Museum, Athens, 3624)</b> · Photo: George E. Koronaios · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:The_Grave_Stele_of_Hegeso_(5th_cent._B.C.)_at_the_National_Archaeological_Museum_on_3_April_2018.jpg">source</a></li></ul>
+        <ul class="small credits"><li><b>Grave stele of Hegeso, Athens, about 410–400 BCE (National Archaeological Museum, Athens, 3624)</b> · Photo: George E. Koronaios · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:The_Grave_Stele_of_Hegeso_(5th_cent._B.C.)_at_the_National_Archaeological_Museum_on_3_April_2018.jpg">source</a></li><li><b>P. Eleph. 1, a Greek marriage contract on papyrus, Elephantine, 311/310 BCE (Berlin, P 13500)</b> · Photo: Staatliche Museen zu Berlin, Ägyptisches Museum und Papyrussammlung · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Papyrus_Berlin_13500_(recto).jpg">source</a></li></ul>
         <p class="small">All images are public domain or openly licensed, and were resized or cropped for the web. Each is shared under the licence shown.</p></div>
     </div>
   </div>

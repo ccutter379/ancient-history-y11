@@ -744,6 +744,33 @@ html:not(.read) .read-only{display:none !important;}
 /* grid columns may shrink below their widest table; table headings wrap */
 .u7l09-dense .split > *, .u7l09-dense .stack > *, .u7l09-dense .cols > *{min-width:0;}
 .u7l09-link th, .u7l09-dqt th, .u7l09-who th{white-space:normal;}
+
+/* ---- Life Skills task slide */
+.u7l09-lspics{display:grid; grid-template-columns:repeat(var(--n,2),minmax(0,1fr)); gap:clamp(8px,1vw,14px); margin:0;}
+.u7l09-lspics figure{margin:0;}
+.u7l09-lspics img{display:block; width:100%; height:22vh; object-fit:contain; background:var(--surface-2); border-radius:10px;}
+.u7l09-lspics figcaption{font-size:var(--fs-chrome); color:var(--slate); margin-top:.3em; line-height:1.3;}
+.u7l09-lspics figcaption b{color:var(--deep);}
+.u7l09-lsbank{display:flex; flex-wrap:wrap; gap:.4em; margin-bottom:.3em;}
+.u7l09-lsbank span{border:1px solid var(--c-keyterm); color:var(--c-keyterm); border-radius:999px; padding:.1em .7em;
+  background:var(--w-keyterm); font-size:calc(var(--fs-body)*.9); font-weight:600;}
+.u7l09-lsbank.words span{border-radius:8px; color:var(--ink); border-color:var(--rule); background:var(--surface); font-weight:600;}
+.u7l09-ls .u7l09-lspics + *{margin-top:.2em;}
+@media (max-width:900px){ .u7l09-lspics img{height:auto; max-height:34vh;} }
+@media (max-height:820px){
+  html:not(.read) .u7l09-dense.u7l09-ls{gap:8px;}
+  html:not(.read) .u7l09-dense.u7l09-ls h2{font-size:calc(var(--fs-h2)*.8);}
+  html:not(.read) .u7l09-ls .u7l09-lspics img{height:17vh;}
+  html:not(.read) .u7l09-ls .u7l09-lspics figcaption{font-size:calc(var(--fs-chrome)*.88); margin-top:.15em;}
+  html:not(.read) .u7l09-ls .u7l09-lsbank span{font-size:calc(var(--fs-body)*.72); padding:.05em .6em;}
+  html:not(.read) .u7l09-dense.u7l09-ls .card{padding:8px 14px;}
+  html:not(.read) .u7l09-dense.u7l09-ls .src{padding:8px 14px;}
+  html:not(.read) .u7l09-dense.u7l09-ls .src .quote.sm{font-size:calc(var(--fs-body)*.66); line-height:1.32;}
+  html:not(.read) .u7l09-dense.u7l09-ls .src .body, html:not(.read) .u7l09-dense.u7l09-ls .src .prov{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
+  html:not(.read) .u7l09-dense.u7l09-ls .card .body, html:not(.read) .u7l09-dense.u7l09-ls .note .body{font-size:calc(var(--fs-body)*.7); line-height:1.32;}
+  html:not(.read) .u7l09-dense.u7l09-ls .note{padding:.35em .8em;}
+  html:not(.read) .u7l09-dense.u7l09-ls .stack{gap:8px;}
+}
 </style>
 </head>
 <body>
@@ -1257,13 +1284,22 @@ html:not(.read) .read-only{display:none !important;}
         <p class="quote sm">Hence there are by nature various classes of rulers and ruled. For the free rules the slave, the male the female, and the man the child in a different way. …</p>
         <p class="prov">trans. H. Rackham (Loeb, 1944)</p></div>
     </div>
+    <div class="stack">
     <div class="card quiet"><div class="k">Think about</div>
       <ul class="body">
         <li>Aristotle lived 384–322 BCE; the <i>Ecclesiazusae</i> dates from about 391 BCE (the date is disputed).</li>
         <li>What kind of source is a philosopher’s argument, and what is it reliable for?</li>
         <li>What would you need to find to decide whether a belief caused a practice?</li>
       </ul>
-      <p class="small">There is no model for this exercise: it is yours to argue.</p></div>
+      <p class="small">A model on a parallel question is on the model-answer slide at the end of this practice, for the moves; the question on this slide is yours to argue, and this checklist is for yours.</p></div>
+      <div class="card quiet"><div class="k">Check yours: does it …</div>
+        <ul class="checks">
+          <li><label><input type="checkbox"> <span>open with a judgement: explains it, defends it, or both?</span></label></li>
+          <li><label><input type="checkbox"> <span>name its criteria (reliable for what? probably written when?)?</span></label></li>
+          <li><label><input type="checkbox"> <span>use the passage and the dates as evidence?</span></label></li>
+          <li><label><input type="checkbox"> <span>say what the evidence cannot show?</span></label></li>
+        </ul></div>
+    </div>
   </div>
 </div>
 </section>
@@ -1289,6 +1325,53 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="A model answer" data-kind="practice">
+<div class="wrap u7l09-dense">
+  <p class="eyebrow">Practice and review · after you write · compare yours with a model on a different question</p>
+  <h2>A model propose answer on a parallel question</h2>
+  <div class="split" style="--cols:1.7fr 1fr">
+    <div class="src reveal" data-veil="Write yours first — then show a model answer">
+      <div class="k">6 marks · a model written for this lesson, to read after you write</div>
+      <p class="u7l09-q"><span class="nq"><b>Propose</b> reasons why Athens gave women a public religious role.</span> <span class="mk2">6 marks</span></p>
+      <p class="quote sm model">One possible explanation is that the goddesses’ cults needed priestesses, since Attic Inscriptions Online’s translation of Myrrhine’s epitaph says she was “first to tend the statue (?) (hedos)” of Athena Nike, and Lysimache served Athena Polias for sixty-four years. This cannot explain everything, however, because both priestesses served Athena, so two cults are not proof for every cult. A second possible explanation is that the city’s welfare was thought to depend on women’s rites, since Jessica Paga, reviewing a chapter by Joan Breton Connelly, writes that “Priestesses played an integral role in ensuring the health, safety, and functionality of the polis.” This too has a limit, because a reviewer’s summary of a modern scholar shows what that scholar argues, not what Athenians believed. Of the two, the first explains more, because it accounts for why each goddess’s cult had a woman in office, while the second, a modern reading, explains why the city valued that office.</p>
+    </div>
+    <div class="card quiet"><div class="k">Check yours: does it …</div>
+      <ul class="checks">
+        <li><label><input type="checkbox"> <span>put forward at least two reasons as ideas, not facts?</span></label></li>
+        <li><label><input type="checkbox"> <span>support each with evidence and its source?</span></label></li>
+        <li><label><input type="checkbox"> <span>give each a limit that says what it cannot explain?</span></label></li>
+        <li><label><input type="checkbox"> <span>keep the hedges the evidence needs?</span></label></li>
+        <li><label><input type="checkbox"> <span>end by saying which reason mattered most, and why?</span></label></li>
+      </ul>
+      <p class="small">This model answers a different question from yours. Use it to see the moves, not the content.</p></div>
+  </div>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: who could vote in Athens?" data-kind="practice">
+<div class="wrap u7l09-dense u7l09-ls">
+  <p class="eyebrow">Life Skills · AH-LS-04 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: who could vote in Athens?</h2>
+  <div class="split" style="--cols:1fr 1fr">
+    <div class="stack">
+      <div class="u7l09-lspics" style="--n:1"><figure><img src="images/u7l09-juror-ticket-athens.jpg" alt="A narrow strip of bronze, brown with age, with two lines of Greek letters cut into it, a raised oval mark at the left end and two small stamped marks at the right end" loading="lazy"><figcaption><b>A juror’s ticket</b> · bronze, Athens, 4th century BCE</figcaption></figure></div>
+      <p class="small credline">Images: The Met (CC0 1.0). Full details on the last slide.</p>
+      <div class="src"><div class="k">The source in plain English · a paraphrase, not the original</div><p class="body">Only grown men whose fathers were citizens, and whose mothers were citizens’ daughters, could go to the Assembly, serve on juries or sit on the council.</p>
+        <p class="quote sm">“… restricted to adult males whose fathers were Athenian citizens and whose mothers were legitimate daughters of citizens.”</p><p class="prov">David M. Pritchard, <span class="nq">“The Position of Attic Women in Democratic Athens”</span>, <i>Greece &amp; Rome</i> 61.2 (2014), section 2 · the paraphrase above is ours</p></div>
+      
+    </div>
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Read the plain-English box.</li><li>Sort the three groups: could they vote, or not?</li><li>Finish: <span class="nq">“Women could not vote in Athens because …”</span></li></ol></div>
+      <div class="card quiet sm"><div class="k">Three groups</div><div class="u7l09-lsbank words"><span>adult male citizens</span><span>metics (free foreigners living in Athens)</span><span>women</span></div></div>
+      <div class="card quiet sm"><div class="k">Word bank</div><div class="u7l09-lsbank"><span>citizen</span><span>Assembly</span><span>metic</span><span>vote</span></div><ul class="body"><li><span class="nq">“Women could not vote in Athens because … ”</span></li><li><span class="nq">“Only … could vote.”</span></li></ul><p class="body"><b>You can say it, type it, or tell a helper who writes it down.</b></p></div>
+    </div>
+  </div>
+  <div class="veil-parts" data-veil="Try it first — then show the check">
+    <div class="note vp reveal" data-code="evidence"><div class="k">Check</div><p class="body"><b>Adult male citizens</b>: could. <b>Metics</b>: could not (on the usual view: Watson). <b>Women</b>: could not (outside Pritchard’s group). A sample sentence: <span class="nq">“Women could not vote in Athens because only adult male citizens could.”</span> Accept any true sentence that uses two words from the bank.</p></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u7l09-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1296,7 +1379,7 @@ html:not(.read) .read-only{display:none !important;}
   <div class="cols c2">
     <div class="card quiet u7l09-cite"><div class="k">Written sources</div>
       <p class="small">Aristotle, <i>Politics</i> 1.1260a: trans. H. Rackham, <i>Aristotle in 23 Volumes</i>, vol. 21 (Loeb Classical Library, 1944; public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0058:book=1:section=1260a">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>). [Aristotle], <i>Athenaion Politeia</i> 26.4 (printed under 26.3 in Rackham): trans. H. Rackham (Loeb, 1935; public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0046:chapter=26">Perseus</a>. Thucydides 2.13: trans. R. Crawley (1874; public domain), <a href="http://classics.mit.edu/Thucydides/pelopwar.2.second.html">MIT Internet Classics Archive</a>. Xenophon, <i>Oeconomicus</i> 7.22–23: trans. E. C. Marchant (Loeb, 1923), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0212:text=Ec.:chapter=7">Perseus</a>, with the printed volume on <a href="https://archive.org/details/XenophonMemorabiliaOeconomicusSymosiumloebMarchant_201903">archive.org</a>; short extracts quoted for study. Demosthenes 57.35 and 57.45 and Murray’s introduction: trans. A. T. Murray, <i>Demosthenes, Private Orations</i>, vol. III (Loeb, 1939; public domain), <a href="https://archive.org/details/privateorationsw03demouoft">archive.org</a> and <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0080:speech=57:section=35">Perseus</a>. Isaeus 10.10: trans. E. S. Forster (Loeb, 1927), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0142:speech=10:section=10">Perseus</a>. Aristophanes, <i>Thesmophoriazusae</i> (anonymous translation in Oates and O’Neill, 1938), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0042:line=443">Perseus</a>. Aristophanes, <i>Ecclesiazusae</i> (summarised in our own words; trans. E. O’Neill Jr., 1938, <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0030:line=1">Perseus</a>). Attic Inscriptions Online: <a href="https://www.atticinscriptions.com/inscription/IGI3/1330">IG I³ 1330</a> (Myrrhine), <a href="https://www.atticinscriptions.com/inscription/IGII2/3453">IG II² 3453</a> (Lysimache) and <a href="https://www.atticinscriptions.com/inscription/IGII2/6873">IG II² 6873</a> (Phanostrate) (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>). Texts from the Perseus Digital Library are licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>.</p>
-      <p class="small">Historians: David M. Pritchard, <span class="nq">“The Position of Attic Women in Democratic Athens”</span>, <i>Greece &amp; Rome</i> 61.2 (2014), 174–193, <a href="https://doi.org/10.1017/S0017383514000072">doi:10.1017/S0017383514000072</a>; James Watson, <span class="nq">“The Origin of Metic Status at Athens”</span>, <i>The Cambridge Classical Journal</i> 56 (2010), 259–278, <a href="https://www.jstor.org/stable/44698389">JSTOR</a>; Olga Palagia, <span class="nq">“Women in the Cult of Athena”</span>, in N. Kaltsas and A. Shapiro (eds), <i>Worshiping Women</i> (New York: Onassis Foundation USA, 2008); brief quotations for study, with the citations.</p></div>
+      <p class="small">Historians: David M. Pritchard, <span class="nq">“The Position of Attic Women in Democratic Athens”</span>, <i>Greece &amp; Rome</i> 61.2 (2014), 174–193, <a href="https://doi.org/10.1017/S0017383514000072">doi:10.1017/S0017383514000072</a>; James Watson, <span class="nq">“The Origin of Metic Status at Athens”</span>, <i>The Cambridge Classical Journal</i> 56 (2010), 259–278, <a href="https://www.jstor.org/stable/44698389">JSTOR</a>; Jessica Paga, review of <i>Worshiping Women</i>, <i>Bryn Mawr Classical Review</i> 2009.05.45 (the model answer; <a href="https://bmcr.brynmawr.edu/2009/2009.05.45/">BMCR</a>); Olga Palagia, <span class="nq">“Women in the Cult of Athena”</span>, in N. Kaltsas and A. Shapiro (eds), <i>Worshiping Women</i> (New York: Onassis Foundation USA, 2008); brief quotations for study, with the citations.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA. Directive verbs: NESA, <a href="https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary"><i>Glossary of key words</i></a>.</p></div>

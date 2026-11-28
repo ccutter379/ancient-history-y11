@@ -722,6 +722,31 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u5l07-wf .u5l07-hinge .note .body{font-size:calc(var(--fs-body)*.64);}
   html:not(.read) .u5l07-wf .u5l07-wfkey .mq{font-size:calc(var(--fs-body)*.62);}
 }
+
+/* ---- coverage fix 29 Nov 2026: Life Skills slide */
+
+.u5l07-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u5l07-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint);
+  font-size:calc(var(--fs-body)*.95); font-weight:700;}
+.u5l07-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u5l07-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u5l07-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+.u5l07-lsfigs .figure figcaption .cr{white-space:normal;}
+@media (max-width:900px){ .u5l07-lsfigs{grid-template-columns:1fr;} .u5l07-lsfigs .figure.short img{height:auto; max-height:240px;} }
+@media (max-height:820px){
+  html:not(.read) .u5l07-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u5l07-ls .u5l07-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u5l07-ls .u5l07-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u5l07-ls .u5l07-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+
+/* ---- coverage fix 29 Nov 2026: representation card */
+.u5l07-rep td:first-child{width:24%; font-weight:700;}
+.u5l07-lsviews{display:grid; gap:8px; grid-template-columns:1fr 1fr;}
+@media (max-width:900px){ .u5l07-lsviews{grid-template-columns:1fr;} }
+.u5l07-lsfigs{grid-template-columns:minmax(0,1fr);}
+@media (max-height:820px){ html:not(.read) .u5l07-dense .tbl.compact.u5l07-rep{font-size:calc(var(--fs-body)*.66);}
+  html:not(.read) .u5l07-ls .src .quote{font-size:calc(var(--fs-body)*.8);} }
 </style>
 </head>
 <body>
@@ -800,7 +825,7 @@ html:not(.read) .read-only{display:none !important;}
       </ul>
     </div>
   </div>
-  <p class="small u5l07-syl"><b>Syllabus outcomes:</b> AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-09 identifies different interpretations of the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
+  <p class="small u5l07-syl"><b>Syllabus outcomes:</b> AH-11-04 accounts for the different perspectives of individuals and groups in their historical context · AH-11-05 analyses different types of sources for evidence to support a historical account or argument · AH-11-06 explains differing interpretations and representations of the past · AH-11-07 communicates historical understanding, applying historical knowledge, terms and concepts. <b>Life Skills:</b> AH-LS-09 identifies different interpretations of the past · AH-LS-11 communicates information about the past using historical terms and concepts.</p>
 </div>
 </section>
 
@@ -840,7 +865,7 @@ html:not(.read) .read-only{display:none !important;}
       <tr><td>Contestability</td><td>The idea that interpretations are debated and can change with new evidence.</td></tr>
       <tr><th>Added today</th><th>Meaning</th></tr>
       <tr><td>Slavery</td><td>Cambridge Dictionary: <span class="nq">‘the condition of being legally owned by someone else and forced to work for or obey them’</span>.</td></tr>
-      <tr><td>Corvée</td><td>Wikipedia: <span class="nq">‘a form of unpaid forced labour that is intermittent in nature, lasting for limited periods of time’</span>: work owed to a ruler.</td></tr>
+      <tr><td>Corvée</td><td>Encyclopædia Britannica (1911): <span class="nq">‘any forced labour, especially that exacted by the state’</span>: work owed to a lord or the state.</td></tr>
     </table></div>
     <div class="tbl-scroll"><table class="tbl compact">
       <tr><th>Writing terms</th><th>Meaning</th></tr>
@@ -1016,8 +1041,8 @@ html:not(.read) .read-only{display:none !important;}
           <p class="quote sm">the condition of being legally owned by someone else and forced to work for or obey them</p>
           <p class="prov">Cambridge Dictionary, ‘slavery’</p></div>
         <div class="src"><div class="k">Corvée</div>
-          <p class="quote sm">… a form of unpaid forced labour that is intermittent in nature, lasting for limited periods of time …</p>
-          <p class="prov">Wikipedia, ‘Corvée’ (a lead)</p></div>
+          <p class="quote sm">… the unpaid labour due from tenants, whether free or unfree, to their lord; hence any forced labour, especially that exacted by the state …</p>
+          <p class="prov">Encyclopædia Britannica, 11th edition (1911), vol. 7, ‘Corvée’</p></div>
       </div>
       <div class="card accent"><div class="k">The middle reading · a hypothesis to test, close to Lehner’s own hedged view</div>
         <p class="body">Herodotus’s “gangs of a hundred thousand men, each gang for three months” could describe <b>service owed to the king, in rotation</b>, which is not the same as slavery. Lehner suggests something close to this, with his own hedges: “it seems that everybody owed a labor tax”, and “There’s some evidence to suggest that people were rotated in and out of the raw labor force” (NOVA Online, page dated 1997). Weiss reports that Tallet <b>believes</b> January to March, when the papyri are silent, <b>may have been</b> a season when Merer’s workers could go home.</p></div>
@@ -1031,7 +1056,7 @@ html:not(.read) .read-only{display:none !important;}
         </ol></div>
       <p class="small">Today’s sources touch the second (the papyri record rations of bread and beer fetched for Merer’s team) but none settles the first or the third.</p>
       <p class="qprompt">On these definitions, which fits the middle reading better, slavery or corvée? What does your choice not settle?</p>
-      <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body"><b>Corvée fits better:</b> none of today’s sources says the crews were owned, and a “labor tax” is work owed for a time. But corvée is still forced labour, so the choice does not settle how coercive it was, or whether crews were paid: Hawass says the permanent workmen were, and Lehner says “We don’t know”.</p></div>
+      <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body"><b>Corvée fits better:</b> none of today’s sources says the crews were owned, and a “labor tax” is work owed to the state. But corvée is still forced labour, so the choice does not settle how coercive it was, or whether crews were paid: Hawass says the permanent workmen were, and Lehner says “We don’t know”.</p></div>
     </div>
   </div>
 </div>
@@ -1074,6 +1099,41 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="2 · We do: which view?" data-title="Reading a representation: five questions" data-kind="notes">
+<div class="wrap u5l07-dense">
+  <p class="eyebrow">2 · We do · examine a representation · 2 minutes · then cold call</p>
+  <h2>Reading a representation: five questions, tried on the painting</h2>
+  <div class="split" style="--cols:1fr 1fr">
+    <div class="stack">
+      <div class="src">
+        <div class="k">Representation, in NESA’s words</div>
+        <p class="quote sm">A portrayal of the past that may reflect a popular view within society, past or present, or that may be constructed by historians.</p>
+        <p class="prov">NESA, <i>Ancient History 11–12 (2024) Syllabus Support</i>, Glossary, ‘representation’</p>
+      </div>
+      <ol class="keylist">
+        <li><span class="num">1</span><span class="t">Who made it, and when?</span></li>
+        <li><span class="num">2</span><span class="t">For whom, and why?</span></li>
+        <li><span class="num">3</span><span class="t">What does it show?</span></li>
+        <li><span class="num">4</span><span class="t">What does it add, change or leave out, compared with the evidence of the time?</span></li>
+        <li><span class="num">5</span><span class="t">What does it show about the time it was made?</span></li>
+      </ol>
+      <p class="small">You used similar questions on Victorian images of Boudicca in Unit 4.</p>
+    </div>
+    <div class="stack">
+      <p class="qprompt">Try them on Poynter’s <i>Israel in Egypt</i> (the painting on the previous slide). What would you say for each question?</p>
+      <div data-veil="Try it first — then show the model answers"><div class="tbl-scroll"><table class="tbl compact u5l07-rep">
+        <tr><th>Question</th><th>Model answers · written for this lesson</th></tr>
+        <tr class="reveal"><td>1 · Who, when</td><td>Edward Poynter (1836–1919), a British painter; 1867.</td></tr>
+        <tr class="reveal"><td>2 · For whom, why</td><td>A large history painting for a public audience: a Victorian magazine, the <i>Illustrated London News</i>, reviewed it in May 1867 (Humbert and Price 2016, as quoted on the painting’s Wikimedia Commons record).</td></tr>
+        <tr class="reveal"><td>3 · What it shows</td><td>A crowd hauling a colossal lion statue on a wheeled platform, overseers with whips and sticks, and a pyramid in the distance.</td></tr>
+        <tr class="reveal"><td>4 · Adds, changes, leaves out</td><td>Its title points to the Bible’s story of the Israelites in Egypt, not to Khufu’s builders. Humbert and Price (2016, as quoted on the Commons record) say it combines features of the temples of Thebes, Edfu and Philae with the Great Pyramid behind: an invented scene, not a record of one place or time.</td></tr>
+        <tr class="reveal"><td>5 · Its own time</td><td>That magazine (same source) welcomed the picture’s use of recent Egyptological research, so it shows how a Victorian painter and his audience pictured ancient Egypt.</td></tr>
+      </table></div></div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="2 · We do: which view?" data-title="Notes — Examining interpretations" data-kind="notes">
 <div class="wrap u5l07-dense">
   <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint</p>
@@ -1087,7 +1147,7 @@ html:not(.read) .read-only{display:none !important;}
     <div class="row"><div class="cq">Examine two views of how the Great Pyramid’s builders were treated.</div>
       <div class="nts reveal">Herodotus (Godley): <i>compelled</i>; gangs of 100,000, 3 months each; <i>They said</i> <span class="sep">·</span> excavators (AERA): town built by the crown; silos, bread, beer; bones <span class="sep">·</span> limit: town mostly Khafre and Menkaure; older layers that may be Khufu’s still unexplored</div></div>
     <div class="row"><div class="cq">How far do ‘slavery’ and ‘corvée’ fit?</div>
-      <div class="nts reveal">slavery = legally owned; corvée = unpaid forced labour for limited periods <span class="sep">·</span> Lehner (1997): “a labor tax”, people “rotated in and out”, “We don’t know” if entirely coercive <span class="sep">·</span> corvée fits better than slavery but is still forced</div></div>
+      <div class="nts reveal">slavery = legally owned; corvée = forced labour owed to a lord or the state (Britannica 1911) <span class="sep">·</span> Lehner (1997): “a labor tax”, people “rotated in and out”, “We don’t know” if entirely coercive <span class="sep">·</span> corvée fits better than slavery but is still forced</div></div>
   </div>
 </div>
 </section>
@@ -1160,6 +1220,7 @@ html:not(.read) .read-only{display:none !important;}
         <dt>Attributed</dt><dd>[Name] [verb] that …, with an author–date citation.</dd>
       </dl>
       <p class="small">Only one view so far? Write it down with the question it leaves open, and show your teacher.</p>
+      <p class="small"><b>Targets for this block:</b> two interpretation cards and two attributed sentences, both views added to your annotated source list (author, date, where you found it), and at least two new log entries.</p>
     </div>
     <div class="stack">
       <p class="qprompt">Check first: what must each attributed sentence do?</p>
@@ -1285,10 +1346,28 @@ html:not(.read) .read-only{display:none !important;}
     <li>In Weiss (2022), how can you tell which words are Tallet’s own?
       <span class="sol reveal">They are in quotation marks and spoken by him (“I think the monarchy …”). A sentence such as ‘Tallet believes …’ is Weiss reporting his view.</span></li>
     <li>What is the difference between slavery and corvée?
-      <span class="sol reveal">Slavery: a person is legally owned and forced to work. Corvée: unpaid forced labour owed to a ruler for limited periods. Neither makes the work willing.</span></li>
+      <span class="sol reveal">Slavery: a person is legally owned and forced to work. Corvée: forced labour owed to a lord or the state. Neither makes the work willing.</span></li>
     <li>Which reporting verb says a writer admits a limit on their own case, and which keeps your distance from a claim?
       <span class="sol reveal"><b>Concedes</b> admits a limit; <b>claims</b> (or <i>alleges</i>) keeps your distance, so say why. And use the present tense for what they say.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: two views of the same event" data-kind="practice">
+<div class="wrap u5l07-ls u5l07-dense">
+  <p class="eyebrow">Life Skills · AH-LS-09 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: two views of the same event</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Read the two views.</li><li>Say how the two people explain the same thing differently.</li><li>Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u5l07-lsbank"><span>historian</span><span>view</span><span>different</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">One historian thinks …</li><li class="nq">The other thinks …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u5l07-lsfigs"><div class="u5l07-lsviews"><div class="src"><div class="k">View 1 · Herodotus</div><p class="quote sm">… he compelled all the Egyptians to work for him.</p><p class="prov">Herodotus, <i>Histories</i> 2.124, trans. A. D. Godley (Loeb, 1920), as revised by the Perseus Digital Library</p></div>
+<div class="src"><div class="k">View 2 · Mark Lehner, an Egyptologist</div><p class="quote sm">… it may not have been entirely coercion, but it seems that everybody owed a labor tax.</p><p class="prov">NOVA Online, <i>Who Built the Pyramids?</i>, interview with Mark Lehner (page dated 1997)</p></div></div>
+<p class="small"><b>In plain English (paraphrases):</b> Herodotus says the king forced the Egyptians to work. Lehner says it may not have been only force: everyone owed the king some work, like a tax.</p></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">One historian thinks the king forced the people to work. The other thinks it may not have been only force, because everyone owed some work to the king. <span class="small">(Any answer that says how the two views differ, using <i>historian</i> and <i>view</i>, is a good answer. Herodotus was a writer of the 400s BCE, not a modern historian: he can be called a writer, or a historian in the ancient sense.)</span></p></div></div>
+  </div>
 </div>
 </section>
 
@@ -1298,7 +1377,7 @@ html:not(.read) .read-only{display:none !important;}
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u5l07-cite"><div class="k">Written sources</div>
-      <p class="small">Herodotus, <i>The Histories</i> 2.124, A. D. Godley’s translation (Loeb, 1920–22), as revised by the <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=124">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>). Ancient Egypt Research Associates (n.d.), <a href="https://aeraweb.org/projects/lost-city/"><span class="nq">“The Lost City of the Pyramids (Heit el-Ghurab)”</span></a>. Egypt, Ministry of Tourism and Antiquities (n.d.), <a href="https://egymonuments.gov.eg/en/monuments/workers-town-and-cemetery/"><span class="nq">“Workers’ Town and Cemetery”</span></a>. NOVA Online, <a href="https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"><span class="nq">“Who Built the Pyramids?”</span></a> (page dated 4 February 1997), with its interviews of Mark Lehner and Zahi Hawass. D. Weiss, <a href="https://archaeology.org/issues/july-august-2022/features/egypt-wadi-el-jarf-port-papyri/"><span class="nq">“Journeys of the Pyramid Builders”</span></a>, <i>Archaeology</i> (July/August 2022), quoting Pierre Tallet and Mark Lehner. A. Sinha et al., <a href="https://doi.org/10.1126/sciadv.aax6656"><span class="nq">“Role of climate in the rise and fall of the Neo-Assyrian Empire”</span></a>, <i>Science Advances</i> 5(11) (2019), open access (<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a>), quoted briefly. <a href="https://dictionary.cambridge.org/dictionary/english/slavery">Cambridge Dictionary, ‘slavery’</a>. Wikipedia, <a href="https://en.wikipedia.org/wiki/Corv%C3%A9e">‘Corvée’</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; a lead, for the term only). NOVA, <a href="https://www.pbs.org/wgbh/nova/video/decoding-the-great-pyramid/">“Decoding the Great Pyramid”</a> (2019), from the PBS transcript. Arrian, <i>Anabasis of Alexander</i>, Preface, trans. E. J. Chinnock (1884; public domain), as in Unit 2, Lesson 12. All checked 27 November 2026.</p>
+      <p class="small">Herodotus, <i>The Histories</i> 2.124, A. D. Godley’s translation (Loeb, 1920–22), as revised by the <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=124">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>). Ancient Egypt Research Associates (n.d.), <a href="https://aeraweb.org/projects/lost-city/"><span class="nq">“The Lost City of the Pyramids (Heit el-Ghurab)”</span></a>. Egypt, Ministry of Tourism and Antiquities (n.d.), <a href="https://egymonuments.gov.eg/en/monuments/workers-town-and-cemetery/"><span class="nq">“Workers’ Town and Cemetery”</span></a>. NOVA Online, <a href="https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"><span class="nq">“Who Built the Pyramids?”</span></a> (page dated 4 February 1997), with its interviews of Mark Lehner and Zahi Hawass. D. Weiss, <a href="https://archaeology.org/issues/july-august-2022/features/egypt-wadi-el-jarf-port-papyri/"><span class="nq">“Journeys of the Pyramid Builders”</span></a>, <i>Archaeology</i> (July/August 2022), quoting Pierre Tallet and Mark Lehner. A. Sinha et al., <a href="https://doi.org/10.1126/sciadv.aax6656"><span class="nq">“Role of climate in the rise and fall of the Neo-Assyrian Empire”</span></a>, <i>Science Advances</i> 5(11) (2019), open access (<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a>), quoted briefly. <a href="https://dictionary.cambridge.org/dictionary/english/slavery">Cambridge Dictionary, ‘slavery’</a>. <i>Encyclopædia Britannica</i>, 11th edition (1911), vol. 7, <a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Corv%C3%A9e">‘Corvée’</a> (Wikisource transcription; public domain). NOVA, <a href="https://www.pbs.org/wgbh/nova/video/decoding-the-great-pyramid/">“Decoding the Great Pyramid”</a> (2019), from the PBS transcript. Arrian, <i>Anabasis of Alexander</i>, Preface, trans. E. J. Chinnock (1884; public domain), as in Unit 2, Lesson 12. All checked 27 November 2026; the <i>Encyclopædia Britannica</i> entry and the Commons record were checked on 29 November 2026. NESA, <i>Ancient History 11–12 (2024) Syllabus Support</i>, Glossary (representation; definition quoted word for word). © NESA. J.-M. Humbert and C. A. Price, <i>Imhotep Today: Egyptianizing Architecture</i> (Routledge, 2016), pp. 49, 54, as quoted on the Wikimedia Commons record <span class="nq">‘1867 Edward Poynter - Israel in Egypt.jpg’</span> (book not seen).</p>
       <p class="small">Further reading, not quoted here: M. Lehner and Z. Hawass, <i>Giza and the Pyramids: The Definitive History</i> (University of Chicago Press, 2017). The interviews give no date of their own, so they are cited by the date of the NOVA Online page.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>

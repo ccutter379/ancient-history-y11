@@ -709,6 +709,20 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u6l07-tight .qprompt{font-size:calc(var(--fs-body)*.74);}
   html:not(.read) .u6l07-tight .note{padding:.35em .8em;}
 }
+
+/* Life Skills task slide (coverage fix, 29 Nov 2026) */
+.u6l07-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u6l07-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u6l07-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint); font-weight:700;}
+.u6l07-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u6l07-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+@media (max-height:820px){
+  html:not(.read) .u6l07-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u6l07-ls .u6l07-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u6l07-ls .u6l07-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u6l07-ls .u6l07-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+@media (max-width:900px){ .u6l07-lsfigs{grid-template-columns:1fr;} .u6l07-lsfigs .figure img{height:auto; max-height:240px;} }
 </style>
 </head>
 <body>
@@ -1002,13 +1016,13 @@ html:not(.read) .read-only{display:none !important;}
 <div class="wrap u6l07-dense u6l07-tight">
   <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> We do — pairs fill in the writer cards in your booklet and place Cato, Varro’s speaker, Columella and Seneca on the line · 3 minutes</p>
   <h2>Where does each owner sit, from hard to humane?</h2>
-  <div class="tbl-scroll"><table class="tbl compact u6l07-cards">
+  <div class="veil-parts" data-veil="Fill in yours first — then show the Purpose answers and a placement modelled on Seneca"><div class="tbl-scroll"><table class="tbl compact u6l07-cards">
     <tr><th>Writer</th><th>Who, and when</th><th>Writing for</th><th>Purpose</th><th>Attitude</th></tr>
-    <tr><td>Cato</td><td>a Roman senator; <i>De Agri Cultura</i>, about 160 BCE</td><td>owners who run farms (a handbook)</td><td class="u6l07-fill">you fill in</td><td class="u6l07-fill">you place</td></tr>
-    <tr><td>Varro</td><td>a Roman scholar; a speaker (Scrofa) in his dialogue <i>De Re Rustica</i>, 37 BCE</td><td>his wife Fundania, who had bought an estate (a dialogue about farming)</td><td class="u6l07-fill">you fill in</td><td class="u6l07-fill">you place</td></tr>
-    <tr><td>Columella</td><td>an owner writing in the mid-1st century CE; reports what he does himself</td><td>owners who run farms (a handbook)</td><td class="u6l07-fill">you fill in</td><td class="u6l07-fill">you place</td></tr>
-    <tr><td>Seneca</td><td>a Stoic philosopher and an owner; Epistle 47, about 62–65 CE</td><td>his friend Lucilius, an owner; letters Seneca expected later readers to read</td><td>to teach a friend Stoic virtue: how an owner should treat the people he owns</td><td class="u6l07-fill">you place</td></tr>
-  </table></div>
+    <tr><td>Cato</td><td>a Roman senator; <i>De Agri Cultura</i>, about 160 BCE</td><td>owners who run farms (a handbook)</td><td class="u6l07-fill"><span class="vp reveal">to help an owner make a farm pay</span></td><td class="u6l07-fill">you place</td></tr>
+    <tr><td>Varro</td><td>a Roman scholar; a speaker (Scrofa) in his dialogue <i>De Re Rustica</i>, 37 BCE</td><td>his wife Fundania, who had bought an estate (a dialogue about farming)</td><td class="u6l07-fill"><span class="vp reveal">advice on running a farm profitably</span></td><td class="u6l07-fill">you place</td></tr>
+    <tr><td>Columella</td><td>an owner writing in the mid-1st century CE; reports what he does himself</td><td>owners who run farms (a handbook)</td><td class="u6l07-fill"><span class="vp reveal">advice to owners on running estates and their workers</span></td><td class="u6l07-fill">you place</td></tr>
+    <tr><td>Seneca</td><td>a Stoic philosopher and an owner; Epistle 47, about 62–65 CE</td><td>his friend Lucilius, an owner; letters Seneca expected later readers to read</td><td>to teach a friend Stoic virtue: how an owner should treat the people he owns</td><td class="u6l07-fill"><span class="vp reveal">Model: the humane end, “Nay, rather they are men” (47.1)</span></td></tr>
+  </table></div></div>
   <div class="u6l07-line" aria-label="A line from harder to more humane">
     <span class="end">Harder</span><span class="bar"></span><span class="end">More humane</span>
   </div>
@@ -1279,6 +1293,22 @@ html:not(.read) .read-only{display:none !important;}
     <li>What are the two steps in accounting for a perspective?
       <span class="sol reveal">Attribute the view to its writer, then explain it from his context and purpose: who he was, when he wrote, for whom and why, with a hedge on any purpose you infer.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: two owners, two views" data-kind="practice">
+<div class="wrap u6l07-ls u6l07-dense">
+  <p class="eyebrow">Life Skills · AH-LS-07 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: two owners, two views</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the two sentences from two owners (our plain-English version): Cato, in a farming handbook, tells an owner to sell “an old slave, a sickly slave” with old tools. Seneca, in a letter to a friend, writes “Nay, rather they are men”.</li><li>Say what each owner thought about enslaved people.</li><li>Finish “Cato thought …, but Seneca thought …” with two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u6l07-lsbank"><span>owner</span><span>humane</span><span>sell</span><span>men</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">Cato thought …, but Seneca thought …</li><li class="nq">Seneca was more humane because …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u6l07-lsfigs"><figure class="figure contain"><img src="images/u6l07-cato-varro-manuscript-laurenziana.jpg" alt="An opened manuscript of Cato’s and Varro’s books On Agriculture, on display in the Biblioteca Medicea Laurenziana, Florence (shelfmark Plut. 51.2), open at Cato’s chapters 66–71: the duties of the watchman and the ladler, the vintage, oil jars and remedies for oxen. We read these owners’ handbooks through copies like this one" loading="lazy"><figcaption>An opened manuscript of Cato’s and Varro’s books <i>On Agriculture</i>, on display in the Biblioteca Medicea Laurenziana, Florence (shelfmark Plut. 51.2), open at Cato’s chapters 66–71: the duties of the watchman and the ladler, the vintage, oil jars and remedies for oxen. We read these owners’ handbooks through copies like this one — <span class="cr">Photo: Sailko · CC BY 3.0</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">Cato thought an owner should sell an old or sick enslaved person, but Seneca thought enslaved people are men and owners should be humane. <span class="small">(Any sentence that says what each owner thought, using <i>owner</i> and <i>humane</i> correctly, is a good answer. Both were owners: Seneca asks for kindness, not for an end to slavery.)</span></p></div></div>
+  </div>
 </div>
 </section>
 

@@ -706,6 +706,20 @@ html:not(.read) .read-only{display:none !important;}
   html:not(.read) .u6l02-dense .u6l02-row{font-size:calc(var(--fs-body)*.68);}
   html:not(.read) .u6l02-dense .u6l02-bank span{font-size:calc(var(--fs-body)*.7);}
 }
+
+/* Life Skills task slide (coverage fix, 29 Nov 2026) */
+.u6l02-ls .card .body{font-size:calc(var(--fs-body)*1.0); line-height:1.4;}
+.u6l02-lsbank{display:flex; flex-wrap:wrap; gap:.4em;}
+.u6l02-lsbank span{border:1px solid var(--deep); color:var(--deep); border-radius:999px; padding:.1em .8em; background:var(--tint); font-weight:700;}
+.u6l02-lsfigs{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:10px;}
+.u6l02-lsfigs .figure img{max-height:26vh; object-fit:contain;}
+@media (max-height:820px){
+  html:not(.read) .u6l02-ls .card .body{font-size:calc(var(--fs-body)*.8); line-height:1.34;}
+  html:not(.read) .u6l02-ls .u6l02-lsbank span{font-size:calc(var(--fs-body)*.8);}
+  html:not(.read) .u6l02-ls .u6l02-lsfigs .figure img{max-height:22vh;}
+  html:not(.read) .u6l02-ls .u6l02-lsfigs .figure figcaption{font-size:calc(var(--fs-chrome)*.85);}
+}
+@media (max-width:900px){ .u6l02-lsfigs{grid-template-columns:1fr;} .u6l02-lsfigs .figure img{height:auto; max-height:240px;} }
 </style>
 </head>
 <body>
@@ -812,6 +826,7 @@ html:not(.read) .read-only{display:none !important;}
         <tr><td>3 · Birth (vernae)</td><td></td><td></td><td></td></tr>
         <tr><td>4 · Exposure</td><td></td><td></td><td></td></tr>
         <tr><td>5 · Self-sale and debt</td><td></td><td></td><td></td></tr>
+        <tr><td>Origins · where from?</td><td></td><td></td><td></td></tr>
       </table></div>
       <div class="cornell" aria-label="Layout of a Cornell notes page">
         <div class="ch"><span><b>U6 L2 · Where did enslaved people come from?</b></span><span>date</span></div>
@@ -820,7 +835,7 @@ html:not(.read) .read-only{display:none !important;}
       </div>
     </div>
     <ol class="keylist">
-      <li><span class="num">1</span><span class="t">One row per way</span><span class="d">Fill each row as you finish its source set. Phrases, not sentences.</span></li>
+      <li><span class="num">1</span><span class="t">One row per way, and an origins row</span><span class="d">Fill each row as you finish its source set. Phrases, not sentences. In the origins row, add every people or place a source names.</span></li>
       <li><span class="num">2</span><span class="t">Evidence means a source</span><span class="d">Who wrote it and when, plus any number it gives. Write a number as a claim: “Caesar says …”.</span></li>
       <li><span class="num">3</span><span class="t">The last column matters most</span><span class="d">It answers the cue question: what can this source not tell us?</span></li>
       <li><span class="num">4</span><span class="t">Check at the ✎ checkpoint</span><span class="d">After the last source set, compare your grid with the model notes, one row at a time. Add what you missed in a second colour.</span></li>
@@ -860,7 +875,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Read and note" data-title="War captives under the Republic" data-kind="notes">
 <div class="wrap u6l02-dense">
-  <p class="eyebrow">Step 2 · Read and note · source set 1 of 7 · about 4 minutes · <span class="u6l02-row">grid row 1: war captives</span></p>
+  <p class="eyebrow">Step 2 · Read and note · source set 1 of 7 · about 3½ minutes · <span class="u6l02-row">grid row 1: war captives</span></p>
   <h2>War captives under the Republic: whole peoples sold</h2>
   <div class="split" style="--cols:1.2fr 1fr">
     <div class="stack">
@@ -941,7 +956,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Read and note" data-title="The trade: how people were moved and sold" data-kind="notes">
 <div class="wrap u6l02-dense">
-  <p class="eyebrow">Step 2 · Read and note · source set 4 of 7 · about 2½ minutes · <span class="u6l02-row">grid row 2: pirates and the trade</span></p>
+  <p class="eyebrow">Step 2 · Read and note · source set 4 of 7 · about 3 minutes · <span class="u6l02-row">grid row 2: pirates and the trade</span></p>
   <h2>The trade: how captives became merchandise</h2>
   <div class="split" style="--cols:1.15fr 1fr">
     <ol class="keylist">
@@ -949,11 +964,12 @@ html:not(.read) .read-only{display:none !important;}
       <li><span class="num">2</span><span class="t">Markets in great cities</span><span class="d">People were sold in “established centres of exchange”, “such as Rome, Ephesus and, perhaps most famously, the island of Delos” (Scheidel), and in small local sales.</span></li>
       <li><span class="num">3</span><span class="t">How many reached Italy?</span><span class="d">Scheidel’s own estimate, offered “for what it is worth”: perhaps 10,000–20,000 people a year were brought into Italy in the 2nd and 1st centuries BCE. No ancient source counts them.</span></li>
       <li><span class="num">4</span><span class="t">Demand drove supply</span><span class="d">Strabo’s proverb, “Merchant, sail in, unload your ship, everything has been sold”: buyers in a rich Rome paid, so raiders and traders supplied.</span></li>
+      <li><span class="num">5</span><span class="t">A sale in a province</span><span class="d">A deed on a wooden tablet from London, 80–120 CE, records the sale of the girl Fortunata, ‘by nationality a Diablintian’ (a people of northern France), for six hundred denarii (RIB Online, Brit. 34.22). It names where she came from; it does not say how she was enslaved.</span></span></li>
     </ol>
     <div class="stack">
       <p class="qprompt">Is the trade itself a way of becoming enslaved? Explain.</p>
       <div class="note reveal" data-code="judgement" data-veil="Answer first — then check your answer"><p class="body">Not on its own. The trade moved people who had already been enslaved, by war, pirates, birth or exposure, to buyers far from home. But it mattered to most routes, because the money buyers paid made raiding and selling people profitable (Strabo 14.5.2).</p></div>
-      <div class="card quiet sm"><div class="k">In your grid</div><p class="body">Add the trade to row 2: dealers, markets (Rome, Ephesus, Delos), and Scheidel’s hedged estimate for Italy.</p></div>
+      <div class="card quiet sm"><div class="k">In your grid</div><p class="body">Add the trade to row 2: dealers, markets (Rome, Ephesus, Delos), Scheidel’s hedged estimate for Italy, and the London deed. Add Fortunata’s people to the origins row.</p></div>
     </div>
   </div>
 </div>
@@ -1038,7 +1054,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="1 · Read and note" data-title="Notes: check your grid" data-kind="notes">
 <div class="wrap u6l02-dense">
   <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint · about 1½ minutes · cue: what can this source not tell us?</p>
-  <h2>Check your grid: five ways, and what each source cannot show</h2>
+  <h2>Check your grid: five ways, where people came from, and what each source cannot show</h2>
   <div class="cornell veil-parts" data-veil="Fill your grid first — then show the model notes">
     <div class="ch"><span><b>U6 L2 · Where did enslaved people come from?</b></span><span>evidence · date · cannot show</span></div>
     <div class="row"><div class="cq">1 · War captives: what can these sources not tell us?</div>
@@ -1051,6 +1067,8 @@ html:not(.read) .read-only{display:none !important;}
       <div class="nts reveal">Pliny 10.65 and Trajan 10.66, early 2nd century CE: free-born foundlings raised in slavery in Bithynia may claim freedom without repaying their upkeep <span class="sep">·</span> cannot show: how many, or how other provinces ruled; Scheidel: “impossible to quantify”</div></div>
     <div class="row"><div class="cq">5 · Self-sale and debt: what can these sources not tell us?</div>
       <div class="nts reveal">Digest 1.5.5.1 (Marcianus, early 3rd century CE): a man over twenty sold to share the price <span class="sep">·</span> Diodorus 36.3: Bithynians seized by tax farmers, 104 BCE <span class="sep">·</span> cannot show: how common; Scheidel: self-sale “presumably minimal”, debt “a particularly shadowy issue”</div></div>
+    <div class="row"><div class="cq">Origins: where did the people come from? What can these sources not tell us?</div>
+      <div class="nts reveal">Epirus (Strabo 7.7.3, 167 BCE) <span class="sep">·</span> the Aduatuci of northern Gaul (Caesar 2.33, 57 BCE) <span class="sep">·</span> Judaea (Josephus, from 66 CE) <span class="sep">·</span> Bithynia (Diodorus 36.3, 104 BCE) <span class="sep">·</span> a Diablintian girl, from northern France, sold in London (RIB Online, Brit. 34.22, 80–120 CE) <span class="sep">·</span> cannot show: where most people came from; these sources name a people or place only for some cases</div></div>
   </div>
 </div>
 </section>
@@ -1259,13 +1277,29 @@ html:not(.read) .read-only{display:none !important;}
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Life Skills task: match the pictures to the ways" data-kind="practice">
+<div class="wrap u6l02-ls u6l02-dense">
+  <p class="eyebrow">Life Skills · AH-LS-04 · AH-LS-11 · during the You do</p>
+  <h2>Life Skills task: match the pictures to the ways</h2>
+  <div class="split" style="--cols:1.05fr .95fr">
+    <div class="stack">
+      <div class="card accent"><div class="k">Your task</div><ol class="body"><li>Look at the two pictures: a coin and an island.</li><li>Match each picture to a way people became enslaved: <b>war</b>, <b>pirates and the trade</b>, <b>birth</b> or <b>left as babies</b>.</li><li>Finish: <i>People became enslaved because …</i> Use two words from the word bank.</li></ol></div>
+      <div class="card quiet"><div class="k">Word bank</div><div class="u6l02-lsbank"><span>war</span><span>pirates</span><span>born</span><span>baby</span></div>
+        <p class="body">Sentence starters:</p><ul class="body"><li class="nq">People became enslaved because …</li><li class="nq">The coin is about …, so …</li></ul></div>
+      <p class="small">You can say it, type it, or tell a helper who writes it down.</p>
+    </div>
+    <div class="stack"><div class="u6l02-lsfigs"><figure class="figure contain"><img src="images/u6l02-vespasian-judaea-capta-sestertius.jpg" alt="A bronze coin of the emperor Vespasian, about 71 CE: his head (left), and (right) a captive man with his hands tied and a mourning woman under a palm tree, with the words IVDEA CAPTA, ‘Judaea captured’" loading="lazy"><figcaption>A bronze coin of the emperor Vespasian, about 71 CE: his head (left), and (right) a captive man with his hands tied and a mourning woman under a palm tree, with the words IVDEA CAPTA, ‘Judaea captured’ — <span class="cr">Photo: Classical Numismatic Group, Inc. (cngcoins.com) · CC BY-SA 2.5</span></figcaption></figure><figure class="figure contain"><img src="images/u6l02-delos-from-mount-kynthos.jpg" alt="Delos, an island in the Aegean Sea, seen from Mount Kynthos: the ruins of the ancient town and the harbour. Strabo names Delos as the market where the pirates’ captives were sold (Geography 14.5.2)" loading="lazy"><figcaption>Delos, an island in the Aegean Sea, seen from Mount Kynthos: the ruins of the ancient town and the harbour. Strabo names Delos as the market where the pirates’ captives were sold (<i>Geography</i> 14.5.2) — <span class="cr">Photo: Olaf Tausch · CC BY 3.0</span></figcaption></figure></div><div class="note reveal" data-code="evidence" data-veil="Try it first — then show a sample answer"><div class="k">Check · a sample answer</div><p class="body">The coin matches <b>war</b>: people became enslaved because Rome won a war. The island matches <b>pirates and the trade</b>: people became enslaved because pirates sold captives at Delos. <span class="small">(Any match with a reason, using two of the words correctly, is a good answer. Two ways have no picture here: <b>birth</b> (a child born to an enslaved mother) and <b>left as babies</b>.)</span></p></div></div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u6l02-dense">
   <p class="eyebrow">Sources and credits</p>
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u6l02-cite"><div class="k">Written sources</div>
-      <p class="small">Strabo, <i>Geography</i> 7.7.3 and 14.5.2: trans. H. L. Jones (Loeb, vol. III, 1924, and vol. VI, 1929), LacusCurtius (<a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7G*.html">Book 7</a>, <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/14E*.html">Book 14</a>; public domain). Caesar, <i>Gallic War</i> 2.33: trans. H. J. Edwards (Loeb, 1917), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/2*.html">LacusCurtius</a> (public domain). Josephus, <i>Jewish War</i> 6.420: trans. W. Whiston (1895 printing), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0148">Perseus Digital Library</a> (CC BY-SA 3.0 US). Gaius, <i>Institutes</i> 1.82: trans. E. Poste, 4th edn rev. E. A. Whittuck (Oxford, 1904), <a href="https://archive.org/details/gaiinstitutiones00gaiuuoft">Internet Archive</a> (public domain). <i>Digest</i> 1.5.5.1: trans. C. H. Monro, <i>The Digest of Justinian</i>, vol. 1 (Cambridge, 1904), <a href="https://archive.org/details/digestofjustinia01monruoft">Internet Archive</a> (public domain). Pliny the Younger, <i>Letters</i> 10.65–66: trans. W. Melmoth, rev. W. M. L. Hutchinson (Loeb, vol. II, 1915), <a href="https://archive.org/details/letterswithengli02plinuoft">Internet Archive</a> (public domain). Diodorus of Sicily, <i>Library of History</i> 36.3.1–2: trans. F. R. Walton (Loeb, vol. XII, 1967), quoted briefly.</p>
+      <p class="small">Roman Inscriptions of Britain online, <a href="https://romaninscriptionsofbritain.org/inscriptions/Brit.34.22">Brit. 34.22</a> (the London deed of sale; R. S. O. Tomlin, <i>Britannia</i> 34, 2003, pp. 41–51); London Museum, <a href="https://londonmuseum.org.uk/collections/v/object-523294/writing-tablet">writing tablet ONE94[18195]&lt;5160&gt;</a> (the Diablintes, “people from northern France”). Strabo, <i>Geography</i> 7.7.3 and 14.5.2: trans. H. L. Jones (Loeb, vol. III, 1924, and vol. VI, 1929), LacusCurtius (<a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7G*.html">Book 7</a>, <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/14E*.html">Book 14</a>; public domain). Caesar, <i>Gallic War</i> 2.33: trans. H. J. Edwards (Loeb, 1917), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Caesar/Gallic_War/2*.html">LacusCurtius</a> (public domain). Josephus, <i>Jewish War</i> 6.420: trans. W. Whiston (1895 printing), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0148">Perseus Digital Library</a> (CC BY-SA 3.0 US). Gaius, <i>Institutes</i> 1.82: trans. E. Poste, 4th edn rev. E. A. Whittuck (Oxford, 1904), <a href="https://archive.org/details/gaiinstitutiones00gaiuuoft">Internet Archive</a> (public domain). <i>Digest</i> 1.5.5.1: trans. C. H. Monro, <i>The Digest of Justinian</i>, vol. 1 (Cambridge, 1904), <a href="https://archive.org/details/digestofjustinia01monruoft">Internet Archive</a> (public domain). Pliny the Younger, <i>Letters</i> 10.65–66: trans. W. Melmoth, rev. W. M. L. Hutchinson (Loeb, vol. II, 1915), <a href="https://archive.org/details/letterswithengli02plinuoft">Internet Archive</a> (public domain). Diodorus of Sicily, <i>Library of History</i> 36.3.1–2: trans. F. R. Walton (Loeb, vol. XII, 1967), quoted briefly.</p>
       <p class="small">W. Scheidel, <span class="nq">“The Roman slave supply”</span>, in K. Bradley and P. Cartledge (eds), <i>The Cambridge World History of Slavery</i>, vol. 1 (Cambridge University Press, 2011), pp. 287–310, quoted briefly. Facts: Wikipedia (“Strabo”, “The Jewish War”, “Aelius Marcianus”, “Publicani”); the coin’s date from the dealer’s record (Classical Numismatic Group, Triton V, lot 1914). The NESA <i>Glossary of key words</i> (definitions quoted word for word).</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
