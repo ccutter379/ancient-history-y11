@@ -619,6 +619,29 @@ html:not(.read) .read-only{display:none !important;}
   .figure img{max-height:80mm;}
   .card, .src, .cornell .row, .anote{break-inside:avoid; box-shadow:none;}
 }
+
+/* ========================================== writing-book layout tags === */
+/* "In your book · B Writing": a quiet pill in the eyebrow line above a task slide's heading. Text, not a control: it
+   cannot be focused, and a screen reader hears "In your book: layout B, writing" (the visible pill is aria-hidden). */
+.ltags{display:inline-flex; align-items:center; flex-wrap:wrap; gap:.15em .5em; margin-left:.9em;
+  vertical-align:middle; margin-block:-.3em; padding:.14em .7em .14em .6em; border-radius:.9em; border:1px solid var(--rule);
+  background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3;}   /* (negative margin: the pill never makes the eyebrow line taller) */
+.ltags .ltg{display:inline-flex; align-items:center; gap:.3em; white-space:nowrap;}
+.ltags .lk{display:inline-block; min-width:1.5em; padding:0 .32em; text-align:center; border-radius:.3em;
+  background:var(--solid); color:#fff; font-weight:800; line-height:1.4;}
+.ltags .lx{font-weight:700;}
+.ltvh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;}
+.slide.statement .ltags{border-color:transparent;}
+.ltags.sm{margin-left:.6em;}
+.wrap.ltw{position:relative;}
+html:not(.read) .ltags.xl{position:absolute; right:0; top:-22px; margin:0;}
+h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weight:600;}
+.ltnote{float:right; margin-left:1.5em; font-family:var(--ui); font-size:var(--fs-chrome); font-weight:400; letter-spacing:0;
+  line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
+html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
+@media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
 /* ---- Unit 3 Lesson 5 only (every class starts u3l05-) */
 
 /* title picture */
@@ -850,7 +873,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Lesson 5" data-title="Today’s goals" data-kind="intro">
 <div class="wrap">
   <p class="eyebrow">Learning intentions and success criteria · 2 minutes</p>
-  <h2>Today’s goals</h2>
+  <h2>Today’s goals<span class="ltnote">Tags show how to set up your book: A Cornell · B Writing · C Grid · D OVPRL (writing-book edition, page 2)</span></h2>
   <div class="cols c2 lisc">
     <div class="card quiet">
       <div class="k">We are learning to</div>
@@ -924,7 +947,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Tacitus and the bog bodies" data-title="Who was Tacitus?" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow">1 · Tacitus and the bog bodies · supported reading — who wrote it, when, and how did he know?</p>
+  <p class="eyebrow">1 · Tacitus and the bog bodies · supported reading — who wrote it, when, and how did he know?<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Tacitus: a Roman senator writing about the peoples beyond the frontier</h2>
   <div class="split" style="--cols:.5fr 1.5fr">
     <div class="u3l05-page"><figure class="figure contain"><img src="images/u3l05-germania-printed-page.jpg" alt="The opening of Tacitus’s Germania in Latin, in one of the first printed editions of his works (Venice: Vindelinus de Spira, about 1471–72), Bavarian State Library" loading="lazy"><figcaption>The opening of Tacitus’s Germania in Latin, in one of the first printed editions of his works (Venice: Vindelinus de Spira, about 1471–72), Bavarian State Library — <span class="cr">Printed by Vindelinus de Spira; scan: Bayerische Staatsbibliothek · Public domain</span></figcaption></figure></div>
@@ -949,7 +972,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Tacitus and the bog bodies" data-title="Germania 12: read and annotate" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow">1 · Tacitus and the bog bodies · supported reading — read together, then annotate</p>
+  <p class="eyebrow">1 · Tacitus and the bog bodies · supported reading — read together, then annotate<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="2"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Tacitus on Germanic punishments</h2>
   <div class="stack veil-parts" data-veil="Annotate first — then show the answers">
   <div class="src">
@@ -975,7 +998,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Tacitus and the bog bodies" data-title="I do: Origin, Value, Purpose" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow">1 · Tacitus and the bog bodies · I do — think aloud · use the OVPRL routine on page 2 of your booklet</p>
+  <p class="eyebrow">1 · Tacitus and the bog bodies · I do — think aloud · use the OVPRL routine on page 2 of your booklet<span class="ltags sm"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>OVPRL on <i>Germania</i> 12: Origin, Value, Purpose</h2>
   <div class="split" style="--cols:1.25fr 1fr">
     <div class="stack veil-parts" data-veil="Try it first — then show the worked example">
@@ -1004,7 +1027,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Tacitus and the bog bodies" data-title="I do: Reliability and Limitations" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow">1 · Tacitus and the bog bodies · I do — think aloud · reliable for what?</p>
+  <p class="eyebrow">1 · Tacitus and the bog bodies · I do — think aloud · reliable for what?<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="4,5"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>OVPRL on <i>Germania</i> 12: Reliability and Limitations</h2>
   <figure class="diagram u3l05-diagram"><svg class="u3l05-svg u3l05-gap" viewBox="0 0 1000 330" role="img" aria-label="Time line from 500 BCE to 150 CE. Tollund Man, in Denmark, died between 405 and 380 BCE; Elling Woman died at about the same time. Grauballe Man, in Denmark, lived between 400 and 200 BCE, most likely about 390 BCE. Lindow Man, in Britain, died between 2 BCE and 119 CE. Tacitus wrote the Germania in about 98 CE, about 500 years after Tollund Man died.">
 <defs><marker id="u3l05-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="u3l05-ahp"/></marker></defs>
@@ -1050,7 +1073,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Tacitus and the bog bodies" data-title="Notes 1 — Tacitus as evidence" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="6"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Tacitus as evidence for the bog bodies</h2>
   <p class="cue">Write your own notes first. Then compare, row by row, and add what you missed in a second colour.</p>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
@@ -1087,7 +1110,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · Ritual or punishment?" data-title="Check the sort: the texts and the museums" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow">2 · Ritual or punishment? · We do — check your sort · cold call a pair before each row</p>
+  <p class="eyebrow">2 · Ritual or punishment? · We do — check your sort · cold call a pair before each row<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="7"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>Check your sort: what the texts and the museums say</h2>
   <div class="stack" data-veil="Sort first — then show the answers">
   <div class="tbl-scroll"><table class="tbl compact u3l05-key">
@@ -1108,7 +1131,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · Ritual or punishment?" data-title="Check the sort: the bodies, then weigh it" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow">2 · Ritual or punishment? · We do — check your sort · then weigh the evidence</p>
+  <p class="eyebrow">2 · Ritual or punishment? · We do — check your sort · then weigh the evidence<span class="ltags"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="8"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="9"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Check your sort: what the bodies show</h2>
   <div class="stack" data-veil="Sort first — then show the answers">
   <div class="tbl-scroll"><table class="tbl compact u3l05-key">
@@ -1125,7 +1148,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · Ritual or punishment?" data-title="Notes 2 — Ritual or punishment?" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell; layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="10"><b class="lk">A</b>Cornell</span><span class="ltg" data-tag="B" data-n="11,12,13"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
   <h2>Ritual sacrifice or punishment?</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U3 L5 · Lives and times</b></span><span>2 · Ritual or punishment?</span></div>
@@ -1159,7 +1182,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · What remains reveal" data-title="Evidence card: Egyptian mummified people" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow">3 · What remains reveal · You do — evidence card · Egyptian mummified people</p>
+  <p class="eyebrow">3 · What remains reveal · You do — evidence card · Egyptian mummified people<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="14"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>A king studied without unwrapping: Amenhotep I</h2>
   <div class="split" style="--cols:1fr 1.15fr">
     <div class="stack">
@@ -1191,7 +1214,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · What remains reveal" data-title="Evidence card: the Tarim Basin" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow">3 · What remains reveal · You do — evidence card · the Tarim Basin mummified people</p>
+  <p class="eyebrow">3 · What remains reveal · You do — evidence card · the Tarim Basin mummified people<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="15"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>The Tarim Basin: what DNA and tooth tartar revealed</h2>
   <div class="split" style="--cols:1fr 1.1fr">
     <div class="stack">
@@ -1218,7 +1241,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · What remains reveal" data-title="Writing focus: assess the significance" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow">3 · What remains reveal · Writing focus · I do 2 · We do 2 · then apply it in your paragraph</p>
+  <p class="eyebrow">3 · What remains reveal · Writing focus · I do 2 · We do 2 · then apply it in your paragraph<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="16"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: assess the significance, don’t just explain it</h2>
   <div class="split u3l05-wf" style="--cols:1.1fr 1.4fr .62fr">
     <div class="card accent"><div class="k">I do · watch</div>
@@ -1247,8 +1270,8 @@ html:not(.read) .read-only{display:none !important;}
 </section>
 
 <section class="slide" data-sec="3 · What remains reveal" data-title="You do: write your significance paragraph">
-<div class="wrap u3l05-dense">
-  <p class="eyebrow">3 · What remains reveal · You do · 14 minutes of writing · the 20-minute timer is running (pens down at 1:00) · paragraphs may be read aloud</p>
+<div class="wrap ltw u3l05-dense">
+  <p class="eyebrow">3 · What remains reveal · You do · 14 minutes of writing · the 20-minute timer is running (pens down at 1:00) · paragraphs may be read aloud<span class="ltags xl"><span class="ltvh">In your book: layout B, writing, 4 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="17,18,19,20"><b class="lk">B</b>Writing<span class="lx">×4</span></span></span></span></p>
   <h2><b>Assess</b> the significance of human remains for understanding the life and times in which the people lived.</h2>
   <p class="small reveal" data-veil="Deconstruct it first — then show the answer"><b>Verb</b> assess: a judgement of how much, for what · <b>Topic</b> the significance of human remains · <b>Limits</b> the life and times the people lived in; two of the three examples · <b>Do</b> open with a Judge of degree, give evidence from both examples, name one thing a body cannot tell us</p>
   <div class="split" style="--cols:1fr 1.15fr">
@@ -1292,7 +1315,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · What remains reveal" data-title="Summary" data-kind="notes">
 <div class="wrap u3l05-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="21"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1380,7 +1403,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — write it as a historian" data-kind="practice">
 <div class="wrap prac u3l05-dense u3l05-prac4">
-  <p class="eyebrow">Practice and review · 2 of 3 · writing</p>
+  <p class="eyebrow">Practice and review · 2 of 3 · writing<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="22"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Write it as a historian</h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="stack">
@@ -1405,7 +1428,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u3l05-dense">
-  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="23"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>Who wrote the <i>Germania</i>, when, and how did he know about Germanic customs?

@@ -619,6 +619,29 @@ html:not(.read) .read-only{display:none !important;}
   .figure img{max-height:80mm;}
   .card, .src, .cornell .row, .anote{break-inside:avoid; box-shadow:none;}
 }
+
+/* ========================================== writing-book layout tags === */
+/* "In your book · B Writing": a quiet pill in the eyebrow line above a task slide's heading. Text, not a control: it
+   cannot be focused, and a screen reader hears "In your book: layout B, writing" (the visible pill is aria-hidden). */
+.ltags{display:inline-flex; align-items:center; flex-wrap:wrap; gap:.15em .5em; margin-left:.9em;
+  vertical-align:middle; margin-block:-.3em; padding:.14em .7em .14em .6em; border-radius:.9em; border:1px solid var(--rule);
+  background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3;}   /* (negative margin: the pill never makes the eyebrow line taller) */
+.ltags .ltg{display:inline-flex; align-items:center; gap:.3em; white-space:nowrap;}
+.ltags .lk{display:inline-block; min-width:1.5em; padding:0 .32em; text-align:center; border-radius:.3em;
+  background:var(--solid); color:#fff; font-weight:800; line-height:1.4;}
+.ltags .lx{font-weight:700;}
+.ltvh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;}
+.slide.statement .ltags{border-color:transparent;}
+.ltags.sm{margin-left:.6em;}
+.wrap.ltw{position:relative;}
+html:not(.read) .ltags.xl{position:absolute; right:0; top:-22px; margin:0;}
+h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weight:600;}
+.ltnote{float:right; margin-left:1.5em; font-family:var(--ui); font-size:var(--fs-chrome); font-weight:400; letter-spacing:0;
+  line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
+html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
+@media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
 /* ---- Unit 7 Lesson 17 only (every class starts u7l17-) */
 
 /* title picture; goals slide syllabus line; credits links */
@@ -901,7 +924,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Lesson 17" data-title="Today’s goals" data-kind="intro">
 <div class="wrap">
   <p class="eyebrow">Learning intentions and success criteria · 2 minutes</p>
-  <h2>Today’s goals</h2>
+  <h2>Today’s goals<span class="ltnote">Tags show how to set up your book: A Cornell · B Writing · C Grid · D OVPRL (writing-book edition, page 2)</span></h2>
   <div class="cols c2 lisc">
     <div class="card quiet">
       <div class="k">We are learning to</div>
@@ -977,7 +1000,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Part 1 · I do: gender in words" data-title="In words: Athens" data-kind="notes">
 <div class="wrap u7l17-dense">
-  <p class="eyebrow">Part 1 · masculinity and femininity compared · I do · in words · Classical Athens · 2 minutes</p>
+  <p class="eyebrow">Part 1 · masculinity and femininity compared · I do · in words · Classical Athens · 2 minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>In words: what Athenian men and women were told to be</h2>
   <div class="split" style="--cols:1.25fr 1fr">
     <div class="stack">
@@ -1004,7 +1027,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Part 1 · I do: gender in words" data-title="In words: Ptolemaic Egypt" data-kind="notes">
 <div class="wrap u7l17-dense">
-  <p class="eyebrow">Part 1 · I do · in words · Ptolemaic Egypt · a court poem about a king and his wife · 2 minutes</p>
+  <p class="eyebrow">Part 1 · I do · in words · Ptolemaic Egypt · a court poem about a king and his wife · 2 minutes<span class="ltags sm"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="2"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>In words: a king and his queen, as a court poet praised them</h2>
   <div class="split" style="--cols:1.25fr 1fr">
     <div class="stack">
@@ -1029,7 +1052,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Part 1 · We do: gender in images" data-title="In images: two stelai and a coin" data-kind="notes">
 <div class="wrap u7l17-dense">
   <p class="eyebrow">Part 1 · We do · in images · Hegeso and Dexileos again (Lesson 5), and a coin of a king and queen · 3 minutes</p>
-  <h2>In images: three pieces of evidence, side by side</h2>
+  <h2>In images: three pieces of evidence, side by side<span class="ltags inh2"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></h2>
   <div class="u7l17-cards">
     <figure class="u7l17-pic sq"><img src="images/u7l05-grave-relief-horseman-and-fallen-man.jpg" alt="A marble grave relief of a horseman on a rearing horse striking a fallen warrior, above an inscription" loading="lazy"><figcaption><b>Dexileos stele</b> · marble grave relief, Athens, about 390 BCE</figcaption></figure>
     <figure class="u7l17-pic sq"><img src="images/u7l05-grave-relief-seated-woman-and-attendant.jpg" alt="A marble grave relief of a seated woman looking at something in her raised hand, with a standing attendant holding an open box" loading="lazy"><figcaption><b>Hegeso stele</b> · marble grave relief, Athens, about 410–400 BCE</figcaption></figure>
@@ -1047,8 +1070,8 @@ html:not(.read) .read-only{display:none !important;}
 </section>
 
 <section class="slide" data-sec="Part 1 · We do: gender in images" data-title="We do: the evidence grid" data-kind="notes">
-<div class="wrap u7l17-dense">
-  <p class="eyebrow">Part 1 · We do · pairs · 4 minutes · fill in your grid (booklet), then check the facts · the comparison is yours</p>
+<div class="wrap ltw u7l17-dense">
+  <p class="eyebrow">Part 1 · We do · pairs · 4 minutes · fill in your grid (booklet), then check the facts · the comparison is yours<span class="ltags xl"><span class="ltvh">In your book: layout C, grid; layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="4"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="5,6"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>Four pieces of evidence: what do they show of men and of women?</h2>
   <div data-veil="Fill in your grid first — then show the facts">
   <div class="tbl-scroll"><table class="tbl compact u7l17-key u7l17-g1">
@@ -1068,7 +1091,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Part 1 · We do: gender in images" data-title="Notes 1 — masculinity and femininity" data-kind="notes">
 <div class="wrap u7l17-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="7"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Masculinity and femininity in words and images</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U7 L17 · Gender compared, and Agora</b></span><span>1 · Athens and Egypt</span></div>
@@ -1108,7 +1131,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Part 1 · You do: compare" data-title="You do: deconstruct the compare question">
 <div class="wrap u7l17-dense">
-  <p class="eyebrow">Part 1 · You do · 2 minutes · deconstruct first, then check</p>
+  <p class="eyebrow">Part 1 · You do · 2 minutes · deconstruct first, then check<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="8,9"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>A 6-mark compare question: deconstruct it first</h2>
   <p class="u7l17-q"><b>Compare</b> how <b>masculinity and femininity</b> are depicted in <b>Classical Athens</b> and in <b>Ptolemaic Egypt</b>. Use at least one text and one image from today. <span class="mk2">6 marks</span></p>
   <p class="qprompt">Deconstruct it: what does this question ask you to do?</p>
@@ -1130,7 +1153,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Part 1 · You do: compare" data-title="You do: write your 6-mark comparison">
 <div class="wrap u7l17-dense">
-  <p class="eyebrow">Part 1 · You do · timed 8 minutes · press K, click 8 and start · your grid and notes are open</p>
+  <p class="eyebrow">Part 1 · You do · timed 8 minutes · press K, click 8 and start · your grid and notes are open<span class="ltags sm"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="10,11"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>Write your 6-mark comparison</h2>
   <p class="u7l17-q"><b>Compare</b> how masculinity and femininity are depicted in Classical Athens and in Ptolemaic Egypt. Use at least one text and one image from today. <span class="mk2">6 marks</span></p>
   <div class="split" style="--cols:1.1fr 1fr">
@@ -1163,7 +1186,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Part 2 · I do: a test case and the record" data-title="Outside our period: a test case" data-kind="notes">
 <div class="wrap u7l17-dense">
   <p class="eyebrow">Part 2 · I do · frame it · Roman Alexandria, outside this unit’s period · 1½ minutes · some dates are approximate or debated</p>
-  <h2>Hypatia: about four centuries after our period ends</h2>
+  <h2>Hypatia: about four centuries after our period ends<span class="ltags inh2"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="12"><b class="lk">B</b>Writing</span></span></span></h2>
   <div class="split" style="--cols:1.35fr 1fr">
     <ol class="u7l17-tl">
       <li><span class="yr">about 355 or later</span><span>Hypatia is born. The date is debated: Dzielska says about 355, others later.</span></li>
@@ -1189,7 +1212,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Part 2 · I do: a test case and the record" data-title="The record: Socrates Scholasticus 7.15" data-kind="notes">
 <div class="wrap u7l17-dense">
   <p class="eyebrow">Part 2 · I do · the record · 1½ minutes · a Christian church historian, about 25–35 years after her death</p>
-  <h2>What does the record say about her?</h2>
+  <h2>What does the record say about her?<span class="ltags inh2"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="13"><b class="lk">B</b>Writing</span></span></span></h2>
   <div class="split" style="--cols:1.3fr 1fr">
     <div class="src">
       <div class="k">Source · Socrates Scholasticus, <i>Ecclesiastical History</i> 7.15 · trans. A. C. Zenos (1890)</div>
@@ -1211,7 +1234,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Part 2 · We do: the extracts and the fact-check grid" data-title="We do: three extracts, in words" data-kind="notes">
 <div class="wrap u7l17-dense">
   <p class="eyebrow">Part 2 · We do · 6 minutes in all · play A and C (B only if there is time), then the grid after each · a written summary of each is below</p>
-  <h2>Three extracts: what to watch for</h2>
+  <h2>Three extracts: what to watch for<span class="ltags inh2"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="14,15,16"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></h2>
   <div class="u7l17-cards">
     <div class="card accent"><div class="k">Extract A · her astronomy</div>
       <p class="body">Hypatia teaches astronomy. The film has her test an old idea, Aristarchus’s, that the Earth moves round the Sun, and later work out that the planets’ paths are ellipses.</p>
@@ -1257,7 +1280,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Part 2 · We do: the extracts and the fact-check grid" data-title="We do: what the film changes, 1" data-kind="notes">
 <div class="wrap u7l17-dense">
-  <p class="eyebrow">Part 2 · We do · 1 minute · check your grid · her work and her circle · facts only, no verdict</p>
+  <p class="eyebrow">Part 2 · We do · 1 minute · check your grid · her work and her circle · facts only, no verdict<span class="ltags sm"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="C" data-n="17"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="18"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>What the film changes, and what the record says</h2>
   <div data-veil="Fill in your grid first — then show the key">
   <div class="tbl-scroll"><table class="tbl compact u7l17-key">
@@ -1276,7 +1299,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Part 2 · We do: the extracts and the fact-check grid" data-title="We do: what the film changes, 2" data-kind="notes">
 <div class="wrap u7l17-dense">
   <p class="eyebrow">Part 2 · We do · 1 minute · the city, her faith and her gender · four changes: three not shown in class, and the Cyril scene</p>
-  <h2>The city, her faith, and a woman who teaches</h2>
+  <h2>The city, her faith, and a woman who teaches<span class="ltags inh2"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="19"><b class="lk">C</b>Grid</span></span></span></h2>
   <div class="u7l17-two pic-r">
     <div data-veil="Fill in your grid first — then show the key">
     <div class="tbl-scroll"><table class="tbl compact u7l17-key">
@@ -1294,7 +1317,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Part 2 · We do: the extracts and the fact-check grid" data-title="Notes 2 — how the film differs" data-kind="notes">
 <div class="wrap u7l17-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="20"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Hypatia, the record, and how the film differs</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U7 L17 · Gender compared, and Agora</b></span><span>2 · Hypatia, the record and the film</span></div>
@@ -1312,7 +1335,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Part 2 · Writing focus and the 6-mark evaluation" data-title="Writing focus: evaluating a representation" data-kind="notes">
 <div class="wrap u7l17-dense u7l17-wf">
-  <p class="eyebrow">Part 2 · Writing focus · 3 minutes · I do 2 → We do 1 → apply</p>
+  <p class="eyebrow">Part 2 · Writing focus · 3 minutes · I do 2 → We do 1 → apply<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="21"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: evidence of its makers’ time, not of the past</h2>
   <div class="split" style="--cols:1.3fr 1fr">
     <div class="stack">
@@ -1352,7 +1375,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Part 2 · Writing focus and the 6-mark evaluation" data-title="You do: deconstruct the question">
 <div class="wrap u7l17-dense">
-  <p class="eyebrow">Part 2 · You do · 2 minutes · deconstruct and check first</p>
+  <p class="eyebrow">Part 2 · You do · 2 minutes · deconstruct and check first<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="22,23"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>A 6-mark evaluate question: deconstruct it first</h2>
   <p class="u7l17-q"><b>Evaluate</b> <i>Agora</i> (2009) as a representation of Hypatia: how far does it reflect the ancient record, and how far its makers’ own time? <span class="mk2">6 marks</span></p>
   <p class="qprompt">Deconstruct it: what does this question ask you to do?</p>
@@ -1375,7 +1398,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Part 2 · Writing focus and the 6-mark evaluation" data-title="You do: write your 6-mark evaluation">
 <div class="wrap u7l17-dense">
   <p class="eyebrow">Part 2 · You do · timed 8 minutes · press K, click 8 and start · your grid, summaries and Socrates 7.15 are open</p>
-  <h2>Write your 6-mark evaluation</h2>
+  <h2>Write your 6-mark evaluation<span class="ltags inh2"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="24,25"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></h2>
   <p class="u7l17-q"><b>Evaluate</b> <i>Agora</i> (2009) as a representation of Hypatia: how far does it reflect the ancient record, and how far its makers’ own time? <span class="mk2">6 marks</span></p>
   <div class="split" style="--cols:1.1fr 1fr">
     <div class="stack">
@@ -1431,7 +1454,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Close" data-title="Exit ticket: one change the film makes, and why" data-kind="practice">
 <div class="wrap u7l17-dense">
-  <p class="eyebrow">Check · exit ticket · 4 minutes · collected</p>
+  <p class="eyebrow">Check · exit ticket · 4 minutes · collected<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="26"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Exit ticket: one way <i>Agora</i> changes the record, and why</h2>
   <div class="split" style="--cols:1.2fr 1fr">
     <div class="stack">
@@ -1470,7 +1493,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Close" data-title="Summary" data-kind="notes">
 <div class="wrap u7l17-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="27"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1527,7 +1550,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — exercises 1 and 2" data-kind="practice">
 <div class="wrap prac u7l17-dense">
-  <p class="eyebrow">Practice and review · 2 of 4 · identify, then evaluate a photograph</p>
+  <p class="eyebrow">Practice and review · 2 of 4 · identify, then evaluate a photograph<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="28"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Exercises 1 and 2</h2>
   <div class="u7l17-two">
     <div class="stack">
@@ -1571,7 +1594,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u7l17-dense">
-  <p class="eyebrow">Practice and review · 4 of 4 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 4 of 4 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="29"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>What does “evaluate” ask you to do?

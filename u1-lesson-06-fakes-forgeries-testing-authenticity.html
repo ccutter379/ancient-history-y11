@@ -619,6 +619,29 @@ html:not(.read) .read-only{display:none !important;}
   .figure img{max-height:80mm;}
   .card, .src, .cornell .row, .anote{break-inside:avoid; box-shadow:none;}
 }
+
+/* ========================================== writing-book layout tags === */
+/* "In your book · B Writing": a quiet pill in the eyebrow line above a task slide's heading. Text, not a control: it
+   cannot be focused, and a screen reader hears "In your book: layout B, writing" (the visible pill is aria-hidden). */
+.ltags{display:inline-flex; align-items:center; flex-wrap:wrap; gap:.15em .5em; margin-left:.9em;
+  vertical-align:middle; margin-block:-.3em; padding:.14em .7em .14em .6em; border-radius:.9em; border:1px solid var(--rule);
+  background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3;}   /* (negative margin: the pill never makes the eyebrow line taller) */
+.ltags .ltg{display:inline-flex; align-items:center; gap:.3em; white-space:nowrap;}
+.ltags .lk{display:inline-block; min-width:1.5em; padding:0 .32em; text-align:center; border-radius:.3em;
+  background:var(--solid); color:#fff; font-weight:800; line-height:1.4;}
+.ltags .lx{font-weight:700;}
+.ltvh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;}
+.slide.statement .ltags{border-color:transparent;}
+.ltags.sm{margin-left:.6em;}
+.wrap.ltw{position:relative;}
+html:not(.read) .ltags.xl{position:absolute; right:0; top:-22px; margin:0;}
+h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weight:600;}
+.ltnote{float:right; margin-left:1.5em; font-family:var(--ui); font-size:var(--fs-chrome); font-weight:400; letter-spacing:0;
+  line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
+html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
+@media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
 /* ---- Unit 1 Lesson 6 only (every class starts u1l06-) */
 
 /* title slide picture */
@@ -859,7 +882,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 <section class="slide" data-sec="Lesson 6" data-title="Today’s goals" data-kind="intro">
 <div class="wrap">
   <p class="eyebrow">Learning intentions and success criteria · 2 minutes</p>
-  <h2>Today’s goals</h2>
+  <h2>Today’s goals<span class="ltnote">Tags show how to set up your book: A Cornell · B Writing · C Grid · D OVPRL (writing-book edition, page 2)</span></h2>
   <div class="cols c2 lisc">
     <div class="card quiet">
       <div class="k">We are learning to</div>
@@ -986,7 +1009,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="1 · Why fakes matter" data-title="Piltdown Man: the claim" data-kind="notes">
 <div class="wrap u1l06-dense">
-  <p class="eyebrow">1 · Why fakes matter · I do — the worked model: claim → test → result</p>
+  <p class="eyebrow">1 · Why fakes matter · I do — the worked model: claim → test → result<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Piltdown Man: the claim, and why experts believed it</h2>
   <div class="split" style="--cols:1.05fr 1fr">
     <div class="u1l06-bigfig"><figure class="figure contain"><img src="images/u1l06-piltdown-skull-discussion-1915.jpg" alt="Discussion on the Piltdown Skull, painted by John Cooke for the Royal Academy in 1915: Charles Dawson and Arthur Smith Woodward stand at the back on the right; Arthur Keith, in the white coat, studies the skull (Geological Society of London)" loading="lazy"><figcaption>Discussion on the Piltdown Skull, painted by John Cooke for the Royal Academy in 1915: Charles Dawson and Arthur Smith Woodward stand at the back on the right; Arthur Keith, in the white coat, studies the skull (Geological Society of London) — <span class="cr">Painting: John Cooke (1915) · Public domain</span></figcaption></figure></div>
@@ -1007,7 +1030,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="1 · Why fakes matter" data-title="Piltdown Man: claim, test, result" data-kind="notes">
 <div class="wrap u1l06-dense">
-  <p class="eyebrow">1 · Why fakes matter · I do — think aloud · claim → test → result</p>
+  <p class="eyebrow">1 · Why fakes matter · I do — think aloud · claim → test → result<span class="ltags"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="2"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Piltdown Man: claim → test → result</h2>
   <div class="tbl-scroll"><table class="tbl compact u1l06-ctr">
     <tr><th>When</th><th>Step</th><th>What it showed</th></tr>
@@ -1028,7 +1051,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="1 · Why fakes matter" data-title="Notes 1 — Why fakes matter, methods, Piltdown" data-kind="notes">
 <div class="wrap u1l06-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="4"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Why fakes matter, the methods, and Piltdown</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U1 L6 · Fakes and forgeries</b></span><span>1 · Methods and Piltdown</span></div>
@@ -1147,7 +1170,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="2 · Authentication lab" data-title="Home groups: the completed grid" data-kind="notes">
 <div class="wrap u1l06-dense">
-  <p class="eyebrow">2 · Authentication lab · We do — home groups · 8 minutes · each expert teaches their case</p>
+  <p class="eyebrow">2 · Authentication lab · We do — home groups · 8 minutes · each expert teaches their case<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="5"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>Home groups: complete the grid for all four cases</h2>
   <div class="tbl-scroll" data-veil="Share first — then show one completed grid"><table class="tbl compact u1l06-grid">
     <tr><th>Case</th><th>Claim</th><th>Who doubted it, and why?</th><th>Methods used</th><th>Verdict</th><th>How certain?</th></tr>
@@ -1163,7 +1186,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="2 · Authentication lab" data-title="Whole class: which verdict is least certain?" data-kind="notes">
 <div class="wrap u1l06-dense">
-  <p class="eyebrow">2 · Authentication lab · whole class · 3 minutes · cold call</p>
+  <p class="eyebrow">2 · Authentication lab · whole class · 3 minutes · cold call<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="6,7"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>Which verdict is least certain, and why?</h2>
   <div class="split" style="--cols:1.25fr .75fr">
     <div class="stack">
@@ -1178,7 +1201,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="2 · Authentication lab" data-title="Notes 2 — The four cases" data-kind="notes">
 <div class="wrap u1l06-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2 <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2 <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="8"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>The four cases: what was tested, and how certain?</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U1 L6 · Fakes and forgeries</b></span><span>2 · Four cases</span></div>
@@ -1213,7 +1236,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="3 · You do: short answer" data-title="Writing focus: the explanation paragraph" data-kind="notes">
 <div class="wrap u1l06-dense u1l06-wf">
-  <p class="eyebrow">3 · You do · Writing focus · 4 minutes · I do → We do → apply it in the short answer</p>
+  <p class="eyebrow">3 · You do · Writing focus · 4 minutes · I do → We do → apply it in the short answer<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="9"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: open with the answer, then explain each example</h2>
   <div class="split" style="--cols:1.05fr 1fr">
     <div class="stack">
@@ -1247,7 +1270,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="3 · You do: short answer" data-title="You do: the short answer">
 <div class="wrap u1l06-dense u1l06-tight">
-  <p class="eyebrow">3 · You do · 15 minutes · press K for the timer · write in full sentences</p>
+  <p class="eyebrow">3 · You do · 15 minutes · press K for the timer · write in full sentences<span class="ltags"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="10,11,12"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
   <h2>Short answer: how do historians test authenticity?</h2>
   <div class="split" style="--cols:1fr 1.1fr">
     <div class="stack">
@@ -1271,7 +1294,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="3 · You do: short answer" data-title="Summary" data-kind="notes">
 <div class="wrap u1l06-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="13"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1357,7 +1380,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — writing" data-kind="practice">
 <div class="wrap prac u1l06-dense u1l06-tight">
-  <p class="eyebrow">Practice and review · 2 of 3 · writing</p>
+  <p class="eyebrow">Practice and review · 2 of 3 · writing<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="14"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Write it as a historian</h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="stack">
@@ -1382,7 +1405,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u1l06-dense">
-  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="15"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>Explain why forgeries are a problem for historians.

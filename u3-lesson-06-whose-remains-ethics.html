@@ -619,6 +619,29 @@ html:not(.read) .read-only{display:none !important;}
   .figure img{max-height:80mm;}
   .card, .src, .cornell .row, .anote{break-inside:avoid; box-shadow:none;}
 }
+
+/* ========================================== writing-book layout tags === */
+/* "In your book · B Writing": a quiet pill in the eyebrow line above a task slide's heading. Text, not a control: it
+   cannot be focused, and a screen reader hears "In your book: layout B, writing" (the visible pill is aria-hidden). */
+.ltags{display:inline-flex; align-items:center; flex-wrap:wrap; gap:.15em .5em; margin-left:.9em;
+  vertical-align:middle; margin-block:-.3em; padding:.14em .7em .14em .6em; border-radius:.9em; border:1px solid var(--rule);
+  background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3;}   /* (negative margin: the pill never makes the eyebrow line taller) */
+.ltags .ltg{display:inline-flex; align-items:center; gap:.3em; white-space:nowrap;}
+.ltags .lk{display:inline-block; min-width:1.5em; padding:0 .32em; text-align:center; border-radius:.3em;
+  background:var(--solid); color:#fff; font-weight:800; line-height:1.4;}
+.ltags .lx{font-weight:700;}
+.ltvh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;}
+.slide.statement .ltags{border-color:transparent;}
+.ltags.sm{margin-left:.6em;}
+.wrap.ltw{position:relative;}
+html:not(.read) .ltags.xl{position:absolute; right:0; top:-22px; margin:0;}
+h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weight:600;}
+.ltnote{float:right; margin-left:1.5em; font-family:var(--ui); font-size:var(--fs-chrome); font-weight:400; letter-spacing:0;
+  line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
+html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
+@media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
 /* ---- Unit 3 Lesson 6 only (every class starts u3l06-) */
 
 /* goals and credits */
@@ -880,7 +903,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Lesson 6" data-title="Today’s goals" data-kind="intro">
 <div class="wrap">
   <p class="eyebrow">Learning intentions and success criteria · 2 minutes</p>
-  <h2>Today’s goals</h2>
+  <h2>Today’s goals<span class="ltnote">Tags show how to set up your book: A Cornell · B Writing · C Grid · D OVPRL (writing-book edition, page 2)</span></h2>
   <div class="cols c2 lisc">
     <div class="card quiet">
       <div class="k">We are learning to</div>
@@ -954,7 +977,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The head in the library" data-title="A head in a school library" data-kind="notes">
 <div class="wrap u3l06-dense">
-  <p class="eyebrow">1 · The head in the library · I do — listen · 3 minutes</p>
+  <p class="eyebrow">1 · The head in the library · I do — listen · 3 minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing; layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span><span class="ltg" data-tag="C" data-n="2"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>A head in a school library</h2>
   <div class="split" style="--cols:1.1fr 1fr">
     <div class="stack">
@@ -1003,7 +1026,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The head in the library" data-title="Stakeholder map" data-kind="notes">
 <div class="wrap u3l06-dense">
-  <p class="eyebrow">1 · The head in the library · I do — stakeholder map · think aloud · draw yours as I go</p>
+  <p class="eyebrow">1 · The head in the library · I do — stakeholder map · think aloud · draw yours as I go<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Who has a claim to her, and on what grounds?</h2>
   <div class="stack veil-parts" data-veil="Draw your own map first — then show the model map">
   <div class="u3l06-map">
@@ -1022,7 +1045,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The head in the library" data-title="Notes 1 — The head in the library" data-kind="notes">
 <div class="wrap u3l06-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="4"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>The head in the library: issues and stakeholders</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U3 L6 · Whose remains?</b></span><span>1 · The head in the library</span></div>
@@ -1100,7 +1123,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · Two views on display" data-title="Home groups: the completed grid" data-kind="notes">
 <div class="wrap u3l06-dense">
-  <p class="eyebrow">2 · Two views on display · We do — home groups · 5 minutes · each expert teaches their article</p>
+  <p class="eyebrow">2 · Two views on display · We do — home groups · 5 minutes · each expert teaches their article<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="5"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>Home groups: complete the grid for both articles</h2>
   <div class="tbl-scroll" data-veil="Share first — then show one completed grid"><table class="tbl compact u3l06-grid">
     <tr><th>Article</th><th>Main argument</th><th>Ethical principles</th><th>Strongest evidence</th><th>One limitation as a source</th><th>How certain?</th></tr>
@@ -1113,7 +1136,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · Two views on display" data-title="Whole class: where do they disagree?" data-kind="notes">
 <div class="wrap u3l06-dense">
-  <p class="eyebrow">2 · Two views on display · whole class · 1½ minutes · cold call</p>
+  <p class="eyebrow">2 · Two views on display · whole class · 1½ minutes · cold call<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="6"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Where do Colwell and Jenkins disagree about Britain’s bog bodies?</h2>
   <div class="u3l06-two">
     <div class="src"><div class="k">Colwell · <i>Atlas Obscura</i>, 2017</div>
@@ -1130,7 +1153,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · Two views on display" data-title="Opinion continuum">
 <div class="wrap u3l06-dense">
-  <p class="eyebrow">2 · Two views on display · We do — opinion continuum · 3 minutes · stand on the line</p>
+  <p class="eyebrow">2 · Two views on display · We do — opinion continuum · 3 minutes · stand on the line<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="7,8"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>Where do you stand?</h2>
   <div class="split" style="--cols:1.3fr .8fr">
     <div class="stack">
@@ -1149,7 +1172,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · Two views on display" data-title="Notes 2 — Two views on display" data-kind="notes">
 <div class="wrap u3l06-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2 <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2 <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="9"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Two views on display</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U3 L6 · Whose remains?</b></span><span>2 · Two views on display</span></div>
@@ -1209,8 +1232,8 @@ html:not(.read) .read-only{display:none !important;}
 </section>
 
 <section class="slide" data-sec="4 · You do" data-title="You do: write your paragraph">
-<div class="wrap u3l06-dense">
-  <p class="eyebrow">4 · You do · 16 minutes of writing · the 20-minute timer is running · your paragraph will be collected</p>
+<div class="wrap ltw u3l06-dense">
+  <p class="eyebrow">4 · You do · 16 minutes of writing · the 20-minute timer is running · your paragraph will be collected<span class="ltags xl"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="10,11,12"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
   <h2>To what extent should museums display bog bodies such as Tollund Man and Worsley Man?</h2>
   <div class="split" style="--cols:1fr 1.15fr">
     <div class="stack">
@@ -1235,7 +1258,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="4 · You do" data-title="Summary" data-kind="notes">
 <div class="wrap u3l06-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="13"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1270,7 +1293,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Close" data-title="Check: the other side" data-kind="intro">
 <div class="wrap u3l06-dense">
-  <p class="eyebrow">Check · 10 minutes · exit ticket · then hand in your paragraph and your ticket</p>
+  <p class="eyebrow">Check · 10 minutes · exit ticket · then hand in your paragraph and your ticket<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="14"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>The strongest argument on the other side</h2>
   <div class="split" style="--cols:1.2fr 1fr">
     <div class="stack">
@@ -1314,7 +1337,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — writing" data-kind="practice">
 <div class="wrap prac u3l06-dense u3l06-pw">
-  <p class="eyebrow">Practice and review · 2 of 3 · writing</p>
+  <p class="eyebrow">Practice and review · 2 of 3 · writing<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="15"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Practise the hardest moves</h2>
   <div class="split" style="--cols:1fr 1.25fr">
     <div class="stack">
@@ -1339,7 +1362,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u3l06-dense">
-  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="16"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>Explain three ethical issues raised by human remains in collections, with an example of each.

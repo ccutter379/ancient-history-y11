@@ -619,6 +619,29 @@ html:not(.read) .read-only{display:none !important;}
   .figure img{max-height:80mm;}
   .card, .src, .cornell .row, .anote{break-inside:avoid; box-shadow:none;}
 }
+
+/* ========================================== writing-book layout tags === */
+/* "In your book · B Writing": a quiet pill in the eyebrow line above a task slide's heading. Text, not a control: it
+   cannot be focused, and a screen reader hears "In your book: layout B, writing" (the visible pill is aria-hidden). */
+.ltags{display:inline-flex; align-items:center; flex-wrap:wrap; gap:.15em .5em; margin-left:.9em;
+  vertical-align:middle; margin-block:-.3em; padding:.14em .7em .14em .6em; border-radius:.9em; border:1px solid var(--rule);
+  background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3;}   /* (negative margin: the pill never makes the eyebrow line taller) */
+.ltags .ltg{display:inline-flex; align-items:center; gap:.3em; white-space:nowrap;}
+.ltags .lk{display:inline-block; min-width:1.5em; padding:0 .32em; text-align:center; border-radius:.3em;
+  background:var(--solid); color:#fff; font-weight:800; line-height:1.4;}
+.ltags .lx{font-weight:700;}
+.ltvh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;}
+.slide.statement .ltags{border-color:transparent;}
+.ltags.sm{margin-left:.6em;}
+.wrap.ltw{position:relative;}
+html:not(.read) .ltags.xl{position:absolute; right:0; top:-22px; margin:0;}
+h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weight:600;}
+.ltnote{float:right; margin-left:1.5em; font-family:var(--ui); font-size:var(--fs-chrome); font-weight:400; letter-spacing:0;
+  line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
+html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
+@media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
 /* ---- Unit 6 Lesson 3 only (every class starts u6l03-) */
 
 /* title picture; goals slide syllabus line; credits links */
@@ -808,7 +831,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Lesson 3" data-title="Today’s goals" data-kind="intro">
 <div class="wrap">
   <p class="eyebrow">Learning intentions and success criteria · 2 minutes</p>
-  <h2>Today’s goals</h2>
+  <h2>Today’s goals<span class="ltnote">Tags show how to set up your book: A Cornell · B Writing · C Grid · D OVPRL (writing-book edition, page 2)</span></h2>
   <div class="cols c2 lisc">
     <div class="card quiet">
       <div class="k">We are learning to</div>
@@ -881,7 +904,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The problem of numbers" data-title="Why numbers matter, and why we lack them" data-kind="notes">
 <div class="wrap u6l03-dense">
-  <p class="eyebrow">1 · The problem of numbers · I do — why numbers matter, and why we lack them</p>
+  <p class="eyebrow">1 · The problem of numbers · I do — why numbers matter, and why we lack them<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Why numbers matter, and why we lack them</h2>
   <div class="split" style="--cols:1.25fr 1fr">
     <ol class="keylist">
@@ -901,7 +924,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The problem of numbers" data-title="A will, a speech and a law: what kind of number?" data-kind="notes">
 <div class="wrap u6l03-dense">
-  <p class="eyebrow">1 · The problem of numbers · I do — think aloud · what kind of number is each?</p>
+  <p class="eyebrow">1 · The problem of numbers · I do — think aloud · what kind of number is each?<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="2,3"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>A will, a speech and a law: what kind of number is each?</h2>
   <div class="u6l03-three">
     <div class="stack">
@@ -938,7 +961,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The problem of numbers" data-title="Who owned enslaved people? Beyond the elite" data-kind="notes">
 <div class="wrap u6l03-dense">
-  <p class="eyebrow">1 · The problem of numbers · I do — who owned enslaved people? · 2 minutes</p>
+  <p class="eyebrow">1 · The problem of numbers · I do — who owned enslaved people? · 2 minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="4,5,6"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
   <h2>Who owned enslaved people? Not only the elite</h2>
   <div class="split" style="--cols:1.15fr 1fr">
     <div class="stack">
@@ -963,7 +986,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · The problem of numbers" data-title="Notes: the problem of numbers" data-kind="notes">
 <div class="wrap u6l03-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint · I do · 1½ minutes · cue: what kind of number?</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint · I do · 1½ minutes · cue: what kind of number?<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="7"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>The problem of numbers</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U6 L3 · How many?</b></span><span>the problem of numbers</span></div>
@@ -1007,7 +1030,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · The estimates" data-title="The estimates table" data-kind="notes">
 <div class="wrap u6l03-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> We do — pairs complete the estimates table in your booklet · 3 minutes</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> We do — pairs complete the estimates table in your booklet · 3 minutes<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="8"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>The estimates table: who, when, what figure, how?</h2>
   <div data-veil="Fill in your table first — then show the answers">
     <div class="tbl-scroll"><table class="tbl compact u6l03-est">
@@ -1024,7 +1047,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · The estimates" data-title="What does each estimate assume?" data-kind="notes">
 <div class="wrap u6l03-dense">
-  <p class="eyebrow">2 · The estimates · We do — cold call · 3 minutes</p>
+  <p class="eyebrow">2 · The estimates · We do — cold call · 3 minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="9"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>What does each estimate assume, and which is more defensible?</h2>
   <div class="split" style="--cols:1.1fr 1fr">
     <figure class="diagram u6l03-chartfig"><svg class="u6l03-svg u6l03-chart" viewBox="0 0 760 330" role="img" aria-label="Three estimates of the share of Roman Italy’s population that was enslaved: Brunt (1971) 3 million of 7.5 million, 40 per cent; Hopkins (1978) 2 million of 6 million, about a third; Scheidel (2011) 1 to 1.5 million, some 15 to 25 per cent at the peak.">
@@ -1076,7 +1099,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · You do" data-title="Writing focus: hedging and attributing estimates" data-kind="notes">
 <div class="wrap u6l03-dense">
-  <p class="eyebrow">3 · You do · Writing focus · 7 minutes · I do → We do → apply</p>
+  <p class="eyebrow">3 · You do · Writing focus · 7 minutes · I do → We do → apply<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="10"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: every estimate needs an owner, a range and a hedge</h2>
   <div class="split" style="--cols:1.1fr 1fr">
     <div class="card accent"><div class="k">I do · watch</div>
@@ -1107,7 +1130,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · You do" data-title="You do: one paragraph">
 <div class="wrap u6l03-dense">
-  <p class="eyebrow">3 · You do · 18 minutes · check first · then write for 12 · press K for the timer</p>
+  <p class="eyebrow">3 · You do · 18 minutes · check first · then write for 12 · press K for the timer<span class="ltags"><span class="ltvh">In your book: layout B, writing, 4 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="11,12,13,14"><b class="lk">B</b>Writing<span class="lx">×4</span></span></span></span></p>
   <h2><b>Assess</b> how far historians can measure the extent of slavery in Roman Italy.</h2>
   <div class="split" style="--cols:1fr 1.1fr">
     <div class="stack">
@@ -1163,7 +1186,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · You do" data-title="Summary" data-kind="notes">
 <div class="wrap u6l03-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="15"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1249,7 +1272,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — kinds of number, and a sentence to fix" data-kind="practice">
 <div class="wrap prac u6l03-dense">
-  <p class="eyebrow">Practice and review · 2 of 4 · writing</p>
+  <p class="eyebrow">Practice and review · 2 of 4 · writing<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="16"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Kinds of number, and a sentence to fix</h2>
   <div class="cols c2">
     <div class="stack">
@@ -1286,7 +1309,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u6l03-dense">
-  <p class="eyebrow">Practice and review · 4 of 4 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 4 of 4 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="17"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>Why can’t historians count the enslaved people of Roman Italy?

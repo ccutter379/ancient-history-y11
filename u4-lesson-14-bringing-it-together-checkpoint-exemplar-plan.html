@@ -619,6 +619,29 @@ html:not(.read) .read-only{display:none !important;}
   .figure img{max-height:80mm;}
   .card, .src, .cornell .row, .anote{break-inside:avoid; box-shadow:none;}
 }
+
+/* ========================================== writing-book layout tags === */
+/* "In your book · B Writing": a quiet pill in the eyebrow line above a task slide's heading. Text, not a control: it
+   cannot be focused, and a screen reader hears "In your book: layout B, writing" (the visible pill is aria-hidden). */
+.ltags{display:inline-flex; align-items:center; flex-wrap:wrap; gap:.15em .5em; margin-left:.9em;
+  vertical-align:middle; margin-block:-.3em; padding:.14em .7em .14em .6em; border-radius:.9em; border:1px solid var(--rule);
+  background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3;}   /* (negative margin: the pill never makes the eyebrow line taller) */
+.ltags .ltg{display:inline-flex; align-items:center; gap:.3em; white-space:nowrap;}
+.ltags .lk{display:inline-block; min-width:1.5em; padding:0 .32em; text-align:center; border-radius:.3em;
+  background:var(--solid); color:#fff; font-weight:800; line-height:1.4;}
+.ltags .lx{font-weight:700;}
+.ltvh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;}
+.slide.statement .ltags{border-color:transparent;}
+.ltags.sm{margin-left:.6em;}
+.wrap.ltw{position:relative;}
+html:not(.read) .ltags.xl{position:absolute; right:0; top:-22px; margin:0;}
+h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weight:600;}
+.ltnote{float:right; margin-left:1.5em; font-family:var(--ui); font-size:var(--fs-chrome); font-weight:400; letter-spacing:0;
+  line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
+html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
+@media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
 /* ---- Unit 4 Lesson 14 only (every class starts u4l14-) */
 
 /* title picture; goals slide syllabus line; credits links */
@@ -837,7 +860,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="Lesson 14" data-title="Checkpoint: ten questions" data-kind="intro practice">
 <div class="wrap u4l14-dense">
-  <p class="eyebrow">Checkpoint · books closed · 5 minutes · press K, click 5, then Start · answer in full sentences</p>
+  <p class="eyebrow">Checkpoint · books closed · 5 minutes · press K, click 5, then Start · answer in full sentences<span class="ltags sm"><span class="ltvh">In your book: layout B, writing, 10 tasks.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="1,2,3,4,5,6,7,8,9,10"><b class="lk">B</b>Writing<span class="lx">×10</span></span></span></span></p>
   <h2>Ten questions, one for each dot point</h2>
   <p class="u4l14-legend"><span class="u4l14-dp u4l14-ctx">dot points 1–3 · context</span><span class="u4l14-dp u4l14-src">dot points 4–5 · sources</span><span class="u4l14-dp u4l14-con">dot points 6–9 · the revolt</span><span class="u4l14-dp u4l14-rep">dot point 10 · interpretations and representations</span></p>
   <ol class="u4l14-quiz">
@@ -889,7 +912,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="Lesson 14" data-title="Checkpoint: tally by dot point" data-kind="intro practice">
 <div class="wrap u4l14-dense">
-  <p class="eyebrow">Checkpoint · 1½ minutes · your score, dot point by dot point</p>
+  <p class="eyebrow">Checkpoint · 1½ minutes · your score, dot point by dot point<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="11"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>Tally your score by dot point</h2>
   <div class="tbl-scroll"><table class="tbl compact u4l14-tally">
     <tr><th>Dot point</th><th>Q</th><th>✓ or ✗</th><th>If you missed it, revise</th></tr>
@@ -914,7 +937,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 <section class="slide" data-sec="Lesson 14" data-title="Today’s goals" data-kind="intro">
 <div class="wrap">
   <p class="eyebrow">Learning intentions and success criteria · 2 minutes</p>
-  <h2>Today’s goals</h2>
+  <h2>Today’s goals<span class="ltnote">Tags show how to set up your book: A Cornell · B Writing · C Grid · D OVPRL (writing-book edition, page 2)</span></h2>
   <div class="cols c2 lisc">
     <div class="card quiet">
       <div class="k">We are learning to</div>
@@ -988,7 +1011,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="1 · Writing focus" data-title="Writing focus: directive verbs revisited (the verb sort)" data-kind="notes">
 <div class="wrap u4l14-dense">
-  <p class="eyebrow">1 · Writing focus · 7 minutes · I do → We do → apply · part 1: sort the verbs</p>
+  <p class="eyebrow">1 · Writing focus · 7 minutes · I do → We do → apply · part 1: sort the verbs<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="12"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: what does each verb demand?</h2>
   <div class="split" style="--cols:1.55fr 1fr">
     <div class="card accent"><div class="k">I do · watch</div>
@@ -1023,7 +1046,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="1 · Writing focus" data-title="Writing focus: deconstruct the Lesson 15 question" data-kind="notes">
 <div class="wrap u4l14-dense">
-  <p class="eyebrow">1 · Writing focus · part 2: We do → apply · the question you will write on in Lesson 15</p>
+  <p class="eyebrow">1 · Writing focus · part 2: We do → apply · the question you will write on in Lesson 15<span class="ltags"><span class="ltvh">In your book: layout B, writing, 4 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="13,14,15,16"><b class="lk">B</b>Writing<span class="lx">×4</span></span></span></span></p>
   <h2>Writing focus: deconstruct your question</h2>
   <p class="u4l14-q"><b>Assess</b> the role of Boudicca in the revolt of 60 or 61 CE. <span class="small">Lesson 15’s question. No model on this page answers it: the plan and the answer are yours.</span></p>
   <div class="split" style="--cols:1.4fr 1fr">
@@ -1136,7 +1159,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="2 · An annotated exemplar" data-title="I do: the conclusion" data-kind="notes">
 <div class="wrap u4l14-dense">
-  <p class="eyebrow">2 · An annotated exemplar · I do · 5 of 5: the conclusion · then cold call</p>
+  <p class="eyebrow">2 · An annotated exemplar · I do · 5 of 5: the conclusion · then cold call<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="17"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>The conclusion: end on a judgement</h2>
   <p class="u4l14-q"><b>Assess</b> the consequences of the revolt for the Celts and the Romans.</p>
   <div class="split" style="--cols:1.5fr .9fr">
@@ -1161,7 +1184,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="3 · Our checklist" data-title="We do: our extended-response checklist" data-kind="notes">
 <div class="wrap u4l14-dense">
-  <p class="eyebrow">3 · Our checklist · We do — co-construct it · 9 minutes · it stays with you for Lessons 15 and 16</p>
+  <p class="eyebrow">3 · Our checklist · We do — co-construct it · 9 minutes · it stays with you for Lessons 15 and 16<span class="ltags sm"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="18"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Our extended-response checklist: about six points</h2>
   <div class="split" style="--cols:1fr 1.15fr">
     <div class="stack">
@@ -1194,7 +1217,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="4 · You do: your plan" data-title="You do: plan your response" data-kind="notes">
 <div class="wrap u4l14-dense">
-  <p class="eyebrow">4 · You do · 15 minutes · check first · thesis first · press K, click 12; then 3 more</p>
+  <p class="eyebrow">4 · You do · 15 minutes · check first · thesis first · press K, click 12; then 3 more<span class="ltags"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="19"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="20"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Plan your response to the Lesson 15 question</h2>
   <p class="u4l14-q"><b>Assess</b> the role of Boudicca in the revolt of 60 or 61 CE.</p>
   <div class="split" style="--cols:1.6fr 1fr">
@@ -1229,7 +1252,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="Close" data-title="Check: a Proposal writing conversation" data-kind="intro">
 <div class="wrap u4l14-dense">
-  <p class="eyebrow">Check · 3 minutes · in pairs · a Proposal writing conversation · press K, click 3</p>
+  <p class="eyebrow">Check · 3 minutes · in pairs · a Proposal writing conversation · press K, click 3<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="21"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Explain your plan; agree one revision goal</h2>
   <div class="split" style="--cols:1.1fr 1fr">
     <div class="stack">
@@ -1259,7 +1282,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="Close" data-title="Notes — the extended response" data-kind="notes">
 <div class="wrap u4l14-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="23"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>The extended response, part by part</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U4 L14 · Bringing it together</b></span><span>the extended response</span></div>
@@ -1277,7 +1300,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="Close" data-title="Summary" data-kind="notes">
 <div class="wrap u4l14-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="24"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1411,7 +1434,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="Practice and review" data-title="Homework: assemble your Catus response" data-kind="practice">
 <div class="wrap prac u4l14-dense">
-  <p class="eyebrow">Practice and review · 5 of 6 · homework before Lesson 15 · your own response</p>
+  <p class="eyebrow">Practice and review · 5 of 6 · homework before Lesson 15 · your own response<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="22"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Assemble your response to the Catus question</h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="stack">
@@ -1443,7 +1466,7 @@ html:not(.read) .u4l14-dense.u4l14-ls .figure img, .u4l14-ls .figure img{max-hei
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u4l14-dense">
-  <p class="eyebrow">Practice and review · 6 of 6 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 6 of 6 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="25"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>Which directive verbs ask for a judgement, and what does NESA say <i>assess</i> means?

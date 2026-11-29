@@ -619,6 +619,29 @@ html:not(.read) .read-only{display:none !important;}
   .figure img{max-height:80mm;}
   .card, .src, .cornell .row, .anote{break-inside:avoid; box-shadow:none;}
 }
+
+/* ========================================== writing-book layout tags === */
+/* "In your book · B Writing": a quiet pill in the eyebrow line above a task slide's heading. Text, not a control: it
+   cannot be focused, and a screen reader hears "In your book: layout B, writing" (the visible pill is aria-hidden). */
+.ltags{display:inline-flex; align-items:center; flex-wrap:wrap; gap:.15em .5em; margin-left:.9em;
+  vertical-align:middle; margin-block:-.3em; padding:.14em .7em .14em .6em; border-radius:.9em; border:1px solid var(--rule);
+  background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3;}   /* (negative margin: the pill never makes the eyebrow line taller) */
+.ltags .ltg{display:inline-flex; align-items:center; gap:.3em; white-space:nowrap;}
+.ltags .lk{display:inline-block; min-width:1.5em; padding:0 .32em; text-align:center; border-radius:.3em;
+  background:var(--solid); color:#fff; font-weight:800; line-height:1.4;}
+.ltags .lx{font-weight:700;}
+.ltvh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;}
+.slide.statement .ltags{border-color:transparent;}
+.ltags.sm{margin-left:.6em;}
+.wrap.ltw{position:relative;}
+html:not(.read) .ltags.xl{position:absolute; right:0; top:-22px; margin:0;}
+h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weight:600;}
+.ltnote{float:right; margin-left:1.5em; font-family:var(--ui); font-size:var(--fs-chrome); font-weight:400; letter-spacing:0;
+  line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
+html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
+@media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
 /* ---- Unit 7 Lesson 8 only (every class starts u7l08-) */
 
 /* title picture; goals slide syllabus line; credits links */
@@ -857,7 +880,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Lesson 8" data-title="Today’s goals" data-kind="intro">
 <div class="wrap">
   <p class="eyebrow">Learning intentions and success criteria · 2 minutes</p>
-  <h2>Today’s goals</h2>
+  <h2>Today’s goals<span class="ltnote">Tags show how to set up your book: A Cornell · B Writing · C Grid · D OVPRL (writing-book edition, page 2)</span></h2>
   <div class="cols c2 lisc">
     <div class="card quiet">
       <div class="k">We are learning to</div>
@@ -931,7 +954,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Priestesses and festivals" data-title="Myrrhine: first priestess of Athena Nike" data-kind="notes">
 <div class="wrap u7l08-dense">
-  <p class="eyebrow">1 · Priestesses and festivals · I do — think aloud: why choose Myrrhine by lot?</p>
+  <p class="eyebrow">1 · Priestesses and festivals · I do — think aloud: why choose Myrrhine by lot?<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>A gravestone for a priestess</h2>
   <div class="split" style="--cols:1.15fr 1fr">
     <div class="stack">
@@ -955,7 +978,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Priestesses and festivals" data-title="Lysimache: priestess of Athena Polias" data-kind="notes">
 <div class="wrap u7l08-dense">
-  <p class="eyebrow">1 · Priestesses and festivals · I do — think aloud: why honour Lysimache with a statue?</p>
+  <p class="eyebrow">1 · Priestesses and festivals · I do — think aloud: why honour Lysimache with a statue?<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="2"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>A statue base for a priestess</h2>
   <div class="u7l08-two">
     <div class="stack">
@@ -996,7 +1019,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Priestesses and festivals" data-title="Notes 1 — priestesses and festivals" data-kind="notes">
 <div class="wrap u7l08-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="3"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Myrrhine, Lysimache and the festivals</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U7 L8 · Priestesses and festivals</b></span><span>1 · Priestesses and festivals</span></div>
@@ -1012,7 +1035,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · The reasons" data-title="We do: propose three reasons" data-kind="notes">
 <div class="wrap u7l08-dense">
-  <p class="eyebrow">2 · The reasons · We do — in pairs, 2 minutes</p>
+  <p class="eyebrow">2 · The reasons · We do — in pairs, 2 minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing; layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="4"><b class="lk">B</b>Writing</span><span class="ltg" data-tag="C" data-n="5"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="6"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Why did Athens give women a public religious role?</h2>
   <p class="qprompt">Propose three reasons. Use today’s sources and the two quotations. Then we rank them.</p>
   <div class="cols c2">
@@ -1037,7 +1060,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · The reasons" data-title="We do: rank the reasons" data-kind="notes">
 <div class="wrap u7l08-dense">
-  <p class="eyebrow">2 · The reasons · We do — rank and justify, 2 minutes</p>
+  <p class="eyebrow">2 · The reasons · We do — rank and justify, 2 minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="7"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Which reason mattered most?</h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="stack">
@@ -1057,7 +1080,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · The reasons" data-title="Notes 2 — the reasons" data-kind="notes">
 <div class="wrap u7l08-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="8"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Reasons for women’s religious role</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U7 L8 · Priestesses and festivals</b></span><span>2 · The reasons</span></div>
@@ -1073,7 +1096,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · Writing focus and timed questions" data-title="Writing focus: reading time — deconstruct, read, plan" data-kind="notes">
 <div class="wrap u7l08-dense u7l08-wf">
-  <p class="eyebrow">3 · Writing focus · 6 minutes · I do → We do → apply</p>
+  <p class="eyebrow">3 · Writing focus · 6 minutes · I do → We do → apply<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="9"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: reading time</h2>
   <div class="split" style="--cols:1.35fr 1fr">
     <div class="stack">
@@ -1105,7 +1128,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · Writing focus and timed questions" data-title="We do: deconstruct today’s two questions">
 <div class="wrap u7l08-dense">
-  <p class="eyebrow">3 · Writing focus · We do · check your deconstruction</p>
+  <p class="eyebrow">3 · Writing focus · We do · check your deconstruction<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="10"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>Today’s two questions: what does each ask you to do?</h2>
   <p class="u7l08-q"><span class="nq">1 · According to its epitaph, <b>why</b> was Myrrhine a fitting priestess?</span> <span class="mk2">3 marks</span></p>
   <p class="u7l08-q"><span class="nq">2 · <b>How reliable</b> is Pliny’s note on Lysimache as evidence of women’s status in Athenian religion?</span> <span class="mk2">5 marks</span></p>
@@ -1124,7 +1147,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="3 · Writing focus and timed questions" data-title="You do: reading time">
 <div class="wrap u7l08-dense">
   <p class="eyebrow">3 · Timed source questions · reading time · 5 minutes · press K, click 5, then Start · think only: no writing, no marking</p>
-  <h2>Reading time: think now, write later</h2>
+  <h2>Reading time: think now, write later<span class="ltags inh2"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="11"><b class="lk">C</b>Grid</span></span></span></h2>
   <div class="split" style="--cols:1.1fr 1fr">
     <div class="stack">
       <ol class="keylist">
@@ -1187,7 +1210,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · Writing focus and timed questions" data-title="You do: write your two answers">
 <div class="wrap u7l08-dense">
-  <p class="eyebrow">3 · Timed source questions · writing · 20 minutes · press K, click 20, then Start · answer booklet</p>
+  <p class="eyebrow">3 · Timed source questions · writing · 20 minutes · press K, click 20, then Start · answer booklet<span class="ltags sm"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="12,13,14"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
   <h2>Write your two answers</h2>
   <div class="split" style="--cols:1.1fr 1fr">
     <div class="stack">
@@ -1269,7 +1292,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Close" data-title="Summary" data-kind="notes">
 <div class="wrap u7l08-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="15"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1326,7 +1349,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — deconstruct and fix" data-kind="practice">
 <div class="wrap prac u7l08-dense">
-  <p class="eyebrow">Practice and review · 2 of 4 · writing · deconstruct each question first · read the marks</p>
+  <p class="eyebrow">Practice and review · 2 of 4 · writing · deconstruct each question first · read the marks<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="16"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Deconstruct a question, then fix a sentence</h2>
   <div class="cols c2">
     <div class="stack">
@@ -1369,7 +1392,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u7l08-dense">
-  <p class="eyebrow">Practice and review · 4 of 4 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 4 of 4 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="17"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>How was Myrrhine chosen, and what does AIO say about it?

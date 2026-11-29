@@ -620,6 +620,29 @@ html:not(.read) .read-only{display:none !important;}
   .card, .src, .cornell .row, .anote{break-inside:avoid; box-shadow:none;}
 }
 
+/* ========================================== writing-book layout tags === */
+/* "In your book · B Writing": a quiet pill in the eyebrow line above a task slide's heading. Text, not a control: it
+   cannot be focused, and a screen reader hears "In your book: layout B, writing" (the visible pill is aria-hidden). */
+.ltags{display:inline-flex; align-items:center; flex-wrap:wrap; gap:.15em .5em; margin-left:.9em;
+  vertical-align:middle; margin-block:-.3em; padding:.14em .7em .14em .6em; border-radius:.9em; border:1px solid var(--rule);
+  background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3;}   /* (negative margin: the pill never makes the eyebrow line taller) */
+.ltags .ltg{display:inline-flex; align-items:center; gap:.3em; white-space:nowrap;}
+.ltags .lk{display:inline-block; min-width:1.5em; padding:0 .32em; text-align:center; border-radius:.3em;
+  background:var(--solid); color:#fff; font-weight:800; line-height:1.4;}
+.ltags .lx{font-weight:700;}
+.ltvh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;}
+.slide.statement .ltags{border-color:transparent;}
+.ltags.sm{margin-left:.6em;}
+.wrap.ltw{position:relative;}
+html:not(.read) .ltags.xl{position:absolute; right:0; top:-22px; margin:0;}
+h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weight:600;}
+.ltnote{float:right; margin-left:1.5em; font-family:var(--ui); font-size:var(--fs-chrome); font-weight:400; letter-spacing:0;
+  line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
+html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
+@media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
+
 /* ---- Unit 1 Lesson 1 only (every class starts u1l01-) */
 
 /* See-Think-Wonder: the uncaptioned tablet and three columns */
@@ -825,7 +848,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Lesson 1" data-title="Today’s goals" data-kind="intro">
 <div class="wrap">
   <p class="eyebrow">Learning intentions and success criteria · 2 minutes</p>
-  <h2>Today’s goals</h2>
+  <h2>Today’s goals<span class="ltnote">Tags show how to set up your book: A Cornell · B Writing · C Grid · D OVPRL (writing-book edition, page 2)</span></h2>
   <div class="cols c2 lisc">
     <div class="card quiet">
       <div class="k">We are learning to</div>
@@ -898,7 +921,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Sources and evidence" data-title="A source becomes evidence" data-kind="notes">
 <div class="wrap u1l01-dense">
-  <p class="eyebrow">1 · Sources and evidence · I do</p>
+  <p class="eyebrow">1 · Sources and evidence · I do<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>A source becomes evidence when you ask it a question</h2>
   <div class="split veil-parts" style="--cols:.95fr 1.15fr" data-veil="Think first — then show which words answer each question">
     <div class="stack">
@@ -923,7 +946,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Sources and evidence" data-title="Seven types of ancient source" data-kind="notes">
 <div class="wrap u1l01-dense">
-  <p class="eyebrow">1 · Sources and evidence · I do — one example of each type</p>
+  <p class="eyebrow">1 · Sources and evidence · I do — one example of each type<span class="ltags"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="2"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Seven types of ancient source</h2>
   <div class="u1l01-types">
     <figure class="u1l01-type reveal"><img src="images/u1l01-mystery-object.jpg" alt="Vindolanda Tablet 291, a letter in ink on wood"><figcaption><b>Texts</b><span>written words: letters, histories, poems, laws</span><i>Vindolanda Tablet 291</i></figcaption></figure>
@@ -941,7 +964,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Sources and evidence" data-title="Not things, but people" data-kind="notes">
 <div class="wrap u1l01-dense">
-  <p class="eyebrow">1 · Sources and evidence · I do → cold call</p>
+  <p class="eyebrow">1 · Sources and evidence · I do → cold call<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="4"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Digging up “not things, but people”</h2>
   <div class="split" style="--cols:1.15fr 1fr">
     <div class="stack">
@@ -986,7 +1009,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Sources and evidence" data-title="Check: the clearer cards" data-kind="notes">
 <div class="wrap u1l01-dense">
-  <p class="eyebrow">1 · Sources and evidence · We do — check your sort · cold call a pair before each row</p>
+  <p class="eyebrow">1 · Sources and evidence · We do — check your sort · cold call a pair before each row<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="5"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>Check your sort: the clearer cards</h2>
   <div class="cols c2">
     <div class="card quiet"><div class="k">Primary source</div><p class="body">made at the time being studied</p></div>
@@ -1005,7 +1028,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="1 · Sources and evidence" data-title="Check: the tricky cards" data-kind="notes">
 <div class="wrap u1l01-dense">
   <p class="eyebrow">1 · Sources and evidence · We do — the tricky pile · gesture vote: thumbs up = primary · down = secondary</p>
-  <h2>The tricky pile: is a reconstruction drawing a source?</h2>
+  <h2>The tricky pile: is a reconstruction drawing a source?<span class="ltags inh2"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="6"><b class="lk">C</b>Grid</span></span></span></h2>
   <div class="stack" data-veil="Vote first — then show the answers">
   <div class="tbl-scroll"><table class="tbl compact u1l01-key">
     <tr><th>Card</th><th>Type</th><th>Primary or secondary?</th><th>Why it is tricky</th></tr>
@@ -1023,7 +1046,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Sources and evidence" data-title="Notes 1 — Sources and evidence" data-kind="notes">
 <div class="wrap">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="7"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Sources and evidence</h2>
   <p class="cue">Write your own notes first. Then compare, row by row, and add what you missed in a second colour.</p>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
@@ -1084,7 +1107,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · OVPRL" data-title="We do: Value, Reliability, Limitations" data-kind="notes">
 <div class="wrap">
-  <p class="eyebrow">2 · OVPRL · We do — cold call · use the OVPRL routine on page 2 of your booklet</p>
+  <p class="eyebrow">2 · OVPRL · We do — cold call · use the OVPRL routine on page 2 of your booklet<span class="ltags"><span class="ltvh">In your book: layout D, ovprl; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="D" data-n="8"><b class="lk">D</b>OVPRL</span><span class="ltg" data-tag="B" data-n="9"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>OVPRL on Tablet 291: Value, Reliability, Limitations</h2>
   <div class="stack veil-parts" data-veil="Answer first — then show the models">
     <div class="u1l01-ov"><span class="u1l01-ovl">V</span><div><p class="qprompt">Value: what can it tell us, and for which inquiry?</p>
@@ -1100,7 +1123,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · OVPRL" data-title="Notes 2 — OVPRL on Tablet 291" data-kind="notes">
 <div class="wrap">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="10"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>OVPRL on Vindolanda Tablet 291</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U1 L1 · Sources, evidence and questions</b></span><span>2 · OVPRL</span></div>
@@ -1120,7 +1143,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · Your questions" data-title="Writing focus: because, but, so" data-kind="notes">
 <div class="wrap u1l01-dense u1l01-wf">
-  <p class="eyebrow">3 · Your questions · Writing focus · 4 minutes · I do → We do → apply it in the You do</p>
+  <p class="eyebrow">3 · Your questions · Writing focus · 4 minutes · I do → We do → apply it in the You do<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="11"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: one claim, three ways to extend it</h2>
   <div class="split" style="--cols:1.25fr 1fr .8fr">
     <div class="card accent"><div class="k">I do · watch</div>
@@ -1145,7 +1168,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · Your questions" data-title="You do: your inquiry questions">
 <div class="wrap u1l01-dense">
-  <p class="eyebrow">3 · Your questions · You do · 7 minutes · press K for the timer</p>
+  <p class="eyebrow">3 · Your questions · You do · 7 minutes · press K for the timer<span class="ltags"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="12,13,14"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
   <h2>Your questions about the tablet, and one sentence</h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="stack">
@@ -1167,7 +1190,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · Your questions" data-title="Summary" data-kind="notes">
 <div class="wrap u1l01-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="15"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1236,7 +1259,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — reliable for what?" data-kind="practice">
 <div class="wrap prac u1l01-dense u1l01-tight">
-  <p class="eyebrow">Practice and review · 2 of 3 · writing</p>
+  <p class="eyebrow">Practice and review · 2 of 3 · writing<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="16"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Write it as a historian</h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="stack">
@@ -1261,7 +1284,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u1l01-dense">
-  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="17"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>Explain the difference between a source and evidence.

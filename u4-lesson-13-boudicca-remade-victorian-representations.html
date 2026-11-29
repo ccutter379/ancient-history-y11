@@ -619,6 +619,29 @@ html:not(.read) .read-only{display:none !important;}
   .figure img{max-height:80mm;}
   .card, .src, .cornell .row, .anote{break-inside:avoid; box-shadow:none;}
 }
+
+/* ========================================== writing-book layout tags === */
+/* "In your book · B Writing": a quiet pill in the eyebrow line above a task slide's heading. Text, not a control: it
+   cannot be focused, and a screen reader hears "In your book: layout B, writing" (the visible pill is aria-hidden). */
+.ltags{display:inline-flex; align-items:center; flex-wrap:wrap; gap:.15em .5em; margin-left:.9em;
+  vertical-align:middle; margin-block:-.3em; padding:.14em .7em .14em .6em; border-radius:.9em; border:1px solid var(--rule);
+  background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3;}   /* (negative margin: the pill never makes the eyebrow line taller) */
+.ltags .ltg{display:inline-flex; align-items:center; gap:.3em; white-space:nowrap;}
+.ltags .lk{display:inline-block; min-width:1.5em; padding:0 .32em; text-align:center; border-radius:.3em;
+  background:var(--solid); color:#fff; font-weight:800; line-height:1.4;}
+.ltags .lx{font-weight:700;}
+.ltvh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;}
+.slide.statement .ltags{border-color:transparent;}
+.ltags.sm{margin-left:.6em;}
+.wrap.ltw{position:relative;}
+html:not(.read) .ltags.xl{position:absolute; right:0; top:-22px; margin:0;}
+h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weight:600;}
+.ltnote{float:right; margin-left:1.5em; font-family:var(--ui); font-size:var(--fs-chrome); font-weight:400; letter-spacing:0;
+  line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
+html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
+@media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
 /* ---- Unit 4 Lesson 13 only (every class starts u4l13-) */
 
 /* title picture; goals slide syllabus line; credits links */
@@ -812,7 +835,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 <section class="slide" data-sec="Lesson 13" data-title="Today’s goals" data-kind="intro">
 <div class="wrap">
   <p class="eyebrow">Learning intentions and success criteria · 2 minutes</p>
-  <h2>Today’s goals</h2>
+  <h2>Today’s goals<span class="ltnote">Tags show how to set up your book: A Cornell · B Writing · C Grid · D OVPRL (writing-book edition, page 2)</span></h2>
   <div class="cols c2 lisc">
     <div class="card quiet">
       <div class="k">We are learning to</div>
@@ -940,7 +963,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="1 · The statue and the names" data-title="Think aloud: the statue" data-kind="notes">
 <div class="wrap u4l13-dense">
-  <p class="eyebrow">1 · The statue and the names · I do — think aloud on one representation · then cold call</p>
+  <p class="eyebrow">1 · The statue and the names · I do — think aloud on one representation · then cold call<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Thomas Thornycroft’s ‘Boadicea and Her Daughters’</h2>
   <div class="split" style="--cols:.9fr 1.1fr">
     <div class="stack u4l13-pic">
@@ -961,7 +984,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="1 · The statue and the names" data-title="Notes 1 — The names and the statue" data-kind="notes">
 <div class="wrap u4l13-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="2"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>The names and the statue</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U4 L13 · Boudicca remade</b></span><span>1 · The names and the statue</span></div>
@@ -979,7 +1002,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="2 · The gallery" data-title="Gallery stations 1–3" data-kind="notes">
 <div class="wrap u4l13-dense">
-  <p class="eyebrow">2 · The gallery · We do — in pairs, about 1½ minutes a station · fill in your grid as you go</p>
+  <p class="eyebrow">2 · The gallery · We do — in pairs, about 1½ minutes a station · fill in your grid as you go<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Gallery stations 1–3: two poems and a history for children</h2>
   <div class="u4l13-stations">
     <div class="src">
@@ -1010,7 +1033,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="2 · The gallery" data-title="Gallery stations 4–6" data-kind="notes">
 <div class="wrap u4l13-dense">
-  <p class="eyebrow">2 · The gallery · We do — in pairs · stations 4–6 · fill in your grid as you go</p>
+  <p class="eyebrow">2 · The gallery · We do — in pairs · stations 4–6 · fill in your grid as you go<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="4"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Gallery stations 4–6: a statue, its plinth, and an ancient Roman</h2>
   <div class="u4l13-stations">
     <div class="src">
@@ -1041,7 +1064,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="2 · The gallery" data-title="We do: the gallery grid" data-kind="notes">
 <div class="wrap u4l13-dense">
-  <p class="eyebrow">2 · The gallery · We do — check your grid, one row at a time · 2 minutes</p>
+  <p class="eyebrow">2 · The gallery · We do — check your grid, one row at a time · 2 minutes<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="5"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>The gallery grid: six representations side by side</h2>
   <p class="small">Test three explanations for the Victorian image of her: <b>empire</b> · <b>a reigning queen</b> · <b>interest in British origins</b>.</p>
   <div data-veil="Fill in your grid first — then show a model grid">
@@ -1060,7 +1083,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="2 · The gallery" data-title="We do: two questions" data-kind="notes">
 <div class="wrap u4l13-dense">
-  <p class="eyebrow">2 · The gallery · We do — think, pair, then cold call · 2 minutes</p>
+  <p class="eyebrow">2 · The gallery · We do — think, pair, then cold call · 2 minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="6,7"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>Two questions about the gallery</h2>
   <div class="cols c2">
     <div class="stack">
@@ -1078,7 +1101,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="2 · The gallery" data-title="Notes 2 — Victorian representations" data-kind="notes">
 <div class="wrap u4l13-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="8"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Victorian representations of Boudicca</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U4 L13 · Boudicca remade</b></span><span>2 · Victorian representations</span></div>
@@ -1096,7 +1119,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="3 · You do" data-title="Writing focus: cohesion; reference chains and given–new" data-kind="notes">
 <div class="wrap u4l13-dense">
-  <p class="eyebrow">3 · You do · Writing focus · 7 minutes · I do → We do → apply</p>
+  <p class="eyebrow">3 · You do · Writing focus · 7 minutes · I do → We do → apply<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="9"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: start each sentence from what is given</h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="card accent"><div class="k">I do · watch</div>
@@ -1124,7 +1147,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="3 · You do" data-title="You do: explain why she was represented as she was">
 <div class="wrap u4l13-dense">
-  <p class="eyebrow">3 · You do · 17 minutes · deconstruct first · then write · press K for the timer</p>
+  <p class="eyebrow">3 · You do · 17 minutes · deconstruct first · then write · press K for the timer<span class="ltags"><span class="ltvh">In your book: layout B, writing, 4 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="10,11,12,13"><b class="lk">B</b>Writing<span class="lx">×4</span></span></span></span></p>
   <h2><b>Explain</b> why Boudicca was represented as she was in the Victorian period.</h2>
   <p class="qprompt">Deconstruct it: what does this question ask you to do?</p>
   <div data-veil="Deconstruct it first — then show the answer">
@@ -1181,7 +1204,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="3 · You do" data-title="Summary" data-kind="notes">
 <div class="wrap u4l13-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="14"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1267,7 +1290,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — fix the chain" data-kind="practice">
 <div class="wrap prac u4l13-dense">
-  <p class="eyebrow">Practice and review · 2 of 5 · writing · cohesion</p>
+  <p class="eyebrow">Practice and review · 2 of 5 · writing · cohesion<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="15"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Fix the chain</h2>
   <div class="cols c2">
     <div class="stack">
@@ -1330,7 +1353,7 @@ html:not(.read) .u4l13-dense.u4l13-ls .figure img, .u4l13-ls .figure img{max-hei
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u4l13-dense">
-  <p class="eyebrow">Practice and review · 5 of 5 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 5 of 5 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="16"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>Why are there three spellings of her name?

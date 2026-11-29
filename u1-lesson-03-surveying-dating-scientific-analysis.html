@@ -619,6 +619,29 @@ html:not(.read) .read-only{display:none !important;}
   .figure img{max-height:80mm;}
   .card, .src, .cornell .row, .anote{break-inside:avoid; box-shadow:none;}
 }
+
+/* ========================================== writing-book layout tags === */
+/* "In your book · B Writing": a quiet pill in the eyebrow line above a task slide's heading. Text, not a control: it
+   cannot be focused, and a screen reader hears "In your book: layout B, writing" (the visible pill is aria-hidden). */
+.ltags{display:inline-flex; align-items:center; flex-wrap:wrap; gap:.15em .5em; margin-left:.9em;
+  vertical-align:middle; margin-block:-.3em; padding:.14em .7em .14em .6em; border-radius:.9em; border:1px solid var(--rule);
+  background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3;}   /* (negative margin: the pill never makes the eyebrow line taller) */
+.ltags .ltg{display:inline-flex; align-items:center; gap:.3em; white-space:nowrap;}
+.ltags .lk{display:inline-block; min-width:1.5em; padding:0 .32em; text-align:center; border-radius:.3em;
+  background:var(--solid); color:#fff; font-weight:800; line-height:1.4;}
+.ltags .lx{font-weight:700;}
+.ltvh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;}
+.slide.statement .ltags{border-color:transparent;}
+.ltags.sm{margin-left:.6em;}
+.wrap.ltw{position:relative;}
+html:not(.read) .ltags.xl{position:absolute; right:0; top:-22px; margin:0;}
+h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weight:600;}
+.ltnote{float:right; margin-left:1.5em; font-family:var(--ui); font-size:var(--fs-chrome); font-weight:400; letter-spacing:0;
+  line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
+html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
+@media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
 /* ---- Unit 1 Lesson 3 only (every class starts u1l03-) */
 
 /* survey methods: three picture cards */
@@ -869,7 +892,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Lesson 3" data-title="Today’s goals" data-kind="intro">
 <div class="wrap">
   <p class="eyebrow">Learning intentions and success criteria · 2 minutes</p>
-  <h2>Today’s goals</h2>
+  <h2>Today’s goals<span class="ltnote">Tags show how to set up your book: A Cornell · B Writing · C Grid · D OVPRL (writing-book edition, page 2)</span></h2>
   <div class="cols c2 lisc">
     <div class="card quiet">
       <div class="k">We are learning to</div>
@@ -945,7 +968,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Finding without digging" data-title="Survey: finding sites without digging" data-kind="notes">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow">1 · Finding without digging · I do — fill in the survey rows of your methods matrix</p>
+  <p class="eyebrow">1 · Finding without digging · I do — fill in the survey rows of your methods matrix<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="1"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>Finding what is buried, without digging</h2>
   <div class="u1l03-methods">
     <figure class="u1l03-m"><img src="images/u1l03-magnetometer-survey.jpg" alt="An archaeologist walking across a dry grassy field carrying a magnetometer with two sensors on a pole">
@@ -977,7 +1000,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · Dating" data-title="Dating: relative and absolute" data-kind="notes">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow">2 · Dating · I do — fill in the dating rows of your methods matrix</p>
+  <p class="eyebrow">2 · Dating · I do — fill in the dating rows of your methods matrix<span class="ltags"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="2"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Putting things in order, or giving a date in years?</h2>
   <div class="cols c2">
     <div class="card quiet"><div class="k">Relative dating</div><p class="body">Older or younger than something else: an order, not years.</p></div>
@@ -1000,7 +1023,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · Dating" data-title="Radiocarbon: what it can and cannot do" data-kind="notes">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow">2 · Dating · I do — think aloud</p>
+  <p class="eyebrow">2 · Dating · I do — think aloud<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="4"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Radiocarbon dating: how much carbon-14 is left?</h2>
   <div class="split" style="--cols:1.35fr 1fr">
     <div class="stack">
@@ -1024,7 +1047,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · Science and cross-checking" data-title="Science on people: Tutankhamun" data-kind="notes">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow">3 · Science and cross-checking · I do — fill in the CT scan and DNA rows of your methods matrix</p>
+  <p class="eyebrow">3 · Science and cross-checking · I do — fill in the CT scan and DNA rows of your methods matrix<span class="ltags sm"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="5"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Science on people: Tutankhamun’s CT scan and DNA</h2>
   <div class="cols c2">
     <div class="card accent"><div class="k">CT scan · January 2005 · forensic examination</div>
@@ -1052,7 +1075,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · Science and cross-checking" data-title="Cross-checking at Lake Mungo" data-kind="notes">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow">3 · Science and cross-checking · I do — think aloud</p>
+  <p class="eyebrow">3 · Science and cross-checking · I do — think aloud<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="6,7"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>Cross-checking a date and a DNA claim: Lake Mungo</h2>
   <p class="u1l03-ack"><b>Lake Mungo is on the Country of the Paakantyi (Barkindji), Ngiyampaa and Mutthi Mutthi peoples.</b> Mungo Lady and Mungo Man, buried on the lake’s shore, are their Ancestors, and both have been returned to Country (in 1992 and 2017). Out of respect, this site shows no photographs of the Ancestral Remains or the burial places. Learn more from the <a href="https://education.nsw.gov.au/teaching-and-learning/curriculum/hsie/planning-programming-and-assessing-hsie-7-10/virtual-excursions-hsie/lake-mungo-virtual-excursion">Lake Mungo virtual excursion</a>, made with representatives of these three peoples, and from <a href="https://www.nationalparks.nsw.gov.au/conservation-programs/mungo-national-park-joint-management-program">Mungo National Park’s joint management program</a>.</p>
   <div class="split" style="--cols:.9fr 1.25fr">
@@ -1082,7 +1105,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · Science and cross-checking" data-title="Methods of analysis: then → now" data-kind="notes">
 <div class="wrap u1l03-dense u1l03-then">
-  <p class="eyebrow">3 · Science and cross-checking · I do · 2 minutes · continuity and change</p>
+  <p class="eyebrow">3 · Science and cross-checking · I do · 2 minutes · continuity and change<span class="ltags"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="8"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="9"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>How have the methods of analysis changed?</h2>
   <div class="tbl-scroll"><table class="tbl compact u1l03-thentab">
     <tr><th>Question</th><th>Then</th><th>Later</th><th>Now</th></tr>
@@ -1107,7 +1130,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · Science and cross-checking" data-title="Notes 1 — Survey, dating and cross-checking" data-kind="notes">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="10"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Survey, dating and cross-checking</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U1 L3 · Surveying, dating and science</b></span><span>1 – 3 · Survey, dating, cross-checking</span></div>
@@ -1127,7 +1150,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="4 · When methods mislead" data-title="We do: the tomb scans" data-kind="notes">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow">4 · When methods mislead · We do — read the summary together</p>
+  <p class="eyebrow">4 · When methods mislead · We do — read the summary together<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="11"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Is there a hidden chamber in Tutankhamun’s tomb?</h2>
   <div class="split" style="--cols:.8fr 1.2fr">
     <div class="stack">
@@ -1153,7 +1176,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="4 · When methods mislead" data-title="We do: claim, evidence, later test" data-kind="notes">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow">4 · When methods mislead · We do — build the chain together · cold call</p>
+  <p class="eyebrow">4 · When methods mislead · We do — build the chain together · cold call<span class="ltags"><span class="ltvh">In your book: layout B, writing, 5 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="12,13,14,15,16"><b class="lk">B</b>Writing<span class="lx">×5</span></span></span></span></p>
   <h2>Claim → evidence → later test</h2>
   <div class="u1l03-chain veil-parts" data-veil="Build the chain first — then show the model">
     <div class="card quiet"><div class="k">1 · Claim</div><p class="body">What was claimed, and by whom?</p><p class="u1l03-model vp reveal">Hidden doorways in the burial-chamber walls lead to more rooms, perhaps Nefertiti’s tomb (Reeves, 2015).</p></div>
@@ -1177,7 +1200,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="4 · When methods mislead" data-title="Notes 2 — Science on people and when methods mislead" data-kind="notes">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="17"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Science on people, and when methods mislead</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U1 L3 · Surveying, dating and science</b></span><span>3 – 4 · Science on people, misleading methods</span></div>
@@ -1217,7 +1240,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="5 · Which method?" data-title="Writing focus: sentence combining and the appositive" data-kind="notes">
 <div class="wrap u1l03-dense u1l03-wf">
-  <p class="eyebrow">5 · Which method? · Writing focus · 4 minutes · I do → We do → apply it in your sentence</p>
+  <p class="eyebrow">5 · Which method? · Writing focus · 4 minutes · I do → We do → apply it in your sentence<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="18"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: short sentences into one strong one</h2>
   <div class="split" style="--cols:1.2fr 1fr .78fr">
     <div class="card accent"><div class="k">I do · watch</div>
@@ -1242,7 +1265,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="5 · Which method?" data-title="You do: your question and your sentence">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow">5 · Which method? · You do · 5 minutes</p>
+  <p class="eyebrow">5 · Which method? · You do · 5 minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="20,21,22"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
   <h2>Your own inquiry question, and one sentence</h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="stack">
@@ -1261,7 +1284,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="5 · Which method?" data-title="Check: the six cases" data-kind="notes">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow">5 · Which method? · check your cases · cold call before each row</p>
+  <p class="eyebrow">5 · Which method? · check your cases · cold call before each row<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="19"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>Check your cases: best method, why, and one limitation</h2>
   <div class="tbl-scroll" data-veil="Try the cases first — then show the answers"><table class="tbl compact u1l03-key">
     <tr><th>Case</th><th>Best method</th><th>Why</th><th>One limitation</th></tr>
@@ -1294,7 +1317,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="5 · Which method?" data-title="Summary" data-kind="notes">
 <div class="wrap u1l03-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="23"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1361,7 +1384,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — justify a method" data-kind="practice">
 <div class="wrap prac u1l03-dense u1l03-tight">
-  <p class="eyebrow">Practice and review · 2 of 3 · writing</p>
+  <p class="eyebrow">Practice and review · 2 of 3 · writing<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="24"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Write it as a historian</h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="stack">
@@ -1386,7 +1409,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u1l03-dense">
-  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="25"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>Name three survey methods and what each detects.

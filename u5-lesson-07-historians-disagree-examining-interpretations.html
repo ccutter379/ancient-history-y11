@@ -619,6 +619,29 @@ html:not(.read) .read-only{display:none !important;}
   .figure img{max-height:80mm;}
   .card, .src, .cornell .row, .anote{break-inside:avoid; box-shadow:none;}
 }
+
+/* ========================================== writing-book layout tags === */
+/* "In your book · B Writing": a quiet pill in the eyebrow line above a task slide's heading. Text, not a control: it
+   cannot be focused, and a screen reader hears "In your book: layout B, writing" (the visible pill is aria-hidden). */
+.ltags{display:inline-flex; align-items:center; flex-wrap:wrap; gap:.15em .5em; margin-left:.9em;
+  vertical-align:middle; margin-block:-.3em; padding:.14em .7em .14em .6em; border-radius:.9em; border:1px solid var(--rule);
+  background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3;}   /* (negative margin: the pill never makes the eyebrow line taller) */
+.ltags .ltg{display:inline-flex; align-items:center; gap:.3em; white-space:nowrap;}
+.ltags .lk{display:inline-block; min-width:1.5em; padding:0 .32em; text-align:center; border-radius:.3em;
+  background:var(--solid); color:#fff; font-weight:800; line-height:1.4;}
+.ltags .lx{font-weight:700;}
+.ltvh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%);
+  white-space:nowrap;}
+.slide.statement .ltags{border-color:transparent;}
+.ltags.sm{margin-left:.6em;}
+.wrap.ltw{position:relative;}
+html:not(.read) .ltags.xl{position:absolute; right:0; top:-22px; margin:0;}
+h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weight:600;}
+.ltnote{float:right; margin-left:1.5em; font-family:var(--ui); font-size:var(--fs-chrome); font-weight:400; letter-spacing:0;
+  line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
+html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
+@media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
 /* ---- Unit 5 Lesson 7 only (every class starts u5l07-) */
 
 /* title banner; goals slide syllabus line; credits links */
@@ -807,7 +830,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="Lesson 7" data-title="Today’s goals" data-kind="intro">
 <div class="wrap">
   <p class="eyebrow">Learning intentions and success criteria · 2 minutes</p>
-  <h2>Today’s goals</h2>
+  <h2>Today’s goals<span class="ltnote">Tags show how to set up your book: A Cornell · B Writing · C Grid · D OVPRL (writing-book edition, page 2)</span></h2>
   <div class="cols c2 lisc">
     <div class="card quiet">
       <div class="k">We are learning to</div>
@@ -882,7 +905,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="1 · Why accounts differ" data-title="Why two accounts of the same builders can differ" data-kind="notes">
 <div class="wrap u5l07-dense">
   <p class="eyebrow">1 · Why accounts differ · I do — interpretation or representation, and five reasons · then cold call</p>
-  <h2>Why two accounts of the same past can differ</h2>
+  <h2>Why two accounts of the same past can differ<span class="ltags inh2"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="1"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="2"><b class="lk">B</b>Writing</span></span></span></h2>
   <div class="split" style="--cols:.8fr 1.2fr">
     <div class="stack">
       <div class="card accent"><div class="k">An interpretation</div>
@@ -906,7 +929,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Why accounts differ" data-title="Finding the debate in your topic" data-kind="notes">
 <div class="wrap u5l07-dense">
-  <p class="eyebrow">1 · Why accounts differ · I do — where to look for a debate in your own topic · then cold call</p>
+  <p class="eyebrow">1 · Why accounts differ · I do — where to look for a debate in your own topic · then cold call<span class="ltags sm"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Finding the debate in your topic</h2>
   <div class="split" style="--cols:1.1fr .9fr">
     <div class="stack">
@@ -938,8 +961,8 @@ html:not(.read) .read-only{display:none !important;}
 </section>
 
 <section class="slide" data-sec="1 · Why accounts differ" data-title="I do: the card for Herodotus’s picture" data-kind="notes">
-<div class="wrap u5l07-dense">
-  <p class="eyebrow">1 · Why accounts differ · I do — the interpretation card: claim, evidence, assumptions, when and why · then cold call</p>
+<div class="wrap ltw u5l07-dense">
+  <p class="eyebrow">1 · Why accounts differ · I do — the interpretation card: claim, evidence, assumptions, when and why · then cold call<span class="ltags xl"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="4"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="5"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>I do: the first view, Herodotus’s picture of Khufu’s reign</h2>
   <div class="split" style="--cols:1fr 1.1fr">
     <div class="stack">
@@ -972,7 +995,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Why accounts differ" data-title="I do: the card for the excavators’ picture" data-kind="notes">
 <div class="wrap u5l07-dense">
-  <p class="eyebrow">1 · Why accounts differ · I do — the second view, the excavators’ picture · then cold call</p>
+  <p class="eyebrow">1 · Why accounts differ · I do — the second view, the excavators’ picture · then cold call<span class="ltags sm"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="C" data-n="6"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="7"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>I do: the second view, the excavators’ picture</h2>
   <div class="split" style="--cols:1fr 1.1fr">
     <div class="stack u5l07-kind">
@@ -1005,7 +1028,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="1 · Why accounts differ" data-title="Modern voices: who says what, and how sure they sound" data-kind="notes">
 <div class="wrap u5l07-dense">
-  <p class="eyebrow">1 · Why accounts differ · I do — four modern voices, in their own words · then cold call</p>
+  <p class="eyebrow">1 · Why accounts differ · I do — four modern voices, in their own words · then cold call<span class="ltags sm"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="C" data-n="8"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="9"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Modern voices: who says what, and how sure they sound</h2>
   <div class="veil-parts" data-veil="Judge how sure each sounds first — then show our reading">
     <div class="tbl-scroll"><table class="tbl compact u5l07-voices">
@@ -1033,7 +1056,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="1 · Why accounts differ" data-title="Slavery or corvée? A middle reading and what would test it" data-kind="notes">
 <div class="wrap u5l07-dense">
   <p class="eyebrow">1 · Why accounts differ · I do — think aloud: the middle reading, and what would test it · then cold call</p>
-  <h2>Slavery or corvée? A middle reading, and what would test it</h2>
+  <h2>Slavery or corvée? A middle reading, and what would test it<span class="ltags sm inh2"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="10,11"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></h2>
   <div class="split" style="--cols:1.05fr .95fr">
     <div class="stack">
       <div class="cols c2">
@@ -1065,7 +1088,7 @@ html:not(.read) .read-only{display:none !important;}
 <section class="slide" data-sec="2 · We do: which view?" data-title="We do: which view does the evidence so far support best?" data-kind="notes">
 <div class="wrap u5l07-dense">
   <p class="eyebrow">2 · We do · gesture vote · 1 to 4 fingers on <span class="nq">“3, 2, 1, show”</span> · then cold call each camp · 5 minutes</p>
-  <h2>Which view does the evidence so far support best?</h2>
+  <h2>Which view does the evidence so far support best?<span class="ltags inh2"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="12"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="13"><b class="lk">B</b>Writing</span></span></span></h2>
   <ol class="opts u5l07-vote">
     <li><span class="n">1</span><span>Herodotus’s picture: Khufu compelled the Egyptians to work for him, in gangs.</span></li>
     <li><span class="n">2</span><span>The excavators’ picture: crews housed and fed by the crown.</span></li>
@@ -1087,7 +1110,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · We do: which view?" data-title="We do: interpretation or representation?" data-kind="notes">
 <div class="wrap u5l07-dense">
-  <p class="eyebrow">2 · We do · sort a picture: interpretation or representation? · 3 minutes · cold call</p>
+  <p class="eyebrow">2 · We do · sort a picture: interpretation or representation? · 3 minutes · cold call<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="14"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Interpretation or representation? Give your reason</h2>
   <div class="split u5l07-paint" style="--cols:1.7fr .9fr">
     <figure class="figure contain"><img src="images/u5l07-poynter-israel-in-egypt-1867.jpg" alt="Israel in Egypt, a Victorian history painting by Edward Poynter, 1867 (oil on canvas, Guildhall Art Gallery, London), named after the Bible’s story of the Israelites in Egypt: a crowd hauls a colossal lion statue on a wheeled platform while overseers with whips and sticks drive them on, with a pyramid in the distance" loading="lazy"><figcaption>Israel in Egypt, a Victorian history painting by Edward Poynter, 1867 (oil on canvas, Guildhall Art Gallery, London), named after the Bible’s story of the Israelites in Egypt: a crowd hauls a colossal lion statue on a wheeled platform while overseers with whips and sticks drive them on, with a pyramid in the distance — <span class="cr">Painting: Edward Poynter (1836–1919), reproduced via the Art Renewal Center · Public domain</span></figcaption></figure>
@@ -1101,7 +1124,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · We do: which view?" data-title="Reading a representation: five questions" data-kind="notes">
 <div class="wrap u5l07-dense">
-  <p class="eyebrow">2 · We do · examine a representation · 2 minutes · then cold call</p>
+  <p class="eyebrow">2 · We do · examine a representation · 2 minutes · then cold call<span class="ltags"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="15"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="16"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Reading a representation: five questions, tried on the painting</h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="stack">
@@ -1136,7 +1159,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="2 · We do: which view?" data-title="Notes — Examining interpretations" data-kind="notes">
 <div class="wrap u5l07-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint</p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="17"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Examining interpretations</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U5 L7 · Historians disagree: examining interpretations</b></span><span>1–2 · Examining interpretations</span></div>
@@ -1154,7 +1177,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · You do" data-title="Writing focus: reporting verbs and attribution; present tense" data-kind="notes">
 <div class="wrap u5l07-dense u5l07-wf">
-  <p class="eyebrow">3 · You do · Writing focus · 7 minutes · I do → We do → apply</p>
+  <p class="eyebrow">3 · You do · Writing focus · 7 minutes · I do → We do → apply<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="18"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: say whose view it is, and how sure they are</h2>
   <div class="split" style="--cols:.9fr 1.1fr">
     <div class="stack">
@@ -1201,7 +1224,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="3 · You do" data-title="You do: two interpretations in your own topic">
 <div class="wrap u5l07-dense">
-  <p class="eyebrow">3 · You do · 24 minutes, including the Writing focus apply · check first · press K for the timer</p>
+  <p class="eyebrow">3 · You do · 24 minutes, including the Writing focus apply · check first · press K for the timer<span class="ltags sm"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="19,20,21"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
   <h2>You do: find two interpretations in your own topic, and attribute them</h2>
   <div class="split" style="--cols:1.1fr .9fr">
     <div class="stack">
@@ -1249,7 +1272,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Close" data-title="Summary" data-kind="notes">
 <div class="wrap u5l07-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="22"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1305,7 +1328,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — choose the verb; the Assyrian practice question" data-kind="practice">
 <div class="wrap prac u5l07-dense">
-  <p class="eyebrow">Practice and review · 2 of 3 · writing the attribution</p>
+  <p class="eyebrow">Practice and review · 2 of 3 · writing the attribution<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="23"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Choose the verb, and attribute a debate on the Assyrian question</h2>
   <div class="cols c2">
     <div class="stack">
@@ -1334,7 +1357,7 @@ html:not(.read) .read-only{display:none !important;}
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u5l07-dense">
-  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory</p>
+  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="24"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>What is the difference between an interpretation and a representation?
