@@ -803,6 +803,9 @@ html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
    not the shared .code span, which switches on the colour legend over the foot of the slide) */
 .u2l02-verb{color:var(--c-directive); background:var(--w-directive); box-shadow:inset 0 0 0 2px var(--c-directive);
   border-radius:4px; padding:0 .18em;}
+
+/* gap fix: the seven-walls slide carries a modern-view card under its diagram */
+html:not(.read) .u2l02-stack-walls .u2l02-diag svg{max-height:calc(100vh - 470px);}
 </style>
 </head>
 <body>
@@ -939,8 +942,8 @@ html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
         <li><b>Where:</b> modern Hamadan, in western Iran</li>
         <li><b>What:</b> the capital of the Medes</li>
         <li><b>When:</b> taken by Cyrus in about 550 BCE (a Babylonian chronicle records it)</li>
-        <li><b>Later:</b> a Persian royal residence and treasury: in 330 BCE Alexander had the treasure brought from Persis stored in its citadel</li>
-        <li><b>Digs:</b> Iranian teams have dug at the hill of Tepe Hegmataneh since 1983</li>
+        <li><b>Later:</b> a Persian royal residence and treasury: in 330 BCE Alexander had the treasure brought from Persis stored in its citadel. Xenophon says the road east led to “Susa and Ecbatana, where the King is said to spend his summers” (<i>Anabasis</i> 3.5.15), and his partly fictional life of Cyrus (<i>Cyropaedia</i> 8.6.22) has Cyrus spend the winter in Babylon, the spring in Susa and the summer in Ecbatana: a court that moved between royal centres</li>
+        <li><b>Digs:</b> Iranian teams have dug at the hill of Tepe Hegmataneh since 1983. Jona Lendering (Livius.org) notes that so far only the Parthian level has been identified there, and that there is no “proof that the Median town was identical to the Achaemenid palace city”</li>
       </ul>
       <p class="qprompt">Why do we know so little about Ecbatana?</p>
       <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">Most of the ancient city lies under modern Hamadan, so only parts of it can be dug. The digs at Tepe Hegmataneh have found little that can be firmly dated to the Median city. So historians rely mostly on Greek writers, who were outsiders writing long after the Medes lost power.</p></div>
@@ -964,7 +967,7 @@ html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
       <p class="qprompt">How far can we trust this as a description of the Medes’ Ecbatana?</p>
       <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Probably exaggerated. Herodotus wrote about 120 years after Cyrus took the city and does not say he saw it; seven rising walls ending in silver and gold read more like a story about a great king than a survey; and digs have not found them. It is still useful evidence of the story Herodotus heard and told about a Median royal city, and its palace and treasuries fit other sources that call Ecbatana a royal residence and treasury.</p></div>
     </div>
-    <figure class="u2l02-diag"><svg class="u2l02-svg u2l02-walls" viewBox="0 0 760 480" role="img" aria-label="Seven circles of walls, one inside the next, drawn from Herodotus’s description: the battlements of the outer circle white, then black, purple, blue and orange, and the last two silver and gold, with the palace and the treasuries in the middle.">
+    <div class="stack u2l02-stack-walls"><figure class="u2l02-diag"><svg class="u2l02-svg u2l02-walls" viewBox="0 0 760 480" role="img" aria-label="Seven circles of walls, one inside the next, drawn from Herodotus’s description: the battlements of the outer circle white, then black, purple, blue and orange, and the last two silver and gold, with the palace and the treasuries in the middle.">
 <circle class="u2l02-w1" cx="230" cy="240" r="222"/>
 <circle class="u2l02-w2" cx="230" cy="240" r="198"/>
 <circle class="u2l02-w3" cx="230" cy="240" r="174"/>
@@ -993,6 +996,11 @@ html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
 <text class="u2l02-t u2l02-tsm u2l02-tmute" x="488" y="382">Each circle higher than the one</text>
 <text class="u2l02-t u2l02-tsm u2l02-tmute" x="488" y="408">outside it (Herodotus 1.98)</text>
 </svg><figcaption>Herodotus’s description drawn as he gives it: a picture of a text, not a plan of the real site. Drawn for this lesson.</figcaption></figure>
+      <div class="src">
+        <div class="k">A modern view</div>
+        <p class="quote sm">This is clearly a fantastic account, but it may contain an element of truth. The story about the seven walls has been interpreted as a description of a ziggurat … This explanation, however, is far from certain.</p>
+        <p class="prov">Jona Lendering, ‘Ecbatana (Hamadan)’, Livius.org · a ziggurat is a stepped temple tower</p>
+      </div></div>
   </div>
 </div>
 </section>
@@ -1056,6 +1064,11 @@ html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
         <p class="quote sm">It is best to imagine Pasargadae as a group of garden pavilions in a park …</p>
         <p class="prov">Jona Lendering, ‘Pasargadae’, Livius.org</p>
       </div>
+      <div class="src">
+        <div class="k">Was it a capital? Two views</div>
+        <p class="quote sm">Though Pasargadae was not a capital, it appears to have been a royal residence …</p>
+        <p class="prov">Ali Mousavi, ‘Pasargadae’, Archaeological Gazetteer of Iran (UCLA, 2023) · Lendering thinks it was “probably … some kind of religious capital” where the kings were inaugurated</p>
+      </div>
     </div>
   </div>
 </div>
@@ -1069,7 +1082,7 @@ html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
     <figure class="u2l02-tile"><img src="images/u2l02-pasargadae-garden-channels.jpg" alt="Lines of cut stone forming a narrow water channel across a grassy field"><figcaption><b>The royal garden</b><span>a walled garden with stone water channels more than 1,100 m long, and small pavilions</span><span class="u2l02-shows vp reveal">a king who brings water and order to the land: the king as gardener</span></figcaption></figure>
     <figure class="u2l02-tile"><img src="images/u2l02-pasargadae-palace-s.jpg" alt="A single tall stone column standing among low stone remains"><figcaption><b>Palace S, the audience hall</b><span>a hall 32 × 22 m; one re-erected column stands more than 13 m high; carvings of Mesopotamian guardian creatures at its doors</span><span class="u2l02-shows vp reveal">a king who receives visitors in a tall hall built to impress, using images from older empires</span></figcaption></figure>
     <figure class="u2l02-tile"><img src="images/u2l02-pasargadae-palace-p.jpg" alt="Rows of stone column bases of equal height on a stone floor"><figcaption><b>Palace P, the residence</b><span>30 columns (five rows of six); long porches facing the garden</span><span class="u2l02-shows vp reveal">a king who lives among his gardens; his columned hall grows out of older Iranian halls and points ahead to the great halls of Persepolis</span></figcaption></figure>
-    <figure class="u2l02-tile"><img src="images/u2l02-pasargadae-tall-e-takht.jpg" alt="A wall of cut stone on top of a green hill, with a path leading up to it"><figcaption><b>Tall-e Takht</b><span>a stone platform on the hill; building seems to have stopped when Cyrus died in 530 BCE</span><span class="u2l02-shows vp reveal">plans for a raised, fortified royal platform, apparently still unfinished at his death</span></figcaption></figure>
+    <figure class="u2l02-tile"><img src="images/u2l02-pasargadae-tall-e-takht.jpg" alt="A wall of cut stone on top of a green hill, with a path leading up to it"><figcaption><b>Tall-e Takht</b><span>a stone platform on the hill; building seems to have stopped when Cyrus died in 530 BCE, and began again about two decades later under Darius I, in mud brick (Mousavi, 2023)</span><span class="u2l02-shows vp reveal">plans for a raised, fortified royal platform, apparently still unfinished at his death</span></figcaption></figure>
   </div>
   <p class="small credline">Images: Carole Raddato (CC BY-SA 2.0) · Carole Raddato (CC BY-SA 2.0) · Carole Raddato (CC BY-SA 2.0) · Carole Raddato (CC BY-SA 2.0). Full details on the last slide.</p>
 </div>
@@ -1085,14 +1098,15 @@ html:not(.read) .u2l02-cmp-sm{font-size:calc(var(--fs-body)*.7);}
       <ul class="u2l02-facts">
         <li><b>Built:</b> probably about 540–530 BCE</li>
         <li><b>Form:</b> a gabled stone chamber on six steps, about 11 m high</li>
-        <li><b>Today:</b> no inscription can be seen on it; repaired in 1971 and restored again in 2003–2008</li>
+        <li><b>Alexander and the tomb:</b> Arrian says Aristobulus “was himself commissioned by Alexander to restore the tomb for Cyrus”, though Livius notes that archaeologists have found no traces of repairs</li>
+        <li><b>Today:</b> no inscription can be seen on it; the 1971 repair put several stones in the wrong place, and it was restored again in 2003–2008 (Livius)</li>
       </ul>
     </div>
     <div class="stack">
       <div class="src">
         <div class="k">Source · Arrian on Alexander at the tomb</div>
         <p class="quote sm">He <span class="ed">[Alexander]</span> was grieved by the outrage committed upon the tomb of Cyrus, son of Cambyses; for according to Aristobulus, he found it dug through and pillaged. … Upon the tomb an inscription in Persian letters had been placed, which bore the following meaning in the Persian language: “O man, I am Cyrus, son of Cambyses, who founded the empire of the Persians, and was king of Asia. Do not therefore grudge me this monument.”</p>
-        <p class="prov">Arrian, <i>Anabasis of Alexander</i> 6.29 · written in the 2nd century CE, from the account of Aristobulus, who was with Alexander at the tomb in 324 BCE · trans. E. J. Chinnock (1884) · Project Gutenberg</p>
+        <p class="prov">Arrian, <i>Anabasis of Alexander</i> 6.29 · written in the 2nd century CE, from the account of Aristobulus, who was with Alexander at the tomb in 324 BCE · Alexander the Great, king of Macedon, had conquered the Persian Empire: he captured Persepolis in 330 BCE (Lesson 12) · trans. E. J. Chinnock (1884) · Project Gutenberg</p>
       </div>
       <p class="qprompt">How did Cyrus want to be remembered? How far can we rely on Arrian for the words?</p>
       <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">As the founder of the Persian Empire and king of Asia, and the son of a king, asking passers-by to respect his tomb. But no inscription can be seen on the tomb today, and Arrian wrote about 450 years after Alexander’s visit (more than 650 years after Cyrus died), giving only its “meaning” as Aristobulus reported it. Reliable for what Aristobulus reported; less reliable for Cyrus’s exact words.</p></div>

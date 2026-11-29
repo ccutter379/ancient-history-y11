@@ -872,6 +872,14 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 .u2l13-verb{color:var(--c-directive); background:var(--w-directive); box-shadow:inset 0 0 0 2px var(--c-directive);
   border-radius:4px; padding:0 .18em;}
 
+/* gap fix 29 Nov 2026: 'How scholars read the fire' (two-column cards) */
+.u2l13-who2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.u2l13-who2 .u2l13-view .body{font-size:calc(var(--fs-body)*.74); line-height:1.36;}
+.u2l13-who2 .u2l13-view .who{font-size:calc(var(--fs-body)*.84);}
+@media (max-width:900px){ .u2l13-who2{grid-template-columns:1fr;} }
+.u2l13-stands{padding:.45em .8em;}
+.u2l13-stands .small{font-size:calc(var(--fs-body)*.7); line-height:1.34; margin:0;}
+
 /* the same dark rules for a dark device (added by build_lesson.device_dark_twins) */
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .mk[class*="u2l13-m"], :root:not([data-theme="light"]) [class*="u2l13-m"] .mk{color:var(--ground);}
@@ -1064,6 +1072,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <ul class="u2l13-facts">
         <li><b>Who dug it:</b> Erich Schmidt’s expedition from the Oriental Institute, Chicago, 1935–39</li>
         <li><b>What it was:</b> the king’s storehouse and armoury, in the south-east of the terrace</li>
+        <li><b>What the ancient writers say was taken:</b> Diodorus (17.71) gives “one hundred and twenty thousand talents” of silver and gold, moved with “three thousand pack camels” and a “vast number of mules”; Plutarch (37.4) says it took “ten thousand pairs of mules and five thousand camels” to carry away “the other furniture and wealth”. The totals differ between writers.</li>
       </ul>
     </div>
     <div class="stack">
@@ -1107,9 +1116,44 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </div>
 </section>
 
+<section class="slide" data-sec="2 · Modern interpretations" data-title="How scholars read the fire" data-kind="notes">
+<div class="wrap u2l13-dense">
+  <p class="eyebrow">2 · Modern interpretations · I do — more scholars, and one question about the fire-fighting · 1½ minutes</p>
+  <h2>How scholars read the fire: who else says what?<span class="ltags inh2"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></h2>
+  <div class="split" style="--cols:1.45fr 1fr; align-items:start">
+    <div class="stack">
+      <div class="u2l13-views u2l13-who2">
+        <div class="u2l13-view"><div class="who">N. G. L. Hammond (1992) · E. Bloedow and H. Loube (1997)</div><div class="wh"><i>Classical Quarterly</i> 42 · <i>Klio</i> 79 · as reported by San José Campos (2021, pp. 19–20)</div>
+          <p class="body">Hammond read the excavations as calculated arson, with several starting points. Bloedow and Loube agreed that the archaeology supported a well-organised arson attack, but wrote that for the timing “the archaeological evidence is completely neutral”.</p></div>
+        <div class="u2l13-view"><div class="who">H. Sancisi-Weerdenburg (1997)</div><div class="wh">‘Alexander and Persepolis’ · as reported by San José Campos (2021, p. 20)</div>
+          <p class="body">Her analysis put the starting points of the fires in the Hadish, the Apadana, the throne room and the treasure room: “a series of buildings associated with the monarch who destroyed Athens”, San José writes. (Schmidt reported no burnt layer in the Hadish: see <i>Where the fire burned</i>.)</p></div>
+        <div class="u2l13-view"><div class="who">J. Wiesehöfer (2000)</div><div class="wh"><i>Encyclopaedia Iranica</i>, ‘Fārs ii’</div>
+          <p class="body">Calls the Greek idea of the complete destruction of Persepolis “literary” or rather “ideological”: the place “had to be destroyed in conclusion to the campaign of revenge”. It is a comment on the story, not a count: the excavators found that some buildings escaped.</p></div>
+        <div class="u2l13-view"><div class="who">Gehrke · J. Hamilton (1973) · R. Lane Fox</div><div class="wh">named by San José Campos (2021, p. 21), who disagrees with them</div>
+          <p class="body">San José Campos reports that for these writers “there is no doubt that the ultimate causes of the fire at Persepolis were wine and Thaïs”. Their own pages are not quoted here.</p></div>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="src">
+        <div class="k">Fighting the fire · three statements</div>
+        <p class="quote sm">… no attempt was made to put down the fire by the use of water from the moat.</p>
+        <p class="prov">A. Shapur Shahbazi, <i>Encyclopaedia Iranica</i>, ‘Persepolis’ (2009): he gives this, with the metal fittings removed first, as a sign that the fire was deliberate</p>
+        <p class="quote sm">… it is agreed that Alexander speedily repented and gave orders to put out the fire.</p>
+        <p class="prov">Plutarch, <i>Life of Alexander</i> 38.8 · trans. B. Perrin (Loeb, 1919)</p>
+        <p class="quote sm">… they saw the king himself still piling on firebrands. Therefore, they left the water which they had brought …</p>
+        <p class="prov">Curtius, <i>History of Alexander</i> 5.7 · the soldiers who ran to help · trans. J. C. Rolfe (Loeb, 1946)</p>
+        <p class="small">One is a modern inference from what was not found; the other two are ancient reports of the night itself.</p>
+      </div>
+      <div class="card quiet sm u2l13-stands"><p class="small"><b>How the field stands.</b> Of the six modern views, four read the fire as planned (Briant, Shahbazi, San José Campos, Woodcock) and two follow the Thaïs story (Farr, 1850; Ansari, 2012, a BBC article for general readers). San José Campos (2021, p. 22) writes that “the various archaeological studies <span class="ed">[…]</span> have unanimously shown that the burning of the city was planned and coordinated”: his summary, from a writer who argues for planning.</p></div>
+
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="2 · Modern interpretations" data-title="Weighing it: think aloud" data-kind="notes">
 <div class="wrap u2l13-dense">
-  <p class="eyebrow">2 · Modern interpretations · I do — think aloud · one press per piece of evidence<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="3"><b class="lk">C</b>Grid</span></span></span></p>
+  <p class="eyebrow">2 · Modern interpretations · I do — think aloud · one press per piece of evidence<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="4"><b class="lk">C</b>Grid</span></span></span></p>
   <h2>Weighing it: what points which way, and why be careful?</h2>
   <div class="stack veil-parts" data-veil="Think first — then show which way each points">
   <div class="tbl-scroll"><table class="tbl compact u2l13-weigh">
@@ -1127,7 +1171,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="2 · Modern interpretations" data-title="Notes 1 — The evidence and the views" data-kind="notes">
 <div class="wrap u2l13-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="4"><b class="lk">A</b>Cornell</span></span></span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="5"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>The evidence and the views</h2>
   <p class="cue">Write your own notes first. Then compare, row by row, and add what you missed in a second colour.</p>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
@@ -1188,7 +1232,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="4 · We do" data-title="Co-construct the class checklist" data-kind="notes">
 <div class="wrap u2l13-dense">
-  <p class="eyebrow">4 · We do — co-construct the checklist · what did the model’s writer do that we should do?<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="5"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow">4 · We do — co-construct the checklist · what did the model’s writer do that we should do?<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="6"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>A strong interpretation paragraph …</h2>
   <div class="split" style="--cols:1.3fr 1fr">
     <ol class="keylist" data-veil="Build yours first — then show one class checklist">
@@ -1228,7 +1272,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="4 · We do" data-title="We do: the other side, part 2">
 <div class="wrap u2l13-dense">
-  <p class="eyebrow">4 · We do — joint construction · keep going<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="6"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow">4 · We do — joint construction · keep going<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="7"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Our paragraph, part 2: weigh the rival view, then resolve</h2>
   <p class="u2l13-iq"><span>Our judgement:</span> the burning was more probably a sudden act at a drinking party than a planned policy.</p>
   <div class="stack veil-parts" data-veil="Build it together first — then show one version">
@@ -1246,7 +1290,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="4 · We do" data-title="Notes 2 — The five moves" data-kind="notes">
 <div class="wrap u2l13-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="7"><b class="lk">A</b>Cornell</span></span></span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="8"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>The five moves of an interpretation paragraph</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U2 L13 · Deliberate or drunken?</b></span><span>2 · The five moves</span></div>
@@ -1264,7 +1308,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="5 · You do" data-title="Writing focus: a judgement of degree" data-kind="notes">
 <div class="wrap u2l13-dense">
-  <p class="eyebrow">5 · You do · Writing focus · 6 minutes · I do → We do → apply<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="8"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow">5 · You do · Writing focus · 6 minutes · I do → We do → apply<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="9"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: “to what extent” asks how far, not yes or no</h2>
   <div class="split u2l13-wf" style="--cols:1fr 1.15fr">
     <div class="card accent u2l13-wf-i"><div class="k">I do · watch</div>
@@ -1318,7 +1362,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <li><b>Briant</b> (2010): deliberate, “a signal to the Persians that their days of imperial glory were over”.</li>
       <li><b>Shahbazi</b> (2009): “the fire was deliberate”: the metal fittings were “first systematically removed”.</li>
       <li><b>San José Campos</b> (2021): “a premeditated action”; a message to Greece as well as to the East.</li>
-      <li><b>Wiesehöfer</b> (2000): the “complete destruction” is a Greek “ideological” idea; the fire ended the “campaign of revenge”.</li>
+      <li><b>Wiesehöfer</b> (2000): the Greek picture of Persepolis completely destroyed is “literary” or “ideological”, a fitting end to a “campaign of revenge”. It is a view about how the story was told, not a count of what burned: some buildings escaped.</li>
+      <li><b>Hammond</b> (1992): the dig read as calculated arson with several starting points; <b>Bloedow and Loube</b> (1997): organised arson, but the archaeology is “completely neutral” on when (both as reported by San José Campos).</li>
       <li><b>Woodcock</b> (1967): the sack as “deterrent terror”; the burning to remove a royal centre.</li>
       <li><b>Lendering</b> (Livius): “The fire was planned.”</li>
       <li><b>Farr</b> (1850) and <b>Ansari</b> (2012): the drunken Thaïs story; Ansari stresses the loss to Persian culture.</li></ul></div>
@@ -1328,7 +1373,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="5 · You do" data-title="You do: write your paragraph">
 <div class="wrap ltw u2l13-dense u2l13-yd">
-  <p class="eyebrow">5 · You do · 16 minutes of writing · the 20-minute timer is running · your paragraph may be read aloud<span class="ltags xl"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="9,10,11"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
+  <p class="eyebrow">5 · You do · 16 minutes of writing · the 20-minute timer is running · your paragraph may be read aloud<span class="ltags xl"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="10,11,12"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
   <h2><span class="u2l13-verb">To what extent</span> do modern historians agree about why Persepolis was burned?</h2>
   <div class="note reveal u2l13-dq" data-code="directive" data-veil="Deconstruct the question first — then show the four steps"><p class="body"><b>Verb</b> to what extent: a judgement of degree, close to assess · <b>Topic</b> how far modern historians agree about why it burned · <b>Limits</b> modern views, and the ancient accounts and archaeology they rest on · <b>Do</b> J → E → A → E → R, the same degree in the Judge and the Resolve.</p></div>
   <div class="split" style="--cols:1fr 1.15fr">
@@ -1350,7 +1395,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="5 · You do" data-title="Summary" data-kind="notes">
 <div class="wrap u2l13-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="12"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="13"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1385,7 +1430,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="Close" data-title="Check: deliberate, drunken or both?" data-kind="intro">
 <div class="wrap u2l13-dense">
-  <p class="eyebrow">Check · 6 minutes · gesture vote · then check your own paragraph<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="13"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow">Check · 6 minutes · gesture vote · then check your own paragraph<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="14"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Deliberate, drunken or both?</h2>
   <div class="split" style="--cols:.7fr 1.3fr">
     <div class="u2l13-side"><figure class="figure contain"><img src="images/u2l13-carracci-alexander-and-thais.jpg" alt="Lodovico Carracci, Alexander and Thaïs Setting Fire to Persepolis, pen and ink, probably about 1592 (National Gallery of Art, Washington): the feast story, imagined more than 1,900 years later" loading="lazy"><figcaption>Lodovico Carracci, Alexander and Thaïs Setting Fire to Persepolis, pen and ink, probably about 1592 (National Gallery of Art, Washington): the feast story, imagined more than 1,900 years later — <span class="cr">Lodovico Carracci; National Gallery of Art, Washington · CC0 1.0</span></figcaption></figure></div>
@@ -1430,7 +1475,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — writing" data-kind="practice">
 <div class="wrap prac u2l13-dense u2l13-pw">
-  <p class="eyebrow">Practice and review · 2 of 3 · writing<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="14"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow">Practice and review · 2 of 3 · writing<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="15"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Practise the hardest moves</h2>
   <div class="split" style="--cols:1fr 1.25fr">
     <div class="stack">
@@ -1454,7 +1499,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u2l13-dense">
-  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="15"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow">Practice and review · 3 of 3 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="16"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>What did the excavators find in the burnt buildings of Persepolis?
@@ -1516,7 +1561,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
     <div class="card quiet u2l13-cite"><div class="k">Written sources</div>
       <p class="small"><b>Ancient:</b> Arrian, <i>Anabasis</i> 3.18, 6.30.1 and Preface, trans. E. J. Chinnock (1884, public domain), <a href="https://archive.org/details/theanabasisofale46976gut">Project Gutenberg #46976</a>. Diodorus 17.69–72, trans. C. B. Welles (Loeb, 1963), and Plutarch, <i>Alexander</i> 37–38, trans. B. Perrin (Loeb, 1919), both from <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/home.html">LacusCurtius</a> (public domain). Curtius 5.7, trans. J. C. Rolfe (Loeb, 1946), checked against <a href="https://archive.org/details/in.ernet.dli.2015.532642">the 1946 volume</a>, quoted briefly.</p>
       <p class="small"><b>Archaeology:</b> E. F. Schmidt, <i>The Treasury of Persepolis</i> (OIC 21, 1939), pp. 16–17, 37, 46, 52–55, 71; <i>Persepolis I</i> (OIP 68, 1953), pp. 30, 78–79, 122, 131–32, 157, 238–41, 262–63; and <i>Persepolis II</i> (OIP 69, 1957), pp. 1, 81; free from ISAC, University of Chicago (<a href="https://isac-assets.s3.amazonaws.com/isac-publications/oic21.pdf">OIC 21</a>; <a href="https://isac-assets.s3.amazonaws.com/isac-publications/oip68.pdf">OIP 68</a>; <a href="https://isac-assets.s3.amazonaws.com/isac-publications/oip69.pdf">OIP 69</a>), © University of Chicago, quoted briefly. Livius.org (J. Lendering): <a href="https://www.livius.org/articles/place/persepolis/persepolis-photos/persepolis-apadana/">Apadana</a>, Palace of Xerxes, Palace of Darius, Treasury, <a href="https://www.livius.org/articles/person/alexander-the-great/alexander-2.9/">“Alexander 2.9”</a> and <a href="https://www.livius.org/articles/person/alexander-the-great/alexander-2.10/">“Alexander 2.10”</a>, © Livius.org, quoted briefly.</p>
-      <p class="small"><b>Modern:</b> P. Briant, <i>Alexander the Great and His Empire</i>, trans. A. Kuhrt (Princeton, 2010), p. 111, as quoted in C. San José Campos, <a href="https://ddd.uab.cat/pub/karanos/karanos_a2021v4/karanos_a2021v4p13.pdf">“Alexander the Great in Persepolis”, <i>Karanos</i> 4 (2021)</a>, p. 25. G. Woodcock, “Persia and Persepolis, part II”, <i>History Today</i> 17.5 (May 1967). E. Farr, <a href="https://archive.org/details/historypersians00farrgoog"><i>History of the Persians</i> (1850)</a>, public domain. A. S. Shahbazi, <a href="https://www.iranicaonline.org/articles/persepolis/">“Persepolis”</a>, <i>Encyclopaedia Iranica</i> (2009; read in the Wayback Machine copy of 4 November 2026, because the live site blocks automated access); J. Wiesehöfer, <a class="nq" href="https://www.iranicaonline.org/articles/fars-ii/">“Fārs ii. History in the Pre-Islamic Period”</a>, <i>Encyclopaedia Iranica</i> (2000); P. Briant, <a href="https://www.iranicaonline.org/articles/alexander-the-great-356-23-bc/">“Alexander the Great”</a>, <i>Encyclopaedia Iranica</i> I/8 (1985), pp. 827–830 (both read in Wayback Machine copies of 7 April and 14 October 2026, because the live site blocks automated access); C. San José Campos, “Alexander the Great in Persepolis”, <i>Karanos</i> 4 (2021), pp. 23 and 29 (the Hammond quotation is as quoted by him). A. Ansari, <a href="https://www.bbc.co.uk/news/magazine-18803290">BBC News Magazine</a> (July 2012), © BBC, quoted briefly.</p>
+      <p class="small"><b>Modern:</b> P. Briant, <i>Alexander the Great and His Empire</i>, trans. A. Kuhrt (Princeton, 2010), p. 111, as quoted in C. San José Campos, <a href="https://ddd.uab.cat/pub/karanos/karanos_a2021v4/karanos_a2021v4p13.pdf">“Alexander the Great in Persepolis”, <i>Karanos</i> 4 (2021)</a>, p. 25. G. Woodcock, “Persia and Persepolis, part II”, <i>History Today</i> 17.5 (May 1967). E. Farr, <a href="https://archive.org/details/historypersians00farrgoog"><i>History of the Persians</i> (1850)</a>, public domain. A. S. Shahbazi, <a href="https://www.iranicaonline.org/articles/persepolis/">“Persepolis”</a>, <i>Encyclopaedia Iranica</i> (2009; read in the Wayback Machine copy of 4 November 2026, because the live site blocks automated access); J. Wiesehöfer, <a class="nq" href="https://www.iranicaonline.org/articles/fars-ii/">“Fārs ii. History in the Pre-Islamic Period”</a>, <i>Encyclopaedia Iranica</i> (2000); P. Briant, <a href="https://www.iranicaonline.org/articles/alexander-the-great-356-23-bc/">“Alexander the Great”</a>, <i>Encyclopaedia Iranica</i> I/8 (1985), pp. 827–830 (both read in Wayback Machine copies of 7 April and 14 October 2026, because the live site blocks automated access); C. San José Campos, “Alexander the Great in Persepolis”, <i>Karanos</i> 4 (2021), pp. 19–23, 25 and 29 (Hammond, Bloedow and Loube, Sancisi-Weerdenburg, Gehrke, Hamilton and Lane Fox are as reported by him; their own pages were not opened). A. Ansari, <a href="https://www.bbc.co.uk/news/magazine-18803290">BBC News Magazine</a> (July 2012), © BBC, quoted briefly.</p>
       <p class="small">The plan was drawn for this lesson after Schmidt (1939), fig. 5. The model paragraphs, the class paragraph and the summaries were written for this lesson.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>

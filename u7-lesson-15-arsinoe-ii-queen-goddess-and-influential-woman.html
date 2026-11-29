@@ -897,6 +897,34 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
   html:not(.read) .u7l15-dense .u7l15-hist:has(.u7l15-hc:nth-child(4)) .u7l15-hc{font-size:calc(var(--fs-body)*.58);}
   html:not(.read) .u7l15-dense .u7l15-hist:has(.u7l15-hc:nth-child(4)) ~ .qprompt{font-size:calc(var(--fs-body)*.74); margin:.2em 0;}
 }
+
+
+/* ---- added 29 November 2026 (content-depth fix): the "what she did" table, the "also named" strip */
+.u7l15-did td:first-child{font-weight:700; color:var(--deep); vertical-align:top; width:11.5em;}
+.u7l15-did td{vertical-align:top;}
+.u7l15-did small{font-weight:400; color:var(--slate);}
+.u7l15-also{margin:.45em 0 .1em; padding:.4em .7em; border-left:4px solid var(--rule); background:var(--surface-2);
+  border-radius:0 6px 6px 0; font-size:calc(var(--fs-body)*.74); line-height:1.34;}
+@media (max-width:900px){ .u7l15-did td:first-child{width:auto;} }
+@media (max-height:820px){
+  html:not(.read) .u7l15-dense .tbl.compact.u7l15-did{font-size:calc(var(--fs-body)*.64);}
+  html:not(.read) .u7l15-dense .tbl.compact.u7l15-did td{padding:.26em .5em;}
+  html:not(.read) .u7l15-dense .u7l15-also{font-size:calc(var(--fs-body)*.58); line-height:1.25; padding:.2em .55em; margin:.2em 0 0;}
+  html:not(.read) .u7l15-dense .cols.c3 .src .body{font-size:calc(var(--fs-body)*.68); line-height:1.34;}
+  html:not(.read) .u7l15-dense .cols.c3 .src .quote.sm{font-size:calc(var(--fs-body)*.7);}
+}
+
+.u7l15-dense .cols.c3 .src .body{margin:.5em 0 0;}
+
+
+@media (max-width:900px){
+  .u7l15-did, .u7l15-did tbody, .u7l15-did tr, .u7l15-did td{display:block; width:auto;}
+  .u7l15-did tr:first-child{display:none;}
+  .u7l15-did tr{border-top:1px solid var(--rule); padding:.5em 0;}
+  .u7l15-did td{padding:.15em 0; border:0;}
+  .u7l15-did td:nth-child(2)::before{content:"What is reported: "; font-weight:700; color:var(--deep);}
+  .u7l15-did td:nth-child(3)::before{content:"Who says so, and its limit: "; font-weight:700; color:var(--deep);}
+}
 </style>
 </head>
 <body>
@@ -1058,6 +1086,33 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
 </div>
 </section>
 
+<section class="slide" data-sec="1 · I do: her life, cult and image" data-title="What she did, and who says so" data-kind="notes">
+<div class="wrap u7l15-dense">
+  <p class="eyebrow">1 · I do · what she did · and who says so · ask of every row: who wrote it, and when?</p>
+  <h2>What Arsinoe II did, and who says so</h2>
+  <div class="tbl-scroll"><table class="tbl compact u7l15-did">
+    <tr><th>Episode</th><th>What is reported</th><th>Who says so, and its limit</th></tr>
+    <tr><td>Lysimachus’s court<br><small>about 300–281 BCE</small></td>
+      <td>Lysimachus’s son Agathocles was killed. A later story says Arsinoe feared for her own sons’ future and plotted against him.</td>
+      <td>Pausanias 1.10.3 (trans. Jones and Ormerod): she “is said for this reason to have plotted against Agathocles”, and “they say that she plotted against his life”. It is hearsay, told long afterwards.</td></tr>
+    <tr><td>Keraunos and her sons<br><small>281/0 BCE</small></td>
+      <td>After Lysimachus’s death she married her half-brother Ptolemy Keraunos. Justin says he plotted against her sons, had two of them killed, and she went into exile.</td>
+      <td>Justin 24.2–3, a Latin summary (epitome) of Pompeius Trogus (trans. Watson): he “contrived a plot against his sister Arsinoe, to deprive her sons of life”, and she “went to live in exile in Samothracia”. The date is Caneva’s (2013, p. 286).</td></tr>
+    <tr><td>Back in Egypt<br><small>about 280/279–276/275 BCE</small></td>
+      <td>She came to Egypt and married her full brother, Ptolemy II (see <i class="nq">“Marrying her brother, and what followed”</i>).</td>
+      <td>The sequence is Caneva’s (2012 slides: Samothrace 280/79, then Egypt); the marriage date, “around 276/275”, is Carney’s, as Bartels reports. Pausanias 1.7.1 reports the marriage; none of the ancient writers used in this lesson describes her journey to Egypt.</td></tr>
+    <tr><td>As Ptolemy II’s queen<br><small>to 270 or 268 BCE</small></td>
+      <td>Greek writers tell us little. Egyptian priests’ texts show her beside the king: touring Egypt with him, in a year the translator dates to 273 BCE, and a city founded for her. Pomeroy also lists the Arsinoeion, a round building at the sanctuary on Samothrace; whether she built it as Lysimachus’s wife or as Ptolemy II’s is disputed, because the part of its inscription naming her husband is lost (Samothrace excavations).</td>
+      <td>Pomeroy (1984, p. 17): “The ancient sources yield little information about Arsinoë’s deeds for the five years during which she was queen in Egypt.” Pithom stele (Egyptian; English at attalus.org, mostly after Naville): he “travelled through Egypt together with the queen” and “discussed with his sister, the wife and sister of the king, to protect Kemet <span class="ed">[Egypt]</span> against enemies.” A priests’ text praising the royal pair: it shows how they were presented, not who decided.</td></tr>
+    <tr><td>The Chremonidean War<br><small>269/8–262 BCE</small></td>
+      <td>Athens, with other Greek states and backed by Ptolemy II, fought the Macedonian king Antigonos Gonatas for the “freedom” of the Greeks. After a siege, Athens surrendered in the summer of 262 BCE. Whether it was “Arsinoe’s war” is the debate on the decree.</td>
+      <td>Dates: Shear (2020, p. 271 and n. 4), from the Athenian archon list: the war began in 269/8, and Athens “capitulated to him in the summer of 262”. Pausanias 1.7.3: Ptolemy’s fleet “did very little to save Athens”. “Arsinoe’s war” is Tarn’s phrase (1913, p. 313), as Caneva quotes it.</td></tr>
+  </table></div>
+  <p class="small">Facts and attributions only. How much she mattered is for you to judge, using the criteria you choose.</p>
+</div>
+</section>
+
+
 <section class="slide" data-sec="1 · I do: her life, cult and image" data-title="A queen and a goddess" data-kind="notes">
 <div class="wrap u7l15-dense">
   <p class="eyebrow">1 · I do · her cults · a Greek document, then Egyptian evidence<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="2"><b class="lk">B</b>Writing</span></span></span></p>
@@ -1080,6 +1135,35 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
   </div>
 </div>
 </section>
+
+<section class="slide" data-sec="1 · I do: her life, cult and image" data-title="Brother and sister, and the queens after her" data-kind="notes">
+<div class="wrap u7l15-dense">
+  <p class="eyebrow">1 · I do · her marriage to her brother · her cult in Egyptian temples · the queens after her</p>
+  <h2>Marrying her brother, and what followed</h2>
+  <div class="cols c3">
+    <div class="src">
+      <div class="k">Marrying her brother · Greek and Egyptian views</div>
+      <p class="quote sm">… and married her, violating herein Macedonian custom, but following that of his Egyptian subjects.</p>
+      <p class="prov">Pausanias 1.7.1 · trans. Jones and Ormerod (1918)</p>
+      <p class="body">Pomeroy (1984, p. 16): “Laws of various Greek states had permitted marriages between half-siblings, although they were uncommon, but marriage between full siblings was outlawed everywhere.” Yet “among both Greek and Egyptian gods, brothers and sisters married without censure” (p. 16). A poet, Sotades, mocked the marriage and, according to an essay attributed to Plutarch, “rotted in prison for many years”.</p>
+    </div>
+    <div class="src">
+      <div class="k">In Egyptian temples · Egyptian evidence</div>
+      <p class="quote sm">… display the statue of the queen, heiress of the Two Lands, Isis-Arsinoē …</p>
+      <p class="prov">Priests of Neith to the king, Sais stele, 264/3 BCE · English at attalus.org, from Thiers’s French</p>
+      <p class="body">The Great Mendes stela (264 BCE; trans. Birch) says the king “commanded that her Ram-image should be placed in all temples”. Pomeroy (p. 19): Egyptian sources call her “King of Upper and Lower Egypt”, “perhaps” after her death, and the Egyptians had earlier female pharaohs. These are priests’ texts in Egyptian form, about a Greek queen.</p>
+    </div>
+    <div class="src">
+      <div class="k">After her · what is claimed for later queens</div>
+      <p class="body">Pomeroy (p. 19): “the cult of Arsinoë II was a model for the cult of later queens”, though the title “king” “was not continued by his immediate successors”.</p>
+      <p class="body">Pomeroy (p. 16): “Arsinoë II, Arsinoë III, Cleopatra II, Cleopatra Selene, Cleopatra VI Tryphaena, and Cleopatra VII were all married to their brothers.”</p>
+      <p class="body">Pausanias 1.7.3: “there is in Egypt a district called Arsinoites after her.” Pomeroy (p. 20): Berenice II “dedicated a lock of hair in the Alexandrian temple of Arsinoë Aphrodite”.</p>
+    </div>
+  </div>
+  <p class="small">Words: <i>half-sibling</i> a brother or sister with one parent in common · <i>stele</i> an upright stone slab with writing · <i>nome</i> an Egyptian district. Facts and attributions only: whether she shaped the later queens is for historians, and for you, to argue.</p>
+</div>
+</section>
+
 
 <section class="slide" data-sec="1 · I do: her life, cult and image" data-title="The coin and the vase fragment" data-kind="notes">
 <div class="wrap u7l15-dense">
@@ -1135,7 +1219,7 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
         <div class="k">Card C · the Chremonides decree, an Athenian decree · the clause about the king</div>
         <p class="quote sm">king Ptolemy in accordance with the predilection (proairesei) both of his ancestors and of his sister is manifest in his concern for the common freedom of the Greeks</p>
         <p class="prov">IG II³ 1 912 = IG II² 687 · 269/8 or 268/7 BCE (Attic Inscriptions Online gives 269/8; Caneva 268/7) · trans. Sean Byrne, Attic Inscriptions Online (CC BY-SA 3.0) · only this clause is used · AIO’s note names “his sister” as Arsinoe II and says “we do not know if this mention of her is posthumous” · <i>proairesis</i>: a chosen course of action</p></div>
-      <p class="u7l15-gloss"><b>Words:</b> <i>predilection</i> a preference · <i>manifest</i> clear · <i>posthumous</i> after her death · <i>cherish</i> look after fondly. <b>Greek or Egyptian?</b> Cards A, C and D are Greek (a Greek coin legend, an Athenian decree, a Greek poem); card B is faience, held by the Met’s Egyptian Art department.</p>
+      <p class="u7l15-gloss"><b>Words:</b> <i>predilection</i> a preference · <i>manifest</i> clear · <i>posthumous</i> after her death · <i>cherish</i> look after fondly. <b>What was the war?</b> The decree was passed as the Chremonidean War began (269/8 or 268/7 BCE; Athens surrendered in the summer of 262 BCE): Athens, with other Greek states and backed by Ptolemy II, fought the Macedonian king Antigonos Gonatas, and lost (see <i class="nq">“What Arsinoe II did, and who says so”</i>). <b>Greek or Egyptian?</b> Cards A, C and D are Greek (a Greek coin legend, an Athenian decree, a Greek poem); card B is faience, held by the Met’s Egyptian Art department.</p>
       <p class="qprompt">Pairs: for each card, who made it, when, and what does it name or show?</p>
     </div>
   </div>
@@ -1185,13 +1269,13 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
     <tr class="reveal"><td>D · poem</td><td>A court poet’s song names “the daughter of Berenice, even Arsinoe”, as the festival’s giver</td><td>Not shown</td><td>The festival is watched by two Syracusan women living in Alexandria</td><td>About the 270s BCE, in her lifetime</td></tr>
   </table></div>
   </div>
-  <p class="small">A cell is a fact from a card, with “not shown” where the card is silent. <b>How significant she was, and for whom</b>, is for you to judge: it is your 8-mark answer.</p>
+  <p class="small">A cell is a fact from a card, with “not shown” where the card is silent. <b>How significant she was, and for whom</b>, is for you to judge: it is your 8-mark answer. Beyond the four cards, for the “later queens” column: Pomeroy writes that “the cult of Arsinoë II was a model for the cult of later queens” (1984, p. 19); see <i class="nq">“Marrying her brother, and what followed”</i>.</p>
 </div>
 </section>
 
 <section class="slide" data-sec="2 · We do: the cards, the grid and the decree" data-title="We do: the decree debate and the historians" data-kind="notes">
 <div class="wrap u7l15-dense">
-  <p class="eyebrow">2 · We do · 4 minutes · does “of his sister” show her policy, or a queen’s prestige? · four historians’ views, attributed</p>
+  <p class="eyebrow">2 · We do · 4 minutes · does “of his sister” show her policy, or a queen’s prestige? · six historians, attributed</p>
   <h2>A powerful queen, or a queen’s prestige?<span class="ltags inh2"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="11"><b class="lk">B</b>Writing</span></span></span></h2>
   <div class="u7l15-hist">
     <div class="u7l15-hc">
@@ -1217,6 +1301,7 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
       <p class="short"><b>In short:</b> her own words: unsure on the Greek evidence, but the Egyptian evidence leads her to “special power”.</p>
     </div>
   </div>
+  <p class="u7l15-also"><b>Also named</b> (through Caneva): <b>Tarn</b> (1913, p. 313): “the Chremonidean War was Arsinoe’s war”. <b>Hazzard</b> (2000, p. 99): “men identified status with power”.</p>
   <p class="qprompt">Pairs: using card C and the four views, argue one reading of “of his sister”, and say what would test it.</p>
   <div class="note reveal u7l15-tight" data-code="judgement" data-veil="Argue first — then show what to listen for"><div class="k">Listen for (the success criteria, not an answer)</div>
     <ul class="body">
@@ -1266,7 +1351,7 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
 
 <section class="slide" data-sec="3 · Writing focus and the 8-mark answer" data-title="You do: deconstruct the question">
 <div class="wrap u7l15-dense">
-  <p class="eyebrow">3 · You do · 19 minutes in all · deconstruct and check first (3 minutes)<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="13,14"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
+  <p class="eyebrow">3 · You do · 18 minutes in all · deconstruct and check first (3 minutes)<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="13,14"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>An 8-mark assess question: deconstruct it first</h2>
   <p class="u7l15-q"><b>Assess</b> the <b>significance</b> of <b>Arsinoe II</b>. <span class="mk2">8 marks</span></p>
   <p class="qprompt">Deconstruct it: what does this question ask you to do?</p>
@@ -1319,7 +1404,7 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
 
 <section class="slide" data-sec="3 · Writing focus and the 8-mark answer" data-title="Check your answer" data-kind="notes">
 <div class="wrap u7l15-dense">
-  <p class="eyebrow">3 · You do · 4 minutes · after the timer · check your own answer</p>
+  <p class="eyebrow">3 · You do · 3 minutes · after the timer · check your own answer</p>
   <h2>Check your answer against what a strong answer includes</h2>
   <div class="split" style="--cols:1.2fr 1fr">
     <div class="stack">
@@ -1344,7 +1429,7 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
 
 <section class="slide" data-sec="Close" data-title="Check: hinge on the coin" data-kind="practice">
 <div class="wrap u7l15-dense u7l15-wf">
-  <p class="eyebrow">Check · 4 minutes · pens down · vote with your A, B, C or D card on <span class="nq">“3, 2, 1, show”</span></p>
+  <p class="eyebrow">Check · 3½ minutes · pens down · vote with your A, B, C or D card on <span class="nq">“3, 2, 1, show”</span></p>
   <h2>Why is a gold coin of Arsinoe II weak evidence of her political power?</h2>
   <div class="veil-parts" data-veil="Vote first — then show the answer">
     <ol class="opts">
@@ -1388,7 +1473,7 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U7 L15 · Arsinoe II</b></span><span>2 · The historians</span></div>
     <div class="row"><div class="cq">What are the two pictures of her power?</div>
-      <div class="nts reveal">older: a very powerful court figure (Caneva lists Tarn 1913, Macurdy 1932) <span class="sep">·</span> Pomeroy 1984, pp. 18–19: the Greek written evidence supports Burstein, but her Egyptian title suggests “special power” <span class="sep">·</span> revisionist: Burstein 1982 reduces her role <span class="sep">·</span> Carney 2013 (via Bartels): closer to Burstein on the ‘tigress queen’, but warns against a “sort of royal housewife”</div></div>
+      <div class="nts reveal">older: a very powerful court figure (Caneva lists Tarn 1913, Macurdy 1932) <span class="sep">·</span> Pomeroy 1984, pp. 18–19: the Greek written evidence supports Burstein, but her Egyptian title suggests “special power” <span class="sep">·</span> revisionist: Burstein 1982 reduces her role <span class="sep">·</span> Carney 2013 (via Bartels): closer to Burstein on the ‘tigress queen’, but warns against a “sort of royal housewife” <span class="sep">·</span> also via Caneva: Hazzard 2000 (status is not power); Tarn 1913 called the war “Arsinoe’s war”</div></div>
     <div class="row"><div class="cq">What does “of his sister” allow?</div>
       <div class="nts reveal">her policy, or a courtesy tied to her cult <span class="sep">·</span> an Athenian decree, 269/8 or 268/7 BCE <span class="sep">·</span> AIO: we do not know whether she was already dead</div></div>
     <div class="row"><div class="cq">Why is the evidence so hard to use?</div>
@@ -1550,7 +1635,8 @@ html:not(.read) .u7l15-dense .u7l15-key.tbl.compact td{padding:.22em .5em;}
   <div class="cols c2">
     <div class="card quiet u7l15-cite"><div class="k">Written sources</div>
       <p class="small">The Chremonides decree, IG II³ 1 912 (= IG II² 687): trans. Sean Byrne, <a href="https://www.atticinscriptions.com/inscription/IGII31/912">Attic Inscriptions Online</a> (AIO_391; <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>); only the clause about the king and the editor’s note are quoted. Select Papyri I 65 (the loan of Demetria, with its date formula), Select Papyri II 269 (= P. Enteux. 82) and P. Eleph. 1: trans. A. S. Hunt and C. C. Edgar, <i>Select Papyri</i> (Loeb, 1932 and 1934; public domain in Australia), checked at <a href="https://www.attalus.org/docs/select1/p65.html">attalus.org</a> (<a href="https://www.attalus.org/docs/select2/p269.html">II 269</a>, <a href="https://www.attalus.org/docs/select1/p1.html">P. Eleph. 1</a>). P. Enteux. 22: attalus.org’s own English (<a href="https://www.attalus.org/docs/enteuxeis.html">Enteuxeis</a>; no translator named). Theocritus, Idyll 15, lines 110–111: trans. Andrew Lang (1880), <a href="https://archive.org/details/theocritusbionmo00theouoft">archive.org</a> (public domain). Plutarch, <i>Pericles</i> 24.3: trans. B. Perrin (Loeb, 1916), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pericles*.html">LacusCurtius</a> (public domain). NESA, <a href="https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary"><i>Glossary of key words</i></a>.</p>
-      <p class="small">Jens Bartels, review of Elizabeth Donnelly Carney, <i>Arsinoë of Egypt and Macedon: A Royal Life</i> (Oxford University Press, 2013), <a href="https://bmcr.brynmawr.edu/2013/2013.09.54/"><i>Bryn Mawr Classical Review</i> 2013.09.54</a>: brief quotations, for study. Stefano Caneva, <span class="nq">“Arsinoe divinizzata al fianco del re vivente Tolemeo II”</span>, <i>Historia</i> 62.3 (2013), 280–322 (<a href="https://orbi.uliege.be/bitstream/2268/111695/1/Historia2013_3_280-322_Caneva.pdf">open copy</a>, in Italian), and his 2012 <a href="https://orbi.uliege.be/bitstream/2268/113691/1/Stefano%20Caneva%2c%2020%20mars%202012.pdf">presentation slides</a> (in French): for the views of Tarn, Macurdy, Pomeroy, Burstein and Will, and for the cults; summarised in the lesson’s own words. Vatican Museums, <a href="https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-v--statuario/gruppo-con-tolomeo-ii.html"><span class="nq">“Group with Ptolemy II”</span></a>, for the statue. The Metropolitan Museum of Art, <a href="https://www.metmuseum.org/art/collection/search/253074">30.115.23</a> and <a href="https://www.metmuseum.org/art/collection/search/551339">26.7.1017</a> (Open Access).</p></div>
+      <p class="small">Jens Bartels, review of Elizabeth Donnelly Carney, <i>Arsinoë of Egypt and Macedon: A Royal Life</i> (Oxford University Press, 2013), <a href="https://bmcr.brynmawr.edu/2013/2013.09.54/"><i>Bryn Mawr Classical Review</i> 2013.09.54</a>: brief quotations, for study. Stefano Caneva, <span class="nq">“Arsinoe divinizzata al fianco del re vivente Tolemeo II”</span>, <i>Historia</i> 62.3 (2013), 280–322 (<a href="https://orbi.uliege.be/bitstream/2268/111695/1/Historia2013_3_280-322_Caneva.pdf">open copy</a>, in Italian), and his 2012 <a href="https://orbi.uliege.be/bitstream/2268/113691/1/Stefano%20Caneva%2c%2020%20mars%202012.pdf">presentation slides</a> (in French): for the views of Tarn, Macurdy, Pomeroy, Burstein and Will, and for the cults; summarised in the lesson’s own words. Vatican Museums, <a href="https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-egizio/sala-v--statuario/gruppo-con-tolomeo-ii.html"><span class="nq">“Group with Ptolemy II”</span></a>, for the statue. The Metropolitan Museum of Art, <a href="https://www.metmuseum.org/art/collection/search/253074">30.115.23</a> and <a href="https://www.metmuseum.org/art/collection/search/551339">26.7.1017</a> (Open Access).</p>
+      <p class="small">What she did (Lesson 15, the “What she did” and “Brother and sister” slides): Pausanias 1.7.1, 1.7.3 and 1.10.3, trans. W. H. S. Jones and H. A. Ormerod (Loeb, 1918), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=1:chapter=7">Perseus</a>; Justin, <i>Epitome</i> 24.2–3, trans. J. S. Watson (1853), <a href="https://maryjones.us/ctexts/classical_justin.html">maryjones.us</a>; [Plutarch], <i>The Education of Children</i> 11, trans. F. C. Babbitt (Loeb, 1927), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_liberis_educandis*.html">LacusCurtius</a>; the Pithom stele (<a href="https://www.attalus.org/docs/other/inscr_258.html">attalus.org</a>), the Sais stele (<a href="https://www.attalus.org/egypt/sais_stela.html">attalus.org</a>) and the Great Mendes stela, trans. S. Birch (<a href="https://www.attalus.org/egypt/great_mendes_stela.html">attalus.org</a>); Sarah B. Pomeroy, <i>Women in Hellenistic Egypt</i> (Schocken, 1984), pp. 8, 15–20, short quotations with page numbers (<a href="https://archive.org/details/womeninhellenist0000pome">lending copy</a>); Julia L. Shear, <a href="https://histos.org/index.php/histos/article/download/35/29/38"><span class="nq">“An Inconvenient Past in Hellenistic Athens”</span></a>, <i>Histos</i> Supplement 11 (2020), p. 271 and n. 4, for the dates of the Chremonidean War; Samothrace excavations (Emory University), <a href="https://samothrace.emory.edu/rotunda-of-arsinoe-ii/"><span class="nq">“Rotunda of Arsinoe II”</span></a>.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>

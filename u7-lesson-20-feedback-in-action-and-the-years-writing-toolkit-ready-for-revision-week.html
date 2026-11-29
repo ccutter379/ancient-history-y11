@@ -891,6 +891,25 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u7l20-dense .u7l20-exfb{font-size:calc(var(--fs-body)*.62); padding:0 .6em; margin:0;}
 }
 
+/* gap-fix 29 Nov 2026: four source cards on the extension slide */
+.u7l20-multi{padding-top:.45em; padding-bottom:.45em;}
+.u7l20-multi .quote{font-size:.82em; line-height:1.32;}
+.u7l20-multi .prov{font-size:.8em; line-height:1.28;}
+.u7l20-multi .k{margin-bottom:.15em;}
+
+.u7l20-ext .note ul.body{font-size:.84em; line-height:1.34;}
+.u7l20-ext .note .k{font-size:.9em;}
+.u7l20-ext .stack{gap:.5em;}
+.u7l20-ext .u7l20-multi{padding-top:.35em; padding-bottom:.35em;}
+.u7l20-ext .note{padding-top:.45em; padding-bottom:.45em;}
+.u7l20-ext .stack > .u7l20-multi{margin-top:0;}
+.u7l20-ext .u7l20-multi .quote{font-size:.76em; line-height:1.28;}
+.u7l20-ext .u7l20-multi .prov{font-size:.74em; line-height:1.24;}
+.u7l20-ext .u7l20-multi{padding-top:.3em; padding-bottom:.3em;}
+.u7l20-ext .stack{gap:.4em;}
+.u7l20-ext .src.u7l20-multi p.quote{font-size:clamp(13px,1.15vw,16px) !important; line-height:1.3 !important;}
+.u7l20-ext .src.u7l20-multi p.prov{font-size:clamp(11px,.95vw,13px) !important; line-height:1.25 !important;}
+
 /* the same dark rules for a dark device (added by build_lesson.device_dark_twins) */
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .u7l20-check .num{color:var(--ground);}
@@ -1535,36 +1554,40 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </section>
 
 <section class="slide" data-sec="Practice and review" data-title="Practice — extension: a historian in your conclusion" data-kind="practice">
-<div class="wrap prac u7l20-dense">
+<div class="wrap prac u7l20-dense u7l20-ext">
   <p class="eyebrow">Practice and review · 3 of 4 · extension · rewrite your conclusion<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="14"><b class="lk">B</b>Writing</span></span></span></p>
-  <h2>Three historians: weigh one in your conclusion</h2>
+  <h2>Four historians: weigh one in your conclusion</h2>
   <div class="split" style="--cols:1.1fr 1fr">
     <div class="stack">
       <div class="src u7l20-multi">
         <div class="k">Source · Roger Bagnall, in his own words</div>
         <p class="quote sm">… a range of possibilities for legal activity for women impossible to imagine in the classical Greek city.</p>
-        <p class="prov">Roger S. Bagnall, in Jane Rowlandson (ed.), <i>Women and Society in Greek and Roman Egypt: A Sourcebook</i> (Cambridge University Press, 1998), p. 164 · about the documents he has just listed (a woman acting as guardian of a child, a woman giving herself in marriage, a no-fault divorce by mutual consent, two women settling the aftermath of a marriage ended by the husband’s death), not the loan, petitions or will</p>
+        <p class="prov">Roger S. Bagnall, in Jane Rowlandson (ed.), <i>Women and Society in Greek and Roman Egypt: A Sourcebook</i> (Cambridge University Press, 1998), p. 164 · about the documents he has just listed (his nos. 125–129: a woman as guardian of a child, a woman giving herself in marriage, a no-fault divorce, two women settling a marriage ended by the husband’s death), not the loan, petitions or will</p>
+      </div>
+      <div class="src u7l20-multi">
+        <div class="k">Source · Sarah B. Pomeroy, in her own words</div>
+        <p class="quote sm">… the demise of the cleruchic system and the growth of private property brought about an improvement in women's economic position …</p>
+        <p class="prov">Sarah B. Pomeroy, <i>Women in Hellenistic Egypt</i> (Schocken, 1984), p. 158 · about land and the economy, not guardians or marriage; she adds that women gained land “at a time when farming was difficult and the economy was deteriorating” (p. 157)</p>
       </div>
       <div class="src u7l20-multi">
         <div class="k">Source · Madeleine Henry, as Robert Wallace quotes her</div>
         <p class="quote sm">We can say remarkably little about Aspasia of Miletus</p>
-        <p class="prov">Madeleine Henry, <i>Prisoner of History: Aspasia of Miletus and Her Biographical Tradition</i> (Oxford University Press, 1995), p. 127 · quoted in Robert Wallace’s review (<i>Bryn Mawr Classical Review</i>, 1996) · Henry’s book itself was not seen</p>
+        <p class="prov">Madeleine Henry, <i>Prisoner of History</i> (Oxford University Press, 1995), p. 127 · as quoted in Robert Wallace’s review (<i>BMCR</i>, 1996) · her book was not seen</p>
       </div>
       <div class="src u7l20-multi">
         <div class="k">Source · Jens Bartels, on Elizabeth Carney</div>
         <p class="quote sm">She sides more with Stanley Burstein’s sceptical view on the image of Arsinoë as a ‘tigress queen’, but warns against rewriting her as a “sort of royal housewife” (144).</p>
-        <p class="prov">Jens Bartels, review of Elizabeth Donnelly Carney, <i>Arsinoë of Egypt and Macedon: A Royal Life</i> (Oxford University Press, 2013), <i>Bryn Mawr Classical Review</i> 2013.09.54 · his words about Carney, with her page as he gives it · Carney’s own book was not seen</p>
+        <p class="prov">Jens Bartels, review of Elizabeth Donnelly Carney, <i>Arsinoë of Egypt and Macedon</i> (2013), <i>Bryn Mawr Classical Review</i> 2013.09.54 · his account, her page as he gives it · her book was not seen</p>
       </div>
     </div>
     <div class="stack">
       <div class="card quiet"><div class="k">Exercise 3 · rewrite your conclusion</div><p class="body">Choose the historian whose view bears on your Lesson 19 response. Rewrite your conclusion so that it weighs that view. Then add one sentence: does the view change your judgement’s degree, or only what it rests on?</p></div>
       <div class="note reveal" data-code="judgement" data-veil="Write yours first — then show what a strong rewrite includes"><div class="k">A strong rewrite includes</div>
         <ul class="body">
-          <li>precise attribution in the present tense, through the right person: <span class="nq">“Bagnall argues …”</span>, <span class="nq">“Henry, as Wallace quotes her, says …”</span>, <span class="nq">“Bartels reports that Carney …”</span>;</li>
-          <li>what the view covers and what it does not: Bagnall’s words are about the documents he lists, Henry’s sentence is about Aspasia, and Carney’s view is Bartels’s account of it;</li>
+          <li>precise attribution in the present tense, through the right person: <span class="nq">“Bagnall argues …”</span>, <span class="nq">“Pomeroy argues …”</span>, <span class="nq">“Henry, as Wallace quotes her, says …”</span>, <span class="nq">“Bartels reports that Carney …”</span>;</li>
+          <li>what the view covers and what it does not (Bagnall: the documents he lists; Pomeroy: land and the economy; Henry: Aspasia; Carney: Bartels’s account of her);</li>
           <li>a weighed response, not agreement by default: what does your own evidence add, or leave out?</li>
-          <li>a judgement that is refined, not abandoned, and still ends the conclusion;</li>
-          <li>no new evidence beyond the historian’s view itself.</li>
+          <li>a refined judgement that still ends the conclusion, with no new evidence beyond the historian’s view.</li>
         </ul></div>
     </div>
   </div>
@@ -1633,7 +1656,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
     <div class="card quiet u7l20-cite"><div class="k">Written sources</div>
       <p class="small">NSW Education Standards Authority, <a href="https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary"><i>Glossary of key words</i></a> (definitions quoted word for word). NSW Department of Education, <i>Writing in Secondary</i>: the Writing conversations guide (Copy). Every model in the toolkit review is copied word for word from the lesson named in its key (Units 4, 5 and 7), with that lesson’s sources and credits.</p>
       <p class="small">Plutarch, <i>Antony</i> 27.3: trans. B. Perrin (Loeb, 1920), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Antony*.html">LacusCurtius</a> (public domain). The Chremonides decree (IG II³ 1 912): trans. Sean Byrne, <a href="https://www.atticinscriptions.com/inscription/IGII31/912">Attic Inscriptions Online</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>). <i>Select Papyri</i> I 65: trans. A. S. Hunt and C. C. Edgar (Loeb, 1932), <a href="https://www.attalus.org/docs/select1/p65.html">attalus.org</a> (public domain in Australia).</p>
-      <p class="small">Roger S. Bagnall, “Status and law”, in Jane Rowlandson (ed.), <i>Women and Society in Greek and Roman Egypt: A Sourcebook</i> (Cambridge University Press, 1998), p. 164 (quoted briefly). Madeleine M. Henry, <i>Prisoner of History</i> (Oxford University Press, 1995), p. 127, as quoted by Robert Wallace, <a href="https://bmcr.brynmawr.edu/1996/1996.04.07/">Bryn Mawr Classical Review 1996.04.07</a>. Jens Bartels, review of Elizabeth Donnelly Carney, <i>Arsinoë of Egypt and Macedon</i> (2013), <a href="https://bmcr.brynmawr.edu/2013/2013.09.54/">Bryn Mawr Classical Review 2013.09.54</a> (quoted briefly; Carney’s book was not seen).</p>
+      <p class="small">Roger S. Bagnall, “Status and law”, in Jane Rowlandson (ed.), <i>Women and Society in Greek and Roman Egypt: A Sourcebook</i> (Cambridge University Press, 1998), p. 164 (quoted briefly). Sarah B. Pomeroy, <i>Women in Hellenistic Egypt: From Alexander to Cleopatra</i> (Schocken, 1984), p. 158 (one sentence, quoted for study). Madeleine M. Henry, <i>Prisoner of History</i> (Oxford University Press, 1995), p. 127, as quoted by Robert Wallace, <a href="https://bmcr.brynmawr.edu/1996/1996.04.07/">Bryn Mawr Classical Review 1996.04.07</a>. Jens Bartels, review of Elizabeth Donnelly Carney, <i>Arsinoë of Egypt and Macedon</i> (2013), <a href="https://bmcr.brynmawr.edu/2013/2013.09.54/">Bryn Mawr Classical Review 2013.09.54</a> (quoted briefly; Carney’s book was not seen).</p>
       <p class="small">Every “before” sentence, example and summary on this page was written for this lesson; none is a student’s work.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>

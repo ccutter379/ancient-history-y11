@@ -832,6 +832,20 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u1l03-dense .u1l03-dna .body{font-size:calc(var(--fs-body)*.82); line-height:1.36;}
   html:not(.read) .u1l03-dense .u1l03-dna .small{font-size:calc(var(--fs-body)*.64); margin:.1em 0; line-height:1.3;}
 }
+
+/* gap fix (29 Nov 2026): slides 9 and 10 gained a line or two; tighten them on short projectors */
+@media (max-height:820px){
+  html:not(.read) .u1l03-tut{gap:7px;}
+  html:not(.read) .u1l03-tut .u1l03-who{margin:0; line-height:1.3;}
+  html:not(.read) .u1l03-tut .card .body{font-size:calc(var(--fs-body)*.72); line-height:1.3;}
+  html:not(.read) .u1l03-tut .card{padding:8px 14px;}
+  html:not(.read) .u1l03-tut .src{padding:8px 14px;}
+  html:not(.read) .u1l03-tut .src .small{margin:.2em 0 0; line-height:1.3;}
+  html:not(.read) .u1l03-tut .src .prov{margin-top:.25em; line-height:1.3;}
+  html:not(.read) .u1l03-mungo .u1l03-tl li{font-size:calc(var(--fs-body)*.72); line-height:1.3;}
+  html:not(.read) .u1l03-mungo .u1l03-layers{font-size:calc(var(--fs-body)*.7);}
+  html:not(.read) .u1l03-mungo .u1l03-ack{font-size:calc(var(--fs-body)*.74); padding:.35em .9em;}
+}
 </style>
 </head>
 <body>
@@ -1046,15 +1060,16 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </section>
 
 <section class="slide" data-sec="3 · Science and cross-checking" data-title="Science on people: Tutankhamun" data-kind="notes">
-<div class="wrap u1l03-dense">
+<div class="wrap u1l03-dense u1l03-tut">
   <p class="eyebrow">3 · Science and cross-checking · I do — fill in the CT scan and DNA rows of your methods matrix<span class="ltags sm"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="5"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Science on people: Tutankhamun’s CT scan and DNA</h2>
+  <p class="small u1l03-who"><b>Who was he?</b> Tutankhamun was a young king of the 18th Dynasty (the New Kingdom). He died about 1323 BCE, aged about 19. The British archaeologist Howard Carter found his tomb in the Valley of the Kings in 1922 (Associated Press, 2005; Hawass et al. 2010).</p>
   <div class="cols c2">
     <div class="card accent"><div class="k">CT scan · January 2005 · forensic examination</div>
       <ul class="body">
-        <li>A CT scanner takes X-ray ‘slices’ through a body without cutting it: about 1,900 images of the king, whose mummy had already been unwrapped and damaged by Howard Carter’s team in the 1920s.</li>
+        <li>A CT scanner takes X-ray ‘slices’ through a body without cutting it: about 1,900 images of the king (the team’s figure in 2006; early press reports said about 1,700), whose mummy had already been unwrapped and damaged by Howard Carter’s team in the 1920s.</li>
         <li>No evidence of a blow to the back of the head, or of other foul play: a popular murder theory lost its main support.</li>
-        <li>A broken left thigh bone: part of the team thought he may have broken his leg shortly before he died; the team did not agree.</li>
+        <li>A broken left thigh bone: part of the team thought he may have broken his leg shortly before he died, and thought it also possible, though less likely, that the embalmers caused the break; the team did not agree. A scan shows the body as it is now, so it cannot always tell damage in life from damage after death.</li>
       </ul></div>
     <div class="card accent"><div class="k">DNA study · published 2010</div>
       <ul class="body">
@@ -1067,14 +1082,15 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
     <div class="k">The DNA study’s conclusion</div>
     <p class="quote sm">These results suggest avascular bone necrosis in conjunction with the malarial infection as the most likely cause of death in Tutankhamun.</p>
     <p class="prov">Z. Hawass and 16 co-authors, ‘Ancestry and pathology in King Tutankhamun’s family’, <i>JAMA</i> (<i>Journal of the American Medical Association</i>) 303 (2010), abstract · avascular bone necrosis: bone tissue dying because its blood supply fails</p>
+    <p class="small"><b>Challenged:</b> in June 2010 <i>JAMA</i> printed letters from other scientists: James Gamble disagreed with the diagnosis of a left clubfoot, and Brenda Baker questioned the age of 35 to 45 years given for KV55 (<i>JAMA</i> 303 (24): 2471–2).</p>
   </div>
   <p class="qprompt reveal">Look at the words “suggest” and “most likely”. How sure were the scientists?</p>
-  <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Fairly sure, but not certain: it is a careful conclusion, not a proven fact. Other scientists wrote to the journal to challenge parts of the study.</p></div>
+  <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Fairly sure, but not certain: it is a careful conclusion, not a proven fact, and other scientists challenged parts of it (see the letters above).</p></div>
 </div>
 </section>
 
 <section class="slide" data-sec="3 · Science and cross-checking" data-title="Cross-checking at Lake Mungo" data-kind="notes">
-<div class="wrap u1l03-dense">
+<div class="wrap u1l03-dense u1l03-mungo">
   <p class="eyebrow">3 · Science and cross-checking · I do — think aloud<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="6,7"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>Cross-checking a date and a DNA claim: Lake Mungo</h2>
   <p class="u1l03-ack"><b>Lake Mungo is on the Country of the Paakantyi (Barkindji), Ngiyampaa and Mutthi Mutthi peoples.</b> Mungo Lady and Mungo Man, buried on the lake’s shore, are their Ancestors, and both have been returned to Country (in 1992 and 2017). Out of respect, this site shows no photographs of the Ancestral Remains or the burial places. Learn more from the <a href="https://education.nsw.gov.au/teaching-and-learning/curriculum/hsie/planning-programming-and-assessing-hsie-7-10/virtual-excursions-hsie/lake-mungo-virtual-excursion">Lake Mungo virtual excursion</a>, made with representatives of these three peoples, and from <a href="https://www.nationalparks.nsw.gov.au/conservation-programs/mungo-national-park-joint-management-program">Mungo National Park’s joint management program</a>.</p>
@@ -1083,7 +1099,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <p class="qprompt">How old are the burials? The early estimates were far apart.</p>
       <ol class="u1l03-tl">
         <li class="reveal"><span class="u1l03-yr">earlier</span><span>Radiocarbon dates placed Mungo Lady’s cremation at about 20,000–26,000 years ago.</span></li>
-        <li class="reveal"><span class="u1l03-yr">1999</span><span>Three methods, two on Mungo Man’s remains and one on the sand around them, agreed on about 62,000 years.</span></li>
+        <li class="reveal"><span class="u1l03-yr">1999</span><span>Three methods, two on Mungo Man’s remains and one on the sand around them, agreed on about 62,000 years. But that sand was there before the grave was dug, so it is older than the burial, and uranium can move in bone (Thorne et al. 1999; Pietsch et al. 2019).</span></li>
         <li class="reveal"><span class="u1l03-yr">2003</span><span>25 luminescence dates on the layers of the lakeside dune placed both burials at about 40,000 years ago (± 2,000), correcting the earlier estimates.</span></li>
       </ol>
       <div class="u1l03-layers reveal" role="list" aria-label="Three separately dated deposits">
@@ -1430,6 +1446,23 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="More methods of analysis in use today" data-kind="practice">
+<div class="wrap prac u1l03-dense">
+  <p class="eyebrow">Practice and review · beyond the lesson · more methods of analysis</p>
+  <h2>Also in use today: six more methods</h2>
+  <div class="tbl-scroll"><table class="tbl compact">
+    <tr><th>Method</th><th>What it can show</th><th>Source</th></tr>
+    <tr><td>Isotope analysis</td><td>The chemistry of tooth enamel records the region where a person grew up, because the teeth form in childhood.</td><td>Pellegrini et al., <i>Scientific Reports</i> 6 (2016)</td></tr>
+    <tr><td>Residue analysis</td><td>Fats absorbed into pottery can show whether a pot had held dairy fat or carcass fat.</td><td>Copley et al., <i>Antiquity</i> 79 (2005)</td></tr>
+    <tr><td>Pollen analysis</td><td>Pollen grains in layers of sediment identify the plants that grew nearby, and can show changes caused by people, such as clearing land.</td><td>University of Texas at Austin, ‘palynology’ page</td></tr>
+    <tr><td>Crop marks</td><td>Buried ditches and pits show from the air as patterns in a crop: “differential growth in arable crops caused by the presence of sub-surface archaeological features”. Dry summers show them best.</td><td>Archeox, University of Oxford</td></tr>
+    <tr><td>Satellite imagery</td><td>An area can now be imaged almost daily, at a resolution of about 3 metres in one 2020 study, so changes in fields can be tracked. As with radar, what it shows must be tested on the ground.</td><td>Plekhov et al., <i>Advances in Archaeological Practice</i> 8 (2020)</td></tr>
+    <tr><td>AMS radiocarbon dating</td><td>Accelerator mass spectrometry counts the carbon-14 atoms directly, instead of waiting for them to decay, so it needs samples about 1,000 times smaller than the older method: a few milligrams of charcoal.</td><td>Oxford Radiocarbon Accelerator Unit</td></tr>
+  </table></div>
+  <p class="small">Each of these is still a clue to be tested and cross-checked, like the methods in this lesson. Full references are on the last slide.</p>
+</div>
+</section>
+
 <section class="slide" data-sec="Practice and review" data-title="Life Skills task: which method dates it?" data-kind="practice">
 <div class="wrap u1l03-dense u1l03-ls">
   <p class="eyebrow">Life Skills · AH-LS-08 · AH-LS-11 · during the You do</p>
@@ -1479,6 +1512,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <p class="small">Lake Mungo: J. M. Bowler et al., <i>Nature</i> 421 (2003): 837–840 (<a href="https://pubmed.ncbi.nlm.nih.gov/12594511/">abstract</a>); A. Thorne et al., <i>Journal of Human Evolution</i> 36 (1999): 591–612; G. J. Adcock et al., <i>PNAS</i> 98 (2001): 537–542; T. H. Heupink et al., <i>PNAS</i> 113 (2016): 6892–6897 (<a href="https://pubmed.ncbi.nlm.nih.gov/27274055/">abstract</a>; © the authors; quoted briefly); J. M. Olley et al., <i>Quaternary Science Reviews</i> 25 (2006): 2469–2474; T. Pietsch et al., <i>Journal of Quaternary Science</i> 34 (2019): 662–673.</p>
       <p class="small">Survey: University of Birmingham news (10 September 2014; 7 September 2015); Chris Gaffney, <i>The Conversation</i> (15 September 2014); <i>Current Archaeology</i> 320 (2016); R. H. Bewley, S. P. Crutchley and C. A. Shell, <i>New light on an ancient landscape: lidar survey in the Stonehenge World Heritage Site</i>, <i>Antiquity</i> 79 (2005): 636–647. Dating: G. Duller, <i>Luminescence Dating</i> (English Heritage, 2008); Oxford Tree-Ring Laboratory (Baltimore, USA), ‘Sampling procedures’ (page now offline; archived copy, 13 September 2024).</p>
       <p class="small">Then → now and ‘forensic’: Nobel Prize Outreach, <a href="https://www.nobelprize.org/prizes/chemistry/1960/libby/facts/">‘Willard F. Libby – Facts’</a>; Griffith Institute, Tutankhamun Spatial Archive, <a href="https://tutankhamun.griffith.ox.ac.uk/stories/unwrapping-tutankhamuns-mummified-body-november-1925">‘The Unwrapping of Tutankhamun’s mummified body, November 1925’</a>; NPR, <a href="https://www.npr.org/2005/03/09/4273700/head-blow-did-not-kill-king-tut-ct-scan-suggests">‘Head Blow Did Not Kill King Tut, CT Scan Suggests’</a> (9 March 2005); <a href="https://dictionary.cambridge.org/dictionary/english/forensic">Cambridge Dictionary, ‘forensic’</a>.</p>
+      <p class="small">More methods and context (added 29 November 2026): AP, 8 March 2005 (Tutankhamun, nbcnews.com); JAMA 303 (24) (2010): letters by B. J. Baker (2471–2) and J. G. Gamble (2472). M. Pellegrini et al., <i>Scientific Reports</i> 6 (2016): 34986; M. S. Copley et al., <i>Antiquity</i> 79 (2005): 895–908; University of Texas at Austin, ‘palynology’ page; Archeox (University of Oxford Department for Continuing Education), ‘Cropmarks’; D. Plekhov et al., <i>Advances in Archaeological Practice</i> 8 (2020); Oxford Radiocarbon Accelerator Unit, ‘Radiocarbon WebInfo – AMS’ and ‘Sample selection’.</p>
       <p class="small">Teacher resources (class notebook): <i>Lake Mungo and Australia’s Ancient Past</i>; <i>Introduction to Archaeology</i>. Lake Mungo information shared with Community: NSW Department of Education, Lake Mungo virtual excursion; NSW National Parks and Wildlife Service, Mungo National Park.</p>
 </div>
     <div class="stack">

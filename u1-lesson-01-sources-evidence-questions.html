@@ -768,6 +768,12 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   .u1l01-ls-cards{grid-template-columns:repeat(2,minmax(0,1fr));}
   .u1l01-ls-cards .u1l01-card img{height:auto; aspect-ratio:4/3;}
 }
+
+/* gap fix 29 Nov 2026: who's who card on the Origin and Purpose slide; slightly tighter fact list on the reveal slide */
+.u1l01-who{margin-top:.5em; padding:.45em .8em .5em;}
+.u1l01-who .body{font-size:calc(var(--fs-body)*.74); line-height:1.35; margin:.15em 0 0;}
+.u1l01-who .prov{margin:.35em 0 0; font-size:calc(var(--fs-body)*.6);}
+.u1l01-facts.tight{font-size:calc(var(--fs-body)*.8); gap:.15em;}
 </style>
 </head>
 <body>
@@ -828,12 +834,12 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   <div class="split" style="--cols:1fr 1.1fr">
     <div class="stack">
       <figure class="figure contain"><img src="images/u1l01-mystery-object.jpg" alt="Vindolanda Tablet 291: Claudia Severa’s birthday invitation to Sulpicia Lepidina, ink on a thin wooden leaf, about 97–105 CE (British Museum)" loading="lazy"><figcaption>Vindolanda Tablet 291: Claudia Severa’s birthday invitation to Sulpicia Lepidina, ink on a thin wooden leaf, about 97–105 CE (British Museum) — <span class="cr">Photo: Fæ · CC BY-SA 3.0</span></figcaption></figure>
-      <ul class="u1l01-facts">
+      <ul class="u1l01-facts tight">
         <li><b>What:</b> a letter in ink on a thin leaf of wood</li>
-        <li><b>Where:</b> found in 1985 at Vindolanda, a Roman fort in northern Britain</li>
-        <li><b>When:</b> about 97–105 CE</li>
-        <li><b>Who:</b> from Claudia Severa to her friend Sulpicia Lepidina</li>
-        <li><b>Now:</b> in the British Museum, London</li>
+        <li><b>Where:</b> found in 1985 at Vindolanda, a Roman fort in northern Britain; now in the British Museum</li>
+        <li><b>When:</b> about 97–105 CE, from the layer it lay in (no date is written on it)</li>
+        <li><b>Who:</b> from Claudia Severa to her friend Sulpicia Lepidina. She wrote the closing lines herself: “Almost certainly, therefore, these are the earliest known examples of writing in Latin by a woman” (the editors, RIB Online)</li>
+        <li><b>Survived:</b> in damp, airless (“anaerobic”) pockets between clay layers (Bowman and Thomas, 1983). Lesson 7 returns to this.</li>
       </ul>
     </div>
     <div class="src reveal">
@@ -1092,7 +1098,10 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
     <div class="src">
       <div class="k">Source · Vindolanda Tablet 291</div>
       <p class="quote sm">Claudia Severa to her Lepidina greetings. On 11 September, sister, for the day of the celebration of my birthday, I give you a warm invitation to make sure that you come to us, to make the day more enjoyable for me by your arrival, if you are present (?). Give my greetings to your Cerialis. My Aelius and my little son send him (?) their greetings. <span class="ed">[in a second hand:]</span> I shall expect you, sister. Farewell, sister, my dearest soul, as I hope to prosper, and hail. <span class="ed">[on the back:]</span> To Sulpicia Lepidina, wife of Cerialis, from Severa.</p>
-      <p class="prov">Tab. Vindol. 291 · ink on wood · found at Vindolanda in 1985 · about 97–105 CE</p>
+      <p class="prov">Tab. Vindol. 291 · ink on wood · found at Vindolanda in 1985 · about 97–105 CE (the date of the layer it lay in: site period 3)</p>
+      <div class="card quiet u1l01-who"><div class="k">Who’s who at Vindolanda</div>
+        <p class="body">Severa’s husband, Aelius Brocchus, commanded a nearby fort. Lepidina’s husband, Flavius Cerialis, was prefect (commander) of the <b>Ninth Cohort of Batavians</b>, an auxiliary unit raised among the Batavi, who came from near the mouth of the Rhine. Severa calls Lepidina “sister” three times, but their family names differ (Claudia, Sulpicia), so it reads best as a word of friendship, not kinship: an inference, since the letter does not say.</p>
+        <p class="prov">Vindolanda Tablets Online (Oxford), <i>Vindolanda units and their origins</i> and <i>Officers and men, families and traders</i>; Tab. Vindol. 291 (RIB Online)</p></div>
     </div>
     <div class="stack veil-parts" data-veil="Try it first — then show the worked example">
       <div class="u1l01-ov"><span class="u1l01-ovl">O</span><div><p class="qprompt">Origin: who made it, when and where?</p>

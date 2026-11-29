@@ -787,6 +787,14 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u1l04-tight .note .body{font-size:calc(var(--fs-body)*.7); line-height:1.3;}
 }
 
+/* gap fix (29 Nov 2026): context panels on slides 6, 14 and 17 */
+.u1l04-bg .body, .u1l04-surv .body{max-width:none;}
+@media (max-height:820px){
+  html:not(.read) .u1l04-dense .u1l04-bg .body{font-size:calc(var(--fs-body)*.66); line-height:1.32;}
+  html:not(.read) .u1l04-dense .u1l04-surv .body{font-size:calc(var(--fs-body)*.64); line-height:1.3;}
+  html:not(.read) .u1l04-dense .u1l04-bg, html:not(.read) .u1l04-dense .u1l04-surv{padding:7px 13px;}
+}
+
 /* the same dark rules for a dark device (added by build_lesson.device_dark_twins) */
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .mk[class*="u1l04-m"], :root:not([data-theme="light"]) [class*="u1l04-m"] .mk{color:var(--ground);}
@@ -923,7 +931,12 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   <p class="eyebrow">1 · Ancient texts · supported reading — who wrote it, when, and why?<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Thucydides: a general who wrote the history of his own war</h2>
   <div class="split" style="--cols:.55fr 1.45fr">
-    <figure class="figure contain"><img src="images/u1l04-thucydides-head.jpg" alt="Head of Thucydides (Royal Ontario Museum, Toronto): a marble copy, made about the 2nd–1st century BCE, of a lost Greek portrait of the early 4th century BCE" loading="lazy"><figcaption>Head of Thucydides (Royal Ontario Museum, Toronto): a marble copy, made about the 2nd–1st century BCE, of a lost Greek portrait of the early 4th century BCE — <span class="cr">Photo: Captmondo (background removed) · Public domain</span></figcaption></figure>
+    <div class="stack">
+      <figure class="figure contain"><img src="images/u1l04-thucydides-head.jpg" alt="Head of Thucydides (Royal Ontario Museum, Toronto): a marble copy, made about the 2nd–1st century BCE, of a lost Greek portrait of the early 4th century BCE" loading="lazy"><figcaption>Head of Thucydides (Royal Ontario Museum, Toronto): a marble copy, made about the 2nd–1st century BCE, of a lost Greek portrait of the early 4th century BCE — <span class="cr">Photo: Captmondo (background removed) · Public domain</span></figcaption></figure>
+      <div class="card quiet u1l04-surv"><div class="k">How do we have ancient texts?</div>
+        <p class="body">Books were copied by hand, so what survives depends on who kept copying. The earliest manuscripts of Thucydides in F. W. Hall’s <i>Companion to Classical Texts</i> (1913) are from the 10th century CE, over 1,300 years after he wrote (list on a University of Florida page). Translations are choices too: Crawley (1874) uses coincidence to mean agreement. Writing was not only books: papyrus, pottery sherds (ostraca) and wooden tablets carried tax receipts and school exercises (University of Michigan, <i>Diversity in the Desert</i>).</p></div>
+      
+    </div>
     <div class="stack">
       <ul class="u1l04-facts">
         <li><b>Who:</b> Thucydides, son of Olorus, an Athenian, and a commander in the war he describes</li>
@@ -937,7 +950,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <p class="quote sm">It was also my fate to be an exile from my country for twenty years after my command at Amphipolis; and being present with both parties, and more especially with the Peloponnesians by reason of my exile, I had leisure to observe affairs somewhat particularly.</p>
         <p class="prov">Thucydides, <i>History of the Peloponnesian War</i> 5.26, trans. R. Crawley (1874) · the Peloponnesians = Sparta and its allies</p>
       </div>
-      <p class="qprompt">Was his exile a help or a problem for a historian of this war?</p>
+<p class="qprompt">Was his exile a help or a problem for a historian of this war?</p>
       <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Both. Exile let him watch both sides, especially Sparta’s. But he was no neutral observer: he had commanded in the war, failed at Amphipolis, and lost his place in his own city, which may have shaped how he judged Athens.</p></div>
     </div>
   </div>
@@ -1045,7 +1058,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
     <tr><td>3 · Nominalisation and noun groups</td><td>pack an idea into a noun, then link the next sentence to it</td><td>legitimise → this legitimisation · claim → his claim to the throne · a priestly decree in three scripts from 196 BCE</td></tr>
     <tr><td>4 · Evaluative modality</td><td>show how sure you are, no more and no less</td><td>may · probably · is likely to · suggests · it is unlikely that</td></tr>
     <tr><td>5 · Precise judgement</td><td>judge reliability for a question, with a precise verb</td><td>overstates · omits · is corroborated by · offers a partisan account of · reliable for … but not for … because …</td></tr>
-    <tr><td>+ Reference (add to any move)</td><td>tell the reader where the words are, whichever translation they use</td><td>(Thucydides 1.22) = book 1, chapter 22 · (Herodotus 3.61–79) · an inscription by its edition’s section: (Behistun §XIII)</td></tr>
+    <tr><td>+ Reference (add to any move)</td><td>tell the reader where the words are, whichever translation they use</td><td>(Thucydides 1.22) = book 1, chapter 22 · (Herodotus 3.61–79; Herodotus was a Greek historian of the 400s BCE) · an inscription by its edition’s section: (Behistun §XIII)</td></tr>
   </table></div>
   <p class="u1l04-tdt"><b>One sentence that does all of it:</b> <span class="nq">Darius’s appeal to Ahuramazda presents his rule as divinely chosen, legitimising a king who had seized the throne.</span> <span class="small">(a ‘This Does That’ sentence: evidence → precise verb → what it does)</span></p>
   <p class="small"><b>Citing an ancient text:</b> author, then book.chapter, close to the words you quote; name the translator once, in your list of sources: Thucydides, <i>History of the Peloponnesian War</i>, trans. R. Crawley (1874). Convention: McGill University Library, Classical Studies guide, “Citing Ancient Sources”.</p>
@@ -1063,6 +1076,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li><b>Who:</b> Darius I, king of Persia, who ruled 522–486 BCE</li>
         <li><b>What:</b> a relief and a long inscription in three languages: Old Persian, Elamite and Babylonian</li>
         <li><b>When and where:</b> carved about 520 BCE, about 100 metres up a cliff at Behistun (Bisotun), western Iran, beside the road from Babylon to Ecbatana</li>
+        <li><b>Reading it:</b> the ledge below was removed after carving “so that nobody could tamper with the inscriptions” (Livius). How many people in the Persian empire could read is not known; for Roman Britain, one schools resource estimates perhaps 5% (RIB).</li>
+        <li><b>Two claims to rule:</b> descent, “Eight of my race were kings before (me); I am the ninth” (§IV), and divine grace (§V, in the source).</li>
       </ul>
     </div>
     <div class="stack">
@@ -1115,7 +1130,9 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
     <div class="u1l04-jc"><span class="u1l04-jcl">!</span><div><p class="qprompt">A decisive last sentence: answer the question</p>
       <p class="u1l04-sent vp reveal">Behistun is thus invaluable as Darius’s propaganda but, on its own, weak evidence for the truth of his accession.</p></div></div>
   </div>
-  <p class="small">Quotation in these sentences: the Behistun inscription §LVI, trans. L. W. King and R. C. Thompson (1907). Herodotus: <i>Histories</i> 3.61–79.</p>
+  <div class="card quiet u1l04-bg"><div class="k">Background · who says what about 522 BCE</div>
+    <p class="body"><b>Darius’s version (Behistun):</b> a Magus called Gaumâta claimed to be Smerdis (Bardiya), the son of Cyrus, and seized the kingdom; afterwards Cambyses II died, and Darius killed Gaumâta with a few men (§§XI–XIII). <b>Herodotus</b> (a Greek from Halicarnassus, about 480–429 BCE, born some forty years after Darius took the throne) tells a similar story (<i>Histories</i> 3.61–79). Jona Lendering (Livius) thinks interviews were probably Herodotus’s most important source, and calls his story “more or less identical to the official Persian propaganda”. Lendering also writes: “The possibility can certainly not be excluded that Darius did not kill an usurper, but a man who had a far better claim to the throne.” In Darius’s texts the lie also means revolt: “the lie multiplied in the land” (§X).</p></div>
+  <p class="small">Quotation in these sentences: the Behistun inscription §LVI, trans. L. W. King and R. C. Thompson (1907). Herodotus: <i>Histories</i> 3.61–79. Background: King and Thompson (1907) §X; Livius, “Darius the Great” and “Herodotus (5)” (J. Lendering).</p>
 </div>
 </section>
 
@@ -1167,6 +1184,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       </ul>
     </div>
     <div class="stack">
+      <div class="card quiet u1l04-bg"><div class="k">Context · who were the Ptolemies?</div>
+        <p class="body">A Macedonian Greek dynasty. Ptolemy I, one of Alexander the Great’s marshals, took charge of Egypt in 323 BCE and became king in 305 BCE (Bevan 1927). By 196 BCE native revolts in the Delta and Upper Egypt had gone on for years, and the court was winning the priests’ support with concessions (Bevan 1927, pp. 260–262; British Museum). Hence three scripts: hieroglyphic, which suited a priestly decree; Demotic, the native script for daily use; and Greek, the language of the administration (British Museum).</p></div>
       <div class="src u1l04-ex">
         <div class="k">Source · the Rosetta Stone decree (the Greek text)</div>
         <p class="quote sm"><span class="ed">[Who made it]</span> The chief priests and prophets … and all the other priests who have come together to the king from the temples throughout the land to Memphis … declared: <span class="ed">[What the king did]</span> … being a god sprung from a god and goddess … has dedicated to the temples revenues in money and corn … of the revenues and taxes which he receives from Egypt some has wholly remitted and others has lightened … having gone to Lycopolis, in the Busirite nome, which had been occupied and fortified against a siege … presently took the town by storm, and destroyed all the impious men in it … <span class="ed">[How it was to be shown]</span> This decree shall be set up on a stele of hard stone, in sacred and native and Greek letters, and set up in each of the first, second, and third (rank) temples at the image of the ever-living king.</p>
@@ -1323,6 +1342,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
           <li>Herodotus tells the story of a Magus who pretended to be Smerdis.</li>
           <li>Darius says that no one <span class="nq">“dared say aught against Gaumâta, the Magian”</span> until he came.</li>
         </ol></div>
+      <div class="card quiet"><div class="k">Who could read it?</div>
+        <p class="body">“Perhaps around 5% of the population of Britain would have been able to read” when tombstones like this were erected, though the figure “varies considerably between regions and contexts” (Roman Inscriptions of Britain Online, schools resource “Studying Stone Inscriptions”).</p></div>
       <div class="src reveal" data-veil="Show the references"><div class="k">References · written for this lesson</div>
         <p class="quote sm model">1 · (Thucydides 1.22) · 2 · (Herodotus 3.61–79) · 3 · (Behistun §XIII). Once, in your list of sources, name the translation: Thucydides, <i>History of the Peloponnesian War</i>, trans. R. Crawley (1874).</p></div>
     </div>
@@ -1401,6 +1422,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <p class="small">The Rosetta Stone decree, Greek text, trans. E. R. Bevan, <i>The House of Ptolemy</i> (London: Methuen, 1927; public domain), from <a href="https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Africa/Egypt/_Texts/BEVHOP/8*.html">LacusCurtius</a>. Facts: the British Museum (EA 24), <a href="https://artsandculture.google.com/asset/the-rosetta-stone/DgH6pMM1guUUPA">on Google Arts &amp; Culture</a>; J.-F. Champollion, <a href="https://archive.org/details/bub_gb_7PymbAAf0lcC"><i>Lettre à M. Dacier</i></a> (Paris, 1822). Thucydides’ portrait: Royal Ontario Museum, 957.159.</p>
       <p class="small">Herodotus, <i>Histories</i> 1.101, 1.132 and 3.61–79, trans. George Rawlinson (public domain), from the <a href="http://classics.mit.edu/Herodotus/history.html">Internet Classics Archive</a> (teacher notes). The treaty in Thucydides 5.47: <a href="https://www.atticinscriptions.com/inscription/IGI3/83">Attic Inscriptions Online, IG I³ 83</a>. Decipherment: Livius, “Behistun (2)”; Hackl, “On the Rocks”, <i>Iraq</i> 87 (2025).</p>
       <p class="small">Julius Vitalis’s tombstone: <a href="https://romaninscriptionsofbritain.org/inscriptions/156">RIB 156</a>, translation from <i>Roman Inscriptions of Britain</i> Online (CC BY 4.0); the RIB schools resource “Studying Stone Inscriptions” (teacher notes). Citing ancient texts: <a href="https://libraryguides.mcgill.ca/classics/citations">McGill University Library, Classical Studies guide, “Citations”</a>.</p>
+      <p class="small">Added 29 November 2026: E. R. Bevan, <i>The House of Ptolemy</i> (1927), chapters II and VIII (pp. 260–262), LacusCurtius; J. Lendering, Livius.org, “Herodotus (5)”, “Darius the Great” and “Behistun”; RIB schools resource, <a href="https://romaninscriptionsofbritain.org/schools/resources/KS5%20Studying_Stone_Inscriptions.pdf">“Studying Stone Inscriptions”</a>; “Ancient Manuscript Sources”, University of Florida (after F. W. Hall, <i>A Companion to Classical Texts</i>, 1913); University of Michigan, <i>Diversity in the Desert</i>, “Writing Materials and Different Languages”.</p>
       <p class="small">The model paragraphs, the class paragraph and the summary were written for this lesson.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus and program</div>

@@ -825,6 +825,15 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
 .u2l05-lsgrid img{display:block; width:100%; height:15vh; object-fit:cover; border-radius:8px; box-shadow:var(--shadow);}
 .u2l05-lsl{position:absolute; top:5px; left:5px; width:1.7em; height:1.7em; border-radius:50%; background:var(--solid); color:#fff; display:grid; place-items:center; font-weight:700; z-index:1;}
 @media (max-width:900px){ .u2l05-lsgrid{grid-template-columns:repeat(2,minmax(0,1fr));} .u2l05-lsgrid img{height:auto; aspect-ratio:4/3;} }
+
+/* gap fix 29 Nov 2026: background line under the hinge question */
+.u2l05-bg{margin:.8em 0 0; font-size:calc(var(--fs-body)*.8); line-height:1.4; color:var(--slate);}
+.u2l05-bg b{color:var(--ink);}
+@media (max-height:820px){
+  html:not(.read) .u2l05-walknote{padding:.4em .8em;}
+  html:not(.read) .u2l05-walknote .k{font-size:calc(var(--fs-body)*.9); margin-bottom:.1em;}
+  html:not(.read) .u2l05-walknote .body{font-size:calc(var(--fs-body)*.8); line-height:1.32;}
+}
 </style>
 </head>
 <body>
@@ -969,7 +978,7 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
         <li class="reveal"><b>Around it:</b> walls and towers, especially on the east, facing the mountain</li>
         <li class="reveal"><b>Kings (names and dates only):</b> Darius I 522–486 · Xerxes I 486–465 · Artaxerxes I 465–424 · Darius II 423–404 · Artaxerxes II 404–358 · Artaxerxes III 358–338 · Arses 338–336 · Darius III 336–330 BCE. Darius I, who began the terrace, and Darius III, the last Achaemenid king, are two different men, about 150 years apart.</li>
       </ul>
-      <div class="note reveal" data-code="analysis"><div class="k">Our walk</div><p class="body">We will follow the entrance built under Xerxes, up the stairway in the north-west. Before that, the main way in was probably from the south.</p></div>
+      <div class="note reveal u2l05-walknote" data-code="analysis"><div class="k">Our walk</div><p class="body">We will follow the entrance built under Xerxes, up the stairway in the north-west. Before that, the main way in was probably from the south: Darius’s inscriptions are cut into the southern terrace wall, and Livius writes, “Probably, this was the original entrance of the complex”.</p></div>
     </div>
   </div>
 </div>
@@ -1084,18 +1093,19 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
 <g class="linked" id="u2l05-w3"><polygon class="u2l05-hl" points="320.3,449.0 556.7,381.2 615.7,587.0 379.3,654.8"/><polyline class="u2l05-route" marker-end="url(#u2l05-arrow2)" points="355.0,340.0 378.0,368.0 412.0,396.0"/><text class="u2l05-stop" x="468.0" y="530.0"><tspan x="468.0" dy="0.0">3 · Apadana</tspan></text></g>
 <g class="linked" id="u2l05-w4"><polygon class="u2l05-hl" points="649.9,439.2 830.7,387.4 878.1,552.8 697.3,604.6"/><polyline class="u2l05-route" marker-end="url(#u2l05-arrow2)" points="378.0,292.0 570.0,296.0 710.0,326.0 740.0,395.0"/><text class="u2l05-stop" x="764.0" y="486.2"><tspan x="764.0" dy="0.0">4 · Hall of a</tspan><tspan x="764.0" dy="39.6">Hundred Columns</tspan></text></g>
 </svg><figcaption>Simplified plan drawn for this lesson (not to scale)</figcaption></figure>
-    <div class="u2l05-stops">
+    <div class="u2l05-stops u2l05-tight">
       <div class="u2l05-stopcard reveal" data-also="#u2l05-w3">
         <figure><img src="images/u2l05-apadana-columns.jpg" alt="A very tall stone column of the Apadana with a carved top; in the distance, two columns and the stone doorways of the Gate of All Nations" loading="lazy"></figure>
         <div><p class="t">3 · The Apadana</p>
           <p><span class="lab saw">They saw:</span> a square hall at the heart of the terrace, begun by Darius I: 72 columns about 20–24 metres high, on a platform with carved stairways (Lesson 6).</p>
-          <p><span class="lab">Designed to:</span> receive the empire’s representatives in a space big enough for hundreds of people, under columns that dwarfed them.</p></div>
+          <p><span class="lab">Designed to:</span> receive the empire’s representatives in a space big enough for hundreds of people, under columns that dwarfed them.</p>
+          <p><span class="lab">Debated:</span> Herzfeld (1941) and other scholars argue that Persepolis was built as the site of the New Year festival (Nowruz); Nylander (1974) and Calmeyer (1980) deny that there is any evidence the festival was celebrated in the Achaemenid period (Shahbazi, <i>Encyclopaedia Iranica</i>). Lesson 11 weighs the debate.</p></div>
       </div>
       <div class="u2l05-stopcard reveal" data-also="#u2l05-w4">
         <figure><img src="images/u2l05-hall-of-a-hundred-columns.jpg" alt="Rows of broken stone column bases and tall carved stone doorways, with a rocky mountain behind" loading="lazy"></figure>
         <div><p class="t">4 · The Hall of a Hundred Columns</p>
           <p><span class="lab saw">They saw:</span> the Throne Hall, begun under Xerxes and finished under Artaxerxes I: about 68.5 metres square, entered from the north through a porch guarded by two great stone bulls.</p>
-          <p><span class="lab">Designed to:</span> give the king a second great hall for audiences; its carved doorways show the king on his throne (Lesson 7).</p></div>
+          <p><span class="lab">Designed to:</span> give the king a second great hall for audiences; its carved doorways show the king on his throne (Lesson 7). Livius adds that “at an unknown moment” its function changed and it became a store room, probably because the Treasury was too small.</p></div>
       </div>
       <p class="small credline">Images: Bernard Gagnon (CC BY-SA 4.0) · Bernard Gagnon (CC BY-SA 4.0). Full details on the last slide.</p>
     </div>
@@ -1156,12 +1166,12 @@ html:not(.read) .u2l05-dense .u2l05-labels th{padding:.26em .5em;}
         <figure><img src="images/u2l05-tachara-palace-of-darius.jpg" alt="The stone doorways and window frames of a palace, standing on a platform above a carved stairway" loading="lazy"></figure>
         <div><p class="t">5 · The Tripylon and the palaces</p>
           <p><span class="lab saw">They saw:</span> the Tripylon (“triple gate”) between the two halls, with doors north, east and south; beyond it, to the south, the palaces: the Tachara of Darius I (pictured) and the larger Hadish, built under Xerxes on higher ground.</p>
-          <p><span class="lab">Probably meant to:</span> keep the king’s own palaces apart from the public halls (an inference from the plan). Was the Tripylon a council hall or just a grand corridor? Scholars disagree.</p></div>
+          <p><span class="lab">Probably meant to:</span> keep the king’s own palaces apart from the public halls (an inference from the plan). Its purpose is debated. Schmidt, the expedition’s later director, thought it “presumably the first audience hall” (1939, p. 2) and later called it the Council Hall; Livius reports that other scholars see “just a monumental corridor between three buildings”.</p></div>
       </div>
       <div class="u2l05-stopcard reveal" data-also="#u2l05-w6">
         <figure><img src="images/u2l05-treasury-and-harem-from-south-east.jpg" alt="The low excavated stone foundations of a very large building, seen from a hillside, with a long modern building behind" loading="lazy"></figure>
         <div><p class="t">6 · The Treasury</p>
-          <p><span class="lab saw">Most visitors probably never saw:</span> the Treasury, one of Darius I’s first buildings, in the south-east corner beside what Schmidt called the garrison quarters and the towered wall; storerooms along the south, out of sight of the palaces.</p>
+          <p><span class="lab saw">Most visitors probably never saw:</span> the Treasury, one of Darius I’s first buildings, in the south-east corner beside what Schmidt called the garrison quarters (a conventional name: Livius says “Their function is unknown”) and the towered wall; storerooms along the south, out of sight of the palaces. Livius says it stored “the booty of the conquered tribes and states and the annual tribute of the king’s loyal subjects”.</p>
           <p><span class="lab">Its place:</span> behind walls, away from the halls. Once the main entrance was the north-west stairway, it lay at the back of the terrace.</p></div>
       </div>
       <p class="small credline">Images: Bernard Gagnon (CC BY-SA 4.0) · Bernard Gagnon (CC BY-SA 4.0). Full details on the last slide.</p>

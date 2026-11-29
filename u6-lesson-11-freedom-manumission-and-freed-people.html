@@ -789,6 +789,26 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u6l11-lsdense .u6l11-lsbank{margin:0;}
   html:not(.read) .u6l11-lsdense .stack{gap:6px;}
 }
+
+/* ---- gap-fix round (29 Nov 2026): the slides that gained a longer keylist */
+@media (max-height:820px){
+  html:not(.read) .u6l11-gap .keylist{gap:5px;}
+  html:not(.read) .u6l11-gap .keylist li{font-size:calc(var(--fs-body)*.64); line-height:1.28;}
+  html:not(.read) .u6l11-gap .keylist .t{font-size:calc(var(--fs-body)*.7);}
+  html:not(.read) .u6l11-gap .keylist .d{font-size:calc(var(--fs-body)*.66); line-height:1.3;}
+  html:not(.read) .u6l11-gap .keylist .num{width:1.5em; height:1.5em; font-size:.8em;}
+  html:not(.read) .u6l11-gap h2{font-size:calc(var(--fs-h2)*.76);}
+  html:not(.read) .u6l11-gap .u6l11-gloss{font-size:calc(var(--fs-body)*.66); margin:.3em 0 0;}
+  html:not(.read) .u6l11-gap > .prov{font-size:calc(var(--fs-body)*.62); margin:.1em 0;}
+  html:not(.read) .u6l11-gap.u6l11-tight .quote.sm{font-size:calc(var(--fs-body)*.64); line-height:1.3;}
+  html:not(.read) .u6l11-gap.u6l11-tight .note .body{font-size:calc(var(--fs-body)*.64); line-height:1.3;}
+  html:not(.read) .u6l11-gap.u6l11-tight .src{padding:8px 14px;}
+}
+
+/* gap-fix round: the credits list grew (new sources) */
+@media (max-height:820px){
+  html:not(.read) .u6l11-dense .u6l11-cite p.small{font-size:calc(var(--fs-body)*.62) !important; line-height:1.28 !important; margin:.3em 0 !important;}
+}
 </style>
 </head>
 <body>
@@ -940,7 +960,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="1 · Tomb reliefs" data-title="The reveal: three reliefs from Rome" data-kind="notes">
 <div class="wrap u6l11-dense u6l11-tight">
-  <p class="eyebrow">1 · Tomb reliefs · We do — the reveal · 5 minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow">1 · Tomb reliefs · We do — the reveal · 4 minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Three tomb reliefs in the British Museum: how do the people choose to be seen?</h2>
   <div class="u6l11-revrow">
     <div class="stack">
@@ -975,7 +995,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </section>
 
 <section class="slide" data-sec="2 · Manumission" data-title="Gaius 1.18 and 1.43: the laws of Augustus" data-kind="notes">
-<div class="wrap u6l11-dense u6l11-tight">
+<div class="wrap u6l11-dense u6l11-tight u6l11-gap">
   <p class="eyebrow">2 · Manumission and its limits · I do — think aloud · a lawyer on two laws · 2 minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="2"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Gaius on two Augustan laws: what did they limit?</h2>
   <div class="split" style="--cols:1.15fr 1fr">
@@ -997,7 +1017,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li class="reveal"><span class="num">1</span><span class="t">Who writes, and when</span><span class="d">Gaius, a Roman lawyer, in the reign of Antoninus Pius (about 160 CE), describing laws of Augustus about 160 years older.</span></li>
         <li class="reveal"><span class="num">2</span><span class="t">The age rule</span><span class="d">Under thirty, no citizenship on being freed, unless the freeing was by <i>vindicta</i> after “adequate motive” was proved before the council.</span></li>
         <li class="reveal"><span class="num">3</span><span class="t">The cap</span><span class="d">On freeing by will only (Gaius’s “testamentary manumission”): no more than a hundred. Gaius adds (1.44) that other forms of freeing were not limited by this law.</span></li>
-        <li class="reveal"><span class="num">4</span><span class="t">What to be careful of</span><span class="d">Gaius reports the rules. He does not say how often they applied or how many owners they stopped.</span></li>
+        <li class="reveal"><span class="num">4</span><span class="t">What to be careful of</span><span class="d">Gaius reports the rules. He does not say how often they applied, how many owners they stopped, or why. Gardner (2011, p. 428): the lex Aelia Sentia shows “concern not only about the numbers, but also about the characters of slaves being given their freedom”.</span></li>
+        <li class="reveal"><span class="num">5</span><span class="t">Two terms in the law</span><span class="d"><i>Vindicta</i> was one formal way of freeing (“the freedom-giving rod”, Tacitus 13.27); the others were the censor’s register and a will (Gaius 1.17). “The council” was a tribunal: a magistrate and, at Rome, five senators and five knights (Gardner, p. 428).</span></li>
       </ol>
       <p class="qprompt">What did these two laws limit, and what could an owner still do?</p>
       <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">They limited who became a citizen on being freed (an enslaved person under thirty, unless freed by <i>vindicta</i> after “adequate motive” was proved), and how many a person could free by will (no more than a hundred). Owners could still free people: the first rule affected the freed person’s status, the second only freeing by will.</p></div>
@@ -1007,9 +1028,9 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </section>
 
 <section class="slide" data-sec="2 · Manumission" data-title="Pliny 8.16 and Mouritsen: what did freeing give an owner?" data-kind="notes">
-<div class="wrap u6l11-dense u6l11-tight">
-  <p class="eyebrow">2 · Manumission and its limits · I do — think aloud · an owner’s letter and a historian · 1½ minutes<span class="ltags sm"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></p>
-  <h2>What did freeing someone give the owner?</h2>
+<div class="wrap u6l11-dense u6l11-tight u6l11-gap">
+  <p class="eyebrow">2 · Manumission and its limits · I do — think aloud · an owner’s letter, a historian, why owners freed · 2 minutes</p>
+  <h2>What did freeing someone give the owner?<span class="ltags inh2"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="src">
       <div class="k">Source · a letter to a friend, from an owner</div>
@@ -1022,6 +1043,12 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <p class="prov">H. Mouritsen, <span class="nq">“Slavery and Manumission in the Roman Elite”</span>, in M. George (ed.), <i>Roman Slavery and Roman Material Culture</i> (University of Toronto Press, 2013), p. 60. “Slaves” is his word.</p>
     </div>
   </div>
+  <ol class="keylist">
+    <li class="reveal"><span class="num">1</span><span class="t">A reward and an incentive</span><span class="d">Morley (2011, p. 281): freeing was possible “above all” for those “who held responsible positions or were intimate with their owners”, and “offered a clear incentive for loyalty and hard work”.</span></li>
+    <li class="reveal"><span class="num">2</span><span class="t">Buying freedom</span><span class="d">If a person bought freedom “with money he had earned from a salary or from the use of the peculium” (an owner’s fund for an enslaved person), the owner “profited from his endeavours and then received the cost of replacing him” (Morley, p. 281).</span></li>
+    <li class="reveal"><span class="num">3</span><span class="t">A loyal follower</span><span class="d">The patron “enjoyed the social prestige of a reputation for generosity and a following of dependants” (Morley). Mouritsen (pp. 60–61): a new freedman often had children “who would remain in slavery”, “further ensuring the freedman’s loyalty and continuity of service”.</span></li>
+  </ol>
+  <p class="prov">Morley: N. Morley, <span class="nq">“Slavery under the Principate”</span>, in Bradley and Cartledge (eds), <i>The Cambridge World History of Slavery</i>, vol. 1 (2011), p. 281.</p>
   <div class="split" style="--cols:1fr 1fr">
     <p class="qprompt reveal">What does each source suggest an owner gained by freeing someone, and whose words are they?</p>
     <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">Pliny: a consolation after deaths in his household, in his own words to a friend; it is his claim about his habit, not a record. Mouritsen: freed staff “as a rule were expected to remain in their patron’s service”, so the owner kept a trusted person’s work and showed generosity at little cost, in his reading of two elite households. Neither is a freed person’s own account.</p></div>
@@ -1030,8 +1057,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </section>
 
 <section class="slide" data-sec="2 · Manumission" data-title="Mouritsen’s estimate, as George summarises it" data-kind="notes">
-<div class="wrap u6l11-dense u6l11-tight">
-  <p class="eyebrow">2 · Manumission and its limits · I do — think aloud · an estimate and its hedge · 1½ minutes<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="4"><b class="lk">B</b>Writing</span></span></span></p>
+<div class="wrap u6l11-dense u6l11-tight u6l11-gap">
+  <p class="eyebrow">2 · Manumission and its limits · I do — think aloud · an estimate and its hedge · 1 minute<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="4"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>How common was freeing? An estimate and its hedge</h2>
   <div class="split" style="--cols:1.15fr 1fr">
     <div class="stack">
@@ -1051,6 +1078,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li class="reveal"><span class="num">1</span><span class="t">Who says what</span><span class="d">George, the editor, summarises Mouritsen: “relatively high … but … far from universal” are her words, not his.</span></li>
         <li class="reveal"><span class="num">2</span><span class="t">What the figure is based on</span><span class="d">The inscriptions in the shared tombs (<i>columbaria</i>) of two elite households in Rome, the Statilii and the Volusii.</span></li>
         <li class="reveal"><span class="num">3</span><span class="t">The hedge</span><span class="d">“may have been freed at any time”: an estimate, from tombs.</span></li>
+        <li class="reveal"><span class="num">4</span><span class="t">His own caution</span><span class="d">Mouritsen (pp. 61–62): the two households “may not be representative of Roman households in general. In smaller households with fewer slaves manumission is likely to have been rarer and later”.</span></li>
       </ol>
       <p class="qprompt">Put “relatively high … but … far from universal” in your own words, and say what the figure is based on.</p>
       <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">In these two households freeing was relatively common compared with other slave societies, but far from everyone was freed: Mouritsen himself writes that “many slaves never gained their freedom”. The figure, 25 to 33 per cent, is his estimate from the tomb inscriptions of two elite households in Rome, and he hedges it (“may have been freed at any time”).</p></div>
@@ -1060,7 +1088,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </section>
 
 <section class="slide" data-sec="2 · Manumission" data-title="Pliny the Elder 33.134: three very rich freedmen" data-kind="notes">
-<div class="wrap u6l11-dense">
+<div class="wrap u6l11-dense u6l11-gap">
   <p class="eyebrow">2 · Manumission and its limits · I do — think aloud · a writer on wealth · 1 minute<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="5"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Pliny the Elder on Pallas, Callistus and Narcissus</h2>
   <div class="split" style="--cols:1.15fr 1fr">
@@ -1075,14 +1103,48 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <ol class="keylist">
         <li class="reveal"><span class="num">1</span><span class="t">Who writes, and when</span><span class="d">Pliny the Elder, a Roman writer, in the 70s CE, about a generation after Claudius (reigned 41–54 CE).</span></li>
         <li class="reveal"><span class="num">2</span><span class="t">What he says</span><span class="d">Many freed people were “much more wealthy” than Crassus, whom he calls the richest citizen after Sulla; he names three under Claudius.</span></li>
-        <li class="reveal"><span class="num">3</span><span class="t">What to be careful of</span><span class="d">He gives no figure for the three, and he is writing about wealth, not about freed people in general.</span></li>
+        <li class="reveal"><span class="num">3</span><span class="t">Who they were</span><span class="d">Freedmen at the centre of Claudius’s court (Pallas had belonged to Claudius’s mother, Antonia: Josephus calls him “the most faithful of her servants”, <i>Antiquities</i> 18.6.6). Tacitus (<i>Annals</i> 12.1) shows Callistus, Pallas and Narcissus competing over which wife Claudius should marry. Morley (2011, p. 281): Narcissus and Pallas “wielded influence because of their access to the emperor”; “Until the reign of Domitian, freedmen headed all the great Palatine bureaux” (p. 282), the emperor’s offices.</span></li>
+        <li class="reveal"><span class="num">4</span><span class="t">What to be careful of</span><span class="d">He gives no figure for the three, and he is writing about wealth, not about freed people in general.</span></li>
       </ol>
       <p class="qprompt">What does Pliny the Elder say about these three, and what does he not say?</p>
       <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">He says that “all at the same time, in the reign of the Emperor Claudius” Pallas, Callistus and Narcissus, freed people, were “much more wealthy” than Crassus. He gives no sums, and says nothing about how typical they were.</p></div>
     </div>
   </div>
 </div>
+</section><section class="slide" data-sec="2 · Manumission" data-title="What freed status gave, owed and withheld" data-kind="notes">
+<div class="wrap u6l11-dense u6l11-tight u6l11-gap">
+  <p class="eyebrow">2 · Manumission and its limits · I do — explanation · what a freed person gained, owed and could not do · 2 minutes</p>
+  <h2>Freed, but not freeborn: what the status meant</h2>
+  <div class="split" style="--cols:.9fr 1.5fr">
+    <div class="stack">
+      <div class="src">
+        <div class="k">Source · a lawyer’s textbook, on the two kinds of free people</div>
+        <p class="quote sm">The freeborn are free by birth; freedmen by manumission from legal slavery.</p>
+        <p class="quote sm">… becomes a citizen of Rome: a slave who fails to satisfy any one of these conditions becomes only a Latin.</p>
+        <p class="prov">Gaius, <i>Institutes</i> 1.11 and 1.17, about 160 CE · trans. E. Poste (1904)</p>
+      </div>
+      <div class="src">
+        <div class="k">Source · a historian, on a Senate debate of 56 CE about freed people</div>
+        <p class="quote sm">It would be no grievance for the enfranchised to have to keep their freedom by the same respectful behaviour which had procured it for them.</p>
+        <p class="quote sm">… very many too of the knights and several of the senators derived their origin from no other source.</p>
+        <p class="prov">Tacitus, <i>Annals</i> 13.26 and 13.27, early 2nd century CE · trans. A. J. Church and W. J. Brodribb (1876). The first line is from the case put by senators who wanted patrons to be able to take freedom back; the second, from the reply, which “prevailed”.</p>
+      </div>
+    </div>
+    <div class="stack">
+      <ol class="keylist">
+        <li class="reveal"><span class="num">1</span><span class="t">Gained · citizenship</span><span class="d">Properly freed people were “accepted into the citizen body with remarkably few restrictions on their rights” (Morley 2011, p. 281).</span></li>
+        <li class="reveal"><span class="num">2</span><span class="t">Gained · marriage and wealth</span><span class="d">Augustus’s laws gave freed people “incentives to marry and have legitimate citizen children” (Gardner 2011, p. 429); the museum label on relief B names “the legitimate marriage of former slaves”. Some “entered business on their own account” (Morley, p. 281).</span></li>
+        <li class="reveal"><span class="num">3</span><span class="t">Owed · respect and service</span><span class="d">The former owner became the patron, who kept “certain rights” (Smith 1875, p. 705); freed staff “as a rule were expected to remain in their patron’s service” (Mouritsen, p. 60).</span></li>
+        <li class="reveal"><span class="num">4</span><span class="t">Withheld · public office</span><span class="d">“As a freed slave, Trimalchio cannot hold the public offices that were so closely associated with both power and honour” (Joshel 2011, p. 225; a fictional freedman, but a general point).</span></li>
+        <li class="reveal"><span class="num">5</span><span class="t">Only a Latin</span><span class="d">Freed informally, a person became a “Junian Latin”: free, but a “stateless foreigner” who could not make a will; the property went to the former owner at death (Gardner, p. 428; Smith, p. 705). Marriage and a child who survived a year gave a route to citizenship (Gardner).</span></li>
+        <li class="reveal"><span class="num">6</span><span class="t">Their children</span><span class="d">Children born after a parent was freed were freeborn (“The sons of libertini were ingenui”, Smith, p. 705); descendants could be “taunted with their servile origin” (p. 706); children born before freeing often “would remain in slavery” (Mouritsen, pp. 60–61).</span></li>
+      </ol>
+      <p class="u6l11-gloss">Rules and speakers’ views: none says how many freed people used these rights, or how others treated them day to day.</p>
+    </div>
+  </div>
+</div>
 </section>
+
 
 <section class="slide" data-sec="2 · Manumission" data-title="Notes: manumission and its limits" data-kind="notes">
 <div class="wrap u6l11-dense">
@@ -1222,7 +1284,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="Close" data-title="Check: gesture vote" data-kind="notes">
 <div class="wrap u6l11-dense">
-  <p class="eyebrow">Check · gesture vote and cold calls · 5 minutes</p>
+  <p class="eyebrow">Check · gesture vote and cold calls · 4 minutes</p>
   <h2><span class="nq">“Freedom changed little for most freed people.”</span></h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="card accent"><div class="k">Vote on <span class="nq">“3, 2, 1, show”</span></div>
@@ -1392,7 +1454,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <div class="u6l11-lsbank"><span>freed</span><span>citizen</span><span>owner</span><span>patron</span><span>work</span></div>
       <p class="body">Use at least two words from the bank. Start with: <span class="nq">“The owner gained a …”</span></p>
       <p class="body"><b>You can say it, type it, or tell a helper who writes it down.</b></p>
-      <div class="note reveal" data-veil="Try it first — then show a sample answer"><p class="body"><b>Check.</b> A sample answer: <span class="nq">“The owner usually gained a worker who stayed in his service, and the freed person could gain citizenship.”</span> Yours is fine if it uses two words from the bank and matches the cards. The sample says “usually” and “could” because citizenship depended on the freeing meeting the law’s conditions (Gaius 1.17–1.18, slide 8), and staff were expected to stay “as a rule”.</p></div>
+      <div class="note reveal" data-veil="Try it first — then show a sample answer"><p class="body"><b>Check.</b> A sample answer: <span class="nq">“The owner usually gained a worker who stayed in his service, and the freed person could gain citizenship.”</span> Yours is fine if it uses two words from the bank and matches the cards. The sample says “usually” and “could” because citizenship depended on the freeing meeting the law’s conditions (Gaius 1.17–1.18), and staff were expected to stay “as a rule”.</p></div>
     </div>
   </div>
 </div>
@@ -1404,8 +1466,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u6l11-cite"><div class="k">Written sources</div>
-      <p class="small">Gaius, <i>Institutes</i> 1.17, 1.18, 1.42–1.44: trans. E. Poste, <i>Gai Institutiones or Institutes of Roman Law by Gaius</i>, 4th edn, rev. E. A. Whittuck (Oxford: Clarendon Press, 1904, public domain), <a href="https://archive.org/details/gaiinstitutiones00gaiuuoft">archive.org</a>. Pliny the Younger, <i>Letters</i> 8.16: trans. W. Melmoth, revised by W. M. L. Hutchinson (Loeb Classical Library, 1915, public domain), <a href="https://archive.org/details/letterswithengli02plinuoft">archive.org</a>. Pliny the Elder, <i>Natural History</i> 33.134: trans. J. Bostock and H. T. Riley (1855, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=33:chapter=47">Perseus Digital Library</a> (Perseus text CC BY-SA 3.0 US). Tacitus, <i>Annals</i> 14.42 and 14.45: trans. A. J. Church and W. J. Brodribb (1876, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=14:chapter=42">Perseus Digital Library</a>. Seneca, <i>Epistle</i> 47.1 (practice): trans. R. M. Gummere (Loeb Classical Library, 1917, public domain), <a href="https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_47">Wikisource</a> (text CC BY-SA 4.0). Review: Cato 59.1 and Varro 1.17 (Hooper and Ash, Loeb 1934), Columella 1.6.3 (Ash, Loeb 1941) and Strabo 14.5.2 (Jones, Loeb 1929), all on <a href="https://penelope.uchicago.edu/Thayer/E/Roman/home.html">LacusCurtius</a> (public domain).</p>
-      <p class="small">Modern historians, quoted briefly: H. Mouritsen, <span class="nq">“Slavery and Manumission in the Roman Elite: A Study of the Columbaria of the Volusii and the Statilii”</span>, pp. 53 and 60, and M. George, Introduction, p. 7, in M. George (ed.), <i>Roman Slavery and Roman Material Culture</i> (Toronto: University of Toronto Press, 2013); K. R. Bradley, <i>Slavery and Rebellion in the Roman World, 140 B.C.–70 B.C.</i> (Indiana University Press, 1989), p. 102. The verse on the Hermia and Philematium relief (<i>CIL</i> VI 9499): trans. E. H. Warmington, <i>Remains of Old Latin</i> vol. 4 (Loeb Classical Library, 1940), as published at <a href="https://www.attalus.org/docs/cil/epitaph.html">attalus.org</a>. Gallery labels of the three reliefs, as transcribed on Wikimedia Commons by Mike Peel (CC BY-SA 4.0), and the record of the first relief on ancientrome.ru. The NESA <i>Glossary of key words</i> (definitions quoted word for word).</p></div>
+      <p class="small">Gaius, <i>Institutes</i> 1.11, 1.17, 1.18, 1.42–1.44: trans. E. Poste, <i>Gai Institutiones or Institutes of Roman Law by Gaius</i>, 4th edn, rev. E. A. Whittuck (Oxford: Clarendon Press, 1904, public domain), <a href="https://archive.org/details/gaiinstitutiones00gaiuuoft">archive.org</a>. Pliny the Younger, <i>Letters</i> 8.16: trans. W. Melmoth, revised by W. M. L. Hutchinson (Loeb Classical Library, 1915, public domain), <a href="https://archive.org/details/letterswithengli02plinuoft">archive.org</a>. Pliny the Elder, <i>Natural History</i> 33.134: trans. J. Bostock and H. T. Riley (1855, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=33:chapter=47">Perseus Digital Library</a> (Perseus text CC BY-SA 3.0 US). Tacitus, <i>Annals</i> 12.1, 13.26, 13.27, 14.42 and 14.45: trans. A. J. Church and W. J. Brodribb (1876, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=14:chapter=42">Perseus Digital Library</a>. Josephus, <i>Antiquities</i> 18.6.6: trans. W. Whiston (public domain), Perseus Digital Library. Seneca, <i>Epistle</i> 47.1 (practice): trans. R. M. Gummere (Loeb Classical Library, 1917, public domain), <a href="https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_47">Wikisource</a> (text CC BY-SA 4.0). Review: Cato 59.1 and Varro 1.17 (Hooper and Ash, Loeb 1934), Columella 1.6.3 (Ash, Loeb 1941) and Strabo 14.5.2 (Jones, Loeb 1929), all on <a href="https://penelope.uchicago.edu/Thayer/E/Roman/home.html">LacusCurtius</a> (public domain).</p>
+      <p class="small">Modern historians, quoted briefly: H. Mouritsen, <span class="nq">“Slavery and Manumission in the Roman Elite: A Study of the Columbaria of the Volusii and the Statilii”</span>, pp. 53 and 60–62, and M. George, Introduction, p. 7, in M. George (ed.), <i>Roman Slavery and Roman Material Culture</i> (Toronto: University of Toronto Press, 2013); K. R. Bradley, <i>Slavery and Rebellion in the Roman World, 140 B.C.–70 B.C.</i> (Indiana University Press, 1989), p. 102; N. Morley, <span class="nq">“Slavery under the Principate”</span>, J. F. Gardner, <span class="nq">“Slavery and Roman law”</span> and S. R. Joshel, <span class="nq">“Slavery and Roman literary culture”</span>, in K. Bradley and P. Cartledge (eds), <i>The Cambridge World History of Slavery</i>, vol. 1 (Cambridge University Press, 2011), pp. 281–282, 426–429 and 225; W. Smith (ed.), <i>A Dictionary of Greek and Roman Antiquities</i> (London: John Murray, 1875), “Libertus”, pp. 705–706 (public domain), on <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/SMIGRA*/Libertus.html">LacusCurtius</a>. The verse on the Hermia and Philematium relief (<i>CIL</i> VI 9499): trans. E. H. Warmington, <i>Remains of Old Latin</i> vol. 4 (Loeb Classical Library, 1940), as published at <a href="https://www.attalus.org/docs/cil/epitaph.html">attalus.org</a>. Gallery labels of the three reliefs, as transcribed on Wikimedia Commons by Mike Peel (CC BY-SA 4.0), and the record of the first relief on ancientrome.ru. The NESA <i>Glossary of key words</i> (definitions quoted word for word).</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>

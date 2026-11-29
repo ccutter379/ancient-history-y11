@@ -824,6 +824,32 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
   html:not(.read) .u1l06-dense .u1l06-restored .body{font-size:calc(var(--fs-body)*.66); line-height:1.3;}
   html:not(.read) .u1l06-dense .u1l06-restored{margin-top:-.2em;}
 }
+
+/* ---- Gap fix (29 November 2026): open fact cards */
+.u1l06-ctx .body{font-size:calc(var(--fs-body)*.8); line-height:1.4;}
+.u1l06-ctx .prov{margin-top:.3em;}
+.u1l06-ctxlist{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:.3em;
+  font-size:calc(var(--fs-body)*.78); line-height:1.36;}
+.u1l06-ctxlist b{color:var(--deep);}
+@media (max-height:820px){
+  html:not(.read) .u1l06-dense .u1l06-ctx{padding:7px 13px;}
+  html:not(.read) .u1l06-dense .u1l06-ctx .body{font-size:calc(var(--fs-body)*.68); line-height:1.32;}
+  html:not(.read) .u1l06-dense .u1l06-ctxlist{font-size:calc(var(--fs-body)*.62); line-height:1.28; gap:.2em;}
+  html:not(.read) .u1l06-dense .u1l06-ctx .prov{font-size:calc(var(--fs-chrome)*.82); margin-top:.2em;}
+  html:not(.read) .u1l06-pilt .u1l06-bigfig .figure img{max-height:25vh;}
+}
+
+/* the Mask of Agamemnon table: four positions */
+.u1l06-mtable{table-layout:fixed; width:100%;}
+.u1l06-mtable th:nth-child(1){width:23%;} .u1l06-mtable th:nth-child(2){width:17%;}
+.u1l06-mtable td:first-child{white-space:normal;}
+.u1l06-mtable td{vertical-align:top;}
+@media (max-width:900px){ .u1l06-mtable{table-layout:auto;} }
+@media (max-height:820px){
+  html:not(.read) .u1l06-mask .u1l06-mtable{font-size:calc(var(--fs-body)*.64);}
+  html:not(.read) .u1l06-mask .u1l06-mtable td{padding:.25em .5em;}
+  html:not(.read) .u1l06-mask .small{font-size:calc(var(--fs-chrome)*.85);}
+}
 </style>
 </head>
 <body>
@@ -991,6 +1017,9 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
           <li class="reveal"><span class="num">⚑</span><span class="t">National pride</span><span class="d">“Proof” that a nation has an ancient, glorious past.</span></li>
         </ol></div>
       <div class="note reveal" data-code="judgement"><div class="k">Why it matters</div><p class="body">A fake source corrupts the evidence. Conclusions built on it can be wrong, and it can mislead research for decades.</p></div>
+      <div class="card u1l06-ctx"><div class="k">Also for written sources: textual analysis</div>
+        <p class="body">Does the grammar and wording fit the language of its claimed time? Does the text copy a modern edition, errors included? Critics of the papyrus on card C found errors in its Coptic grammar and words matching a 2002 PDF edition, with its typing error.</p>
+        <p class="prov">Case C: A. Bernhard and C. Askeland, <i>New Testament Studies</i> 61.3 (2015)</p></div>
     </div>
     <div class="stack">
       <ol class="keylist u1l06-methods">
@@ -1008,11 +1037,21 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
 </section>
 
 <section class="slide" data-sec="1 · Why fakes matter" data-title="Piltdown Man: the claim" data-kind="notes">
-<div class="wrap u1l06-dense">
+<div class="wrap u1l06-dense u1l06-pilt">
   <p class="eyebrow">1 · Why fakes matter · I do — the worked model: claim → test → result<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="1"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Piltdown Man: the claim, and why experts believed it</h2>
   <div class="split" style="--cols:1.05fr 1fr">
-    <div class="u1l06-bigfig"><figure class="figure contain"><img src="images/u1l06-piltdown-skull-discussion-1915.jpg" alt="Discussion on the Piltdown Skull, painted by John Cooke for the Royal Academy in 1915: Charles Dawson and Arthur Smith Woodward stand at the back on the right; Arthur Keith, in the white coat, studies the skull (Geological Society of London)" loading="lazy"><figcaption>Discussion on the Piltdown Skull, painted by John Cooke for the Royal Academy in 1915: Charles Dawson and Arthur Smith Woodward stand at the back on the right; Arthur Keith, in the white coat, studies the skull (Geological Society of London) — <span class="cr">Painting: John Cooke (1915) · Public domain</span></figcaption></figure></div>
+    <div class="stack">
+      <div class="u1l06-bigfig"><figure class="figure contain"><img src="images/u1l06-piltdown-skull-discussion-1915.jpg" alt="Discussion on the Piltdown Skull, painted by John Cooke for the Royal Academy in 1915: Charles Dawson and Arthur Smith Woodward stand at the back on the right; Arthur Keith, in the white coat, studies the skull (Geological Society of London)" loading="lazy"><figcaption>Discussion on the Piltdown Skull, painted by John Cooke for the Royal Academy in 1915: Charles Dawson and Arthur Smith Woodward stand at the back on the right; Arthur Keith, in the white coat, studies the skull (Geological Society of London) — <span class="cr">Painting: John Cooke (1915) · Public domain</span></figcaption></figure></div>
+      <div class="card u1l06-ctx"><div class="k">Facts to use · what experts expected, and what points to Dawson</div>
+        <ul class="u1l06-ctxlist">
+          <li><b>Expected:</b> the forger “would have known what the British scientific community was anticipating in a missing link between apes and humans: a large brain, an ape-like face and jaws, and heavily fossilized materials that indicated great antiquity”.</li>
+          <li><b>Casts, not originals:</b> many scholars studied “the casts that were made and offered to other scholars for study”.</li>
+          <li><b>Pointing to Dawson:</b> “nothing was ever found at the site when Dawson was not there”, and “no further significant fossils, mammal or human, were discovered in the localities after his death in 1916”.</li>
+          <li><b>Motive, suggested and not proved:</b> “it has been suggested that his motive was scientific recognition and, in particular, his ambition to be elected a Fellow of the Royal Society”. His nomination in 1913 was not successful.</li>
+        </ul>
+        <p class="prov">I. De Groote et al., <i>Royal Society Open Science</i> 3 (2016), 160328 (CC BY 4.0)</p></div>
+    </div>
     <div class="stack">
       <ul class="u1l06-facts">
         <li><b>Who:</b> Charles Dawson, an amateur archaeologist, with Arthur Smith Woodward, Keeper of Geology at the British Museum (Natural History), now the Natural History Museum, London</li>
@@ -1106,7 +1145,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
       </div>
       <div class="u1l06-case">
         <div class="u1l06-blk"><span class="u1l06-lab">The tests</span><p><b>Provenance:</b> no documented findspot, only the dealer’s story; museums in Vienna and London had turned it down. In 1903 a jeweller wrote to a Paris newspaper that he had watched a friend, the goldsmith Israel Rouchomovsky, make it. <b>Rouchomovsky came to Paris, named the books he had copied the designs from, and made part of it again from a sheet of gold.</b> Experts found traces of modern tools, hidden modern soldering, and an inscription raised in relief.</p></div>
-        <div class="u1l06-blk"><span class="u1l06-lab">The verdict</span><p><b>Modern work by Israel Rouchomovsky, a goldsmith working in Odessa</b> (today Odesa, Ukraine), who said the dealer had ordered it as a gift for an archaeologist friend. The Louvre still owns it (in 2009 it was reported not to be on display).</p></div>
+        <div class="u1l06-blk"><span class="u1l06-lab">The verdict</span><p><b>Modern work by Israel Rouchomovsky, a goldsmith working in Odessa</b> (today Odesa, Ukraine), who said the dealer had ordered it as a gift for an archaeologist friend. The Louvre still owns it (in 2009 it was reported not to be on display). Robert Munro (1905) wrote that there was “no longer any doubt that the tiara to the extent of three-fourths was the actual work of this artist”.</p></div>
       </div>
     </div>
   </div>
@@ -1122,8 +1161,8 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
     <div class="stack">
       <div class="u1l06-case">
         <div class="u1l06-blk"><span class="u1l06-lab">The claim</span><p>A marble <b>kouros</b> (a statue of a standing nude youth) from Archaic Greece, <b>about 530 BCE</b>. A dealer in Basel, Switzerland, offered it to the J. Paul Getty Museum in 1983; <b>the Getty bought it in 1985</b> (reportedly for about US$9.5 million).</p></div>
-        <div class="u1l06-blk"><span class="u1l06-lab">The doubts</span><p>Its style mixes earlier and later features, and its marble comes from the island of Thasos, used at an unexpected date. <b>In 1990 a fake kouros torso was published that closely resembled it</b>; it was suggested that both had been carved in a Rome workshop in the early 1980s.</p></div>
-        <div class="u1l06-blk"><span class="u1l06-lab">The tests</span><p><b>Provenance:</b> it came with letters, said to date from the 1950s, claiming it had belonged since 1930 to Jean Lauffenberger, a man living in Switzerland; <b>investigation showed the letters were forgeries.</b> <b>Surface analysis:</b> magnesium had leached out of the surface of its dolomitic marble, which was thought to take centuries; later it was shown that this <b>can be done artificially</b>. In 1992 the Getty took it to a conference of experts in Athens: <b>they could not agree.</b></p></div>
+        <div class="u1l06-blk"><span class="u1l06-lab">The doubts</span><p>Its style mixes earlier and later features, and its marble comes from the island of Thasos, used at an unexpected date. <b>In 1990 the scholar and antiquities dealer Jeffrey Spier published a fake kouros torso that closely resembled it</b>; it had been suggested to him that both were products of a Rome workshop in the early 1980s, “even carved from the same block of marble” <span class="u1l06-from">(Spier 1990, as reported by Neil Brodie, <i>Trafficking Culture</i>, 2012)</span>.</p></div>
+        <div class="u1l06-blk"><span class="u1l06-lab">The tests</span><p><b>Provenance:</b> it came with letters, said to date from the 1950s, claiming it had belonged since 1930 to Jean Lauffenberger, a man living in Switzerland; <b>investigation showed the letters were forgeries.</b> <b>Surface analysis:</b> magnesium had leached out of the surface of its dolomitic marble, which was thought to take centuries; later it was shown that this <b>can be done artificially</b>. In 1992 the Getty took it to a conference of nineteen experts in Athens: <b>they could not agree.</b></p></div>
         <div class="u1l06-blk"><span class="u1l06-lab">The verdict</span><p>Undecided. The Getty’s records date it <b>“about 530 BCE or modern forgery”</b>.</p></div>
       </div>
       <p class="u1l06-quote">“Yet the anomalies of the Getty kouros may be due more to our limited knowledge of Greek sculpture in this period rather than to mistakes on the part of a forger.” <span class="prov">J. Paul Getty Museum, object description (CC BY 4.0) · anomalies = features that do not fit</span></p>
@@ -1139,7 +1178,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
   <div class="u1l06-cols">
     <div class="u1l06-case">
       <div class="u1l06-blk"><span class="u1l06-lab">The claim</span><p>On 18 September 2012, at a conference of Coptic scholars in Rome, the Harvard historian Karen L. King announced <b>a scrap of papyrus, about 4 × 8 cm, written in Coptic</b> (the form of the Egyptian language used by Egypt’s Christians). One line reads “Jesus said to them, my wife” <span class="u1l06-from">(Harvard Gazette, 2014)</span>. King gave it its name as a label; she stressed it did not show that the historical Jesus was married.</p></div>
-      <div class="u1l06-blk"><span class="u1l06-lab">The first tests (2014)</span><p><b>Radiocarbon dating placed the papyrus between 659 and 859 CE</b>; tests on the ink matched ancient carbon inks. Harvard reported: “None of the testing has produced any evidence that the fragment is a modern fabrication or forgery.” <span class="u1l06-from">(Harvard Gazette, 10 April 2014)</span></p></div>
+      <div class="u1l06-blk"><span class="u1l06-lab">The first tests (2014)</span><p><b>Radiocarbon dating placed the papyrus between 659 and 859 CE</b> (in a first test, “the sample size was too small and resulted in an unreliable date”); tests on the ink matched ancient carbon inks. Harvard reported: “None of the testing has produced any evidence that the fragment is a modern fabrication or forgery.” <span class="u1l06-from">(Harvard Gazette, 10 April 2014)</span></p></div>
     </div>
     <div class="u1l06-case">
       <div class="u1l06-blk"><span class="u1l06-lab">The doubts</span><p>Critics pointed to errors in its Coptic grammar. <b>Its words look like a patchwork of phrases from the Gospel of Thomas</b>, apparently copied from a 2002 PDF edition, <b>including a typing error in that edition</b>. A Gospel of John fragment from the same owner, in the same hand and ink, was “clearly copied from Herbert Thompson's 1924 publication”. <span class="u1l06-from">(Christian Askeland, <i>New Testament Studies</i> 61.3, 2015)</span></p></div>
@@ -1214,6 +1253,32 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
     <div class="row"><div class="cq">Explain how stratigraphy exposed Llygadwy.</div>
       <div class="nts reveal">tomb stones too shallow, modern china in a stone hole <span class="sep">·</span> sword on barbed wire &lt; 20 yrs old → buried after the wire (TPQ; Time Team: after 1992) <span class="sep">·</span> context lost: finds “can tell us nothing”</div></div>
   </div>
+</div>
+</section>
+
+<section class="slide" data-sec="2 · Authentication lab" data-title="Another contested case: the ‘Mask of Agamemnon’" data-kind="notes">
+<div class="wrap u1l06-dense u1l06-mask">
+  <p class="eyebrow">2 · Authentication lab · a fifth case, from Mycenae · If time · or at home · read it, then compare it with cards A to D</p>
+  <h2>Another contested case: the ‘Mask of Agamemnon’</h2>
+  <div class="stack">
+    <div class="split" style="--cols:1fr 1fr">
+      <div class="card u1l06-ctx"><div class="k">What was found</div>
+        <p class="body">A gold funeral mask from Shaft Grave V at Mycenae, Greece, found by Heinrich Schliemann on 30 November 1876. It became known as the ‘Mask of Agamemnon’, but “he himself never identified it as belonging to Agamemnon”. The graves were later shown to be at least 300 years earlier than the conjectured date of the Trojan War.</p>
+        <p class="prov">Spencer P. M. Harrington, introduction to “Behind the Mask of Agamemnon”, <i>Archaeology</i> 52.4 (1999); date of the find: Calder and Lapatin, same issue</p></div>
+      <div class="card u1l06-ctx"><div class="k">The oddity everyone points to</div>
+        <p class="body">Traill notes that the three other flat masks have no facial hair, but this one has a beard, a handlebar moustache and an imperial (a pointed beard below the lip): “Neither handlebar moustache nor imperial is attested elsewhere in Mycenaean or Minoan art.”</p>
+        <p class="prov">The magazine’s American spelling is kept in quotations.</p></div>
+    </div>
+      <div class="tbl-scroll"><table class="tbl compact u1l06-grid u1l06-mtable">
+        <tr><th>Who</th><th>Position</th><th>Reasons they give</th></tr>
+        <tr><td>William M. Calder III, classicist, University of Illinois</td><td>it may be a forgery</td><td>its style differs from the other masks; Schliemann invented other stories about himself; the mask was found three days before the dig closed. “My evidence is circumstantial.”</td></tr>
+        <tr><td>David A. Traill</td><td>undecided; a test is needed</td><td>the mask differs from the other flat masks, but “None of this proves that the mask is a fake.” He proposed a microscopic examination in 1982 and 1983; Greek authorities refused. “I would have to say I simply do not know.”</td></tr>
+        <tr><td>Katie Demakopoulou, former director, National Archaeological Museum, Athens</td><td>genuine</td><td>“Apart from Calder and Traill, no one has ever seriously questioned the authenticity of the mask”; the dig was supervised by the Greek ephor Panagiotis Stamatakis; a test was judged “unnecessary” in 1983.</td></tr>
+        <tr><td>Kenneth D. S. Lapatin</td><td>not a forgery, but perhaps a pastiche</td><td>“there is here no smoking gun”; he suggests a third category, “pastiche”, “ancient pieces reworked in modern times”.</td></tr>
+      </table></div>
+      <p class="small">Sources: the four short pieces by Calder, Traill, Demakopoulou and Lapatin, <i>Archaeology</i> 52.4 (July/August 1999), Archaeological Institute of America (archive.archaeology.org/9907/etc/).</p>
+  </div>
+</div>
 </div>
 </section>
 
@@ -1471,6 +1536,7 @@ html:not(.read) .u1l06-dense .u1l06-bigfig .figure img{max-height:46vh;}
       <p class="small">Kouros: J. Paul Getty Museum, <a href="https://www.getty.edu/art/collection/object/103VNP">object record 85.AA.40</a> (metadata CC0; description text <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>); Getty Research Institute, <a href="https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700006605">CONA record 700006605</a>; N. Brodie, <a href="https://traffickingculture.org/encyclopedia/case-studies/getty-kouros/">“Getty Kouros”</a>, Trafficking Culture (2012).</p>
       <p class="small">Papyrus: J. Beasley, <a href="https://news.harvard.edu/gazette/story/2014/04/papyrus-fragment-put-to-test/">“Papyrus fragment put to test”</a>, <i>Harvard Gazette</i>, 10 April 2014; A. Sabar, <i>The Atlantic</i>, 16 June 2016, <a href="https://historynewsnetwork.org/article/163131">excerpt on History News Network</a>; A. Bernhard and C. Askeland, <i>New Testament Studies</i> 61.3 (2015), abstracts at <a href="https://www.cambridge.org/core/journals/new-testament-studies/article/abs/gospel-of-jesus-wife-textual-evidence-of-modern-forgery/37179F1DF24076249C570DD1F4D897BE">Cambridge Core</a>; further reading: A. Sabar, <i>Veritas</i> (Doubleday, 2020).</p>
       <p class="small">Llygadwy: Channel 4, <i>Time Team</i>, <i>A Celtic Spring</i>, Llygadwy (first shown 21 January 2001), <a href="https://web.archive.org/web/20110227044755/http://www.channel4.com/history/microsites/T/timeteam/archive/2001llyg.html">programme web page</a> (Internet Archive copy).</p>
+      <p class="small">‘Mask of Agamemnon’: S. P. M. Harrington (introduction), W. M. Calder III, D. A. Traill, K. Demakopoulou and K. D. S. Lapatin, “Behind the Mask of Agamemnon”, <i>Archaeology</i> 52.4 (July/August 1999), <a href="https://archive.archaeology.org/9907/etc/mask.html">Archaeology Magazine Archive</a>.</p>
       <p class="small">Restored objects: British Museum, <a href="https://artsandculture.google.com/asset/the-standard-of-ur/7gGnYlXZRuvAAA">“The Standard of Ur” (1928,1010.3)</a>, object description on Google Arts &amp; Culture.</p>
       <p class="small">Quotations are short extracts for teaching, credited here; the model answers, the completed grid and the summary were written for this lesson.</p></div>
     <div class="stack">

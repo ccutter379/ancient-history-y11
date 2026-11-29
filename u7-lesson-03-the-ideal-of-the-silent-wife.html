@@ -766,6 +766,13 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u7l03-dense.u7l03-ls .note{padding:.35em .8em;}
   html:not(.read) .u7l03-dense.u7l03-ls .stack{gap:8px;}
 }
+
+/* gap-fix round (29 Nov 2026): the two new slides carry more named attributions, so their lists sit a little smaller on a short projector */
+@media (max-height:820px){
+  html:not(.read) .u7l03-tight .keylist li{font-size:calc(var(--fs-body)*.7); line-height:1.3;}
+  html:not(.read) .u7l03-tight .keylist{gap:4px;}
+  html:not(.read) .u7l03-tight .u7l03-gloss{font-size:calc(var(--fs-body)*.68);}
+}
 </style>
 </head>
 <body>
@@ -808,7 +815,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="Lesson 3" data-title="Review: Lessons 1–2" data-kind="intro practice">
 <div class="wrap u7l03-dense">
-  <p class="eyebrow">Review · books closed · 6 minutes · press K for the timer</p>
+  <p class="eyebrow">Review · books closed · 5 minutes · press K for the timer</p>
   <h2>Five questions from Lessons 1–2</h2>
   <ol class="rq" data-answers>
     <li>What period does this unit study, and in which two settings?
@@ -942,7 +949,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li class="reveal"><span class="num">1</span><span class="t">Who speaks?</span><span class="d">Ischomachus, an Athenian gentleman with an estate, as Socrates reports him. Xenophon wrote the whole dialogue.</span></li>
         <li class="reveal"><span class="num">2</span><span class="t">To whom?</span><span class="d">His young wife, “not yet fifteen” when they married, in their “earliest talks”; and, through the book, Xenophon’s readers.</span></li>
         <li class="reveal"><span class="num">3</span><span class="t">What does he want believed?</span><span class="d">That God made a woman’s nature for indoor work and a man’s for outdoor work, and that the law makes staying indoors more honourable for her.</span></li>
-        <li class="reveal"><span class="num">4</span><span class="t">Whose household?</span><span class="d">A wealthy one: she is to “remain indoors and send out those servants whose work is outside” (7.35).</span></li>
+        <li class="reveal"><span class="num">4</span><span class="t">Whose household?</span><span class="d">A wealthy one: she is to “remain indoors and send out those servants whose work is outside” (7.35), and men challenge him “to an exchange of property in order to escape some public burden, fitting a warship or providing a chorus” (7.3), a public service of the wealthy.</span></li>
       </ol>
       <p class="qprompt">Cold call: what do the words “I think” tell us?</p>
       <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">That this is Ischomachus’s opinion, which he presents as God’s plan and the law’s: a claim about women’s nature, not a fact.</p></div>
@@ -1006,9 +1013,35 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </div>
 </section>
 
+<section class="slide" data-sec="2 · A speech to a jury" data-title="A dissenting voice: Plato, Republic 5" data-kind="notes">
+<div class="wrap u7l03-dense u7l03-tight">
+  <p class="eyebrow">2 · A speech to a jury · I do — not every Athenian thinker agreed<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="6"><b class="lk">B</b>Writing</span></span></span></p>
+  <h2>A philosopher who would let women be guardians</h2>
+  <div class="split" style="--cols:1.2fr 1fr">
+    <div class="stack">
+      <div class="src">
+        <div class="k">Source · Plato, <i>Republic</i> Book 5 · Socrates speaks about the women of an imaginary city</div>
+        <p class="quote sm">… there is no special faculty of administration in a state which a woman has because she is a woman, or which a man has by virtue of his sex, but the gifts of nature are alike diffused in both; all the pursuits of men are the pursuits of women also, but in all of them a woman is inferior to a man. … You will admit that the same education which makes a man a good guardian will make a woman a good guardian; for their original nature is the same?</p>
+        <p class="prov">Plato, “an Athenian citizen of high status” (died 347 BCE; Stanford Encyclopedia of Philosophy), whose Academy Aristotle joined at about seventeen; a dialogue about an ideal city, in which Socrates is the speaker · trans. B. Jowett (3rd edition, 1892), Internet Classics Archive (MIT)</p>
+      </div>
+      <p class="u7l03-gloss"><b>Words:</b> <i>guardian</i> a ruler and soldier of the imaginary city · <i>diffused</i> spread through · <i>faculty of administration</i> a talent for running a state</p>
+      <p class="qprompt">Cold call: does Plato’s view show that most Athenians thought women equal to men?</p>
+      <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">No. It is one philosopher’s plan for an imaginary city, and even there women are “inferior” in every pursuit. Cartledge doubts that it said much about real attitudes, and Aristotle rejected the idea that a woman’s virtues were the same as a man’s. It shows only that elite Athenian men did not all accept one picture of women.</p></div>
+    </div>
+    <ol class="keylist">
+      <li class="reveal"><span class="num">1</span><span class="t">What is new?</span><span class="d">Socrates says the women of the ruling class should have the same education and share the same work as the men.</span></li>
+      <li class="reveal"><span class="num">2</span><span class="t">What stays the same?</span><span class="d">In every pursuit he still says “a woman is inferior to a man”.</span></li>
+      <li class="reveal"><span class="num">3</span><span class="t">How typical was it?</span><span class="d">The historian Paul Cartledge (1997, pp. 26–27) calls the <i>Republic</i> “only a sketch of a political Utopia” and doubts it “would have been taken as implying much if anything” for Greek men’s attitudes to “their real-life female dependants”. Plato’s Socrates spends much of the book on a “critique of ordinary social institutions” (Kraut, <i>Stanford Encyclopedia of Philosophy</i>).</span></li>
+      <li class="reveal"><span class="num">4</span><span class="t">Another philosopher</span><span class="d">Aristotle wrote that the temperance of a woman and that of a man “are not the same, nor their courage and justice, as Socrates thought” (his translator notes he is answering Plato’s <i>Meno</i>): a man’s courage is “the courage of command”, a woman’s “that of subordination” (<i>Politics</i> 1.1260a, Rackham).</span></li>
+    </ol>
+  </div>
+</div>
+</section>
+
+
 <section class="slide" data-sec="2 · A speech to a jury" data-title="Ideal or practice?" data-kind="notes">
 <div class="wrap u7l03-dense">
-  <p class="eyebrow">2 · A speech to a jury · We do — the big question for every source today<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="6"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow">2 · A speech to a jury · We do — the big question for every source today<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="7"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Ideals of elite men, or how women lived?</h2>
   <div class="split" style="--cols:1fr 1.1fr">
     <div class="stack">
@@ -1017,13 +1050,13 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li class="reveal"><span class="num">2</span><span class="t">An ideal of the wealthy</span><span class="d">Ischomachus’s wife can stay indoors because servants do the outside work.</span></li>
         <li class="reveal"><span class="num">3</span><span class="t">Debated</span><span class="d">How far Athenians actually kept women at home is debated by historians. Poorer women worked outside the house (Lesson 7).</span></li>
       </ol>
-      <div class="src">
-        <div class="k">Source · Aristotle, <i>Politics</i> 4.1300a · on officials who supervise women</div>
-        <p class="quote sm">… how is it possible to prevent the wives of the poor from going out of doors?</p>
-        <p class="prov">Aristotle, a Greek philosopher, 4th century BCE · trans. H. Rackham (Loeb, 1944), Perseus Digital Library. Rackham’s note: “Or possibly ‘from going in processions’”.</p>
-      </div>
     </div>
     <div class="stack">
+      <div class="src">
+        <div class="k">Source · Aristotle, <i>Politics</i> 4.1300a · on officials who supervise women</div>
+        <p class="quote sm">… are an aristocratic feature, and not democratic (for how is it possible to prevent the wives of the poor from going out of doors?) …</p>
+        <p class="prov">Aristotle (384–322 BCE), a Greek philosopher born in Stagira, who came to Athens at about seventeen to study in Plato’s Academy (<i>Stanford Encyclopedia of Philosophy</i>); here he is listing the officials a state might have, among them “a Superintendent of Children and a Superintendent of Women” · trans. H. Rackham (Loeb, 1944), Perseus Digital Library. Rackham’s note: “Or possibly ‘from going in processions’”.</p>
+      </div>
       <p class="qprompt">Cold call: do these three sources show how Athenian women lived?</p>
       <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Not on their own. They show what three elite men said a woman should be, each to an audience: a funeral crowd, readers of a book on running an estate, a jury. In Xenophon a wife stays indoors because servants do the outside work, so it was an ideal of the wealthy, and how far even they practised it is debated. Even Aristotle asked how the wives of the poor could be kept from going out.</p></div>
     </div>
@@ -1031,9 +1064,29 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </div>
 </section>
 
+<section class="slide" data-sec="2 · A speech to a jury" data-title="The seclusion debate: named views" data-kind="notes">
+<div class="wrap u7l03-dense u7l03-tight">
+  <p class="eyebrow">2 · A speech to a jury · I do — what historians have argued about seclusion</p>
+  <h2>Were Athenian wives kept indoors? Historians have disagreed</h2>
+  <div class="split" style="--cols:1.3fr 1fr">
+    <ol class="keylist">
+      <li class="reveal"><span class="num">1</span><span class="t">Strict seclusion · F. A. Wright, 1923, as Pritchard reports him</span><span class="d">Pritchard (2014, section 6) reports that Wright argued Attic wives were “treated really badly and kept in ‘oriental seclusion’ by their husbands”, a picture drawn from European travellers’ accounts of Ottoman Greece.</span></li>
+      <li class="reveal"><span class="num">2</span><span class="t">Free movement · A. W. Gomme, 1925, as Pritchard reports him</span><span class="d">Pritchard reports that Gomme argued that wives “could come and go freely from their homes and were held in the highest possible regard by their Athenian husbands”. In Pritchard’s view, this reaction “had as much to do with the changing place of Greece in European discourse and the new voting rights of English women as it did with the actual place of women in classical Athens”.</span></li>
+      <li class="reveal"><span class="num">3</span><span class="t">A qualified view · Pritchard (2014)</span><span class="d">Pritchard writes that the debate “ended, unexpectedly, with a qualified rejection” of Gomme’s position: “the Athenians agreed that their sexually mature females should ideally be segregated from men who did not belong to their household”, yet “women were not prisoners in their homes”. D. Cohen (1989) took up this one “aspect of women’s lives which has played an important role in such scholarly discussions”; Pritchard cites Cohen (pp. 7–9) for poor women who “took paid work beyond the household”.</span></li>
+    </ol>
+    <div class="stack">
+      <div class="card"><div class="k">The ideal: evidence for it</div><p class="body">Pericles wants the widow “least talked of”; Ischomachus says indoors is “more honourable”; Aristotle asks how the wives of the poor could be kept from going out.</p></div>
+      <div class="card"><div class="k">The practice: evidence against strict seclusion</div><p class="body">Women visited one another and left home for funerals and festivals such as the Thesmophoria; poor women fetched water and helped on farms, and “some of them took paid work beyond the household” (Pritchard 2014, section 6). Lesson 7 reads a speaker whose mother worked as a nurse.</p></div>
+    </div>
+  </div>
+  <p class="u7l03-gloss"><b>Sources:</b> Pritchard 2014, section 6 (Wright’s and Gomme’s views as he reports them); Cohen, <i>Greece &amp; Rome</i> 36.1 (1989), p. 3.</p>
+</div>
+</section>
+
+
 <section class="slide" data-sec="2 · A speech to a jury" data-title="Notes 2 — Against Neaera and the ideal" data-kind="notes">
 <div class="wrap u7l03-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="7"><b class="lk">A</b>Cornell</span></span></span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 2 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="8"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>A speech to a jury, and the ideal of the wealthy</h2>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
     <div class="ch"><span><b>U7 L3 · The ideal of the silent wife</b></span><span>2 · A speech to a jury</span></div>
@@ -1049,7 +1102,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="3 · You do" data-title="Writing focus: account for — because, but, so" data-kind="notes">
 <div class="wrap u7l03-dense u7l03-wf">
-  <p class="eyebrow">3 · You do · Writing focus · 7 minutes · I do → We do → apply<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="8"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow">3 · You do · Writing focus · 7 minutes · I do → We do → apply<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="9"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Writing focus: account for an attitude with because, but and so</h2>
   <div class="split" style="--cols:1.1fr 1fr">
     <div class="card accent"><div class="k">I do · watch</div>
@@ -1080,7 +1133,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="3 · You do" data-title="You do: deconstruct the question">
 <div class="wrap u7l03-dense">
-  <p class="eyebrow">3 · You do · 19 minutes in all · deconstruct the question first<span class="ltags"><span class="ltvh">In your book: layout C, grid; layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="9"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="10,11"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
+  <p class="eyebrow">3 · You do · 18 minutes in all · deconstruct the question first<span class="ltags"><span class="ltvh">In your book: layout C, grid; layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="10"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="11,12"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>Your account-for answer: deconstruct it first</h2>
   <p class="u7l03-q"><b>Account for</b> the attitudes towards women in Thucydides 2.45 and Xenophon’s <i>Oeconomicus</i>. <span class="mk2">6 marks</span></p>
   <p class="qprompt">Deconstruct it: what does this question ask you to do?</p>
@@ -1102,7 +1155,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="3 · You do" data-title="You do: write your account-for answer">
 <div class="wrap u7l03-dense">
-  <p class="eyebrow">3 · You do · writing 12 minutes · then check it · press K for the timer<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="12,13"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
+  <p class="eyebrow">3 · You do · writing 12 minutes · then check it · press K for the timer<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="13,14"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>Write your account-for answer</h2>
   <p class="u7l03-q"><b>Account for</b> the attitudes towards women in Thucydides 2.45 and Xenophon’s <i>Oeconomicus</i>. <span class="mk2">6 marks</span></p>
   <div class="split" style="--cols:1.1fr 1fr">
@@ -1155,7 +1208,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="3 · You do" data-title="Summary" data-kind="notes">
 <div class="wrap u7l03-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="14"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Finish your notes <span class="optional">If time · or at home</span><span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="15"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Summary: three sentences</h2>
   <div class="split" style="--cols:1.4fr 1fr">
     <div class="stack">
@@ -1275,7 +1328,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="Practice and review" data-title="Quick checks review" data-kind="practice notes">
 <div class="wrap prac u7l03-dense">
-  <p class="eyebrow">Practice and review · 4 of 4 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="15"><b class="lk">B</b>Writing</span></span></span></p>
+  <p class="eyebrow">Practice and review · 4 of 4 · cover your notes and answer from memory<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="16"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Quick checks</h2>
   <ol class="rq" data-answers>
     <li>Who speaks in Thucydides 2.45.2, to whom, and what ideal does he set?

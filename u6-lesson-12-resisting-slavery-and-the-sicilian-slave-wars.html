@@ -822,6 +822,22 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u6l12-lsdense .body, html:not(.read) .u6l12-lsdense .quote.sm{font-size:calc(var(--fs-body)*.8); line-height:1.4;}
   html:not(.read) .u6l12-lsbank span{font-size:calc(var(--fs-body)*.74);}
 }
+
+/* ---- gap-fix round (29 Nov 2026): the slides that gained longer keylists and cards */
+@media (max-height:820px){
+  html:not(.read) .u6l12-gap .keylist{gap:5px;}
+  html:not(.read) .u6l12-gap .keylist li{font-size:calc(var(--fs-body)*.64); line-height:1.28;}
+  html:not(.read) .u6l12-gap .keylist .t{font-size:calc(var(--fs-body)*.7);}
+  html:not(.read) .u6l12-gap .keylist .d{font-size:calc(var(--fs-body)*.64); line-height:1.3;}
+  html:not(.read) .u6l12-gap .keylist .num{width:1.5em; height:1.5em; font-size:.8em;}
+  html:not(.read) .u6l12-gap h2{font-size:calc(var(--fs-h2)*.76);}
+  html:not(.read) .u6l12-gap .u6l12-gloss{font-size:calc(var(--fs-body)*.62); margin:.2em 0 0;}
+  html:not(.read) .u6l12-gap.u6l12-tight .quote.sm{font-size:calc(var(--fs-body)*.64); line-height:1.3;}
+  html:not(.read) .u6l12-gap.u6l12-tight .note .body{font-size:calc(var(--fs-body)*.64); line-height:1.3;}
+  html:not(.read) .u6l12-gap.u6l12-tight .qprompt{font-size:calc(var(--fs-body)*.7);}
+  html:not(.read) .u6l12-gap.u6l12-tight .src{padding:8px 14px;}
+  html:not(.read) .u6l12-gap .src .prov{font-size:calc(var(--fs-body)*.6);}
+}
 </style>
 </head>
 <body>
@@ -1019,8 +1035,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </section>
 
 <section class="slide" data-sec="1 · Resistance and the war" data-title="Diodorus on the war’s course: a king, a number and three more revolts" data-kind="notes">
-<div class="wrap u6l12-dense u6l12-tight">
-  <p class="eyebrow">1 · The First Sicilian war · I do — think aloud · the course of the war, in a summary · 2 minutes<span class="ltags sm"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></p>
+<div class="wrap u6l12-dense u6l12-tight u6l12-gap">
+  <p class="eyebrow">1 · The First Sicilian war · I do — think aloud · the course of the war, in a summary · 1½ minutes<span class="ltags sm"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents"><span class="ltg" data-tag="B" data-n="3"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Eunus “chosen king”, “two hundred thousand” and revolts elsewhere</h2>
   <div class="split" style="--cols:1.15fr 1fr">
     <div class="src">
@@ -1034,13 +1050,46 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li class="reveal"><span class="num">1</span><span class="t">The rebels’ king</span><span class="d">Eunus, a Syrian enslaved at Enna, is “chosen king”. Diodorus gives his reasons, not the rebels’.</span></li>
         <li class="reveal"><span class="num">2</span><span class="t">A round number</span><span class="d">“two hundred thousand” comes after “Before long”, with no date and no count.</span></li>
         <li class="reveal"><span class="num">3</span><span class="t">Revolts elsewhere</span><span class="d">At Rome, in Attica and on Delos, the magistrates “at once disposed of the rebels”.</span></li>
+        <li class="reveal"><span class="num">4</span><span class="t">What kind of text this is</span><span class="d">Photius’s <i>Bibliotheca</i> “is a private collection of summaries”; Bradley (1989, p. 134): “its accuracy is open to question”.</span></li>
       </ol>
       <p class="qprompt reveal">How sure can we be of “two hundred thousand”?</p>
       <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">Not very. It is a round figure in a summary of a lost book. Bradley (1989, p. 64) calls it “the highest figure given by Diodorus”, far above the 70,000 and 60,000 other sources give, and a rebellion of that size “very unlikely”, though “tens of thousands” seems “relatively safe”.</p></div>
     </div>
   </div>
 </div>
+</section><section class="slide" data-sec="1 · Resistance and the war" data-title="The First Sicilian war in Diodorus: from Damophilus to Rupilius" data-kind="notes">
+<div class="wrap u6l12-dense u6l12-tight u6l12-gap">
+  <p class="eyebrow">1 · The First Sicilian war · I do — the story, in the order Diodorus tells it · 2 minutes</p>
+  <h2>Damophilus, Eunus, Cleon and Rupilius: the war in Diodorus’s order</h2>
+  <div class="split" style="--cols:1.1fr 1fr">
+    <div class="stack">
+      <div class="src">
+        <div class="k">Source · how the revolt began, in Photius’s summary of Diodorus</div>
+        <p class="quote sm">There was a certain Syrian slave, belonging to Antigenes of Enna; he was an Apamean by birth and had an aptitude for magic and the working of wonders. He claimed to foretell the future, by divine command, through dreams, and because of his talent along these lines deceived many.</p>
+        <p class="quote sm">There was a certain Damophilus of Enna, a man of great wealth but insolent of manner; he had abused his slaves to excess, and his wife Megallis vied even with her husband in punishing the slaves and in her general inhumanity towards them.</p>
+        <p class="prov">Diodorus of Sicily, <i>Library of History</i> 34/35.2.4–5 and 2.10 · trans. F. R. Walton (Loeb vol. XII, 1967), pp. 59 and 61</p>
+      </div>
+      <div class="src">
+        <div class="k">Source · the course and end of the war, in the same summary</div>
+        <p class="quote sm">… the two groups joined forces, Cleon having subordinated himself to Eunus at his mere command …</p>
+        <p class="quote sm">Soon after, engaging in battle with a general arrived from Rome, Lucius Hypsaeus, who had eight thousand Sicilian troops, the rebels were victorious, since they now numbered twenty thousand.</p>
+        <p class="quote sm">Cleon came forth from the city with a few men, but after an heroic struggle, covered with wounds, he was displayed dead, and Rupilius captured this city also by betrayal, since its strength was impregnable to force of arms.</p>
+        <p class="prov">Diodorus 34/35.2.17, 2.18 and 2.21 · trans. F. R. Walton (1967), pp. 67 and 69</p>
+      </div>
+    </div>
+    <div class="stack">
+      <ol class="keylist">
+        <li class="reveal"><span class="num">1</span><span class="t">Enna: the trigger Diodorus names</span><span class="d">Damophilus’s cruelty. Diodorus says the enslaved “brought together four hundred of their fellow slaves” and Eunus led them (2.10). The start year is unknown (141–135 BCE).</span></li>
+        <li class="reveal"><span class="num">2</span><span class="t">Eunus, the “wonder-worker”</span><span class="d">He “would produce fire and flame from his mouth” (2.6). Diodorus writes of his “hocus-pocus”, “quackery” and “usual mummery” (2.8–10): a hostile outsider’s words.</span></li>
+        <li class="reveal"><span class="num">3</span><span class="t">Cleon and the Roman defeats</span><span class="d">Cleon, a Cilician, led a separate revolt, then joined Eunus; his band was “five thousand men” (2.17). Hypsaeus was beaten (2.18); “many armies were cut to pieces” (2.20). Bradley (1989, p. 64): “for several years Rome’s military efforts appear to have been singularly ineffectual”.</span></li>
+        <li class="reveal"><span class="num">4</span><span class="t">The end, 132 BCE</span><span class="d">Rupilius, the third consul sent (Bradley, p. 61; consul in 132 BCE, Walton’s note), besieged Tauromenium and then Enna; both fell by betrayal (2.20–21; Bradley, p. 64). Cleon was killed. Eunus, found hiding in caves, died in prison at Morgantina (2.21–23).</span></li>
+        <li class="reveal"><span class="num">5</span><span class="t">What to be careful of</span><span class="d">All of this is Photius’s summary of a lost book, written 70 to 100 years after the war. Round numbers are claims. The enslaved speak only through Diodorus.</span></li>
+      </ol>
+    </div>
+  </div>
+</div>
 </section>
+
 
 <section class="slide" data-sec="1 · Resistance and the war" data-title="The Second Sicilian war: one card" data-kind="notes">
 <div class="wrap u6l12-dense u6l12-tight">
@@ -1064,7 +1113,32 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
     </div>
   </div>
 </div>
+</section><section class="slide" data-sec="1 · Resistance and the war" data-title="The Second Sicilian war: causes, leaders and end" data-kind="notes">
+<div class="wrap u6l12-dense u6l12-tight u6l12-gap">
+  <p class="eyebrow">1 · The Sicilian wars · I do — the second war’s causes, leaders and end · 1½ minutes</p>
+  <h2>The Second Sicilian war in Diodorus’s summary: causes, leaders, end</h2>
+  <div class="split" style="--cols:1.1fr 1fr">
+    <div class="src">
+      <div class="k">Source · the same history (Photius’s summary), on the war of 104 to about 100 BCE</div>
+      <p class="quote sm">The senate then issued a decree that no citizen of an allied state should be held in slavery in a Roman province, and that the praetors should provide for their liberation.</p>
+      <p class="quote sm">… first of all chose as their king a man named Salvius, who was reputed to be skilled in divination and was a flute-player of frenetic music at performances for women.</p>
+      <p class="quote sm">Here the leader was a certain Athenion, a man of outstanding courage, a Cilician by birth. He was the bailiff of two very wealthy brothers, and having great skill in astrology he won over first the slaves who were under him …</p>
+      <p class="quote sm">It was Aquillius who was sent against the rebels, and by his personal valour won a resounding victory over them. … he slew Athenion, and was himself wounded in the head but recovered after treatment.</p>
+      <p class="prov">Diodorus of Sicily, <i>Library of History</i> 36.3.1, 36.4.4, 36.5.1 and 36.10.1 · trans. F. R. Walton (Loeb vol. XII, 1967), pp. 151, 157, 161 and 173</p>
+    </div>
+    <div class="stack">
+      <ol class="keylist">
+        <li class="reveal"><span class="num">1</span><span class="t">How it began, as Diodorus tells it</span><span class="d">The Senate’s decree (Lesson 2); Nerva’s hearings freed more than eight hundred people; the “notables” stopped him; the enslaved gathered at the sanctuary of the Palici and “canvassed the question of revolution”. The first to rise were “the thirty slaves of two very wealthy brothers” near Halicyae, led by Varius (36.3.3–5).</span></li>
+        <li class="reveal"><span class="num">2</span><span class="t">Leaders</span><span class="d">Salvius, a diviner and flute-player, was made king and was “addressed by the rebels as Tryphon” (36.7.1). Athenion, a Cilician bailiff and astrologer, took command “on the death of Tryphon” (36.9).</span></li>
+        <li class="reveal"><span class="num">3</span><span class="t">Rome’s failures</span><span class="d">The praetor Servilius “achieved nothing worthy of note”; he, “like Lucullus, was later condemned and sent into exile” (36.9).</span></li>
+        <li class="reveal"><span class="num">4</span><span class="t">The end, 101–100 BCE</span><span class="d">The consul Manius Aquillius (Walton’s note: “not Gaius”; proconsul in Sicily in 100 BCE) “slew Athenion”. Cicero says later governors of Sicily ordered that enslaved people must not possess arms (Bradley 1989, p. 130).</span></li>
+        <li class="reveal"><span class="num">5</span><span class="t">What to be careful of</span><span class="d">Another summary, with no rebel voice; the 104 BCE start is Walton’s note on the governor, not Diodorus’s own date.</span></li>
+      </ol>
+    </div>
+  </div>
+</div>
 </section>
+
 
 <section class="slide" data-sec="1 · Resistance and the war" data-title="Notes: resistance, the war and the number" data-kind="notes">
 <div class="wrap u6l12-dense">
@@ -1084,7 +1158,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="2 · Diodorus" data-title="Diodorus 34/35.2.1–4: the opening" data-kind="notes">
 <div class="wrap u6l12-dense u6l12-tight">
-  <p class="eyebrow">2 · Diodorus · We do — supported reading (1 of 3) · 4 minutes · underline who acts, circle what is done to the enslaved, box what happens next</p>
+  <p class="eyebrow">2 · Diodorus · We do — supported reading (1 of 3) · 3 minutes · underline who acts, circle what is done to the enslaved, box what happens next</p>
   <h2>Diodorus on how the war began: 34/35.2.1–4<span class="ltags inh2"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="6"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="7"><b class="lk">B</b>Writing</span></span></span></h2>
   <div class="split" style="--cols:1fr 1fr">
     <div class="src">
@@ -1111,7 +1185,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </section>
 
 <section class="slide" data-sec="2 · Diodorus" data-title="Whose account? Walton’s warning and Bradley" data-kind="notes">
-<div class="wrap u6l12-dense u6l12-tight">
+<div class="wrap u6l12-dense u6l12-tight u6l12-gap">
   <p class="eyebrow">2 · Diodorus · We do — supported reading (2 of 3) · 2 minutes · find the editor’s warning, then follow the chain from the war to us</p>
   <h2>Whose account, written when, from whose sources?<span class="ltags inh2"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="8"><b class="lk">B</b>Writing</span></span></span></h2>
   <div class="split" style="--cols:1fr 1fr">
@@ -1136,6 +1210,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li class="reveal"><span class="num">3</span><span class="t">Diodorus: wrote about 60–30 BCE</span><span class="d">Some 70 to 100 years after the war, following Posidonius.</span></li>
         <li class="reveal"><span class="num">4</span><span class="t">Photius: 9th century CE</span><span class="d">His summary is how this book survives.</span></li>
         <li class="reveal"><span class="num">5</span><span class="t">Walton: 1967</span><span class="d">The translation we read, with the editor’s note.</span></li>
+        <li class="reveal"><span class="num">6</span><span class="t">Who the knights were, and the law of 122 BCE</span><span class="d">Knights (<i>equites</i>) were the Roman “equestrian order”; Diodorus says “most of the landowners were Roman knights” (2.3). Appian (<i>Civil Wars</i> 1.22): Gaius Gracchus “transferred the courts of justice … from the senators to the knights”. Walton dates the law 122 BCE, after the war Diodorus describes. (Plutarch, <i>Gaius Gracchus</i> 5.2, gives a different version.)</span></li>
       </ol>
       <p class="qprompt reveal">What does the editor warn us about, and how many hands lie between the war and us?</p>
       <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">That Diodorus’s sentence about the knights as judges is an anachronism, which “may derive from the bias of Poseidonius” but “perhaps goes back to his Roman sources”. At least four hands lie between the war and us: Posidonius, Diodorus, Photius and the translator. No enslaved person’s account survives.</p></div>
@@ -1145,8 +1220,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </section>
 
 <section class="slide" data-sec="2 · Diodorus" data-title="The four evidence cards" data-kind="notes">
-<div class="wrap u6l12-dense u6l12-tight">
-  <p class="eyebrow">2 · Diodorus · We do — evidence cards (3 of 3) · 4 minutes · for each card: “This line says … and leaves out …”</p>
+<div class="wrap u6l12-dense u6l12-tight u6l12-gap">
+  <p class="eyebrow">2 · Diodorus · We do — evidence cards (3 of 3) · 3 minutes · for each card: “This line says … and leaves out …”</p>
   <h2>Four things Diodorus describes, line by line<span class="ltags inh2"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="9"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="10"><b class="lk">B</b>Writing</span></span></span></h2>
   <div class="split" style="--cols:1.35fr 1fr">
     <div class="u6l12-cards">
@@ -1163,6 +1238,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <div class="card accent"><div class="k">Card 4 · Roman weakness</div>
         <p class="quote sm">… they did not dare to punish them because of the power and prestige of the gentry who owned the brigands …</p>
         <p class="small">Diodorus 34/35.2.3</p></div>
+      <p class="small u6l12-gloss" style="grid-column:1 / -1; margin:.2em 0 0;"><b>Where did so many enslaved people come from?</b> Diodorus (2.1): they were “brought in droves from the slave markets”. Bradley (1989, p. 19), on Italy in this period: the number of enslaved people in farming “increased substantially, its numbers fueled by the continuously successful wars of the period”; he calls the three slave wars “the direct outcome of the formation of Rome’s empire”.</p>
     </div>
     <div class="stack">
       <p class="qprompt">For each card, write one sentence: “This line says … and leaves out …”. Then check yours.</p>
@@ -1256,7 +1332,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="Close" data-title="Check: which claim is best matched to the evidence?" data-kind="notes">
 <div class="wrap u6l12-dense">
-  <p class="eyebrow">Check · hinge · 4 minutes · on the murder of Pedanius Secundus</p>
+  <p class="eyebrow">Check · hinge · 3 minutes · on the murder of Pedanius Secundus</p>
   <h2>Which claim is best matched to the evidence?</h2>
   <div class="split" style="--cols:1fr 1.1fr">
     <div class="stack">
@@ -1440,8 +1516,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u6l12-cite"><div class="k">Written sources</div>
-      <p class="small">Diodorus of Sicily, <i>Library of History</i> 34/35.2, 36.3 and 36.10, with the editor’s notes: trans. F. R. Walton (Loeb Classical Library vol. XII, 1967; copyright, quoted briefly), read in the <a href="https://archive.org/details/diodorus-of-sicily-in-twelve-volumes.-vol.-12-loeb-423">archive.org scan</a>. Cato, <i>De Agri Cultura</i> 2.2: trans. W. D. Hooper and H. B. Ash (Loeb, 1934, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cato/De_Agricultura/A*.html">LacusCurtius</a>. Aulus Gellius, <i>Attic Nights</i> 4.2.1: trans. J. C. Rolfe (Loeb, 1927, rev. 1946, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Gellius/4*.html">LacusCurtius</a>. Pliny the Younger, <i>Letters</i> 3.14: trans. W. Melmoth, revised by W. M. L. Hutchinson (Loeb, 1915, public domain), <a href="https://archive.org/details/letterswithengli01plinuoft">archive.org</a>. Tacitus, <i>Annals</i> 14.42: trans. A. J. Church and W. J. Brodribb (1876, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=14:chapter=42">Perseus Digital Library</a> (Perseus text CC BY-SA 3.0 US).</p>
-      <p class="small">Modern historian, quoted briefly: K. R. Bradley, <i>Slavery and Rebellion in the Roman World, 140 B.C.–70 B.C.</i> (Indiana University Press, 1989), pp. 33, 38, 59, 64 and 133–134. The gallery labels of three British Museum reliefs (Lesson 11), as transcribed on Wikimedia Commons by Mike Peel (CC BY-SA 4.0). The NESA <i>Glossary of key words</i> (definitions quoted word for word) and NESA, <i>HSC Rules and Procedures: Student guide</i> (2027 edition), p. 19 (step 3, “Reading time”).</p></div>
+      <p class="small">Diodorus of Sicily, <i>Library of History</i> 34/35.2 and 36.3–36.10, with the editor’s notes: trans. F. R. Walton (Loeb Classical Library vol. XII, 1967; copyright, quoted briefly), read in the <a href="https://archive.org/details/diodorus-of-sicily-in-twelve-volumes.-vol.-12-loeb-423">archive.org scan</a>. Cato, <i>De Agri Cultura</i> 2.2: trans. W. D. Hooper and H. B. Ash (Loeb, 1934, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cato/De_Agricultura/A*.html">LacusCurtius</a>. Aulus Gellius, <i>Attic Nights</i> 4.2.1: trans. J. C. Rolfe (Loeb, 1927, rev. 1946, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Gellius/4*.html">LacusCurtius</a>. Pliny the Younger, <i>Letters</i> 3.14: trans. W. Melmoth, revised by W. M. L. Hutchinson (Loeb, 1915, public domain), <a href="https://archive.org/details/letterswithengli01plinuoft">archive.org</a>. Tacitus, <i>Annals</i> 14.42: trans. A. J. Church and W. J. Brodribb (1876, public domain), <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=14:chapter=42">Perseus Digital Library</a> (Perseus text CC BY-SA 3.0 US). Appian, <i>Civil Wars</i> 1.22: trans. H. White (Loeb, 1913, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1*.html">LacusCurtius</a>. Plutarch, <i>Life of Gaius Gracchus</i> 5.2: trans. B. Perrin (Loeb Classical Library vol. X, 1921, public domain), <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caius_Gracchus*.html">LacusCurtius</a>.</p>
+      <p class="small">Modern historian, quoted briefly: K. R. Bradley, <i>Slavery and Rebellion in the Roman World, 140 B.C.–70 B.C.</i> (Indiana University Press, 1989), pp. 19, 33, 38, 59, 61, 64, 130 and 133–134. The gallery labels of three British Museum reliefs (Lesson 11), as transcribed on Wikimedia Commons by Mike Peel (CC BY-SA 4.0). The NESA <i>Glossary of key words</i> (definitions quoted word for word) and NESA, <i>HSC Rules and Procedures: Student guide</i> (2027 edition), p. 19 (step 3, “Reading time”).</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>

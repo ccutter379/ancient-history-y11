@@ -815,6 +815,18 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u3l02-dense.u3l02-pw .card, html:not(.read) .u3l02-dense.u3l02-pw .src{padding:7px 14px;}
   html:not(.read) .u3l02-dense.u3l02-pw .stack{gap:7px;}
 }
+
+/* gap fix 29 Nov 2026: "Two readings" box on the survived-and-lost slide */
+.u3l02-two{grid-column:1/-1; border:1px solid var(--rule); border-left:5px solid var(--bright); border-radius:0 10px 10px 0; background:var(--tint); padding:.5em .9em .55em;}
+.u3l02-two .k{font-family:var(--disp); font-weight:700; color:var(--deep); font-size:calc(var(--fs-body)*.86); margin-bottom:.25em;}
+.u3l02-two p{margin:.25em 0 0; font-size:calc(var(--fs-body)*.76); line-height:1.38;}
+.u3l02-two p.prov{font-size:calc(var(--fs-body)*.62); color:var(--slate);}
+@media (max-height:820px){ html:not(.read) .u3l02-dense .u3l02-two p{font-size:calc(var(--fs-body)*.7);} html:not(.read) .u3l02-dense .u3l02-two p.prov{font-size:calc(var(--fs-body)*.58);} }
+@media (max-height:820px){ html:not(.read) .u3l02-dense .u3l02-reps-sm img{height:15vh;} html:not(.read) .u3l02-dense .u3l02-reps-sm figcaption{font-size:calc(var(--fs-chrome)*.8); margin-top:.15em;} }
+.u3l02-dis{margin-top:.7em; border-left:4px solid var(--bright); background:var(--tint); border-radius:0 8px 8px 0; padding:.4em .8em .5em; font-size:calc(var(--fs-body)*.74); line-height:1.38;}
+.u3l02-dis .u3l02-lab{display:block; margin-bottom:.15em;}
+.u3l02-dis p{margin:0;}
+@media (max-height:820px){ html:not(.read) .u3l02-dense .u3l02-dis{font-size:calc(var(--fs-body)*.66);} }
 </style>
 </head>
 <body>
@@ -1101,10 +1113,16 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <p class="qprompt reveal">A 2023 study (Pilø et al., <i>The Holocene</i>) looked again at the broken objects. Why does it matter <i>who</i> or <i>what</i> broke them?</p>
       <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Because damage can be misread as evidence. Broken objects were once used to argue that Ötzi had been fighting before he fled; the study argues they were “probably broken by typical postdepositional processes on glacial archaeological sites, and not, as previously claimed, during conflict” (post-depositional = after they were left there). Historians must ask: life, death, the ice, or the people who found him?</p></div>
     </div>
-    <div class="u3l02-reps">
+    <div class="u3l02-reps u3l02-reps-sm">
       <figure><img src="images/u3l02-otzi-axe-reconstruction.jpg" alt="An axe with a small copper blade bound with leather strips into a bent wooden handle"><figcaption>A modern copy of his copper axe</figcaption></figure>
       <figure><img src="images/u3l02-otzi-shoes-reconstruction.jpg" alt="Two inner nets of plant cord and two brown fur-covered outer shoes, laid on pebbles"><figcaption>Modern copies of his shoes</figcaption></figure>
       <p class="small credline">Images: A. Franzkowiak (CC BY 3.0) · Anne Reichert (CC BY-SA 4.0). Full details on the last slide.</p>
+      <div class="u3l02-two">
+        <div class="k">Two readings of the broken objects</div>
+        <p><b>Earlier reading.</b> The Austrian archaeologist Konrad Spindler’s theory was that Ötzi “died where he was found, during fall” and that his body lay “untouched, as if in a time capsule”. Archaeologists thought his equipment was damaged “most likely in battle”: a conflict “prior to Ötzi’s flight from the valley below”.</p>
+        <p><b>2023 study.</b> Lars Pilø and colleagues judged it “likely” that the gully “was repeatedly exposed over the next 1500 years”. Pilø: “The arrow quiver, his backpack, the bow – these items were not damaged during combat. They were damaged by natural processes at the site.” A violent death is still “most likely correct”, he adds, “But the damaged items cannot be used as evidence for this.”</p>
+        <p class="prov">Ida Irene Bergstrøm, ScienceNorway.no, 7 November 2022 · L. Pilø et al., <i>The Holocene</i> 33 (2023), abstract</p>
+      </div>
     </div>
   </div>
 </div>
@@ -1216,7 +1234,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   <p class="eyebrow">2 · The bog bodies · case card C · expert group C · British Museum, London</p>
   <h2><span class="u3l02-cardtag">C</span>Lindow Man</h2>
   <div class="split" style="--cols:minmax(0,.55fr) minmax(0,1.45fr)">
-    <div class="u3l02-cardfig"><figure class="figure contain"><img src="images/u3l02-lindow-moss-peat-workings.jpg" alt="Peat workings at Lindow Moss, Cheshire, England, in 2006: the photographer describes this as the place where Lindow Man was found in 1984" loading="lazy"><figcaption>Peat workings at Lindow Moss, Cheshire, England, in 2006: the photographer describes this as the place where Lindow Man was found in 1984 — <span class="cr">Photo: Roger Gittins · CC BY-SA 2.0</span></figcaption></figure></div>
+    <div class="u3l02-cardfig"><figure class="figure contain"><img src="images/u3l02-lindow-moss-peat-workings.jpg" alt="Peat workings at Lindow Moss, Cheshire, England, in 2006: the photographer describes this as the place where Lindow Man was found in 1984" loading="lazy"><figcaption>Peat workings at Lindow Moss, Cheshire, England, in 2006: the photographer describes this as the place where Lindow Man was found in 1984 — <span class="cr">Photo: Roger Gittins · CC BY-SA 2.0</span></figcaption></figure>
+      <div class="u3l02-dis"><span class="u3l02-lab">A disagreement</span><p>Robert Connolly (University of Liverpool) argued in 1985 that the neck wound and a broken rib happened “after the body was removed from the bog”. Sammut and Craig (2019) report that this “has fallen by the wayside”, because later data show he was left alive for hours between the blow to his skull and the cut to his throat.</p></div></div>
     <div class="u3l02-cols">
       <div class="u3l02-case">
         <div class="u3l02-blk"><span class="u3l02-lab">Where and when found</span><p>1 August 1984, Lindow Moss, Cheshire, England. Peat was dug by machine and sent to a mill. <b>A worker, Andy Mould, pulled what he thought was a piece of wood off the mill’s conveyor belt: it was part of a human leg.</b> The police were called.</p></div>

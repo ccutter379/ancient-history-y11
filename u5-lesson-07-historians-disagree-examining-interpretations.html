@@ -770,6 +770,14 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 .u5l07-lsfigs{grid-template-columns:minmax(0,1fr);}
 @media (max-height:820px){ html:not(.read) .u5l07-dense .tbl.compact.u5l07-rep{font-size:calc(var(--fs-body)*.66);}
   html:not(.read) .u5l07-ls .src .quote{font-size:calc(var(--fs-body)*.8);} }
+
+/* ---- gap fix 29 Nov 2026: the voices table now carries each speaker's origin, and the slide a second Weiss sentence */
+@media (max-height:820px){
+  html:not(.read) .u5l07-dense .u5l07-voices{font-size:calc(var(--fs-body)*.7);}
+  html:not(.read) .u5l07-dense .u5l07-voices td{padding:.3em .55em;}
+  html:not(.read) .u5l07-dense .u5l07-voices td:first-child{width:27%;}
+  html:not(.read) .u5l07-dense .u5l07-voices td:nth-child(2){width:37%;}
+}
 </style>
 </head>
 <body>
@@ -1008,6 +1016,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <div class="src">
         <div class="k">Source · Egypt’s Ministry of Tourism and Antiquities</div>
         <p class="quote sm">An enormous amount of fish, bird, cattle, sheep, goat, and pig bones were found, revealing that the state ensured that the workers were in good health so they could fulfill their physically demanding responsibilities.</p>
+        <p class="quote sm">… the town’s cemetery. Low-ranking overseers of workmen were buried in modest mastabas on the low slopes of the hill …</p>
         <p class="prov">Ministry of Tourism and Antiquities (Egypt) (n.d.), ‘Workers’ Town and Cemetery’ · a government page; it does not name who dug the town</p>
       </div>
     </div>
@@ -1015,12 +1024,13 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <p class="small">An interpretation card, filled in · class model on the class question</p>
       <div class="tbl-scroll"><table class="tbl compact u5l07-ic">
         <tr class="reveal"><td>Claim</td><td>The crown built a town for the pyramid workforce, and housed and fed its crews.</td></tr>
-        <tr class="reveal"><td>Evidence</td><td>Royal grain silos, beer and bread (AERA); animal bones (the Ministry); Merer’s logbooks (Tallet, as reported by Weiss 2022).</td></tr>
+        <tr class="reveal"><td>Evidence</td><td>Royal grain silos, beer and bread (AERA); animal bones and the workers’ cemetery (the Ministry); Merer’s logbooks (Tallet, as reported by Weiss 2022).</td></tr>
         <tr class="reveal"><td>Assumptions <span class="small">(our reading)</span></td><td>That the town’s people were the pyramid crews; that regular food means good treatment, not only a need to keep people working; that a later reign’s town tells us about Khufu’s.</td></tr>
         <tr class="reveal"><td>When and why</td><td>Dug since 1988; the AERA page is the team’s own summary. Tallet’s edition of the papyri appeared in 2017.</td></tr>
       </table></div>
       <p class="qprompt">The town is dated to which kings, and why does that matter for Herodotus’s claim about Khufu?</p>
       <div class="note reveal" data-code="judgement" data-veil="Answer first — then show the answer"><p class="body"><b>Mainly Khafre and Menkaure.</b> The Ministry says an older settlement beneath <i>may date to Khufu’s reign</i>, and Weiss (2022) reports that these deeper layers have yet to be explored. So the best-excavated town is evidence for Khafre’s and Menkaure’s crews, and only probably for Khufu’s.</p></div>
+      <p class="small"><b>The view this evidence is set against:</b> ‘the popular notion that the Great Pyramid was built by masses of oppressed slaves’ (Weiss 2022). In NOVA Online (1997) Lehner points to gang names such as ‘the Friends of Khufu Gang’, and Hawass to the cemetery and its treated injuries.</p>
     </div>
   </div>
 </div>
@@ -1035,15 +1045,16 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <tr><th>Who</th><th>In their own words</th><th>How sure they sound (our reading)</th></tr>
       <tr><td>Lehner, in a NOVA Online interview (page dated 1997)</td><td>“We don’t know if it was entirely coercive, or if, in fact, part of it was a natural community donation …”</td><td class="vp reveal">Admits a limit on the evidence: he <b>concedes</b> that it is not known.</td></tr>
       <tr><td>Lehner, in the same interview</td><td>“… it may not have been entirely coercion, but it seems that everybody owed a labor tax.”</td><td class="vp reveal">Tentative (<i>may</i>, <i>seems</i>): he <b>suggests</b> a labour tax.</td></tr>
-      <tr><td>Hawass, in the page’s other interview</td><td>“Really it was love—they were not really pushed to do it.”</td><td class="vp reveal">Almost no hedge (only “not really”): he <b>contends</b> that the workers were not pushed.</td></tr>
+      <tr><td>Zahi Hawass, in the other interview: an Egyptian archaeologist, ‘Director General of Giza’ on NOVA’s page, later Secretary General of Egypt’s Supreme Council of Antiquities (from 2002)</td><td>“… because everyone had to participate in building this Pyramid.” … “Really it was love—they were not really pushed to do it.”</td><td class="vp reveal">Almost no hedge (only “not really”): he <b>contends</b> that the workers were not pushed. But he also says everyone “had to participate”: he sees the work as both expected and willing.</td></tr>
       <tr><td>Tallet, quoted by Weiss (2022), on Merer’s boatmen</td><td>“I think the monarchy had an interest in being fair to them because it was essential to have them working well.”</td><td class="vp reveal">Hedged by <i>I think</i>: he <b>suggests</b> the crown had a reason to treat them fairly.</td></tr>
     </table></div>
   </div>
   <div class="split" style="--cols:1.2fr .8fr">
     <div class="src">
-      <div class="k">Source · the article’s author adds a caution of his own</div>
+      <div class="k">Source · the article’s author reports Tallet, and adds a caution of his own</div>
+      <p class="quote sm">Based on the contents of the papyri, Tallet believes that at least some workers in the time of Khufu were highly skilled and well rewarded for their labor, contradicting the popular notion that the Great Pyramid was built by masses of oppressed slaves.</p>
       <p class="quote sm">It’s difficult to say whether workers such as those who quarried stone for use in the pyramid and those who lifted the stones and placed them on the structure itself received similarly favorable treatment.</p>
-      <p class="prov">D. Weiss, ‘Journeys of the Pyramid Builders’, <i>Archaeology</i>, July/August 2022 · these are Weiss’s words, not Tallet’s</p>
+      <p class="prov">D. Weiss, ‘Journeys of the Pyramid Builders’, <i>Archaeology</i>, July/August 2022 · both sentences are Weiss’s words, not Tallet’s: the first reports what Tallet believes</p>
     </div>
     <div class="stack">
       <p class="qprompt">Which of the four sounds most sure of itself, and which words tell you?</p>
@@ -1068,7 +1079,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
           <p class="prov">Encyclopædia Britannica, 11th edition (1911), vol. 7, ‘Corvée’</p></div>
       </div>
       <div class="card accent"><div class="k">The middle reading · a hypothesis to test, close to Lehner’s own hedged view</div>
-        <p class="body">Herodotus’s “gangs of a hundred thousand men, each gang for three months” could describe <b>service owed to the king, in rotation</b>, which is not the same as slavery. Lehner suggests something close to this, with his own hedges: “it seems that everybody owed a labor tax”, and “There’s some evidence to suggest that people were rotated in and out of the raw labor force” (NOVA Online, page dated 1997). Weiss reports that Tallet <b>believes</b> January to March, when the papyri are silent, <b>may have been</b> a season when Merer’s workers could go home.</p></div>
+        <p class="body">Herodotus’s “gangs of a hundred thousand men, each gang for three months” could describe <b>service owed to the king, in rotation</b>, which is not the same as slavery. Lehner suggests something close to this, with his own hedges: “it seems that everybody owed a labor tax”, and “There’s some evidence to suggest that people were rotated in and out of the raw labor force” (NOVA Online, page dated 1997). Weiss reports that Tallet <b>believes</b> January to March, when the papyri are silent, <b>may have been</b> a season when Merer’s workers could go home. Hawass says some workmen were permanent and “paid by the king”, while others came “in rotation” (NOVA Online, page dated 1997).</p></div>
     </div>
     <div class="stack">
       <div class="card quiet"><div class="k">What would test the middle reading?</div>
@@ -1140,6 +1151,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li><span class="num">4</span><span class="t">What does it add, change or leave out, compared with the evidence of the time?</span></li>
         <li><span class="num">5</span><span class="t">What does it show about the time it was made?</span></li>
       </ol>
+      <div class="card quiet"><div class="k">About the painting · what the sources say</div>
+        <p class="body small" style="max-width:none">Poynter’s <i>Israel in Egypt</i> was first shown at the Royal Academy’s summer exhibition in 1867 (Willard, Gibson and Wade 2019). The <i>Illustrated London News</i> (11 May 1867, p. 478) called it ‘incontestably the most original picture in the exhibition’ and ‘a typical example of the successful application of the modern principle of wedding archæology with art’. It read the background as a ‘restoration’ of ancient Thebes ‘in all the glories of the pyramids and pylons’.</p></div>
       <p class="small">You used similar questions on Victorian images of Boudicca in Unit 4.</p>
     </div>
     <div class="stack">
@@ -1147,10 +1160,10 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <div data-veil="Try it first — then show the model answers"><div class="tbl-scroll"><table class="tbl compact u5l07-rep">
         <tr><th>Question</th><th>Model answers · written for this lesson</th></tr>
         <tr class="reveal"><td>1 · Who, when</td><td>Edward Poynter (1836–1919), a British painter; 1867.</td></tr>
-        <tr class="reveal"><td>2 · For whom, why</td><td>A large history painting for a public audience: a Victorian magazine, the <i>Illustrated London News</i>, reviewed it in May 1867 (Humbert and Price 2016, as quoted on the painting’s Wikimedia Commons record).</td></tr>
+        <tr class="reveal"><td>2 · For whom, why</td><td>A large history painting for a public audience: a Victorian magazine, the <i>Illustrated London News</i>, reviewed it in May 1867 (<i>Illustrated London News</i>, 11 May 1867, p. 478).</td></tr>
         <tr class="reveal"><td>3 · What it shows</td><td>A crowd hauling a colossal lion statue on a wheeled platform, overseers with whips and sticks, and a pyramid in the distance.</td></tr>
-        <tr class="reveal"><td>4 · Adds, changes, leaves out</td><td>Its title points to the Bible’s story of the Israelites in Egypt, not to Khufu’s builders. Humbert and Price (2016, as quoted on the Commons record) say it combines features of the temples of Thebes, Edfu and Philae with the Great Pyramid behind: an invented scene, not a record of one place or time.</td></tr>
-        <tr class="reveal"><td>5 · Its own time</td><td>That magazine (same source) welcomed the picture’s use of recent Egyptological research, so it shows how a Victorian painter and his audience pictured ancient Egypt.</td></tr>
+        <tr class="reveal"><td>4 · Adds, changes, leaves out</td><td>Its title points to the Bible’s story of the Israelites in Egypt, not to Khufu’s builders. The <i>Illustrated London News</i> read it as a ‘restoration’ of ancient Thebes ‘in all the glories of the pyramids and pylons’: an invented scene, not a record of one place or time.</td></tr>
+        <tr class="reveal"><td>5 · Its own time</td><td>That magazine (same review) welcomed ‘every evidence of having fully profited by recent Egyptological research’, so it shows how a Victorian painter and his audience pictured ancient Egypt.</td></tr>
       </table></div></div>
     </div>
   </div>
@@ -1400,7 +1413,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   <h2>Where everything comes from</h2>
   <div class="cols c2">
     <div class="card quiet u5l07-cite"><div class="k">Written sources</div>
-      <p class="small">Herodotus, <i>The Histories</i> 2.124, A. D. Godley’s translation (Loeb, 1920–22), as revised by the <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=124">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>). Ancient Egypt Research Associates (n.d.), <a href="https://aeraweb.org/projects/lost-city/"><span class="nq">“The Lost City of the Pyramids (Heit el-Ghurab)”</span></a>. Egypt, Ministry of Tourism and Antiquities (n.d.), <a href="https://egymonuments.gov.eg/en/monuments/workers-town-and-cemetery/"><span class="nq">“Workers’ Town and Cemetery”</span></a>. NOVA Online, <a href="https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"><span class="nq">“Who Built the Pyramids?”</span></a> (page dated 4 February 1997), with its interviews of Mark Lehner and Zahi Hawass. D. Weiss, <a href="https://archaeology.org/issues/july-august-2022/features/egypt-wadi-el-jarf-port-papyri/"><span class="nq">“Journeys of the Pyramid Builders”</span></a>, <i>Archaeology</i> (July/August 2022), quoting Pierre Tallet and Mark Lehner. A. Sinha et al., <a href="https://doi.org/10.1126/sciadv.aax6656"><span class="nq">“Role of climate in the rise and fall of the Neo-Assyrian Empire”</span></a>, <i>Science Advances</i> 5(11) (2019), open access (<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a>), quoted briefly. <a href="https://dictionary.cambridge.org/dictionary/english/slavery">Cambridge Dictionary, ‘slavery’</a>. <i>Encyclopædia Britannica</i>, 11th edition (1911), vol. 7, <a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Corv%C3%A9e">‘Corvée’</a> (Wikisource transcription; public domain). NOVA, <a href="https://www.pbs.org/wgbh/nova/video/decoding-the-great-pyramid/">“Decoding the Great Pyramid”</a> (2019), from the PBS transcript. Arrian, <i>Anabasis of Alexander</i>, Preface, trans. E. J. Chinnock (1884; public domain), as in Unit 2, Lesson 12. All checked 27 November 2026; the <i>Encyclopædia Britannica</i> entry and the Commons record were checked on 29 November 2026. NESA, <i>Ancient History 11–12 (2024) Syllabus Support</i>, Glossary (representation; definition quoted word for word). © NESA. J.-M. Humbert and C. A. Price, <i>Imhotep Today: Egyptianizing Architecture</i> (Routledge, 2016), pp. 49, 54, as quoted on the Wikimedia Commons record <span class="nq">‘1867 Edward Poynter - Israel in Egypt.jpg’</span> (book not seen).</p>
+      <p class="small">Herodotus, <i>The Histories</i> 2.124, A. D. Godley’s translation (Loeb, 1920–22), as revised by the <a href="https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=124">Perseus Digital Library</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a>). Ancient Egypt Research Associates (n.d.), <a href="https://aeraweb.org/projects/lost-city/"><span class="nq">“The Lost City of the Pyramids (Heit el-Ghurab)”</span></a>. Egypt, Ministry of Tourism and Antiquities (n.d.), <a href="https://egymonuments.gov.eg/en/monuments/workers-town-and-cemetery/"><span class="nq">“Workers’ Town and Cemetery”</span></a>. NOVA Online, <a href="https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"><span class="nq">“Who Built the Pyramids?”</span></a> (page dated 4 February 1997), with its interviews of Mark Lehner and Zahi Hawass. D. Weiss, <a href="https://archaeology.org/issues/july-august-2022/features/egypt-wadi-el-jarf-port-papyri/"><span class="nq">“Journeys of the Pyramid Builders”</span></a>, <i>Archaeology</i> (July/August 2022), quoting Pierre Tallet and Mark Lehner. A. Sinha et al., <a href="https://doi.org/10.1126/sciadv.aax6656"><span class="nq">“Role of climate in the rise and fall of the Neo-Assyrian Empire”</span></a>, <i>Science Advances</i> 5(11) (2019), open access (<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a>), quoted briefly. <a href="https://dictionary.cambridge.org/dictionary/english/slavery">Cambridge Dictionary, ‘slavery’</a>. <i>Encyclopædia Britannica</i>, 11th edition (1911), vol. 7, <a href="https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Corv%C3%A9e">‘Corvée’</a> (Wikisource transcription; public domain). NOVA, <a href="https://www.pbs.org/wgbh/nova/video/decoding-the-great-pyramid/">“Decoding the Great Pyramid”</a> (2019), from the PBS transcript. Arrian, <i>Anabasis of Alexander</i>, Preface, trans. E. J. Chinnock (1884; public domain), as in Unit 2, Lesson 12. All checked 27 November 2026; the <i>Encyclopædia Britannica</i> entry and the Commons record were checked on 29 November 2026. NESA, <i>Ancient History 11–12 (2024) Syllabus Support</i>, Glossary (representation; definition quoted word for word). © NESA. <i>Illustrated London News</i>, 11 May 1867, p. 478, <span class="nq">“Fine Arts. Exhibition of the Royal Academy”</span> (public domain), <a href="https://archive.org/details/sim_illustrated-london-news_1867-05-11_50_1426">scan at the Internet Archive</a>. C. Willard, A. Gibson and N. Wade, <span class="nq">“High-resolution visible and infrared imaging for large paintings: a case study on Israel in Egypt by Poynter”</span>, <i>Proc. SPIE</i> 11058 (2019), 110581F, <a href="https://doi.org/10.1117/12.2525714">doi:10.1117/12.2525714</a>. Gale, <i>Contemporary Authors, New Revision Series</i>, <a href="https://www.encyclopedia.com/arts/educational-magazines/hawass-zahi-1947"><span class="nq">“Hawass, Zahi A. 1947–”</span></a> (Encyclopedia.com), for his career. All read on 29 November 2026.</p>
       <p class="small">Further reading, not quoted here: M. Lehner and Z. Hawass, <i>Giza and the Pyramids: The Definitive History</i> (University of Chicago Press, 2017). The interviews give no date of their own, so they are cited by the date of the NOVA Online page.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>

@@ -788,6 +788,22 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u3l04-prac4 .k{margin-bottom:.25em;}
   html:not(.read) .u3l04-prac4 .stack{gap:7px;}
 }
+
+/* gap fix 29 Nov 2026: the royal dead before 2021 (timeline) and the four-source stack on the parade slide */
+.u3l04-tl td:first-child{font-weight:700; white-space:nowrap; color:var(--deep); vertical-align:top;}
+.u3l04-tl td{vertical-align:top;}
+.u3l04-tln{margin:.5em 0 0; font-size:calc(var(--fs-body)*.82); line-height:1.4;}
+.u3l04-srcs{gap:8px;}
+.u3l04-srcs .src .quote.sm{font-size:calc(var(--fs-body)*.8); line-height:1.38;}
+.u3l04-srcs .src .prov{font-size:calc(var(--fs-body)*.64); line-height:1.35;}
+@media (max-height:820px){
+  html:not(.read) .u3l04-dense .u3l04-srcs .src{padding:6px 13px;}
+  html:not(.read) .u3l04-dense .u3l04-srcs .src .quote.sm{font-size:calc(var(--fs-body)*.68); line-height:1.34;}
+  html:not(.read) .u3l04-dense .u3l04-srcs .src .prov{font-size:calc(var(--fs-body)*.56); margin-top:.2em;}
+  html:not(.read) .u3l04-dense .u3l04-srcs .src .k{font-size:calc(var(--fs-eyebrow)*.9);}
+  html:not(.read) .u3l04-dense .u3l04-tln{font-size:calc(var(--fs-body)*.72);}
+}
+@media (max-width:900px){ .u3l04-tl td:first-child{white-space:normal;} }
 </style>
 </head>
 <body>
@@ -1055,6 +1071,37 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </div>
 </section>
 
+<section class="slide" data-sec="2 · What displays communicate" data-title="The royal dead before 2021" data-kind="notes">
+<div class="wrap u3l04-dense">
+  <p class="eyebrow">2 · What displays communicate · We do — who the royal dead were, and how they came to Cairo</p>
+  <h2>The royal dead before 2021: found, moved, unwrapped, catalogued</h2>
+  <div class="split" style="--cols:1fr 1.25fr">
+    <div class="stack">
+      <div class="src">
+        <div class="k">Source · the museum on who was moved</div>
+        <p class="quote sm">Among the mummies transferred are mummies of King Ramses II; King Seqenenre Tao; King Thutmose III; King Seti I; Queen Hatshepsut; and Queen Meritamen, the wife of King Amenhotep I; and Queen Ahmose Nefertari, the wife of King Ahmose I.</p>
+        <p class="prov">National Museum of Egyptian Civilization, ‘The Pharaohs’ Golden Parade of 22 Royal Mummies’, nmec.gov.eg · the page gives the dates of the 22 as the 17th to the 20th Dynasties, and does not list them all</p>
+      </div>
+      <div class="src">
+        <div class="k">Source · a catalogue of 1912</div>
+        <p class="quote sm">But the body has suffered severely at the hands of the tomb-robbers.</p>
+        <p class="prov">G. Elliot Smith, <i>The Royal Mummies</i> (Cairo Museum catalogue, 1912), on the mummy of Seti I · Smith was an anatomist who examined the royal mummies for the museum</p>
+      </div>
+    </div>
+    <div class="stack">
+      <table class="tbl compact u3l04-tl">
+        <tr><th>When</th><th>What happened (Smith, 1912, unless stated)</th></tr>
+        <tr><td>1881</td><td>The mummy of Seqenenre Tao was “Found at Deir el-Bahari in the year 1881” and brought to the Cairo Museum, then at Boulaq. Thutmose III’s mummy was unwrapped by Emil Brugsch in July 1881 and rebandaged.</td></tr>
+        <tr><td>1886</td><td>Gaston Maspero unwrapped Seti I on 9 June. Ramses II’s mummy was opened on 1 June, on the order and in the presence of the Khedive (Tewfik), who ruled Egypt at the time.</td></tr>
+        <tr><td>1898–1902</td><td>Victor Loret opened the tomb of Amenhotep II in the Valley of the Kings (1898). That king and four others were left in the tomb; some other royal dead found there were taken to the Cairo Museum in 1902.</td></tr>
+        <tr><td>1912</td><td>Smith’s catalogue of the royal mummies was published.</td></tr>
+        <tr><td>2021</td><td>22 royal mummified people are paraded to the new museum in Fustat.</td></tr>
+      </table>
+      <p class="u3l04-tln">So the 2021 parade was one more move in a long history of finding, moving, opening and displaying these royal dead.</p>
+    </div>
+  </div>
+</div>
+</section>
 <section class="slide" data-sec="2 · What displays communicate" data-title="The 2021 parade" data-kind="notes">
 <div class="wrap u3l04-dense">
   <p class="eyebrow">2 · What displays communicate · We do — the Pharaohs’ Golden Parade, Cairo, 3 April 2021<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="7"><b class="lk">B</b>Writing</span></span></span></p>
@@ -1069,9 +1116,9 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li><b>Now:</b> the Royal Mummies Gallery shows 20 of them; it opened to visitors on 18 April 2021</li>
       </ul>
       <p class="qprompt">Who made each source, and what does it want you to think about the parade?</p>
-      <div class="note reveal" data-code="analysis" data-veil="Answer first — then show a model answer"><p class="body">The president: national pride (“With all pride”). The Egyptologist: care for “irreplaceable royal ancestors”, with a nod to “the spectacle”. The museum: the feeling of a royal burial place (“the Valley of The Kings”).</p></div>
+      <div class="note reveal" data-code="analysis" data-veil="Answer first — then show a model answer"><p class="body">The president: national pride (“With all pride”). The Egyptologist: care for “irreplaceable royal ancestors”, with a nod to “the spectacle”. The museum: the feeling of a royal burial place (“the Valley of The Kings”). The two news reports: a show for the cameras and for tourism (“spectacle”, “tourists”).</p></div>
     </div>
-    <div class="stack">
+    <div class="stack u3l04-srcs">
       <div class="src">
         <div class="k">Source · Egypt’s president, on Twitter</div>
         <p class="quote sm">With all pride, I look forward to receiving the kings and queens of Egypt after their journey.</p>
@@ -1086,6 +1133,13 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <div class="k">Source · the museum on its new gallery</div>
         <p class="quote sm">The design aims to give the visitor the feeling of strolling down the Valley of The Kings, where most of these mummies were originally resting.</p>
         <p class="prov">National Museum of Egyptian Civilization, “Royal Mummies Gallery”, nmec.gov.eg (checked 25 November 2026)</p>
+      </div>
+      <div class="src">
+        <div class="k">Source · two news reports on the day</div>
+        <p class="quote sm">… the multimillion-dollar spectacle of the 18 kings and four queens …</p>
+        <p class="prov">Al Jazeera, “Egypt puts on a show as it moves royal mummies to new home”, 3 April 2021</p>
+        <p class="quote sm">an elaborate event designed to attract tourists to the new museum</p>
+        <p class="prov">NPR, “Royal Mummies Paraded Through Downtown Cairo In Museum Move”, 3 April 2021 (its summary line) · it adds that tourism had “taken a big hit over years of political turmoil and recently, the pandemic”</p>
       </div>
     </div>
   </div>

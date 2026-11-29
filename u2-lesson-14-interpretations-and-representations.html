@@ -838,6 +838,20 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 .u2l14-lspics figcaption{font-size:calc(var(--fs-chrome)*.9); line-height:1.25;}
 .u2l14-lspics.u2l14-lspics .u2l14-pic img{height:25vh;}
 @media (max-height:820px){ html:not(.read) .u2l14-dense .u2l14-lspics .u2l14-pic img{height:24vh;} }
+
+/* gap fix 29 Nov 2026: Iranian memory (three cards) and the debates table */
+.u2l14-mem{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(8px,1.1vw,16px); align-items:stretch;}
+.u2l14-memc{display:flex; flex-direction:column; gap:.35em; background:var(--surface); border:1px solid var(--rule);
+  border-top:5px solid var(--bright); border-radius:10px; padding:.55em .8em .6em; box-shadow:var(--shadow);}
+.u2l14-memc .hd{font-family:var(--disp); font-weight:700; color:var(--deep); font-size:calc(var(--fs-body)*.92); line-height:1.15;}
+.u2l14-memc .body{margin:0; font-size:calc(var(--fs-body)*.72); line-height:1.36;}
+.u2l14-memc .who{margin:auto 0 0; font-size:calc(var(--fs-chrome)*.9); color:var(--slate); line-height:1.3;}
+.u2l14-q{font-family:var(--serif); font-style:italic;}
+.u2l14-memn{margin-top:.5em; line-height:1.4;}
+.u2l14-deb td, .u2l14-deb th{vertical-align:top;}
+.u2l14-deb td:first-child{font-weight:700; color:var(--deep); width:21%;}
+.u2l14-deb td:last-child{width:19%;}
+@media (max-width:900px){ .u2l14-mem{grid-template-columns:1fr;} }
 </style>
 </head>
 <body>
@@ -877,7 +891,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="Lesson 14" data-title="Connect: planned or not?" data-kind="intro">
 <div class="wrap">
-  <p class="eyebrow">Connect · 3 minutes · everyone writes one line · press K for the timer</p>
+  <p class="eyebrow">Connect · 2 minutes · everyone writes one line · press K for the timer</p>
   <h2>The burning of 330 BCE: planned, or not?</h2>
   <div class="u2l14-two">
     <div class="card accent"><div class="k">1 · Evidence it was planned</div><p class="body">One piece of evidence, with its source.</p></div>
@@ -970,12 +984,31 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   <ol class="u2l14-tl">
     <li class="reveal"><span class="yr">c. 518–330 BCE</span><span><b>Its builders:</b> the reliefs show the empire as its kings wanted it seen, its peoples bringing gifts or tribute in order.</span></li>
     <li class="reveal"><span class="yr">330 BCE →</span><span><b>Its conquerors:</b> Alexander burns the palaces; Greek and Roman writers tell the story about 270–470 years later.</span></li>
-    <li class="reveal"><span class="yr">later centuries</span><span><b>Local memory:</b> a ruin for about two thousand years, explained by legends: Takht-e Jamshid, ‘Throne of Jamshid’, or Chehel Minar, ‘forty columns’.</span></li>
+    <li class="reveal"><span class="yr">later centuries</span><span><b>Local memory:</b> a ruin for about two thousand years, explained by legends: Takht-e Jamshid, ‘Throne of Jamshid’, or Chehel Minar, ‘forty columns’; and, in Zoroastrian books, Alexander as a destroyer.</span></li>
     <li class="reveal"><span class="yr">1300s–1711</span><span><b>European travellers:</b> described from the 1300s; in 1618 a Spanish ambassador arrives with Diodorus in his hand; Cornelis de Bruijn’s drawings are published in 1711.</span></li>
     <li class="reveal"><span class="yr">1930s</span><span><b>The Pahlavi state:</b> under Reza Shah, a heritage law (1930), Persepolis listed as a national monument (1931), excavations (1931–39), and its columns copied on new buildings in Tehran.</span></li>
     <li class="reveal"><span class="yr">1971</span><span><b>A celebration:</b> Mohammad Reza Shah marks 2,500 years of Iranian monarchy beside the ruins.</span></li>
     <li class="reveal"><span class="yr">1979 →</span><span><b>A revolution and a listing:</b> the Islamic Republic replaces the monarchy; UNESCO lists Persepolis as a World Heritage Site; today crowds visit at Nowruz.</span></li>
   </ol>
+</div>
+</section>
+
+<section class="slide" data-sec="1 · Remembering Persepolis" data-title="Iranian memory of Persepolis and Alexander" data-kind="notes">
+<div class="wrap u2l14-dense">
+  <p class="eyebrow">1 · Remembering Persepolis · I do — what Iranians remembered, from the ruin’s new names to ‘Alexander the accursed’ · 2 minutes</p>
+  <h2>Iranian memory: Takht-e Jamshid, and two Alexanders</h2>
+  <div class="u2l14-mem">
+    <div class="u2l14-memc"><div class="hd">A ruin with new names</div>
+      <p class="body">After the Achaemenids, Iranians no longer remembered the name Pārsa. They called the ruins Sad Sotun (‘Hundred-columned’) and Chehel Minar (‘forty columns’), and traditional history gave the monuments to Jamshid, “the legendary paragon of sovereignty”. Early Muslim geographers described the ruins and gave them to Jamshid too, some identifying him with the biblical Solomon. Today that attribution is abandoned, but the name Takht-e Jamshid has stuck. In the <i>Shahnameh</i>, Jamshid invents crafts, has demons carry his throne through the air and founds Nowruz; grown arrogant, he claims divinity, loses his royal glory (<i>farr</i>) and is sawn in half on Zahhak’s orders (Omidsalar).</p>
+      <p class="who">A. Shapur Shahbazi, <i>Encyclopaedia Iranica</i>, ‘Persepolis’ (2009); Mahmoud Omidsalar, <i>Encyclopaedia Iranica</i>, Jamšid ii (In Persian Literature) (2008)</p></div>
+    <div class="u2l14-memc"><div class="hd">Alexander the ‘accursed’</div>
+      <p class="body">Zoroastrians passed on two very different Alexanders. In works reflecting the views of the Sasanian court and priesthood, he is the “accursed” (<i>gizistag</i>) wrecker of their religion. The <i>Ardāy Wirāz Nāmag</i> says the Avesta lay in “Pābak’s (city of) Istaxr in the Fortress of Archives” and that Alexander “carried them off and burnt them”. The <i>Letter of Tansar</i> says: <span class="u2l14-q">“… Alexander burnt the books of our religion—1200 ox-hides—at Istaxr.”</span> Livius.org places Istakhr “near Persepolis”. These passages speak of burning books, not the palace. The authors add that most scholars reject the ‘1200 ox-hides’ as mythical, and that the story points to a tradition “purposely formulated and circulated with specific aims in mind”.</p>
+      <p class="who">F. M. Kotwal and P. G. Kreyenbroek, <i>Encyclopaedia Iranica</i>, <span class="nq">‘Alexander the Great ii’</span> (2006)</p></div>
+    <div class="u2l14-memc"><div class="hd">A hero and a just king</div>
+      <p class="body">The other storyline, continued in the Persian Alexander romances, usually shows him as “a world hero and sometimes a sage”. In Ferdowsi’s <i>Shahnameh</i> (completed about 1010 CE) he is the son of a Persian king, Dārāb, and a daughter of Philip of Macedon: “a conquering hero and a just king”. After Darius’s defeat, Hanaway notes, Ferdowsi “makes no reference to the burning of Persepolis, an incident widely attributed to Alexander”. By contrast, Ali Ansari (2012) writes that for the Zoroastrian priesthood the destruction of their temples was “nothing short of a calamity”.</p>
+      <p class="who">William Hanaway, <i>Encyclopaedia Iranica</i>, ‘Eskandar-nāma’ (1998); A. Ansari, BBC News Magazine (2012)</p></div>
+  </div>
+  <p class="small u2l14-memn"><b>Representations, not records of 330 BCE.</b> These are memories and stories made long afterwards, each for its own audience: villagers and geographers; Zoroastrian priests and the Sasanian court; Persian poets and storytellers. They show how the ruin and Alexander were remembered, which is a different question from what happened in 330 BCE.</p>
 </div>
 </section>
 
@@ -989,7 +1022,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <ol class="keylist">
         <li class="reveal"><span class="num">1</span><span class="t">What happened?</span><span class="d">12–16 October 1971: guests from 69 states in a tent city beside the ruins (three huge royal tents and 59 smaller ones), a banquet, and a parade of soldiers dressed as the armies of Iran’s past (TIME, 1971: “an hour-long parade recalled Iran’s many dynasties”).</span></li>
         <li class="reveal"><span class="num">2</span><span class="t">What did it represent?</span><span class="d">The Shah as the heir of Cyrus: a 2026 review says the ceremony presented him as “the latest incarnation of 2,500 years of dynastic Persian rule”. The Cyrus Cylinder was its official symbol.</span></li>
-        <li class="reveal"><span class="num">3</span><span class="t">Why then?</span><span class="d">Oil wealth and fast modernisation, and a message for the world: TIME reported that the Shah wanted the celebration to be “a sign to the rest of the world that Iran is again a nation equal to all the others …”.</span></li>
+        <li class="reveal"><span class="num">3</span><span class="t">Why then?</span><span class="d">Oil wealth and fast modernisation, and a message for the world: TIME reported that the Shah wanted the celebration to be “a sign to the rest of the world that Iran is again a nation equal to all the others …”. TIME also says “The big party was actually nine years late”: the celebration had been postponed.</span></li>
       </ol>
       <p class="qprompt reveal">Is the celebration better evidence of Persepolis in 500 BCE, or of Iran in 1971?</p>
       <div class="note reveal" data-code="judgement" data-veil="Answer first — then show a model answer"><p class="body">Of Iran in 1971. It shows almost nothing new about the ancient city, but a great deal about how the Pahlavi state wanted itself and its monarchy to be seen, at home and abroad.</p></div>
@@ -1008,7 +1041,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li class="reveal"><span class="num">1</span><span class="t">Cost</span><span class="d">TIME (1971): “The cost was $100 million, more or less …”. A 2026 review of a new history: “the shah spent $6.3 million building a city of luxurious air-conditioned tents”. Different totals: ask what each one counts.</span></li>
         <li class="reveal"><span class="num">2</span><span class="t">Message</span><span class="d">TIME: “Many Iranians also resented that the extravaganza evolved from a festival of their national culture into a celebration of the monarchy.”</span></li>
         <li class="reveal"><span class="num">3</span><span class="t">A religious critic</span><span class="d">Ayatollah Khomeini, who would lead the 1979 revolution, in a speech from exile in Najaf (June 1971): “The crimes of the kings of Iran have blackened the pages of history.”</span></li>
-        <li class="reveal"><span class="num">4</span><span class="t">After 1979</span><span class="d">The monarchy fell; the tent city was left to decay. The new Islamic Republic distrusted the kings’ use of the ancient past, yet kept protecting the site (a 1980 law against illegal digging), and, a 2026 review argues, came to see that it might be “politically expedient to utilise – or at least tolerate” Iranians’ pride in ancient Iran.</span></li>
+        <li class="reveal"><span class="num">4</span><span class="t">After 1979</span><span class="d">The monarchy fell; the tent city was left to decay. The new Islamic Republic distrusted the kings’ use of the ancient past, yet kept protecting the site (UNESCO lists a 1980 law against illegal digging), and, a 2026 review argues, came to see that it might be “politically expedient to utilise – or at least tolerate” Iranians’ pride in ancient Iran. The same review reports a story that in 1979 Sadeq Khalkhali, one of Khomeini’s lieutenants, announced plans to destroy ancient remains, including the tomb of Cyrus, and that local residents stopped him: one reviewer’s account, not confirmed here.</span></li>
+        <li class="reveal"><span class="num">5</span><span class="t">Today</span><span class="d">At Nowruz in 2018 crowds visited the terrace in a programme run by Awqaf, Iran’s religious endowments organisation (see the photograph at station 6).</span></li>
       </ol>
     </div>
     <figure class="u2l14-pic contain"><img src="images/u2l14-tent-city-frames-2017.jpg" alt="Bare steel frames of large tents standing on cracked paving among dry grass, with trees and hills behind"><figcaption>Steel frames of the 1971 tent city beside Persepolis, still standing in 2017 — <span class="cr">Photo: Rup · CC BY-SA 4.0</span></figcaption></figure>
@@ -1096,7 +1130,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       </div>
       <p class="cap">Left: the Bank Melli building, Ferdowsi Street, designed by the German architect H. Heinrich · right: bull capitals on the former police headquarters (about 1936)</p>
       <p class="quote u2l14-ex">In the 1930s details from ancient monuments were featured on a number of new government buildings … The police headquarters at Tehran displayed a long facade lined with copies of the columns of the apadāna <span class="ed">[Apadana]</span> at Persepolis …</p>
-      <p class="who">D. N. Wilber, ‘Architecture vii. Pahlavi, before World War II’, <i>Encyclopaedia Iranica</i> (1986) · Reza Shah ruled 1925–41</p>
+      <p class="who">D. N. Wilber, ‘Architecture vii. Pahlavi, before World War II’, <i>Encyclopaedia Iranica</i> (1986) · Reza Shah ruled 1925–41. Wilber adds that Reza Shah’s building program drew on “the country’s ancient history, which should inspire the present generation to achieve new glories”.</p>
       <p class="look"><b>Look for:</b> Which parts are copied from Persepolis? Why would a national bank or a police headquarters want to look like Persepolis?</p>
     </div>
   </div>
@@ -1114,7 +1148,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <figure><img class="fit" src="images/u2l14-kayhan-front-page-12-october-1971.jpg" alt="The top half of a Persian-language newspaper front page with large headlines, a photograph of the Shah in uniform giving a speech with flags behind him, and two smaller photographs of the ceremony"></figure>
       <p class="who"><i>Kayhan</i>, a Tehran daily newspaper, 12 October 1971: its headlines (in Persian) report the Shah’s oath at the tomb of Cyrus at Pasargadae, where the celebrations opened</p>
       <p class="quote u2l14-ex">Rest in peace, for we are awake and we will always stay awake.</p>
-      <p class="who">The Shah’s words to Cyrus at the tomb, in the English of <i>TIME</i> magazine (25 October 1971)</p>
+      <p class="who">The Shah’s words to Cyrus at the tomb, in the English of <i>TIME</i> magazine (25 October 1971). On the press, the same report says: “The press is firmly controlled, and criticism of the Shah is wholly forbidden.”</p>
       <p class="look"><b>Look for:</b> Who is speaking to whom? Who is ‘we’? Why open a celebration of Persepolis at Cyrus’s tomb? Who printed this, and for whom?</p>
     </div>
     <div class="u2l14-st">
@@ -1122,7 +1156,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <figure><img src="images/u2l14-persepolis-visitors-nowruz-2018.jpg" alt="A wide view over the ruined terrace of Persepolis, with many small groups of visitors walking among the column bases and doorways"></figure>
       <p class="cap">Visitors crowd the terrace of Persepolis at Nowruz, the Persian New Year, in March 2018 — <span class="cr">Photo: Amin Tahaei / Fars News Agency · CC BY 4.0</span></p>
       <p class="quote u2l14-ex">The terrace of Persepolis continues to be, as its founder Darius would have wished, the image of the Achaemenid monarchy itself …</p>
-      <p class="who">UNESCO World Heritage Centre, ‘Persepolis’, listed in 1979, criterion (vi) · UNESCO calls it “among the world’s greatest archaeological sites”</p>
+      <p class="who">UNESCO World Heritage Centre, ‘Persepolis’, listed in 1979, criterion (vi) · UNESCO calls it “among the world’s greatest archaeological sites”. The photograph’s own title names an “Aramesh-e Bahari (Spring peace) project by Iranian Awqaf in Persepolis”: a Nowruz programme run by Awqaf, Iran’s religious endowments organisation.</p>
       <p class="look"><b>Look for:</b> For whom does UNESCO say Persepolis matters? What does UNESCO choose to praise? Why might Iranians crowd the site at the New Year?</p>
     </div>
   </div>
@@ -1174,6 +1208,24 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </div>
 </section>
 
+<section class="slide" data-sec="2 · The gallery walk" data-title="Debates you have met: who says what" data-kind="notes">
+<div class="wrap u2l14-dense">
+  <p class="eyebrow">2 · The gallery walk · I do — the unit’s debates in one place · dot point 9 · 1 minute</p>
+  <h2>Debates you have met: who says what, and what it turns on</h2>
+  <div class="tbl-scroll"><table class="tbl compact u2l14-deb">
+    <tr><th>Question</th><th>The views, by name</th><th>What the disagreement turns on</th></tr>
+    <tr><td>Lesson 4 · How good are De Bruijn’s drawings?</td><td>Livius.org: “long considered the best representations available”. A. J. Booth (1902): “scarcely equal to the effort”, and “greatly inferior to those of Chardin”.</td><td>what each judge compares the drawings with</td></tr>
+    <tr><td>Lesson 5 · What was the ‘Harem’ for?</td><td>The 1930s excavators chose the name and read the rooms as women’s quarters; Livius.org says the name is better avoided.</td><td>a name is itself an interpretation</td></tr>
+    <tr><td>Lesson 6 · A real ceremony, or an ideal image?</td><td>Most scholars see an actual ceremony (Swart, 2021). Root (1979) raises a “metaphorical artistic depiction of an empire”. Nine scholars agree on only about half of the 23 delegations (Swart).</td><td>the evidence: no label, no record, only the carving</td></tr>
+    <tr><td>Lesson 9 · Was the ‘court style’ deliberate?</td><td>Root (1979): yes, chosen and repeated on purpose. Roaf: the borrowed motifs are “hardly modified from their original forms”. For the lion and bull, Livius suggests eternity; Root, the combined powers of nature.</td><td>the maker’s purpose, with no ancient label to say</td></tr>
+    <tr><td>Lesson 11 · Was Persepolis built for Nowruz?</td><td>Herzfeld (1941) and others said yes; Shahbazi says the case “cannot be taken lightly”. Nylander (1974), Calmeyer (1980) and Mousavi find no evidence for Nowruz in the Achaemenid period.</td><td>the evidence: no ancient text supports it</td></tr>
+    <tr><td>Lessons 12–13 · Planned or drunken burning?</td><td>Planned: Briant, Shahbazi, San José Campos, Woodcock; Hammond, Bloedow and Loube and Sancisi-Weerdenburg read the dig as arson. Thaïs story: Farr (1850), Ansari (2012); Gehrke, Hamilton and Lane Fox, as San José reports.</td><td>which ancient account is trusted, and what the archaeology can show</td></tr>
+    <tr><td>Lesson 14 · The 1971 celebration</td><td>The Shah presented himself as Cyrus’s heir after 2,500 years of monarchy. TIME reported that many Iranians resented it; Khomeini attacked the kings’ record.</td><td>who made the picture, and why</td></tr>
+    <tr><td>Lesson 14 · Alexander in Iranian memory</td><td>Sasanian court and priestly works: the “accursed” destroyer (Kotwal and Kreyenbroek). Ferdowsi: “a conquering hero and a just king” (Hanaway).</td><td>the maker’s time and purpose</td></tr>
+  </table></div>
+</div>
+</section>
+
 <section class="slide" data-sec="3 · You do" data-title="Writing focus: explain as a causal judgement" data-kind="notes">
 <div class="wrap u2l14-dense">
   <p class="eyebrow">3 · You do · Writing focus · 6 minutes · I do → We do → apply<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="7"><b class="lk">B</b>Writing</span></span></span></p>
@@ -1215,7 +1267,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="3 · You do" data-title="You do: your paragraph">
 <div class="wrap u2l14-dense">
-  <p class="eyebrow">3 · You do · 17 minutes · press K for the timer · paragraphs are collected<span class="ltags"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="8,9,10"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
+  <p class="eyebrow">3 · You do · 16 minutes · press K for the timer · paragraphs are collected<span class="ltags"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="8,9,10"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
   <h2><span class="u2l14-verb">Explain</span> why Persepolis has been represented differently over time.</h2>
   <div class="note reveal u2l14-dq" data-code="directive" data-veil="Deconstruct the question first — then show the four steps"><p class="body"><b>Verb</b> explain why: the causes, and which mattered most · <b>Topic</b> why representations of Persepolis differ · <b>Limits</b> over time: at least three representations from different periods · <b>Do</b> J → E → A → E → R, with a Judge that ranks the causes (mainly because …, although …).</p></div>
   <div class="u2l14-moves" aria-label="The five moves"><span><b>Judge</b>your answer, qualified</span><span><b>Evidence</b>with who made it, and when</span><span><b>Analyse</b>what it shows, and how</span><span><b>Evaluate</b>a limit, or another explanation</span><span><b>Resolve</b>a sharper final judgement</span></div>
@@ -1424,6 +1476,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <p class="small">Diodorus Siculus, <i>Library of History</i> 17.70, trans. C. Bradford Welles (Loeb Classical Library, Diodorus Vol. VIII, 1963), from <a href="https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/17D*.html">LacusCurtius</a> (public domain in the USA, as LacusCurtius states; quoted briefly).</p>
       <p class="small">TIME, <a href="https://time.com/archive/6815019/the-world-iran-the-show-of-shows/">“The World: Iran: The Show of Shows”</a> (25 October 1971); K. Connell, review of R. Templer, <i>The Shah’s Party and the Iranian Revolution That Followed</i> (Hurst, 2026), <a href="https://www.historytoday.com/archive/review/shahs-party-and-iranian-revolution-followed-review"><i>History Today</i> 76.8</a> (August 2026); D. N. Wilber, <a href="https://www.iranicaonline.org/articles/architecture-vii/">‘Architecture vii. Pahlavi, before World War II’</a>, <i>Encyclopaedia Iranica</i> (1986). All quoted briefly, with citations, for teaching.</p>
       <p class="small">UNESCO World Heritage Centre, <a href="https://whc.unesco.org/en/list/114/">‘Persepolis’</a> (list no. 114, inscribed 1979; description CC BY-SA IGO 3.0). Livius.org (J. Lendering), <a href="https://www.livius.org/articles/place/persepolis/">‘Persepolis’</a> (© Livius.org, quoted briefly).</p>
+      <p class="small">Iranian memory (read in Internet Archive copies, because iranicaonline.org blocks automated access): F. M. Kotwal and P. G. Kreyenbroek, <a class="nq" href="https://www.iranicaonline.org/articles/alexander-the-great-ii/">‘Alexander the Great ii. In Zoroastrian Tradition’</a>, <i>Encyclopaedia Iranica</i> (2006); W. L. Hanaway, <a href="https://www.iranicaonline.org/articles/eskandar-nama/">‘Eskandar-nāma’</a>, <i>Encyclopaedia Iranica</i> VIII/6 (1998); M. Omidsalar, Jamšid ii (In Persian Literature), <i>Encyclopaedia Iranica</i> XIV/5 (2008); A. S. Shahbazi, <a href="https://www.iranicaonline.org/articles/persepolis/">‘Persepolis’</a> (2009); A. Ansari, <a href="https://www.bbc.co.uk/news/magazine-18803290">‘Alexander the not so Great: History through Persian eyes’</a>, BBC News Magazine (15 July 2012), © BBC, quoted briefly; Livius.org, <a href="https://www.livius.org/articles/place/istakhr/">‘Istakhr’</a>. The Alexander and Iranian memory facts come from these four pages, read on 29 November 2026. Wikimedia Commons description of the 2018 Nowruz photograph (Amin Tahaei / Fars News Agency, CC BY 4.0).</p>
       <p class="small">R. Khomeini, speech of 22 June 1971, <i>Sahifeh-ye Imam</i>, vol. 2 (official English translation, <a href="https://emam.com/posts/view/14212">emam.com</a>), quoted briefly.</p>
       <p class="small">Also used in the notes: British Museum, Cyrus Cylinder record 90920; M. Taheri, <i>Iranian Studies</i> 58.3 (2025, CC BY 4.0); J. Curtis, symposium abstract (Freer|Sackler, 2013); <i>Tehran Times</i> (2 August 2001); Visit Iran, ‘Shahrbani Palace’. Program and Lessons 4, 6 and 12 for earlier facts.</p></div>
     <div class="stack">

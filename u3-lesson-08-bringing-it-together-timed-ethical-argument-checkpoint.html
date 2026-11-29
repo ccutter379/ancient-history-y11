@@ -820,6 +820,15 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u3l08-dense .u3l08-rt .u3l08-rtopt{margin-top:.15em;}
 }
 
+/* gap fix 29 Nov 2026: the limits-of-the-method box on the extension sheet */
+.u3l08-lim .quote.sm{margin:.2em 0 0;}
+@media (max-height:820px){
+  html:not(.read) .u3l08-dense .u3l08-lim{padding:6px 14px;}
+  html:not(.read) .u3l08-dense .u3l08-lim .quote.sm{font-size:calc(var(--fs-body)*.62); line-height:1.32;}
+  html:not(.read) .u3l08-dense .u3l08-lim .prov{font-size:calc(var(--fs-body)*.5); margin-top:.2em;}
+  html:not(.read) .u3l08-dense .u3l08-lim .k{font-size:calc(var(--fs-eyebrow)*.85);}
+}
+
 /* the same dark rules for a dark device (added by build_lesson.device_dark_twins) */
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .mk[class*="u3l08-m"], :root:not([data-theme="light"]) [class*="u3l08-m"] .mk{color:var(--ground);}
@@ -1095,7 +1104,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
     <div class="stack">
     <div class="src u3l08-ex">
       <div class="k">Source · SBS NITV news report, 7 December 2021 (extracts)</div>
-      <p class="quote sm">Kaurna Elder Major ‘Moogy’ Sumner said this repatriation was unique in that it ensures the remains will not be disturbed again. “This is about the first time this has ever happened, where our remains are honoured in this way,” he said. … <span class="gap"></span>“This is a first step forward, it’s knowing that we belong, and that we’ve actually been heard,” Kaurna Elder and repatriation officer Aunty Madge Wanganeed <span class="ed">[Wanganeen]</span> said. “We’re going to bring our old people back, we’re going to do it respectfully, and we’re going to have a place of belonging …” <span class="gap"></span>… Some of the remains date back to the mid to late 1800s, and many are damaged or incomplete. The South Australian Museum’s John Carty said the Kaurna community led the project to repatriate the remains. … “… so that repatriation isn’t a further violence on people and a further stress, but is actually a healing process.”</p>
+      <p class="quote sm">More than 100 ancestral skeletal remains have been repatriated on Kaurna country in Adelaide’s North. It is likely the world’s biggest mass repatriation of stolen and otherwise unearthed Indigenous ancestral skeletons. … <span class="gap"></span>Kaurna Elder Major ‘Moogy’ Sumner said this repatriation was unique in that it ensures the remains will not be disturbed again. “This is about the first time this has ever happened, where our remains are honoured in this way,” he said. … <span class="gap"></span>“This is a first step forward, it’s knowing that we belong, and that we’ve actually been heard,” Kaurna Elder and repatriation officer Aunty Madge Wanganeed <span class="ed">[Wanganeen]</span> said. “We’re going to bring our old people back, we’re going to do it respectfully, and we’re going to have a place of belonging …” <span class="gap"></span>… Some of the remains date back to the mid to late 1800s, and many are damaged or incomplete. The South Australian Museum’s John Carty said the Kaurna community led the project to repatriate the remains. … “… so that repatriation isn’t a further violence on people and a further stress, but is actually a healing process.”</p>
       <p class="prov">Douglas Smith and Claudia Farhart, <i>Remains returned to Kaurna Country in unique repatriation</i>, SBS NITV (National Indigenous Television), 7 December 2021 · on the return of more than 100 Ancestors from the South Australian Museum to the Wangayarta Smithfield Memorial Park, a purpose-built memorial site on Kaurna Country in Adelaide’s north · John Carty works for the South Australian Museum</p>
     </div>
     <div class="card accent sm u3l08-qcard"><div class="k">The question</div><p class="body">How should museums weigh the scientific value of human remains against the wishes of descendants?</p></div>
@@ -1182,10 +1191,19 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   <p class="eyebrow">Extension sheet · for your second paragraph · print it · a third perspective<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="17"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>A scientist’s perspective: weigh it against the two sources</h2>
   <div class="split" style="--cols:1.45fr 1fr">
+    <div class="stack">
     <div class="src u3l08-ex">
       <div class="k">Source · scientists writing in <i>The Conversation</i>, 2018 (extracts)</div>
       <p class="quote sm">Our research, published in Science Advances today, shows it is possible to determine the origin of Aboriginal Australian remains using DNA-based methods, enabling their return to Country. … <span class="gap"></span>These ancient genomic sequences, of known origin, were used as proxies for unprovenanced remains. … <span class="gap"></span>As this method requires the destruction of unprovenanced ancient bone, albeit in small quantities, it is imperative that these standards be developed in close consultation with Indigenous communities across Australia. It is essential that a consensus be reached and a decision made by Aboriginal Australians at a national level. … <span class="gap"></span>This is a significant shift from Aboriginal Australians being scientific subjects, as they were in the past, to them becoming researchers in their own right.</p>
       <p class="prov">Joanne Wright, David Lambert and Sally Wasef (scientists at Griffith University), <i>DNA from ancient Aboriginal Australian remains enables their return to Country</i>, <i>The Conversation</i>, 20 December 2018 · reporting their own study in <i>Science Advances</i> · the article was co-authored by Gimuy Yidinji Traditional Owner Gudju Gudju Fourmile · proxies = stand-ins</p>
+    </div>
+    <div class="src u3l08-lim">
+      <div class="k">Source · the limits of the method, in the study’s own figures</div>
+      <p class="quote sm">For 18 ancient Aboriginal Australian individuals (62.1%), the closest contemporary match was an individual from the same geographic region (within 235 km).</p>
+      <p class="quote sm">Therefore, the use of mitochondrial DNA alone is not recommended for repatriation.</p>
+      <p class="quote sm">Nuclear DNA (DNA inherited from both parents) provided the most accurate results, working in 100% of cases and to precise geographic locations.</p>
+      <p class="prov">The first two: J. L. Wright and 27 co-authors, “Ancient nuclear genomes enable repatriation of Indigenous human remains”, <i>Science Advances</i> 4 (12), 2018, on mitochondrial DNA · the third: the same team in <i>The Conversation</i> · all tested on remains of known origin · the co-authors include Elders of several Peoples</p>
+    </div>
     </div>
     <div class="stack">
       <div class="src">

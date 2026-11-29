@@ -823,6 +823,17 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u7l05-dense.u7l05-ls .note{padding:.35em .8em;}
   html:not(.read) .u7l05-dense.u7l05-ls .stack{gap:8px;}
 }
+
+/* gap-fix round (29 Nov 2026): the "more Athenian images" slide (three pictures in a row) */
+.u7l05-trio{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(10px,1.4vw,22px); align-items:start;}
+.u7l05-trio .figure img, .u7l05-trio figure img{display:block; width:100%; height:38vh; object-fit:contain; background:var(--surface-2); border-radius:10px;}
+@media (max-width:900px){
+  .u7l05-trio{grid-template-columns:1fr;}
+  .u7l05-trio .figure img, .u7l05-trio figure img{height:auto; max-height:50vh;}
+}
+@media (max-height:820px){
+  html:not(.read) .u7l05-dense .u7l05-trio .figure img, html:not(.read) .u7l05-dense .u7l05-trio figure img{height:33vh;}
+}
 </style>
 </head>
 <body>
@@ -865,7 +876,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="Lesson 5" data-title="Review: Lessons 3–4" data-kind="intro practice">
 <div class="wrap u7l05-dense">
-  <p class="eyebrow">Review · books closed · 6 minutes · press K for the timer</p>
+  <p class="eyebrow">Review · books closed · 5 minutes · press K for the timer</p>
   <h2>Five questions from Lessons 3–4</h2>
   <ol class="rq" data-answers>
     <li>What did Pericles say about the best woman, in his advice to the widows?
@@ -993,6 +1004,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li><b>Shows:</b> a seated woman looking at an object held in her raised hand, which the museum says was “originally rendered in paint”, and a standing attendant holding an open box</li>
         <li><b>Says:</b> her name and her father’s, and nothing else</li>
       </ul>
+      <p class="u7l05-gloss"><b>Why the dates?</b> Dexileos died in the Corinthian War. Attic Inscriptions Online: they stress “the poignancy of the deceased’s youth” and perhaps that he was “too young to have been implicated in the regime of the Thirty” (404/3 BCE). The city’s monument to the cavalry who fell in 394 BCE also lists his name, but AIO contrasts this family monument’s “highly personalised character” with “the anonymous style of public commemoration”.</p>
+
     </div>
     <div class="stack">
       <div class="src">
@@ -1004,13 +1017,35 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li><b>Shows:</b> “a mounted warrior striking a fallen enemy”, above the inscription (Attic Inscriptions Online)</li>
         <li><b>Set up by:</b> his relatives, says the museum, in the place where the family grave enclosure was later built</li>
       </ul>
+      <p class="u7l05-gloss"><b>Words:</b> <i>archonship</i> the year named after one of Athens’s chief officials, the archon · <i>cavalryman</i> a soldier who fights on horseback · <i>Thorikos</i> a village in Attica, the land around Athens · <i>Kerameikos</i> the cemetery of ancient Athens</p>
+
     </div>
   </div>
-  <p class="u7l05-gloss"><b>Words:</b> <i>archonship</i> the year named after one of Athens’s chief officials, the archon · <i>cavalryman</i> a soldier who fights on horseback · <i>Thorikos</i> a village in Attica, the land around Athens · <i>Kerameikos</i> the cemetery of ancient Athens</p>
   <p class="qprompt">Cold call: what do the two inscriptions have in common?</p>
   <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">Both name the person through a father: Proxenos and Lysanias. Dexileos’s also gives his village, and the archon years of his birth and death, which Attic Inscriptions Online calls “very unusual in Athenian commemorative practice”; Hegeso’s gives only her name and her father’s.</p></div>
 </div>
 </section>
+
+<section class="slide" data-sec="1 · Two grave monuments" data-title="Three Greek words for the ideals" data-kind="notes">
+<div class="wrap u7l05-dense">
+  <p class="eyebrow">1 · Two grave monuments · I do — the words Greek writers used for what a man and a woman should be</p>
+  <h2>Andreia, sophrosyne and the kalos kagathos</h2>
+  <div class="split" style="--cols:1.45fr 1fr">
+    <ol class="keylist">
+      <li class="reveal"><span class="num">1</span><span class="t">Andreia (ἀνδρεία) · manly courage</span><span class="d">“Manliness, manly spirit”, the opposite of cowardice, and “also of women” (Liddell–Scott–Jones, <i>Greek–English Lexicon</i>, LSJ). D. M. Pritchard (2014, section 5): “Whereas the goal of a man was to be a hoplite, the goal of a woman was to bear children.” A hoplite was a “heavy-armed” soldier (LSJ).</span></li>
+      <li class="reveal"><span class="num">2</span><span class="t">Sophrosyne (σωφροσύνη) · self-control</span><span class="d">“Soundness of mind, prudence, discretion” and “moderation in sensual desires, self-control, temperance” (LSJ). Pritchard (section 7): “In Athenian popular literature women lacked sōphrosunē”, which Pritchard translates as “moderation”, so men feared that they could not control their desires.</span></li>
+      <li class="reveal"><span class="num">3</span><span class="t">Kalos kagathos (καλὸς κἀγαθός) · the fine gentleman</span><span class="d">LSJ: it “orig. denotes a perfect gentleman”; the noun <i>kalokagathia</i> is “the character and conduct” of one, “nobleness, goodness”.</span></li>
+      <li class="reveal"><span class="num">4</span><span class="t">Not the same for both</span><span class="d">Aristotle wrote that a woman’s and a man’s temperance and courage “are not the same”: his “the courage of command”, hers “that of subordination”; and he quotes the poet, “Silence gives grace to woman” (<i>Politics</i> 1.1260a, Rackham).</span></li>
+    </ol>
+    <div class="stack">
+      <div class="card quiet"><div class="k">Use them with care</div>
+        <p class="body">These are the words of male writers. The stelai do not use them, and neither stele is labelled “courage” or “self-control”: you may name a value only when what you can see supports it.</p></div>
+      <p class="u7l05-gloss"><b>Say them:</b> <i>an-DRAY-ah</i> · <i>so-fro-SOO-nay</i> · <i>kah-LOS ka-gah-THOS</i></p>
+    </div>
+  </div>
+</div>
+</section>
+
 
 <section class="slide" data-sec="2 · What each monument says" data-title="Think aloud: the Dexileos stele" data-kind="notes">
 <div class="wrap u7l05-dense">
@@ -1040,7 +1075,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
     <div class="stack">
       <ol class="keylist">
         <li class="reveal"><span class="num">1</span><span class="t">What does it show, and what is in the box?</span><span class="d">A woman on a chair with a footstool looks at an object in her raised hand; an attendant holds an open box. The object was “originally rendered in paint” and the paint has gone, so “jewellery” is the museum’s reading: probably jewellery.</span></li>
-        <li class="reveal"><span class="num">2</span><span class="t">What does it say a good woman was?</span><span class="d">Still, quiet and adorned, with an attendant to wait on her, probably at home (the chair and the attendant suggest a household): being looked after, not acting. The museum reads her “imposing appearance” and “the magnificence of the family grave plot” as signs of her “noble origin”.</span></li>
+        <li class="reveal"><span class="num">2</span><span class="t">What does it say a good woman was?</span><span class="d">Still, quiet and adorned, with an attendant to wait on her, probably at home (the chair and the attendant suggest a household): being looked after, not acting; the relief shows no work, no weaving, no children and no husband. The museum reads her “imposing appearance” and “the magnificence of the family grave plot” as signs of her “noble origin”.</span></li>
         <li class="reveal"><span class="num">3</span><span class="t">Why is she named through her father, and who chose?</span><span class="d">The inscription gives “Hegeso, daughter of Proxenos”: the usual way to name an Athenian, as with “Dexileos son of Lysanias”, tying her to her father’s family. It says nothing about a husband, and the label doesn’t say whether she was married. Probably her family chose the picture and the wording, as the family grave plot suggests.</span></li>
       </ol>
       <p class="qprompt">Cold call: Pericles said the best woman is “least talked of among the men”. Her family named and showed Hegeso. Does the stele contradict him?</p>
@@ -1085,7 +1120,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <div class="k">Source · the Royal Ontario Museum on its lebes gamikos fragments, ROM2001.80.13.1</div>
         <p class="quote sm">The ROM has a group of painted red-figure pottery fragments from a lebes gamikos that preserves scenes of women preparing two brides for their big day. The fragments are attributed to the Washing Painter, active in Athens around 420 BCE.</p>
         <p class="quote sm">Aphrodite and Paitho embracing behind a seated bride as Eros flies above.</p>
-        <p class="prov">Paul Denis, Assistant Curator, “A Greek Wedding”, ROM Magazine, 29 September 2021 (the last line is a picture caption) · no photograph here: the ROM’s page has no open licence (link on the credits slide)</p>
+        <p class="quote sm">In an ideal realm created by the Washing Painter, where the bride mingled with Aphrodite, Eros, and Peitho</p>
+        <p class="prov">Paul Denis, Assistant Curator, “A Greek Wedding”, ROM Magazine, 29 September 2021 (the Aphrodite line is a picture caption; the last quotation is the curator’s reading of the scene) · no photograph here: the ROM’s page has no open licence (link on the credits slide)</p>
       </div>
       <p class="qprompt">Cold call: which words in these descriptions are hedges, and why do they matter?</p>
       <div class="note reveal" data-code="evidence" data-veil="Answer first — then show a model answer"><p class="body">“Presumably” (the museum can’t be sure where the scene is set), “attributed” (the painter’s name is a scholar’s judgement) and “around” (the date is approximate). They separate what we can see, the objects and figures, from what the museums infer.</p></div>
@@ -1093,6 +1129,21 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   </div>
 </div>
 </section>
+
+<section class="slide" data-sec="2 · What each monument says" data-title="More Athenian images: family, tomb and wedding" data-kind="notes">
+<div class="wrap u7l05-dense">
+  <p class="eyebrow">2 · What each monument says · I do — a wider range of Athenian pictures, before you compare two</p>
+  <h2>More pictures of the living and the dead</h2>
+  <div class="u7l05-trio">
+    <figure class="figure contain"><img src="images/u7l05-grave-relief-family-group.jpg" alt="Marble grave stele with a family group, Athens (Attic), about 360 BCE: a seated bearded man, a standing veiled woman, a small girl and the head of a youth from a damaged figure; Metropolitan Museum of Art, 11.100.2" loading="lazy"><figcaption>Marble grave stele with a family group, Athens (Attic), about 360 BCE: a seated bearded man, a standing veiled woman, a small girl and the head of a youth from a damaged figure; Metropolitan Museum of Art, 11.100.2 — <span class="cr">Photo: The Metropolitan Museum of Art · CC0 1.0</span></figcaption></figure>
+    <figure class="figure contain"><img src="images/u7l05-white-ground-lekythos-mourner-at-grave.jpg" alt="Lekythos (oil flask), attributed to the Achilles Painter, Athens, about 440 BCE: on the white ground, a young man in a red cloak stands at a grave stele; the museum describes the scene as a mourner and the dead man at a tomb; Metropolitan Museum of Art, 1989.281.72" loading="lazy"><figcaption>Lekythos (oil flask), attributed to the Achilles Painter, Athens, about 440 BCE: on the white ground, a young man in a red cloak stands at a grave stele; the museum describes the scene as a mourner and the dead man at a tomb; Metropolitan Museum of Art, 1989.281.72 — <span class="cr">Photo: The Metropolitan Museum of Art · CC0 1.0</span></figcaption></figure>
+    <figure class="figure contain"><img src="images/u7l05-lebes-gamikos-washing-painter.jpg" alt="Lebes gamikos (a bowl with handles and a stand used in weddings), attributed to the Washing Painter, Athens, about 430–420 BCE: shown for comparison with the Royal Ontario Museum’s fragments, attributed to the same painter, which are not shown; Metropolitan Museum of Art, 16.73" loading="lazy"><figcaption>Lebes gamikos (a bowl with handles and a stand used in weddings), attributed to the Washing Painter, Athens, about 430–420 BCE: shown for comparison with the Royal Ontario Museum’s fragments, attributed to the same painter, which are not shown; Metropolitan Museum of Art, 16.73 — <span class="cr">Photo: The Metropolitan Museum of Art · CC0 1.0</span></figcaption></figure>
+  </div>
+  <p class="u7l05-gloss"><b>Family monuments.</b> Carved grave stelai showing the dead, “usually family members”, were typical in Athens from about 430 to 310 BCE; before them came “an absence of inscribed private funerary monuments and a proliferation of public monuments commemorating lists of war dead” (Lambert 2018, p. 31 and note 82). They stood in a walled family enclosure, “commemorating about three generations of the same family” (p. 32).</p>
+  <p class="u7l05-gloss"><b>Women and tombs.</b> Pritchard (2014, section 8) writes that on white-ground lekythoi, oil flasks left as offerings for the dead, “women are depicted more frequently than men making a visit to a tomb”. This lekythos is one of the exceptions: its mourner is a man.</p>
+</div>
+</section>
+
 
 <section class="slide" data-sec="2 · What each monument says" data-title="Notes 1 — the monuments and the vases" data-kind="notes">
 <div class="wrap u7l05-dense">
@@ -1143,7 +1194,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="3 · You do" data-title="You do: deconstruct the question">
 <div class="wrap u7l05-dense">
-  <p class="eyebrow">3 · You do · 19 minutes in all · deconstruct the question first<span class="ltags"><span class="ltvh">In your book: layout C, grid; layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="8"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="9,10"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
+  <p class="eyebrow">3 · You do · 18 minutes in all · deconstruct the question first<span class="ltags"><span class="ltvh">In your book: layout C, grid; layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="8"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="9,10"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>Your comparison answer: deconstruct it first</h2>
   <p class="u7l05-q"><b>Compare</b> the depictions of masculinity and femininity on the stelai of Dexileos and Hegeso. <span class="mk2">6 marks</span></p>
   <p class="qprompt">Deconstruct it: what does this question ask you to do?</p>
@@ -1395,7 +1446,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA. Directive verbs: NESA, <a href="https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary"><i>Glossary of key words</i></a>.</p></div>
       <div class="card quiet u7l05-cite"><div class="k">Images</div>
-        <ul class="small credits"><li><b>Red-figure pyxis with women in the household, Athens, 430–420 BCE (Art Institute of Chicago, 1892.126a-b)</b> · Photo: Art Institute of Chicago · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://www.artic.edu/artworks/616">source</a></li><li><b>Grave stele of Hegeso, Athens, about 410–400 BCE (National Archaeological Museum, Athens, 3624)</b> · Photo: George E. Koronaios · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:The_Grave_Stele_of_Hegeso_(5th_cent._B.C.)_at_the_National_Archaeological_Museum_on_3_April_2018.jpg">source</a></li><li><b>Grave stele of Dexileos, Athens, about 390 BCE (Kerameikos Museum, P 1130)</b> · Photo: George E. Koronaios · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:The_Grave_Stele_of_Dexileos_(4th_cent._B.C.)_at_the_Archaeological_Museum_of_Kerameikos_on_27_June_2018.jpg">source</a></li></ul>
+        <ul class="small credits"><li><b>Red-figure pyxis with women in the household, Athens, 430–420 BCE (Art Institute of Chicago, 1892.126a-b)</b> · Photo: Art Institute of Chicago · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://www.artic.edu/artworks/616">source</a></li><li><b>Grave stele of Hegeso, Athens, about 410–400 BCE (National Archaeological Museum, Athens, 3624)</b> · Photo: George E. Koronaios · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:The_Grave_Stele_of_Hegeso_(5th_cent._B.C.)_at_the_National_Archaeological_Museum_on_3_April_2018.jpg">source</a></li><li><b>Grave stele of Dexileos, Athens, about 390 BCE (Kerameikos Museum, P 1130)</b> · Photo: George E. Koronaios · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:The_Grave_Stele_of_Dexileos_(4th_cent._B.C.)_at_the_Archaeological_Museum_of_Kerameikos_on_27_June_2018.jpg">source</a></li><li><b>Marble grave stele with a family group, Athens, about 360 BCE (Metropolitan Museum of Art, 11.100.2)</b> · Photo: The Metropolitan Museum of Art · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://www.metmuseum.org/art/collection/search/248483">source</a></li><li><b>White-ground lekythos, attributed to the Achilles Painter, Athens, about 440 BCE (Metropolitan Museum of Art, 1989.281.72)</b> · Photo: The Metropolitan Museum of Art · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://www.metmuseum.org/art/collection/search/255949">source</a></li><li><b>Lebes gamikos, attributed to the Washing Painter, Athens, about 430–420 BCE (Metropolitan Museum of Art, 16.73)</b> · Photo: The Metropolitan Museum of Art · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · <a href="https://www.metmuseum.org/art/collection/search/249069">source</a></li></ul>
         <p class="small">All images are public domain or openly licensed, and were resized or cropped for the web. Each is shared under the licence shown.</p></div>
     </div>
   </div>

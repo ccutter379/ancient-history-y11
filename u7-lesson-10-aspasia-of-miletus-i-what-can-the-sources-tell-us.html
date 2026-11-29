@@ -816,6 +816,13 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u7l10-dense.u7l10-ls .note{padding:.35em .8em;}
   html:not(.read) .u7l10-dense.u7l10-ls .stack{gap:8px;}
 }
+
+/* gap-fix round (29 Nov 2026): the known-and-doubtful slide gained two open boxes, so its rows sit tighter on a short projector */
+@media (max-height:820px){
+  html:not(.read) .u7l10-dense .u7l10-claims td{padding:.2em .5em; line-height:1.28;}
+  html:not(.read) .u7l10-dense .u7l10-claims{font-size:calc(var(--fs-body)*.68);}
+  html:not(.read) .u7l10-dense .u7l10-gloss{font-size:calc(var(--fs-body)*.7); padding:.25em .7em;}
+}
 </style>
 </head>
 <body>
@@ -858,7 +865,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="Lesson 10" data-title="Connect: reasons for exclusion" data-kind="intro">
 <div class="wrap u7l10-dense">
-  <p class="eyebrow">Connect · 3 minutes · books closed · everyone writes one line · press K for the timer</p>
+  <p class="eyebrow">Connect · 2½ minutes · books closed · everyone writes one line · press K for the timer</p>
   <h2>Women and the Assembly</h2>
   <div class="split" style="--cols:1fr 1.25fr">
     <div class="stack">
@@ -993,6 +1000,28 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </div>
 </section>
 
+<section class="slide" data-sec="1 · The source ladder" data-title="Plutarch’s purpose and method" data-kind="notes">
+<div class="wrap u7l10-dense">
+  <p class="eyebrow">1 · The source ladder · I do — why Plutarch wrote, and how he worked</p>
+  <h2>Plutarch says he writes Lives, not Histories</h2>
+  <div class="split" style="--cols:1.15fr 1fr">
+    <div class="stack">
+      <div class="src">
+        <div class="k">Source · Plutarch, <i>Life of Alexander</i> 1.2–1.3 · his own statement of purpose</div>
+        <p class="quote sm">For it is not Histories that I am writing, but Lives; and in the most illustrious deeds there is not always a manifestation of virtue or vice, nay, a slight thing like a phrase or a jest often makes a greater revelation of character than battles where thousands fall, or the greatest armaments, or sieges of cities. … so I must be permitted to devote myself rather to the signs of the soul in men, and by means of these to portray the life of each, leaving to others the description of their great contests.</p>
+        <p class="prov">Plutarch, a Greek biographer writing about 100–120 CE; this book pairs the lives of Alexander and Caesar (1.1) · trans. B. Perrin (Loeb, 1919; public domain), Perseus Digital Library</p>
+      </div>
+    </div>
+    <ol class="keylist">
+      <li class="reveal"><span class="num">1</span><span class="t">His purpose</span><span class="d">To show character: he looks for “the signs of the soul”, and says a phrase or a jest can reveal more than a battle. He leaves “the description of their great contests” to others.</span></li>
+      <li class="reveal"><span class="num">2</span><span class="t">His method in the Life of Pericles</span><span class="d">He draws on earlier writers and names them: the comic poet Eupolis (24.6), Plato’s <i>Menexenus</i> (24.4) and Aeschines the Socratic (24.4 and 32.3, “as Aeschines says”).</span></li>
+      <li class="reveal"><span class="num">3</span><span class="t">What follows</span><span class="d">What he tells us about Aspasia was written more than five centuries after her time and rests on those writers. Whether his purpose and method make him more or less reliable for her influence is the judgement you write.</span></li>
+    </ol>
+  </div>
+</div>
+</section>
+
+
 <section class="slide" data-sec="1 · The source ladder" data-title="What is known about her life, and what is doubtful" data-kind="notes">
 <div class="wrap u7l10-dense">
   <p class="eyebrow">1 · The source ladder · I do — outline what is known and what is doubtful<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="4"><b class="lk">C</b>Grid</span></span></span></p>
@@ -1007,6 +1036,8 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <tr class="reveal"><td>Her son, Pericles the younger, was later enrolled as an Athenian.</td><td>Plutarch 37.5: the Athenians “suffered him to enroll his illegitimate son in the phratry-lists”. Plutarch does not name the mother there.</td><td>The enrolment is told plainly; that the son was hers rests on 24.6’s “it appears”. It fits the law of 451/0 BCE being set aside for him (Lesson 6).</td></tr>
         <tr class="reveal"><td>She was put on trial for impiety.</td><td>Plutarch 32.1 says so. Robert Wallace, a historian, writes: “I myself am also a doubter.”</td><td>Doubted: it may never have happened.</td></tr>
       </table></div>
+      <p class="u7l10-gloss"><b>Why the trial is doubted.</b> Wallace (1996) reports “a number of scholars” who argue it was “reported only by Aeschines of Sphettos” and rests on “an illegitimate deduction from a play by Hermippos”; its single source is “a philosophical dialogue”, a genre “not normally considered a reliable source of historical information”.</p>
+      <p class="u7l10-gloss"><b>Also in Plutarch.</b> Pericles “asked for a suspension of the law concerning children born out of wedlock”, “a law which he himself had formerly introduced” (37.2); “Aeschines says” that after Pericles died she lived with Lysicles, a sheep-dealer (24.4).</p>
     </div>
   </div>
 </div>
@@ -1066,6 +1097,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <p class="prov">Aristophanes, an Athenian playwright, a comedy first performed at the Lenaea festival in 425 BCE · translator not named, in <i>The Eleven Comedies</i> (Liveright, 192?), Perseus. Dicaeopolis is a character in the play.</p>
       </div>
       <p class="u7l10-gloss"><b>Words:</b> <i>Megarians</i> people of Megara, a city near Athens · <i>harlots, courtesan, gay</i> the translator’s words for women paid for company · <i>ablaze</i> at war</p>
+  <p class="u7l10-gloss"><b>Behind the joke:</b> Athens had barred Megara from its harbours and market, “the Megara decree” (Thucydides 1.139, Crawley), and, Plutarch says, had voted “irreconcilable and implacable enmity” against the Megarians after an Athenian herald was killed (<i>Pericles</i> 30.3). Plutarch (30.4) reports that “the Megarians denied the murder of Anthemocritus, and threw the blame for Athenian hate on Aspasia and Pericles”, appealing to these lines of the <i>Acharnians</i>.</p>
     </div>
     <div class="stack">
       <p class="qprompt">Who is speaking, what is the joke, and what can a joke like this tell us?</p>
@@ -1165,7 +1197,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="3 · You do" data-title="You do: deconstruct the question">
 <div class="wrap u7l10-dense">
-  <p class="eyebrow">3 · You do · 21 minutes in all · deconstruct and check first (3 minutes) · press K, then click 20, when you start writing</p>
+  <p class="eyebrow">3 · You do · 20½ minutes in all · deconstruct and check first (3 minutes) · press K, then click 20, when you start writing</p>
   <h2>A 5-mark reliability answer: deconstruct it first<span class="ltags inh2"><span class="ltvh">In your book: layout C, grid; layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="11"><b class="lk">C</b>Grid</span><span class="ltg" data-tag="B" data-n="12"><b class="lk">B</b>Writing</span></span></span></h2>
   <p class="u7l10-q"><span class="nq">How reliable is Plutarch’s <i>Life of Pericles</i> as evidence of Aspasia’s influence?</span> <span class="mk2">5 marks</span></p>
   <p class="qprompt">Cold call: what does this question ask you to do?</p>
@@ -1201,7 +1233,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="3 · You do" data-title="You do: write your reliability answer">
 <div class="wrap u7l10-dense">
-  <p class="eyebrow">3 · You do · timer running (K, then 20) · 15 minutes of writing, then 3 minutes to check<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="13,14"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
+  <p class="eyebrow">3 · You do · timer running (K, then 20) · 15 minutes of writing, then 2½ minutes to check<span class="ltags"><span class="ltvh">In your book: layout B, writing, 2 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="13,14"><b class="lk">B</b>Writing<span class="lx">×2</span></span></span></span></p>
   <h2>Write your 5-mark answer</h2>
   <div class="split" style="--cols:1.1fr 1fr">
     <div class="stack">

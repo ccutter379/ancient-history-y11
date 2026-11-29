@@ -804,6 +804,33 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u1l08-tight .stack{gap:7px;}
 }
 
+/* ---- Gap fix (29 November 2026): inline citations, the Nabonidus context box and the 539 BCE background slide */
+.u1l08-from{font-family:var(--ui); font-size:.82em; color:var(--slate); font-style:normal; font-weight:400;}
+.u1l08-ctx .prov{margin:.4em 0 0; font-size:calc(var(--fs-chrome)*.92); color:var(--slate); line-height:1.35;}
+@media (max-height:820px){
+  html:not(.read) .u1l08-dense .card.u1l08-ctx{padding:8px 14px;}
+  html:not(.read) .u1l08-dense .card.u1l08-ctx .body{font-size:calc(var(--fs-body)*.7); line-height:1.3;}
+  html:not(.read) .u1l08-dense .u1l08-ctx .prov{font-size:calc(var(--fs-chrome)*.82);}
+}
+.u1l08-strip .body{margin:0;}
+@media (max-height:820px){
+  html:not(.read) .u1l08-srcslide .figure img{max-height:15vh;}
+  html:not(.read) .u1l08-srcslide .figure figcaption{font-size:calc(var(--fs-chrome)*.78);}
+  html:not(.read) .u1l08-srcslide .u1l08-facts{font-size:calc(var(--fs-body)*.7);}
+  html:not(.read) .u1l08-srcslide .u1l08-ex .quote.sm{font-size:calc(var(--fs-body)*.66); line-height:1.32;}
+  html:not(.read) .u1l08-srcslide .u1l08-ex .prov{font-size:calc(var(--fs-chrome)*.78);}
+  html:not(.read) .u1l08-srcslide .src.u1l08-ex{padding:8px 14px;}
+}
+.u1l08-strip .body{max-width:none;}
+@media (max-height:820px){
+  html:not(.read) .u1l08-srcslide .u1l08-strip{padding:6px 14px;}
+  html:not(.read) .u1l08-srcslide .u1l08-strip .k{margin-bottom:.1em;}
+  html:not(.read) .u1l08-srcslide .u1l08-strip .body{font-size:calc(var(--fs-body)*.66); line-height:1.28;}
+  html:not(.read) .u1l08-srcslide .figure img{max-height:11vh;}
+  html:not(.read) .u1l08-srcslide .u1l08-facts{font-size:calc(var(--fs-body)*.66); line-height:1.28;}
+  html:not(.read) .u1l08-srcslide{gap:7px;}
+}
+
 /* the same dark rules for a dark device (added by build_lesson.device_dark_twins) */
 @media (prefers-color-scheme:dark){
 :root:not([data-theme="light"]) .mk[class*="u1l08-m"], :root:not([data-theme="light"]) [class*="u1l08-m"] .mk{color:var(--ground);}
@@ -1063,9 +1090,12 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </section>
 
 <section class="slide" data-sec="2 · You do: timed practice" data-title="You do: the source (unseen)" data-kind="notes">
-<div class="wrap u1l08-dense">
+<div class="wrap u1l08-dense u1l08-srcslide">
   <p class="eyebrow">2 · You do · timed practice · reading time · 5 minutes · press K for the timer · think only: no writing, no marking</p>
   <h2>Your source: the Cyrus Cylinder</h2>
+  <div class="card quiet sm u1l08-ctx u1l08-strip"><div class="k">Context · Nabonidus, the king Cyrus replaced</div>
+        <p class="body">Nabonidus spent about ten years at Tayma, an oasis in Arabia. For several of those years the Nabonidus Chronicle records: “The Akitu festival did not take place” (Babylon’s New Year festival, held for its patron god Marduk). He raised the moon god Sin above Marduk, and many ancient sources cast him as a villain; some scholars see a king with a new vision. The British Museum says the Cylinder is written “from a purely Babylonian point of view in traditional Babylonian terms”.</p>
+        <p class="prov">Nabonidus Chronicle ii.11, trans. A. K. Grayson (Livius.org) · E. A. Powell, <i>Archaeology</i>, March/April 2022 · British Museum, record 90920</p></div>
   <div class="split" style="--cols:.82fr 1.3fr">
     <div class="stack">
       <figure class="figure contain"><img src="images/u1l08-cyrus-cylinder.jpg" alt="The Cyrus Cylinder: fired clay, about 22 cm long, inscribed in Babylonian cuneiform after Cyrus II of Persia captured Babylon in 539 BCE (British Museum)" loading="lazy"><figcaption>The Cyrus Cylinder: fired clay, about 22 cm long, inscribed in Babylonian cuneiform after Cyrus II of Persia captured Babylon in 539 BCE (British Museum) — <span class="cr">Photo: Mike Peel (www.mikepeel.net), modified by مانفی · CC BY-SA 4.0</span></figcaption></figure>
@@ -1074,6 +1104,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
         <li><b>Who:</b> written by a Babylonian scribe, presumably on the orders of Cyrus II, king of Persia (ruled 559–530 BCE)</li>
         <li><b>When:</b> after Cyrus captured Babylon in 539 BCE</li>
         <li><b>Where:</b> written to be buried in the foundations of Babylon’s city wall; found at Babylon (southern Iraq) in 1879 by Hormuzd Rassam; now in the British Museum</li>
+        <li><b>Copies:</b> tablet fragments with parts of the same text show it was “probably a proclamation that was widely distributed across the Persian Empire” <span class="u1l08-from">(British Museum, 2010)</span></li>
       </ul>
     </div>
     <div class="src u1l08-ex">
@@ -1209,6 +1240,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <ul class="u1l08-facts">
         <li><b>From the late 1950s</b> the Cylinder began to be called the first charter of human rights, partly because the Shah of Iran and other politicians promoted Cyrus as a liberal and enlightened monarch (J. Curtis, British Museum, 2013).</li>
         <li><b>1971:</b> the Shah’s government made the Cylinder the official symbol of its celebrations of 2,500 years of Persian monarchy; the British Museum lent it to Tehran, and in October the Shah’s sister presented a cast of it to the United Nations.</li>
+        <li><b>The plaque’s dates:</b> Cyrus 585–529 ‘BC’, the proclamation 538 ‘BC’. The British Museum: Cyrus 559–530 BCE, Babylon captured 539 BCE <span class="u1l08-from">(British Museum)</span>.</li>
         <li><b>Experts today disagree.</b> The British Museum (record 90920) says “the cylinder says nothing of human rights”, but calls the return of deported peoples “a significant reversal” of earlier kings’ policies. Amélie Kuhrt (University College London, 2013) argues that its talk of “restoration” is “a familiar local rhetoric deployed by foreign victors”, not a new policy.</li>
       </ul>
       <p class="qprompt">To what extent does the Cylinder itself support this representation? Weigh the plaque against lines 25–26 and the experts’ views.</p>
@@ -1334,6 +1366,34 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Practice — background: how Babylon fell, 539 BCE" data-kind="practice">
+<div class="wrap prac u1l08-dense">
+  <p class="eyebrow">Practice and review · background for exercise 2 · three sources on the capture of Babylon</p>
+  <h2>How did Babylon fall to Cyrus in 539 BCE?</h2>
+  <div class="split" style="--cols:1.2fr 1fr">
+    <div class="stack">
+      <div class="src">
+        <div class="k">Source · the Nabonidus Chronicle (extracts)</div>
+        <p class="quote sm">When Cyrus did battle at Opis on the [bank of] the Tigris against the army of Akkad, the people of Akkad retreated. He carried off the plunder (and) slaughtered the people. On the fourteenth day Sippar was captured without a battle. Nabonidus fled. On the sixteenth day, Ugbaru, governor of Gutium, and the army of Cyrus, without battle they entered Babylon. … On the third day of the month Arahsamna, Cyrus entered Babylon.</p>
+        <p class="prov">The Nabonidus Chronicle (ABC 7), column iii, lines 12–18, trans. A. K. Grayson, as published by Livius.org · a Babylonian chronicle that records the king’s reign year by year · Akkad = Babylonia · [ ] = words restored by the translator</p>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="src">
+        <div class="k">Source · the British Museum</div>
+        <p class="quote sm">The Persian army met the Babylonian forces at Opis, east of the River Tigris and defeated them.</p>
+        <p class="prov">British Museum, <i>Cyrus, King of Persia</i> (Highlights article)</p>
+      </div>
+      <div class="src">
+        <div class="k">Source · the Cyrus Cylinder, line 17</div>
+        <p class="quote sm">He had him enter without fighting or battle right into Shuanna; he saved his city Babylon from hardship.</p>
+        <p class="prov">trans. Irving Finkel (British Museum) · Shuanna = a name for Babylon · the same extract is on your source sheet</p>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Practice and review" data-title="Practice — sharpen the analysis" data-kind="practice">
 <div class="wrap prac u1l08-dense u1l08-tight">
   <p class="eyebrow">Practice and review · 2 of 5 · writing<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="20"><b class="lk">B</b>Writing</span></span></span></p>
@@ -1385,7 +1445,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <div class="src">
         <div class="k">Source · the plaque (extract)</div>
         <p class="quote sm">The following from this ancient cylinder are a rendition of the spirit of his message in modern English: … 2. I hereby abolish slavery; my governors are ordered to prohibit exchanging men and women as slaves within their ruling domains.</p>
-        <p class="prov">Plaque at the House of Iran, Balboa Park, San Diego, USA · date unknown; photographed in 2009</p>
+        <p class="prov">Plaque at the House of Iran, Balboa Park, San Diego, USA · date unknown; photographed in 2009 · the plaque also gives Cyrus’s years as 585–529 ‘BC’ and the proclamation as 538 ‘BC’; the British Museum gives 559–530 BCE for Cyrus and 539 BCE for the capture of Babylon</p>
       </div>
       <div class="src">
         <div class="k">Source · the Cylinder itself, lines 25–26 (of the people of Babylon)</div>
@@ -1466,6 +1526,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
       <p class="small">Facts and quotations about the Cylinder: British Museum, <a href="https://www.britishmuseum.org/collection/object/W_1880-0617-1941">collection record 90920</a> (checked via the Internet Archive, November 2026), its highlight page and its 2010 statement; J. Curtis and A. Kuhrt, abstracts for <a href="https://archive.asia.si.edu/events/cyrus-symposium/abstracts.asp">The Legacy of Cyrus the Great</a> (Freer|Sackler, 2013). The Balboa Park plaque: transcribed from the photograph credited below. These short extracts (British Museum, Curtis, Kuhrt, UNESCO and the plaque) are quoted briefly, with citations, for teaching and criticism.</p>
       <p class="small">The Behistun inscription, §V, trans. L. W. King and R. C. Thompson (London: British Museum, 1907; public domain), from Lesson 4. Persepolis: <a href="https://whc.unesco.org/en/list/114/">UNESCO World Heritage Centre</a>. Checkpoint answers: Lessons 1–7; the <a href="https://www.nhm.ac.uk/our-science/services/library/collections/piltdown-man">Natural History Museum</a> (Piltdown); U. Günkel-Maschek, <a href="https://doi.org/10.1017/S0068245424000054"><i>Annual of the British School at Athens</i> 119 (2024)</a> (Knossos); the British Museum (the ‘Standard of Ur’). Also consulted: the Nabonidus Chronicle (ABC 7), trans. A. K. Grayson, on <a href="https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle/">Livius.org</a>, and <i>Encyclopaedia Britannica</i>, “Akkadian language”.</p>
       <p class="small">Coverage-fix additions: UNESCO World Heritage Centre, <a href="https://whc.unesco.org/en/list/557/">“Rock Carvings in Tanum”</a>, Vitlycke Museum (Swedish-language pages, summarised) and A. Råmark, J. Westin and C. Horn (University of Gothenburg, 2021), for checkpoint question 10 (see Lesson 5); R. H. Bewley, S. P. Crutchley and C. A. Shell, <i>Antiquity</i> 79 (2005), C. Gaffney, <i>The Conversation</i> (2014), Nobel Prize Outreach, “Willard F. Libby – Facts”, the Griffith Institute, NPR (9 March 2005) and Hawass et al., <i>JAMA</i> (2010), for question 3 (see Lesson 3, slide 11); Roman Inscriptions of Britain Online (CC BY 4.0), for Vindolanda Tablet 291 (Lesson 1). NESA, <i>HSC Rules and Procedures: Student guide</i> (2027 edition), p. 19 (step 3, “Reading time”), and NESA, <a href="https://www.nsw.gov.au/education-and-training/nesa/hsc/student-guide/glossary"><i>Glossary of key words</i></a>.</p>
+      <p class="small">Gap-fix additions: the Nabonidus Chronicle (ABC 7), column ii and column iii lines 12–18, trans. A. K. Grayson, <a href="https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle/">as published by Livius.org</a>; E. A. Powell, <a href="https://archaeology.org/issues/march-april-2022/features/babylon-nabonidus-last-king/">The Last King of Babylon</a>, <i>Archaeology</i>, March/April 2022; British Museum, <a href="https://web.archive.org/web/20151026044926/http://www.britishmuseum.org:80/explore/highlights/articles/c/cyrus,_king_of_persia.aspx"><i>Cyrus, King of Persia</i></a> (Highlights article) and its <a href="https://web.archive.org/web/20190722214223/https://britishmuseum.org/about_us/news_and_press/statements/cyrus_cylinder.aspx">2010 statement</a> (Internet Archive copies; the live site refuses automated access).</p>
       <p class="small">The exemplar, the extension paragraph, the models and the summary were written for this lesson.</p></div>
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus and program</div>

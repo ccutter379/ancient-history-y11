@@ -791,6 +791,26 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
   html:not(.read) .u3l03-dense.u3l03-pw .card, html:not(.read) .u3l03-dense.u3l03-pw .src{padding:7px 14px;}
   html:not(.read) .u3l03-dense.u3l03-pw .stack{gap:7px;}
 }
+
+/* gap fix 29 Nov 2026: open results for four bodies */
+.u3l03-res{display:grid; grid-template-columns:1fr 1fr; gap:clamp(8px,1vw,14px);}
+.u3l03-rc{background:var(--surface); border:1px solid var(--rule); border-top:5px solid var(--bright); border-radius:10px; padding:.5em .8em .6em; font-size:calc(var(--fs-body)*.76); line-height:1.36;}
+.u3l03-rc > b{font-family:var(--disp); font-size:1.12em; color:var(--deep);}
+.u3l03-rc > i{color:var(--slate);}
+.u3l03-rc ul{margin:.3em 0 0; padding-left:1.1em;}
+.u3l03-rc li{margin:.2em 0;}
+.u3l03-rc li b{color:var(--deep);}
+.u3l03-resn{margin:.5em 0 0; font-size:calc(var(--fs-body)*.8); line-height:1.4;}
+@media (max-width:900px){ .u3l03-res{grid-template-columns:1fr;} }
+@media (max-height:820px){
+  html:not(.read) .u3l03-dense .u3l03-rc{font-size:calc(var(--fs-body)*.64); padding:.35em .7em .45em;}
+  html:not(.read) .u3l03-dense .u3l03-resn{font-size:calc(var(--fs-body)*.68); margin-top:.35em;}
+}
+@media (max-height:820px){
+  html:not(.read) .u3l03-dense .u3l03-res ~ .u3l03-prov{font-size:calc(var(--fs-body)*.5); line-height:1.28; margin-top:.1em;}
+  html:not(.read) .u3l03-dense .u3l03-res ~ .u3l03-resn{font-size:calc(var(--fs-body)*.62); margin-top:.25em;}
+  html:not(.read) .u3l03-dense .u3l03-rc{font-size:calc(var(--fs-body)*.6);}
+}
 </style>
 </head>
 <body>
@@ -988,7 +1008,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide" data-sec="1 · Choosing a method" data-title="Notes 1 — Choosing a method" data-kind="notes">
 <div class="wrap u3l03-dense">
-  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell; layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="6"><b class="lk">A</b>Cornell</span><span class="ltg" data-tag="B" data-n="7,8,9"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
+  <p class="eyebrow ckpt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L18.5 9.5a2.1 2.1 0 0 0-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l4 4" stroke="currentColor" stroke-width="2"/></svg> Notes checkpoint 1 of 2<span class="ltags"><span class="ltvh">In your book: layout A, cornell.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="A" data-n="6"><b class="lk">A</b>Cornell</span></span></span></p>
   <h2>Choosing a method</h2>
   <p class="cue">Write your own notes first. Then compare, row by row, and add what you missed in a second colour.</p>
   <div class="cornell veil-parts" data-veil="Write your own notes first — then show the model notes">
@@ -1005,6 +1025,38 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 </div>
 </section>
 
+<section class="slide" data-sec="2 · Ötzi’s evidence chains" data-title="What the methods found: four bodies" data-kind="notes">
+<div class="wrap u3l03-dense">
+  <p class="eyebrow">2 · Ötzi’s evidence chains · I do — what scientists have found · read it before the chains<span class="ltags"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="7,8,9"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
+  <h2>What the methods found: four bodies, many methods</h2>
+  <div class="u3l03-res">
+    <div class="u3l03-rc"><b>Ötzi</b> <i>· found 1991; “directly dated to 3350-3120 calibrated BCE”</i>
+      <ul>
+        <li><b>X-ray (2001), CT scans (2005):</b> a flint arrowhead in his left shoulder; the arrow tore a large artery, which the museum says indicates that he “bled to death within a matter of minutes”.</li>
+        <li><b>Isotopes (2003):</b> he grew up in “a few valleys within approximately 60 kilometers south(east) of the discovery site”.</li>
+        <li><b>Stomach samples (2018):</b> a last meal high in fat, with wild meat, cereals and traces of toxic bracken; ibex fat was the “most likely” fat source.</li>
+        <li><b>Photography (2015):</b> 61 tattoos. <b>DNA (2023):</b> mainly early-farmer ancestry from Anatolia and likely darker skin; the steppe ancestry reported in 2012 was “likely” modern contamination (about 7% of the 2012 genome was modern human DNA, against 0.5% in 2023).</li>
+      </ul></div>
+    <div class="u3l03-rc"><b>Tollund Man</b> <i>· found 1950, Denmark</i>
+      <ul>
+        <li><b>Radiocarbon (2018):</b> he died 405–380 BCE.</li>
+        <li><b>Gut contents, re-examined (2021):</b> “a porridge containing barley, pale persicaria and flax, and probably some fish”, eaten 12–24 hours before he was killed; he also carried intestinal worms.</li>
+      </ul></div>
+    <div class="u3l03-rc"><b>Grauballe Man</b> <i>· found 1952, Denmark · Moesgaard Museum</i>
+      <ul>
+        <li><b>X-rays (1952):</b> his bones were soft but still there; they showed a broken leg and a fracture to the left temple. Later CT scans showed that the skull fracture probably had not happened around the time of his death (the museum suggests the pressure of the peat above him, or someone treading on his head on the night he was found), while the leg injury may date from around his death (Moesgaard Museum).</li>
+        <li><b>Autopsy:</b> his gut held seeds from 70 plant species, grains and bits of pig bone; with no spring, summer or autumn herbs or berries, the meal was “probably consumed in winter”.</li>
+      </ul></div>
+    <div class="u3l03-rc"><b>Lindow Man</b> <i>· found 1984, England · British Museum</i>
+      <ul>
+        <li><b>Examination:</b> a man of about 25 who had “probably done very little hard, manual work”, because his fingernails were well manicured; he had parasitic worms but no evidence of other illness.</li>
+        <li><b>Last meal:</b> “probably included unleavened bread made from wheat and barley”. <b>Injuries:</b> two blows to the head, a broken rib, a cord round his neck and a cut throat.</li>
+      </ul></div>
+  </div>
+  <p class="u3l03-resn"><b>Read the hedges:</b> “probably”, “most likely” and “likely” show how sure each team was. An Egyptian mummified person’s CT results come in Lesson 5. A face made from such evidence is an artist’s reconstruction (for example, Ötzi’s 2011 figure).</p>
+  <p class="small u3l03-prov">Sources: South Tyrol Museum of Archaeology, ‘The mummy’ · W. Müller et al., <i>Science</i> 302 (2003) · F. Maixner et al., <i>Current Biology</i> 28 (2018) and Cell Press release · M. Samadelli et al., <i>Journal of Cultural Heritage</i> 16 (2015) · K. Wang et al., <i>Cell Genomics</i> 3 (2023) · N. H. Nielsen et al., <i>Radiocarbon</i> 60 (2018) and <i>Antiquity</i> 95 (2021) · Moesgaard Museum, ‘The Grauballe Man’ · British Museum, ‘Lindow Man’</p>
+</div>
+</section>
 <section class="slide" data-sec="2 · Ötzi’s evidence chains" data-title="We do: the arrowhead" data-kind="notes">
 <div class="wrap u3l03-dense">
   <p class="eyebrow">2 · Ötzi’s evidence chains · We do — you supply each step · cold call<span class="ltags"><span class="ltvh">In your book: layout B, writing, 3 tasks.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="10,11,12"><b class="lk">B</b>Writing<span class="lx">×3</span></span></span></span></p>
