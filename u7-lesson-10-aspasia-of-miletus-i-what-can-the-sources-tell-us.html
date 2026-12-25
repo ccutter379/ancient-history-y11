@@ -642,6 +642,19 @@ h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weig
   line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
 html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
 @media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
+
+/* ============================================ "Read at home" labels === */
+/* A quiet label in the line above the heading (tools/read_home.py). Text, not a control: it cannot be focused. */
+.rhome{display:inline-block; margin-left:.9em; vertical-align:middle; margin-block:-.3em; padding:.14em .75em; border-radius:.3em;
+  border:1px dashed var(--deep); background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3; white-space:nowrap;}
+.rhome b{font-weight:800;}
+.wrap.rhw{position:relative;}
+html:not(.read) .rhome.xl{position:absolute; right:0; top:-22px; margin:0; font-size:14px;}
+html:not(.read) .rhome.xl.left{right:auto; left:0;}
+h2 .rhome.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em;}
+@media (max-width:900px){ .rhome{white-space:normal;} }
+#notesPanel .teachnow, .notes .teachnow{border-left:4px solid var(--deep); padding-left:.7em;}
 /* ---- Unit 7 Lesson 10 only (every class starts u7l10-) */
 
 /* title picture; goals slide syllabus line; credits links */
@@ -1025,7 +1038,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 <section class="slide" data-sec="1 · The source ladder" data-title="What is known about her life, and what is doubtful" data-kind="notes">
 <div class="wrap u7l10-dense">
   <p class="eyebrow">1 · The source ladder · I do — outline what is known and what is doubtful<span class="ltags"><span class="ltvh">In your book: layout C, grid.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="C" data-n="4"><b class="lk">C</b>Grid</span></span></span></p>
-  <h2>Her life: firm, hedged or doubted?</h2>
+  <h2>Her life: firm, hedged or doubted? <span class="rhome inh2"><b>Read before the lesson</b> · key points in class</span></h2>
   <div class="u7l10-look">
     <figure class="figure contain"><img src="images/u7l10-herm-of-pericles-vatican.jpg" alt="A marble herm of Pericles, a Roman copy after a Greek original of about 430 BCE (Vatican Museums, Inv. 269). The inscription reads ‘Pericles, son of Xanthippus, Athenian’." loading="lazy"><figcaption>A marble herm of Pericles, a Roman copy after a Greek original of about 430 BCE (Vatican Museums, Inv. 269). The inscription reads ‘Pericles, son of Xanthippus, Athenian’. — <span class="cr">Photo: Jastrow (2006) · Public domain</span></figcaption></figure>
     <div data-veil="Judge first — then show the rows">
@@ -1316,7 +1329,7 @@ html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; m
 
 <section class="slide mid" data-sec="Close" data-title="Exit ticket" data-kind="intro">
 <div class="wrap">
-  <p class="eyebrow">Exit ticket · 4 minutes · before you leave</p>
+  <p class="eyebrow">Exit ticket · 4 minutes · before you leave <span class="rhome">The practice slides after this are for home</span></p>
   <h2>One integrated quotation about Aspasia</h2>
   <div class="card accent"><p class="lead nq">Write one sentence about Aspasia that integrates a short quotation from any source in today’s lesson: a provenance phrase, a short quotation, a reference and what it suggests.</p></div>
   <div class="note reveal" data-code="evidence" data-veil="Show what a strong answer includes"><div class="k">A strong answer includes four things</div><p class="body">A provenance phrase (who made it, and when) · a short quotation woven into the sentence, with its reference · what it suggests, with a hedge that fits the evidence · the right speaker for each claim.</p></div>

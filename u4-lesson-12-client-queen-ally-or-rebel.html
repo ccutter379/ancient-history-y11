@@ -642,6 +642,19 @@ h2 .ltags.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em; font-weig
   line-height:1.35; color:var(--slate); text-align:right; max-width:min(52em,75%);}
 html.read .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;}
 @media (max-width:900px){ .ltnote{float:none; display:block; margin:.3em 0 0; text-align:left; max-width:none;} }
+
+/* ============================================ "Read at home" labels === */
+/* A quiet label in the line above the heading (tools/read_home.py). Text, not a control: it cannot be focused. */
+.rhome{display:inline-block; margin-left:.9em; vertical-align:middle; margin-block:-.3em; padding:.14em .75em; border-radius:.3em;
+  border:1px dashed var(--deep); background:var(--tint); color:var(--deep); font-family:var(--ui); font-size:.86em; font-weight:600;
+  letter-spacing:0; text-transform:none; line-height:1.3; white-space:nowrap;}
+.rhome b{font-weight:800;}
+.wrap.rhw{position:relative;}
+html:not(.read) .rhome.xl{position:absolute; right:0; top:-22px; margin:0; font-size:14px;}
+html:not(.read) .rhome.xl.left{right:auto; left:0;}
+h2 .rhome.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em;}
+@media (max-width:900px){ .rhome{white-space:normal;} }
+#notesPanel .teachnow, .notes .teachnow{border-left:4px solid var(--deep); padding-left:.7em;}
 /* ---- Unit 4 Lesson 12 only (every class starts u4l12-) */
 
 /* title picture; goals slide syllabus line; credits links */
@@ -1036,7 +1049,7 @@ html:not(.read) .u4l12-dense.u4l12-ls .figure img, .u4l12-ls .figure img{max-hei
 
 <section class="slide" data-sec="2 · Sources and historians" data-title="Readings of Boudicca over time" data-kind="notes">
 <div class="wrap u4l12-dense">
-  <p class="eyebrow">2 · Sources and historians · We do — how readings of her have changed · 1 minute</p>
+  <p class="eyebrow">2 · Sources and historians · We do — how readings of her have changed · 1 minute <span class="rhome"><b>Read at home</b> · key points in class</span></p>
   <h2>How readings of Boudicca have changed</h2>
   <ol class="keylist">
     <li class="reveal"><span class="num">1</span><span class="t">Tudor and Stuart England</span><span class="d">Hingley says the idea of a woman leading opposition to an empire “comes to the fore, when either you have a female leader—like Elizabeth I in the 16th century or Victoria in the 19th—or alternatively when men are trying to condemn female leadership, as in the reign of James I in the early 17th century”. Fletcher’s play <i>Bonduca</i> (1613 or 1614) is “quite explicit in dealing with the patriarchal objective of domesticating the rebellious woman” (Frénée-Hutchins).</span></li>
@@ -1256,7 +1269,7 @@ html:not(.read) .u4l12-dense.u4l12-ls .figure img, .u4l12-ls .figure img{max-hei
 
 <section class="slide mid" data-sec="Close" data-title="Exit ticket" data-kind="intro">
 <div class="wrap">
-  <p class="eyebrow">Exit ticket · 4 minutes · before you leave</p>
+  <p class="eyebrow">Exit ticket · 4 minutes · before you leave <span class="rhome">The practice slides after this are for home</span></p>
   <h2>Your final sentence</h2>
   <div class="card accent"><p class="lead">Copy the final sentence of your conclusion on Decianus Catus. Underline its degree word. Is it a judgement, or a summary?</p></div>
   <div class="note reveal" data-code="evidence" data-veil="Show what a strong answer includes"><div class="k">A strong final sentence</div><p class="body">states your judgement on how far Catus was responsible, with the same degree as your thesis (or sharper); gives a reason (<i>because</i>, <i>less … than</i>); adds no new evidence; never says “this essay”; and keeps writers in the present tense.</p></div>
