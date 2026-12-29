@@ -6,6 +6,7 @@
 <title>Year 11 Ancient History · U5 L7 · Historians disagree: examining interpretations</title>
 <meta name="description" content="Year 11 Ancient History, the historical investigation: why historians and excavators disagree about the builders of the Great Pyramid (an ancient account, the excavators&#x27; picture and a middle reading), interpretation or representation, how slavery and corvée differ, finding the debate in your own topic, and attributing each view with a reporting verb that fits how sure the writer is.">
 <meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500..900&family=Source+Sans+3:ital,wght@0,400..800;1,400..800&display=swap">
 <style>
 /* ============================================================ TOKENS ==== */
 :root{
@@ -791,6 +792,304 @@ h2 .rhome.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em;}
   html:not(.read) .u5l07-dense .u5l07-voices td:first-child{width:27%;}
   html:not(.read) .u5l07-dense .u5l07-voices td:nth-child(2){width:37%;}
 }
+/* ============================================================ BOARD VIEW ===
+   Present mode for a classroom screen. The slide's own content is shown one large screen at a time.
+   Sizes are a share of the screen's height, so they look the same on any projector or panel.
+   On a PowerPoint slide they would be: main text 24 pt (sources never below 20), small labels 18 pt, headings 32-36 pt. */
+.b-seg, #tBoard .b-x{display:none;}
+@media screen{
+html.board .b-seg{display:flex;}
+html.board{--ground:#FFFFFF; --rule:#C9CFD6; --slate:#3E4853;}
+html.board .slide{
+  --bk:1;
+  --b-txt:calc(min(4.45vh,2.6vw)*var(--bk)); --b-minor:min(3.34vh,1.95vw);
+  --fs-body:var(--b-txt); --fs-lead:calc(var(--b-txt)*1.08); --fs-big:calc(var(--b-txt)*1.08);
+  --fs-h2:min(6.6vh,3.9vw); --fs-h1:min(8.4vh,4.9vw); --fs-mega:min(9vh,5.2vw);
+  --fs-chrome:var(--b-minor); --fs-eyebrow:var(--b-minor);
+  padding:3.2vh 5vw 5.4vh; line-height:1.36;}
+html.board .slide.active{justify-content:flex-start;}
+html.board .slide.active.statement{justify-content:center;}
+html.board .slide > .wrap{max-width:none; gap:2.6vh; margin-block:0;}
+html.board .slide.active > *{animation-duration:.18s;}
+html.board .slide .b-off.b-off.b-off, html.board .b-skip, html.board .slide .cr, html.board .slide .b-dash{display:none !important;}
+html.board .slide.b-q .reveal:not(.shown){display:none !important;}
+
+/* the heading: large on a slide's first screen, a quiet running title on the screens after it */
+html.board h2, html.board h1{letter-spacing:-.02em; line-height:1.08; text-wrap:balance;}
+html.board .b-long h2, html.board .b-long h1{font-size:min(5.6vh,3.3vw); line-height:1.14;}
+html.board .eyebrow{letter-spacing:0; text-transform:none; font-weight:600; line-height:1.3; color:var(--deep);}
+html.board .b-cont .eyebrow{display:none !important;}
+html.board .b-cont h2, html.board .b-cont h1{font-size:min(3.7vh,2.2vw) !important; font-weight:600; color:var(--deep); line-height:1.2;
+  padding-bottom:1.1vh; border-bottom:2px solid var(--deep); letter-spacing:-.005em; text-wrap:pretty;}
+html.board .statement.b-cont h2, html.board .statement.b-cont h1{color:var(--soft); border-color:var(--soft);}
+
+/* one column of large blocks, ruled rather than boxed */
+html.board .slide .wrap *:not(:focus-visible){box-shadow:none !important;}
+html.board .b-stack .split, html.board .b-stack .cols, html.board .b-stack .vocab, html.board .b-stack .annot,
+html.board .b-stack .stack, html.board .b-stack .prac{display:flex; flex-direction:column; align-items:stretch; gap:2.4vh;}
+html.board .card, html.board .src, html.board .ans, html.board .cornell, html.board .note, html.board .anote,
+html.board .slide [class*="-notice"]{background:transparent; box-shadow:none; border-radius:0;}
+html.board .card, html.board .src, html.board .ans{border:0; border-top:3px solid var(--deep); padding:1.5vh 0 0;}
+html.board .card.quiet{border-top-color:var(--rule);}
+html.board .note, html.board .anote, html.board .slide [class*="-notice"]{border:0; border-left:.45vw solid var(--deep); padding:.3vh 0 .3vh 1.5vw;}
+html.board .note[data-code="evidence"], html.board .anote[data-code="evidence"]{border-left-color:var(--c-evidence);}
+html.board .note[data-code="judgement"], html.board .anote[data-code="judgement"]{border-left-color:var(--c-judgement);}
+html.board .note[data-code="directive"]{border-left-color:var(--c-directive);}
+html.board .note[data-code="keyterm"]{border-left-color:var(--c-keyterm);}
+html.board .note[data-code="scope"]{border-left-color:var(--c-scope);}
+html.board .note[data-code="counter"], html.board .anote[data-code="counter"]{border-left-color:var(--c-counter);}
+html.board .note[data-code="analysis"], html.board .anote[data-code="analysis"]{border-left-color:var(--c-analysis);}
+/* two small labels brought up to 7:1 for the projector */
+html.board .note[data-code="analysis"] .k{color:color-mix(in srgb, var(--c-analysis) 88%, var(--ink));}
+html.board .u1l01-later, html.board .u2l06-later{opacity:.9;}
+html.board .slide [class*="-notice"]{border-left-color:var(--c-judgement);}
+html.board .card .k, html.board .src .k, html.board .note .k{letter-spacing:0; text-transform:none; font-weight:700; margin-bottom:.45em; line-height:1.25;}
+html.board .body, html.board .lead, html.board .para, html.board .prac .task, html.board .slide.statement .qtext{max-width:none;}
+html.board .card.sm .body{font-size:var(--b-txt);}
+html.board .lead{color:var(--ink); line-height:1.36;} html.board .statement .lead{color:var(--soft);}
+html.board .card ul, html.board .card ol{padding-left:1.1em;} html.board .card li{margin:.35em 0;}
+html.board .small, html.board .cue{color:var(--slate);}
+html.board .quote{line-height:1.42;} html.board .quote.sm{line-height:1.42;}
+html.board .ans, html.board .ans.long{line-height:1.5;}
+html.board .rq{padding-left:1.4em; gap:1.7vh; line-height:1.3;} html.board .rq .sol{border-left-width:.4vw; padding-left:1vw; margin-top:.6em;}
+html.board .tf{gap:1.3vh;} html.board .tf li, html.board .opts li{background:transparent; border:0; border-top:2px solid var(--rule); border-radius:0; padding:1.1vh 0 0; line-height:1.3;}
+html.board .num, html.board li > .n, html.board [class$="-sent"] > .l, html.board .eyebrow [class$="-row"]{font-size:max(var(--b-minor),.8em) !important;}
+html.board .opts{gap:1.4vh;} html.board .opts li .n, html.board .tf li .n{font-family:inherit; font-size:var(--b-txt) !important; font-weight:700 !important; line-height:1.3; min-width:0; margin:0; white-space:nowrap; color:var(--deep);} html.board .opts li.right .n{color:var(--c-evidence);} html.board .opts li{grid-template-columns:2.3em minmax(0,1fr);}
+html.board dl{column-gap:1.2em; row-gap:1.4vh;} html.board dt{line-height:1.3;} html.board dd{margin-inline-start:0;}
+html.board .opts li.right{border-top-color:var(--c-evidence); background:transparent;} html.board .opts li, html.board .opts li.right, html.board .opts li.right *{font-weight:500;}
+html.board .opts li.right .n::after{content:" ✓";}
+html.board .keylist{gap:1.9vh;} html.board .keylist li{line-height:1.3;} html.board .keylist .d{color:var(--ink); line-height:1.34;}
+html.board .cornell{border:0; border-top:3px solid var(--deep);} html.board .cornell .ch{padding:.5em 0; border-bottom:2px solid var(--rule);}
+html.board .cornell .row{grid-template-columns:34% 1fr; border-bottom:2px solid var(--rule);}
+html.board .cornell .cq{padding:.55em 1em .55em 0; line-height:1.28;} html.board .cornell .nts{padding:.55em 0 .55em 1em; line-height:1.36;}
+html.board .b-q .cornell .row{grid-template-columns:1fr;} html.board .b-q .cornell .cq{border-right:0;}
+html.board .tbl{line-height:1.3;} html.board .tbl th{letter-spacing:0; text-transform:none; white-space:normal; padding:.45em .7em .45em 0; background:transparent; color:var(--deep) !important; border-bottom:3px solid var(--deep);}
+html.board .tbl td, html.board .tbl.compact td{padding:.55em .9em .55em 0; border-bottom:2px solid var(--rule);} html.board .tbl .lab{white-space:normal;}
+html.board .tbl-scroll{overflow:visible;}
+/* a wide table with long entries: each row is read down the screen, heading beside entry */
+html.board .b-rowcard, html.board .b-rowcard tbody, html.board .b-rowcard tr{display:block; width:100%;} html.board .b-rowcard thead, html.board .b-rowcard tr.b-hrow{display:none;}
+html.board .b-rowcard td, html.board .b-rowcard th{display:block; width:auto !important; position:relative; padding:1.1vh 0 1.1vh 24% !important; border:0 !important; border-top:2px solid var(--rule) !important; text-align:left;}
+html.board .b-rowcard td::before, html.board .b-rowcard th::before{content:attr(data-bh); position:absolute; left:0; top:1.1vh; width:21.5%; font:600 var(--b-minor)/1.25 var(--ui); font-style:normal; color:var(--deep);}
+html.board .b-rowcard tr > :first-child{border-top:0 !important;}
+html.board .b-rowcard .b-empty{min-height:calc(2.2vh + var(--b-minor)*1.25); box-sizing:border-box;}   /* a column left blank for students: its heading, with an empty space beside it */
+html.board .b-rowcard tr + tr:not(.b-off){border-top:3px solid var(--deep);}
+html.board .bank{gap:.5em;} html.board .bank span{background:transparent; border:2px solid var(--deep); border-radius:4px; padding:.1em .6em; color:var(--ink);}
+html.board .checks{gap:1.4vh;} html.board .checks label{font-size:var(--b-txt) !important; line-height:1.3; grid-template-columns:1.2em minmax(0,1fr); align-items:start;} html.board .checks input{width:.95em; height:.95em; font-size:1em; margin:.17em 0 0;}
+html.board .mk{font-size:.62em;}
+html.board .anote{grid-template-columns:2em 1fr;} html.board .anote .mk{font-size:.8em;}
+html.board .prov, html.board .attrib{color:var(--slate); letter-spacing:0; text-transform:none; font-weight:400; line-height:1.3;}
+html.board .ltags, html.board .rhome{float:right; font-size:1em; margin:0 0 0 1em; border-radius:4px; background:transparent;}
+html.board .optional, html.board .rhome, html.board .mk2, html.board [class$="-cardtag"], html.board .tl .n{font-size:var(--b-minor) !important;}
+html.board .ltags.xl, html.board .rhome.xl{position:static !important; margin:0 0 0 1em;}
+html.board h2 .rhome.inh2{display:table !important;} html.board h2 .ltags.inh2, html.board h2 .rhome.inh2{font-size:var(--b-minor); float:none; display:flex; width:fit-content; margin:.55em 0 0; letter-spacing:0; line-height:1.4;} html.board .b-cont .ltags, html.board .b-cont .rhome{display:none !important;}
+
+/* the phrase being discussed: solid colour while you talk about it, then a coloured underline */
+html.board .slide .match.on{background:transparent !important; box-shadow:none !important; text-decoration:underline; text-decoration-thickness:.11em; text-underline-offset:.2em;}
+html.board .match[data-step="m1"]{--mc:var(--c-scope);} html.board .match[data-step="m2"]{--mc:var(--c-keyterm);} html.board .match[data-step="m3"]{--mc:var(--c-evidence);}
+html.board .match[data-step="m4"]{--mc:var(--c-judgement);} html.board .match[data-step="m5"]{--mc:var(--c-directive);}
+html.board .slide .match.on{text-decoration-color:var(--mc,var(--deep));}
+html.board .slide .match.on.b-now{background:var(--mc,var(--deep)) !important; color:var(--ground); text-decoration:none; padding:.04em .16em;}
+html.board .code.on{background:transparent !important;}
+
+/* a long source beside its questions: the passage becomes a window that moves to the phrase being discussed */
+html.board .b-win{overflow:hidden; position:relative; scrollbar-width:none; line-height:1.42;}
+html.board .b-win.b-up{-webkit-mask-image:linear-gradient(transparent,#000 1.1em); mask-image:linear-gradient(transparent,#000 1.1em);}
+html.board .b-win.b-dn{-webkit-mask-image:linear-gradient(#000 calc(100% - 1.1em),transparent); mask-image:linear-gradient(#000 calc(100% - 1.1em),transparent);}
+html.board .b-win.b-up.b-dn{-webkit-mask-image:linear-gradient(transparent,#000 1.1em,#000 calc(100% - 1.1em),transparent); mask-image:linear-gradient(transparent,#000 1.1em,#000 calc(100% - 1.1em),transparent);}
+
+html.board .u7l02-house{width:44rem; max-width:100%;} html.board .u7l02-house .roof{border-left-width:22rem; border-right-width:22rem;}
+
+/* pictures: square-cornered, as large as the screen allows, beside the text they belong to */
+html.board .slide figure{box-shadow:none;} html.board .figure img, html.board .diagram svg{border-radius:0; box-shadow:none;}
+html.board .figure figcaption, html.board figcaption{line-height:1.28; color:var(--slate);}
+html.board .b-flowfig img{width:auto !important; height:auto !important; max-width:100%; max-height:var(--b-flow,60vh) !important; object-fit:contain; margin-inline:0;}
+html.board .b-flowfig svg{max-height:var(--b-flow,66vh) !important; width:100%;}
+html.board .b-cont .b-first{border-top:0 !important; padding-top:0 !important;}
+html.board .b-media{align-items:start !important; display:grid !important; grid-template-columns:44% minmax(0,1fr); column-gap:3.4vw !important; row-gap:0 !important; align-content:start;}
+html.board .b-media > *:not(.b-pin):not(.stack), html.board .b-media .stack:not(.b-pin) > *:not(.b-pin){margin-bottom:2.4vh;}
+html.board .b-media.b-right{grid-template-columns:minmax(0,1fr) 44%;}
+html.board .b-media.b-dia{grid-template-columns:56% minmax(0,1fr);} html.board .b-media.b-dia.b-right{grid-template-columns:minmax(0,1fr) 56%;}
+html.board .b-media .stack:not(.b-pin){display:contents !important;}
+html.board .b-media > *, html.board .b-media .stack:not(.b-pin) > *{grid-column:2; min-width:0;}
+html.board .b-media.b-right > *, html.board .b-media.b-right .stack:not(.b-pin) > *{grid-column:1;}
+html.board .b-media .b-pin{grid-column:1 !important; grid-row:1 / span 40;} html.board .b-media.b-right .b-pin{grid-column:2 !important;}
+html.board .b-pin img{width:var(--b-picw,100%) !important; height:auto !important; max-height:none !important; max-width:100%; object-fit:contain; object-position:left top;}
+html.board .b-overlay{width:fit-content !important; height:auto !important; max-width:100%; aspect-ratio:auto !important;} html.board .b-pin .b-overlay{width:var(--b-picw,100%) !important;} html.board .b-pin .b-overlay img{width:100% !important;}
+html.board .b-pin svg{width:100%; height:auto; max-height:var(--b-pic,76vh) !important;}
+html.board .b-cont .b-pin figcaption{display:none;}
+html.board .b-media.b-solo{display:flex !important; flex-direction:column;} html.board .b-media.b-solo .b-pin img{width:var(--b-picw,auto) !important; max-width:100%;} html.board .b-media.b-solo .b-pin{width:100%;}
+
+html.board .b-side{display:grid !important; grid-template-columns:46% minmax(0,1fr) !important; column-gap:3vw; align-content:start; align-items:start;}
+html.board .b-side > *{grid-column:2;} html.board .b-side > :first-child{grid-column:1; grid-row:1 / span 30;}
+html.board .margin.fold .anote:not(.current) .tx{display:revert;}
+/* the workbook label sits level with the heading when the line above is full */
+html.board .b-tagdown .eyebrow{position:relative; padding-right:0;}
+html.board .b-tagdown .eyebrow .ltags, html.board .b-tagdown .eyebrow .rhome{float:none; position:absolute; right:0; top:calc(100% + 2.4vh); margin:0;}
+html.board .b-tagdown .eyebrow:has(.ltags) .rhome{position:static; display:inline-block; margin-left:.8em;}
+html.board .b-tagdown:not(.b-cont) h1, html.board .b-tagdown:not(.b-cont) h2{padding-right:26vw;}
+
+/* one picture filling the screen */
+html.board .slide .figure img, html.board .slide .b-flowfig img, html.board .slide .b-pin img, html.board .slide .b-side img, html.board .slide .b-pin svg, html.board .slide .b-flowfig svg{cursor:zoom-in;}
+html.board #deck .b-big.b-big.b-big{position:fixed; inset:0; margin:auto !important; padding:0; border:0; height:fit-content !important; max-width:none !important; max-height:none !important; overflow:visible; background:var(--ground); cursor:zoom-out; opacity:1; transform:none;}
+html.board #deck .b-big.b-big.b-big img, html.board #deck .b-big.b-big.b-big svg{width:100% !important; height:auto !important; max-width:none !important; max-height:none !important; margin:0; cursor:zoom-out;}
+html.board #deck img.b-big.b-big.b-big{height:auto !important; object-fit:contain;} html.board .b-big figcaption{display:none !important;}
+html.board .b-big::backdrop{background:var(--ground,#fff); opacity:1;}
+
+/* chrome */
+html.board #rail{height:clamp(38px,5vh,56px); --fs-chrome:clamp(.8rem,1.5vh,1.1rem); border-bottom-color:transparent;}
+html.board #rail .sec{letter-spacing:0; text-transform:none;} html.board #deck{inset:clamp(38px,5vh,56px) 0 0 0;}
+html.board #bar{display:none;} html.board #rail .btn{background:transparent; border-color:transparent; color:var(--slate);} html.board #rail .btn[aria-pressed="true"]{border-color:var(--rule); color:var(--deep);}
+.b-seg{position:fixed; left:5vw; right:5vw; bottom:1.7vh; height:.8vh; gap:.5vw; z-index:54; pointer-events:none;}
+.b-seg i{flex:1; background:var(--rule); border-radius:1px;} .b-seg i.done{background:var(--deep);}
+html.board .b-seg.one{visibility:hidden;}
+html.board.b-stmt .b-seg i{background:rgba(255,255,255,.3);} html.board.b-stmt .b-seg i.done{background:#fff;}
+html.board #legend, html.board #timer{bottom:4.2vh;}
+}
+/* dark theme keeps its own ground */
+@media screen and (prefers-color-scheme:dark){ html.board:not([data-theme="light"]){--ground:#0B1113; --rule:#3A4A4F; --slate:#B8C6CB;} }
+@media screen{ html.board[data-theme="dark"]{--ground:#0B1113; --rule:#3A4A4F; --slate:#B8C6CB;} }
+/* ============================================================ DESIGN 3: BIG PHOTOGRAPH, BIG WORDS ===
+   Sits on top of the large-screen view (board.css). Only the classroom view changes: Read mode, phones,
+   printing and "Whole slide" keep the live look. Sizes are a share of the screen, so any projector works. */
+.pm,.ph-strip{display:none!important}
+svg.dwg{background:#fff}[data-theme="dark"] svg.dwg{--ink:#12181F;--slate:#3B454F;--deep:#0F4C5C;--bright:#0F4C5C;--surface:#fff;--surface-2:#EEF1F2;--rule:#B9C2C7;--paper-rule:#DCE2E4;--c-judgement:#A62B17;--c-evidence:#1B6236;--c-directive:#2740B8;--c-keyterm:#7A4F00;--c-scope:#A5146D}svg.dwg .dw-w{display:none}svg.dwg.wide .dw-w{display:inline}svg.dwg.wide .dw-s{display:none}
+@media screen{
+html.board{--deep:#0F4C5C;--bright:#0F4C5C;--ground:#FFFFFF;--surface:#FFFFFF;--ink:#12181F;--slate:#3B454F;--soft:#3B454F;--rule:#B9C2C7;--panel:#EEF1F2;--teal:#0F4C5C;--on:#FFFFFF;
+ --c-scope:#A5146D;--c-keyterm:#7A4F00;--c-evidence:#1B6236;--c-judgement:#A62B17;--c-directive:#2740B8;
+ --disp:"Archivo",Arial,sans-serif;--ui:"Source Sans 3",Arial,sans-serif;--serif:"Source Sans 3",Arial,sans-serif;--mono:"Source Sans 3",Arial,sans-serif}
+html.board[data-theme="dark"]{--deep:#8FD3DF;--bright:#8FD3DF;--ground:#0B1113;--surface:#0B1113;--ink:#EDF3F4;--slate:#B8C6CB;--soft:#B8C6CB;--rule:#3A4A4F;--panel:#182327;--on:#0B1113;
+ --c-scope:#F589C7;--c-keyterm:#EDBB57;--c-evidence:#6FD996;--c-judgement:#FF9376;--c-directive:#93AAFF}
+html.board .slide{--b-txt:calc(min(4.3vh,2.5vw)*var(--bk));--b-minor:min(3.1vh,1.82vw);--fs-h2:min(6.6vh,3.9vw);line-height:1.32;padding:3vh 5vw 3vh}
+html.board h1,html.board h2,html.board .slide .qtext{font-family:var(--disp);font-weight:800;letter-spacing:-.02em;line-height:1}
+html.board .b-long h2,html.board .b-long h1{font-size:min(6vh,3.55vw);line-height:1.03}
+html.board .eyebrow{color:var(--slate);font-weight:600}
+html.board .b-cont h2,html.board .b-cont h1{font-size:min(3.7vh,2.2vw)!important;font-weight:700;color:var(--deep);border-bottom:.2vh solid var(--rule);padding-bottom:1.2vh}
+html.board .slide .quote,html.board .slide .ans,html.board .slide .para{font-style:normal}
+
+/* the controls live in a strip along the bottom and stay out of sight until the mouse moves */
+html.board #deck{inset:0 0 5.9vh 0}
+html.board #rail{top:auto;bottom:0;height:5.9vh;border:0;background:var(--ground);--fs-chrome:2.05vh;padding-inline:1.6vw;z-index:60}
+html.board #rail>*:not(#count):not(.spacer){opacity:0;transition:opacity .2s}html.board.awake #rail>*,html.board #rail:focus-within>*{opacity:1!important}
+html.board #rail #count{order:9;margin-left:1.4vw;font-family:var(--ui);font-size:2.05vh;color:var(--slate);font-variant-numeric:tabular-nums}
+html.board .b-seg,html.board .b-seg.one{visibility:visible;left:0;right:0;bottom:5.9vh;height:.5vh;gap:.25vw}html.board .b-seg i{border-radius:0}
+html.board #legend,html.board #timer{bottom:7.6vh}
+
+/* first screen: half words, half photograph */
+html.board .ph-title{padding:0}html.board .ph-title>.wrap{position:static;height:100%;max-width:none;margin:0;display:block}
+html.board .ph-title .split.split{display:block!important}
+html.board .ph-title .stack.stack{display:grid!important;grid-template-rows:auto 1fr auto;gap:2vh;box-sizing:border-box;width:50vw;height:100%;min-height:94vh;padding:3vh 3vw 4.4vh 4.2vw}
+html.board .ph-title .stack.stack>*{grid-column:1!important;margin:0}
+html.board .ph-title .eyebrow{color:var(--slate)}html.board .ph-title h1{font-size:var(--ph-h1,min(11.5vh,6.4vw))!important;line-height:.94;align-self:center;max-width:none}
+html.board .ph-title .lead{font-size:min(4.4vh,2.6vw)!important;line-height:1.24;color:var(--ink)}
+html.board .ph-title .ph-pic{position:absolute!important;inset:0 0 0 auto;width:50vw!important;height:auto!important;max-width:none;margin:0;display:grid!important;grid-template-rows:minmax(0,1fr) auto;background:var(--panel)}
+html.board .ph-title .ph-pic :is(img,svg){width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;min-height:0;object-fit:cover!important;object-position:50% 45%}
+html.board .ph-title .ph-pic.ph-all :is(img,svg){object-fit:contain!important;object-position:50% 50%}
+html.board .ph-title .ph-pic figcaption{display:block!important;padding:1.3vh 1.8vw 1.5vh;font-size:min(2.97vh,1.75vw)!important;line-height:1.2;background:var(--ground);color:var(--slate);margin:0}
+
+/* goals: what we are learning on teal, what I can do beside it */
+html.board .ph-goals::before{content:"";position:absolute;inset:0 auto 0 0;width:42vw;background:var(--teal)}
+html.board .ph-goals>.wrap{position:relative;display:grid!important;grid-template-columns:33vw minmax(0,1fr);column-gap:8.4vw;row-gap:0;align-content:start}
+html.board .ph-goals .cols.cols{display:contents!important}html.board .ph-goals>.wrap>*{grid-column:1}
+html.board .ph-goals .eyebrow{color:#fff;margin:0;font-size:min(3vh,1.75vw)}html.board .ph-goals h2.h2,html.board .ph-goals h2{color:#fff!important;font-size:min(11vh,6.2vw)!important;line-height:.9;padding:2.6vh 0 4vh;border:0}
+html.board .ph-goals .card.card{border:0;padding:0}html.board .ph-goals .card:first-child{grid-column:1;color:#fff}html.board .ph-goals .card:first-child .k{color:#fff}
+html.board .ph-goals .card:nth-child(2){grid-column:2;grid-row:1/span 9;padding-top:1vh}html.board .ph-goals .card:nth-child(2) .k{font:800 min(7.4vh,4.2vw)/1.1 var(--disp)!important;color:var(--deep);letter-spacing:-.02em}
+html.board .ph-goals .card:nth-child(2) li{font-size:min(5.5vh,3.1vw)!important;line-height:1.15;margin:.5em 0}html.board .ph-goals .card:first-child li{font-size:min(4.2vh,2.4vw)!important;line-height:1.22}
+html.board .ph-goals .card ul{padding-left:1.05em}
+
+/* sources on a pale panel; model answers on teal */
+html.board .slide .src.src{border:0;position:relative;z-index:0;padding:1.8vh 0 1.6vh}
+html.board .slide .src.src::before{content:"";position:absolute;inset:0;background:var(--panel);box-shadow:calc(var(--pl,1.2vw)*-1) 0 0 var(--panel),var(--pr,1.2vw) 0 0 var(--panel);z-index:-1}
+html.board .src .k,html.board .card .k{color:var(--slate)}
+html.board .slide .ans.ph-ans{background:var(--teal);color:#fff;border:0;padding:2vh 2.2vw 2.2vh;margin-inline:0}html.board .slide .ans.ph-ans *{color:#fff!important;border-color:rgba(255,255,255,.5)}
+html.board .card{border-top-width:.2vh;border-top-color:var(--rule)}html.board .card.accent{border-top-color:var(--deep)}
+html.board .tbl th{border-bottom-width:.4vh;font-weight:700}html.board .tbl td{border-bottom-width:.2vh}
+html.board .slide .rq .sol{border-left:1.1vh solid var(--deep);padding-left:1.4vw}
+html.board .opts li>.n,html.board .tf li .n{font-family:var(--disp)!important;font-weight:800!important}
+html.board .opts li.right{color:var(--deep);font-weight:700}html.board .opts li.right *{font-weight:700}
+html.board .ltags,html.board .rhome{border:0;padding:0;color:var(--slate)}html.board .ltags .lk{background:var(--teal);color:#fff;border-radius:0}
+
+/* colour-coded annotation: underline plus a number or letter in the margin; colours build up and stay on */
+html.board .slide .match.on,html.board .slide .match.on.b-now{background:transparent!important;color:inherit;padding:0;text-decoration:underline;text-decoration-color:var(--mc,var(--deep));text-decoration-thickness:.17em;text-underline-offset:.24em;text-decoration-skip-ink:none}
+html.board .ph-mark{position:relative;padding-left:3.5vw!important}
+html.board .pm.pm{display:inline-grid!important;text-indent:0;text-align:center;letter-spacing:0;font-style:normal;place-items:center;position:absolute;left:0;visibility:hidden;width:1.42em;height:1.42em;font:800 min(3vh,1.75vw)/1 var(--disp);background:var(--mc,var(--deep));color:var(--on);margin-top:.14em}
+html.board .match[data-step$="1"]{--mc:var(--c-scope)}html.board .match[data-step$="2"]{--mc:var(--c-keyterm)}html.board .match[data-step$="3"]{--mc:var(--c-evidence)}html.board .match[data-step$="4"]{--mc:var(--c-judgement)}html.board .match[data-step$="5"]{--mc:var(--c-directive)}
+/* Unit 6 Lesson 19 marks tense, agents and degree inside the moves: they keep their own box, wave and bold */
+html.board .slide .match.on.match.on[data-step="dg"]{outline:.35vh solid var(--c-counter);outline-offset:.15em;text-decoration:none;font-weight:700}
+html.board .slide .match.on.match.on[data-step="tn"]{text-decoration:underline wavy var(--c-judgement) .09em}
+html.board .slide .match.on.match.on[data-step="ag"]{font-weight:700;color:var(--deep);text-decoration:underline double var(--c-keyterm) .09em}
+html.board .mq .ph-num{display:none}html.board .b-cont.ph-cap .b-pin figcaption{display:block}
+html.board .slide .ph-box.ph-box{border:0!important;border-top:.4vh solid var(--deep)!important;border-radius:0!important;padding-block:1.4vh .6vh!important}html.board .slide .ph-box.ph-flat{padding-inline:0 1.4vw!important}
+/* three pieces built for one lesson each */
+html.board .u2l11-line{padding-top:calc(var(--b-txt)*1.75)!important}html.board .u2l05-lsgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}html.board .u2l05-lsgrid img{height:17vh!important}html.board .u2l05-stopcard{grid-template-columns:minmax(0,1fr)!important}html.board .u2l05-stopcard img{height:30vh!important;border-radius:0}
+/* words set inside a card are never cut off by the card */
+html.board .slide :is(.u1l01-txt,.u2l10-txt,.u1l07-txt){height:auto!important;aspect-ratio:auto!important;overflow:visible!important}
+html.board .u2l04-strip span{white-space:normal!important;overflow:visible!important;border-radius:0!important;display:grid;place-items:center}
+html.board .u6l07-cards{table-layout:auto!important}html.board :is(.u6l16-plan,.u6l19-plan) li{grid-template-columns:12vw minmax(0,1fr) 19vw!important}
+html.board .u1l02-who{grid-template-columns:minmax(0,22vw) minmax(0,1fr)!important;gap:2.4vw!important}html.board .u1l02-who img{width:100%!important;max-width:none!important;max-height:60vh!important;object-fit:contain;object-position:0 0;border-radius:0}
+html.board .u1l03-thumb{grid-template-columns:minmax(0,1fr)!important}html.board .u1l03-thumb img{width:100%!important;height:26vh!important;border-radius:0}
+html.board .ph-inline .match{--b-minor:1em}
+html.board .u6l16-bar{min-height:5.5vh!important;overflow:visible!important}html.board .cornell{overflow:visible!important}
+/* a life in four stages: two stages side by side on each screen */
+html.board .ph-whole .u7l06-cycle{grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:5vw!important;row-gap:2vh!important}
+html.board .ph-whole .u7l06-cycle>[data-phc="1"]{grid-column:1!important}html.board .ph-whole .u7l06-cycle>[data-phc="0"]{grid-column:2!important}html.board .ph-whole .u7l06-branch{grid-column:1/-1!important;grid-row:auto!important}
+html.board .b-side{row-gap:0!important}html.board .b-side>*{margin-bottom:2.2vh}html.board .b-side:not(:has(>:nth-child(n+2):not(.b-off,.notes,.unveil,.cr,.b-skip))){display:block!important}
+/* title slide, later screens (content notes, the Acknowledgement of Country): a small running title, then the words, beside the photograph */
+html.board .ph-title.b-cont .stack.stack{grid-template-rows:none;grid-auto-rows:max-content;align-content:start;gap:2.6vh;padding-top:4.6vh}
+html.board .ph-title.b-cont h1{font-size:min(3.7vh,2.2vw)!important;line-height:1.15;align-self:start}
+/* many short phrases in one line, such as a reference entry: each number sits just before its phrase */
+html.board .ph-inline{padding-left:0!important;line-height:1.7}html.board .ph-inline .pm.pm{position:static;margin:0 .3em 0 0;vertical-align:.02em}html.board .ph-inline .match:not(.on)>.pm.pm{display:none!important}
+/* redrawn drawings: a smaller heading on the first screen, so the drawing can be as large as possible */
+html.board .slide:has(svg.dwg,.u2l09-influence):not(.b-cont){padding-bottom:1vh}html.board .slide:has(svg.dwg,.u2l09-influence):not(.b-cont)>.wrap{row-gap:0!important;gap:0!important}html.board .slide:has(svg.dwg,.u2l09-influence):not(.b-cont) h2{font-size:min(4.6vh,2.7vw)!important;padding:0!important;margin:.7vh 0 1.1vh!important;max-width:none!important}html.board .slide:has(svg.dwg,.u2l09-influence):not(.b-cont) .eyebrow{margin-bottom:0!important}html.board .slide:has(svg.dwg,.u2l09-influence):not(.b-cont) h2 .inh2.inh2{display:inline-flex!important;float:right;margin:.3em 0 0 1em!important}html.board .b-flowfig svg.dwg{max-height:var(--b-flow,76vh)!important}
+/* the colour key beside the Persepolis plan carries the same fills as the plan */
+html.board .u2l05-sw.cer{background:color-mix(in srgb,#2740B8 48%,#fff)!important}html.board .u2l05-sw.res{background:color-mix(in srgb,#5B2A86 48%,#fff)!important}html.board .u2l05-sw.sto{background:color-mix(in srgb,#7A4F00 48%,#fff)!important}
+/* labels in the diagrams that were not redrawn: up to reading size */
+html.board .u2l12-svg .u2l12-tsm{font-size:18.8px}html.board .u1l03-c14 .u1l03-zone-sm{font-size:30px}html.board .u6l01-svg .u6l01-eraname{font-size:22.6px}html.board .u7l01-svg :is(.u7l01-yr,.u7l01-badgen,.u7l01-bandtxt){font-size:22.6px}html.board .u4l04-svg .u4l04-tsm{font-size:20.7px}html.board .u4l04-link{x:140px;width:266px}html.board .u4l04-late{width:296px}html.board .u4l13-svg .u4l13-bandtxt{font-size:22.2px;letter-spacing:0}html.board .u4l02-svg :is(.u4l02-tsm,.u4l02-bandtxt){font-size:22.2px}html.board .u3l05-svg .u3l05-tsm{font-size:18.7px}html.board .u2l09-svg .u2l09-t:not(.u2l09-tbig){font-size:25.4px}
+html.board svg .ph-s{scale:var(--ph-s,1);transform-box:fill-box;transform-origin:var(--ph-o,50% 50%)}
+html.board .b-overlay{overflow:visible!important}html.board .b-overlay>:not(img){translate:var(--ph-dx,0) 0}html.board .slide .b-overlay>img{position:static!important}html.board .b-overlay:not(.b-pin .b-overlay){width:var(--ph-ow,fit-content)!important}
+html.board .slide .match.b-win{position:static;overflow:visible;-webkit-mask-image:none!important;mask-image:none!important}
+html.board .match.on>.pm:not(.pm-hide){visibility:visible}.pm::before{content:attr(data-b)}
+html.board :is(.mq,.anote,.ph-strip li)[data-c="m1"]{--mc:var(--c-scope)}html.board :is(.mq,.anote,.ph-strip li)[data-c="m2"]{--mc:var(--c-keyterm)}html.board :is(.mq,.anote,.ph-strip li)[data-c="m3"]{--mc:var(--c-evidence)}html.board :is(.mq,.anote,.ph-strip li)[data-c="m4"]{--mc:var(--c-judgement)}html.board :is(.mq,.anote,.ph-strip li)[data-c="m5"]{--mc:var(--c-directive)}
+html.board .mq{grid-template-columns:2.6vw minmax(0,1fr)!important;gap:.9vw!important}
+html.board .mq .sw[data-b]{display:grid;place-items:center;width:1.42em;height:1.42em;margin-top:.1em;border-radius:0;font:800 min(3vh,1.75vw)/1 var(--disp)!important;background:var(--mc)!important;color:var(--on)}html.board .mq .sw[data-b]::before{content:attr(data-b)}
+html.board .slide .mk.mk{border-radius:0;font-family:var(--disp);font-weight:800;color:var(--on)}html.board .ph-inmk{display:none!important}
+html.board .anote.anote{border-left:1.1vh solid var(--mc,var(--deep))!important}html.board .anote .mk{justify-self:start;background:var(--mc,var(--deep))!important;width:1.45em!important;min-width:0!important;height:1.45em!important}
+
+/* a model paragraph: the moves run down the side in big words, and the whole paragraph comes back at the end in every colour */
+html.board .ph-moves.b-cont:has(.anote:not(.b-off))>.wrap{padding-left:19vw}html.board .ph-moves.b-cont:has(.anote:not(.b-off)) h2{margin-left:-19vw}
+html.board .ph-moves.b-cont:has(.anote:not(.b-off)) .ph-mh{display:none!important}
+html.board .ph-moves.b-cont:has(.anote:not(.b-off))>.ph-strip.ph-strip{display:block!important;position:absolute;left:0;top:11.4vh;bottom:0;width:21vw;margin:0;padding:1.6vh 0 0;list-style:none;background:var(--panel);z-index:1}
+html.board .ph-strip::before{content:attr(data-h);display:block;padding:0 .6vw 1.2vh 5vw;font:600 min(3.1vh,1.82vw)/1.2 var(--ui);color:var(--slate)}
+html.board .ph-strip li{display:flex;align-items:center;gap:1vw;padding:1.35vh .6vw 1.35vh 5vw;font:600 min(4.1vh,2.3vw)/1.02 var(--disp);letter-spacing:-.02em;color:var(--slate)}
+html.board .ph-strip.ph-long li{font-size:min(3.1vh,1.82vw);line-height:1.1;letter-spacing:-.01em;padding-block:1.2vh}
+html.board .ph-strip li::before{content:attr(data-b);display:grid;place-items:center;flex:none;width:1.42em;height:1.42em;font:800 min(3vh,1.75vw)/1 var(--disp);letter-spacing:0;box-shadow:inset 0 0 0 .25vh var(--slate)}
+html.board .ph-strip li.done{color:var(--ink);font-weight:800}html.board .ph-strip li.done::before,html.board .ph-strip li.now::before{background:var(--mc);color:var(--on);box-shadow:none}
+html.board .ph-strip li.now{color:var(--mc);font-weight:800;background:var(--ground);box-shadow:inset 1vw 0 0 var(--mc)}
+html.board .ph-moves.ph-ovw .slide,html.board .ph-ovw .ans.ans{line-height:1.42}html.board .ph-ovw.ph-tight .ans.ans{line-height:1.31}html.board .ph-ovw .margin{display:none!important}
+}
+
+/* a closing line that could not join the screen before it: show it at reading size */
+html.board .slide.ph-lone .wrap>:not(h1,h2,h3,.eyebrow){--b-minor:var(--b-txt);line-height:1.4}
+html.board .u3l06-line,html.board .u2l07-plan .door{background:none!important}
+html.board .u2l07-plan .door{border:0!important;border-top:2px solid var(--deep)!important;border-radius:0;padding:.35em 0!important;font-size:calc(var(--b-txt)*.88)!important}html.board .u2l07-plan .hall{border:0!important}html.board .u2l07-plan .hall *{background:#fff!important}
+
+/* time bars: white with a strong coloured outline, never words on pastel or yellow */
+@media screen{
+html.board svg :is(.u6l01-era1,.u7l01-athens){fill:var(--surface);stroke:var(--c-keyterm);stroke-width:2.5}
+html.board svg :is(.u6l01-era2,.u7l01-egypt){fill:var(--surface);stroke:var(--c-scope);stroke-width:2.5}
+html.board svg .u6l01-era3{fill:var(--surface);stroke:var(--c-directive);stroke-width:2.5}
+html.board svg .u6l01-anto{fill:var(--rule)}
+html.board svg :is(.u4l02-band,.u4l13-band-vic){fill:var(--surface);stroke:var(--c-evidence);stroke-width:2.5}
+html.board svg .u2l09-home{fill:var(--surface);stroke:var(--deep);stroke-width:3}
+html.board .u3l03-lsrow.u3l03-lsrow{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:1.2vh 2vw}html.board .u3l03-lshead{grid-column:1/-1}html.board .u3l03-lsc.u3l03-lsc{padding:.5em .4em .5em 2.1em!important}html.board .u3l03-lsc.u3l03-lsc .n{left:.1em}
+}
+
+/* dark mode: words that were white on pale, or dark on dark */
+@media screen{
+html.board[data-theme="dark"] :is(.u1l01-later .u1l01-ovl,.u1l03-open .u1l03-yr,.u2l06-later .u2l06-ovl,.u5l04-l,.u2l10-link:is(.ev,.cx) .tag,.u2l13-fire .num,.u3l06-listen th,.u7l13-scale li.on,.u7l15-scale li.on){color:#0B1113!important}
+html.board[data-theme="dark"] :is(.u4l16-check .num,.u4l16-pt,.u5l13-pt,.u5l16-pt,.u6l17-pt,.u6l17-check b,.u7l20-check .num,.u7l20-m .ltr,.u7l20-pt){color:#fff!important}
+html.board[data-theme="dark"] .u3l03-plants figcaption{color:#3B454F!important}
+html.board[data-theme="dark"] .slide a:not([class]){color:var(--deep)}
+}
 </style>
 </head>
 <body>
@@ -807,6 +1106,7 @@ h2 .rhome.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em;}
   </span>
   <span id="count" aria-live="polite"></span>
   <button class="btn present-only" id="tLegend" aria-pressed="true">Legend <kbd>L</kbd></button>
+  <button class="btn present-only" id="tBoard" aria-pressed="false">Whole slide <kbd>W</kbd></button>
   <button class="btn present-only" id="tTimer" aria-pressed="false">Timer <kbd>K</kbd></button>
   <button class="btn" id="tRead" aria-pressed="false"><span class="lbl">Read</span> <kbd>R</kbd></button>
   <button class="btn" id="tTheme">Theme <kbd>T</kbd></button>
@@ -820,7 +1120,7 @@ h2 .rhome.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em;}
     <p class="eyebrow">Unit 5 · Historical investigation · Lesson 7</p>
     <h1>Historians disagree: examining interpretations</h1>
     <p class="lead">Two accounts of the same builders: why do they differ, and how do you say whose view is whose?</p>
-    <div class="u5l07-cover"><figure class="figure"><img src="images/u5l01-great-pyramid-giza.jpg" alt="The Great Pyramid at Giza, built for King Khufu, whom Herodotus calls Kheops; visitors at its base give the scale" loading="lazy"><figcaption>The Great Pyramid at Giza, built for King Khufu, whom Herodotus calls Kheops; visitors at its base give the scale — <span class="cr">Photo: Nina Aldin Thune · CC BY 2.5</span></figcaption></figure></div>
+    <div class="u5l07-cover"><figure class="figure"><img src="images/u5l01-great-pyramid-giza.jpg" alt="The Great Pyramid at Giza, built for King Khufu, whom Herodotus calls Kheops; visitors at its base give the scale" loading="lazy"><figcaption>The Great Pyramid at Giza, built for King Khufu, whom Herodotus calls Kheops; visitors at its base give the scale<span class="b-dash"> — </span><span class="cr">Photo: Nina Aldin Thune · CC BY 2.5</span></figcaption></figure></div>
     <p class="small">Year 11 Ancient History · Present with → or space · Read on a phone with <b>R</b></p>
   </div>
 </div>
@@ -1137,7 +1437,7 @@ h2 .rhome.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em;}
   <p class="eyebrow">2 · We do · sort a picture: interpretation or representation? · 3 minutes · cold call<span class="ltags"><span class="ltvh">In your book: layout B, writing.</span><span aria-hidden="true" style="display:contents">In your book <span class="ltl">·</span> <span class="ltg" data-tag="B" data-n="14"><b class="lk">B</b>Writing</span></span></span></p>
   <h2>Interpretation or representation? Give your reason</h2>
   <div class="split u5l07-paint" style="--cols:1.7fr .9fr">
-    <figure class="figure contain"><img src="images/u5l07-poynter-israel-in-egypt-1867.jpg" alt="Israel in Egypt, a Victorian history painting by Edward Poynter, 1867 (oil on canvas, Guildhall Art Gallery, London), named after the Bible’s story of the Israelites in Egypt: a crowd hauls a colossal lion statue on a wheeled platform while overseers with whips and sticks drive them on, with a pyramid in the distance" loading="lazy"><figcaption>Israel in Egypt, a Victorian history painting by Edward Poynter, 1867 (oil on canvas, Guildhall Art Gallery, London), named after the Bible’s story of the Israelites in Egypt: a crowd hauls a colossal lion statue on a wheeled platform while overseers with whips and sticks drive them on, with a pyramid in the distance — <span class="cr">Painting: Edward Poynter (1836–1919), reproduced via the Art Renewal Center · Public domain</span></figcaption></figure>
+    <figure class="figure contain"><img src="images/u5l07-poynter-israel-in-egypt-1867.jpg" alt="Israel in Egypt, a Victorian history painting by Edward Poynter, 1867 (oil on canvas, Guildhall Art Gallery, London), named after the Bible’s story of the Israelites in Egypt: a crowd hauls a colossal lion statue on a wheeled platform while overseers with whips and sticks drive them on, with a pyramid in the distance" loading="lazy"><figcaption>Israel in Egypt, a Victorian history painting by Edward Poynter, 1867 (oil on canvas, Guildhall Art Gallery, London), named after the Bible’s story of the Israelites in Egypt: a crowd hauls a colossal lion statue on a wheeled platform while overseers with whips and sticks drive them on, with a pyramid in the distance<span class="b-dash"> — </span><span class="cr">Painting: Edward Poynter (1836–1919), reproduced via the Art Renewal Center · Public domain</span></figcaption></figure>
     <div class="stack">
       <p class="qprompt">Is this painting an interpretation or a representation of the past? Give the reason from today’s definitions.</p>
       <div class="note reveal" data-code="judgement" data-veil="Answer first — then show the answer"><p class="body"><b>A representation.</b> It is a painter’s depiction of the past, shaped by Poynter’s time and purpose, not a historian’s evidence-based explanation. Its title points to the Bible’s story of the Israelites in Egypt, so it is not a picture of Khufu’s builders at all. It is good evidence of how a Victorian painter imagined that story, and no evidence of how Khufu’s builders worked.</p></div>
@@ -1468,6 +1768,8 @@ h2 .rhome.inh2{font-size:calc(var(--fs-eyebrow)*.86); margin-left:1em;}
     <div><kbd>R</kbd><span>Read mode (phones, revision)</span></div>
     <div><kbd>A</kbd><span>All colours on this slide</span></div>
     <div><kbd>L</kbd><span>Legend</span></div>
+    <div><kbd>W</kbd><span>Whole slide / large screens</span></div>
+    <div><kbd>Z</kbd><span>Fill the screen with a picture (or click it)</span></div>
     <div><kbd>K</kbd><span>Timer</span></div>
     <div><kbd>T</kbd><span>Light / dark</span></div>
     <div><kbd>O Esc</kbd><span>This overview</span></div>
@@ -1811,6 +2113,646 @@ if ("IntersectionObserver" in window){
   slides.forEach(function(s){ watcher.observe(s); });
 }
 
+/* ---------------------------------------------------------------- board view
+   Shows each slide as a few large screens instead of one small page. No words are changed: the script
+   works out how much of the slide fits at classroom size, and → moves on to the rest.
+   W (or the "Whole slide" button) shows the old view. Read mode and printing are untouched. */
+var bOn = false, bPlans = {}, bPage = slides.map(function(){ return 0; }), bKey = "",
+    bBtn = document.getElementById("tBoard"), bSeg = document.createElement("div");
+[].forEach.call(document.querySelectorAll("#deck ol"), function(o){ var n = o.start || 1;   /* a question keeps its number when it is on a screen alone */
+  [].forEach.call(o.children, function(li){ if (li.tagName === "LI"){ if (li.hasAttribute("value")) n = li.value; li.value = n++; } }); });
+bSeg.className = "b-seg"; bSeg.setAttribute("aria-hidden", "true"); document.body.appendChild(bSeg);
+
+var B_HEAD = ".eyebrow,h1,h2",
+    B_STICK = ".k,.ch,dt,h3,h4,[class*='-hed']",
+    B_LEAF = "p,li,figure,.row,.mq,.anote,.bank,.keylist > li,dt,dd,.diagram,svg,label,.cq,.nts,summary",
+    B_MINOR = ".small,.prov,.attrib,figcaption,.k,th,.ch,.cue,.ltags,.rhome,.optional,.ed,sup,[class*='-gloss'],[class*='-prov'],[class*='-cap'],[class*='-src'],[class*='-ref']",
+    B_BADGE = ".n,.num,.mk,.lk,.dot,.sw,.l,.peel,.sep,.mk2",
+    B_NEVER = ".notes,.unveil,.showans,.ltvh,script,style,.read-only,.b-skip,[hidden]",
+    B_INLINE = /^(SPAN|B|I|EM|STRONG|A|SMALL|BR|SUP|SUB|Q|CITE|LABEL|INPUT|CODE|KBD|U|ABBR|MARK|TIME|B-S|B-W)$/;
+function bWords(el){
+  var n = 0, w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), t;
+  while ((t = w.nextNode())){
+    var p = t.parentElement;
+    if (p.closest(".b-skip,.cr,.b-dash,.ltvh,.notes,.unveil,.showans")) continue;
+    var m = t.textContent.match(/[A-Za-z0-9\u00C0-\u024F][^\s]*/g); if (m) n += m.length;
+  }
+  return n;
+}
+function bHasMedia(el){ return el.matches("img,svg") ? !el.closest(".eyebrow") : [].some.call(el.querySelectorAll("img,svg"), function(x){ return !x.closest(".eyebrow,.mk,button"); }); }
+function bMediaOnly(el){
+  if (!bHasMedia(el)) return false;
+  var n = 0; [].forEach.call(el.querySelectorAll("figcaption"), function(f){ n += bWords(f); });
+  [].forEach.call(el.querySelectorAll("svg"), function(f){ n += bWords(f); });
+  var im = el.querySelector("img"); if (im && im.naturalWidth && im.naturalWidth / im.naturalHeight < 1.6) [].forEach.call(el.querySelectorAll("span,b,i,div,em"), function(f){ if (getComputedStyle(f).position === "absolute") n += bWords(f); });   /* place names on a map are part of the picture */
+  return bWords(el) - n < 8;
+}
+/* a number, letter or short label sitting to the left of its text */
+function bLabel(el, ch){
+  if (el.matches(".split,.cols,.annot,.stack,dl,table,.bank")) return null;
+  var d = getComputedStyle(el).display; if (!/grid|flex/.test(d)) return null;
+  var v = ch.filter(function(c){ return !c.matches(B_NEVER) && !c.matches(B_HEAD) && c.offsetWidth; }); if (v.length < 2) return null;
+  var a = v[0], b = v[1], w = bWords(a); if (w > 5 || bHasMedia(a) || a.matches(".reveal") || w * 3 >= bWords(b) + 2) return null;
+  var p = a.getBoundingClientRect(), q = b.getBoundingClientRect();
+  return p.right <= q.left + 3 && p.top < q.bottom && p.width < q.width ? a : null;
+}
+/* a short bold line with something under it is a heading, whatever its name */
+function bHeading(c){
+  if (c.classList.contains("reveal")) return false;
+  if (c.matches(B_STICK)) return bWords(c) < (c.matches(".ch") ? 40 : 16);
+  if (!c.offsetWidth || !c.matches("p,div") || !c.nextElementSibling || c.querySelector("div,p,ul,ol,img,svg,input,.reveal") || bWords(c) > (bWords(c.nextElementSibling) > bWords(c) * 2.5 ? 16 : 7) || /[.?!\u2026:]\s*$/.test(c.textContent)) return false;
+  var cs = getComputedStyle(c), k = c.children.length === 1 && c.firstElementChild.textContent.trim() === c.textContent.trim() ? getComputedStyle(c.firstElementChild) : cs;
+  return /block|flex/.test(cs.display) && (+k.fontWeight >= 600 || cs.textTransform === "uppercase");
+}
+/* the sentences of a long passage, wrapped so they can be shown a few at a time (the words are not changed) */
+function bSentences(el){
+  if (el.__bs) return el.__bs;
+  var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), t, T = [], all = "";
+  while ((t = w.nextNode())){ if (t.parentElement.closest(B_NEVER + "," + B_BADGE + ",.b-skip,.b-dash,svg,button")) continue; T.push([t, all.length]); all += t.textContent; }
+  var cuts = [], m, re = /[.!?\u2026][\u201d\u2019"')\]]*\s+(?=[\u201c\u2018"'(\[]?[A-Z0-9])/g, last = 0;
+  while ((m = re.exec(all))){
+    if (/(?:^|[\s(\[])(?:[A-Za-z]|pp|vol|vols|trans|eds?|ca|cf|e\.g|i\.e|St|Dr|Mr|Mrs|Ms|nos?|figs?|pls?|ch|chs|approx|frr?|repr|rev|Prof)$/.test(all.slice(0, m.index)) && all[m.index] === ".") continue;
+    cuts.push(m.index + m[0].length); }
+  var parts = [], from = 0; cuts.concat([all.length]).forEach(function(c){ var seg = all.slice(from, c);
+    if ((seg.match(/\S+/g) || []).length > 42){ var r2 = /(?:;|:| \u00b7)\s+/g, k; while ((k = r2.exec(seg))){ var e = from + k.index + k[0].length; if ((all.slice(parts.length ? parts[parts.length - 1] : 0, e).match(/\S+/g) || []).length > 16 && (all.slice(e, c).match(/\S+/g) || []).length > 10) parts.push(e); } }
+    parts.push(c); from = c; });
+  if (parts.length < 2) return (el.__bs = []);
+  var G = parts.map(function(){ return []; });
+  T.forEach(function(x){
+    var node = x[0], a = x[1], z = a + node.textContent.length, host = node.parentElement, f = document.createDocumentFragment();
+    parts.forEach(function(e, g){ var b = g ? parts[g - 1] : 0, lo = Math.max(a, b), hi = Math.min(z, e); if (lo >= hi) return;
+      var sp = document.createElement("b-s"); sp.textContent = all.slice(lo, hi); f.appendChild(sp); G[g].push(sp); });
+    if (/grid|flex/.test(getComputedStyle(host).display)){ var wr = document.createElement("b-w"); wr.appendChild(f); f = wr; }
+    host.replaceChild(f, node); });
+  return (el.__bs = G.filter(function(g){ return g.length && g.some(function(x){ return x.textContent.trim(); }); }));
+}
+function bNode(el){
+  if (el.matches(B_NEVER) || el.matches(B_HEAD)) return null;
+  if (!bWords(el) && !bHasMedia(el)) return null;
+  var o = {el:el, kids:[], heads:[], w:bWords(el)}, ch = [].slice.call(el.children);
+  if (el.matches("table")){
+    var h = [], top = [];
+    [].forEach.call(el.rows, function(r, x){
+      var isHead = r.cells.length && [].every.call(r.cells, function(c){ return c.tagName === "TH"; });
+      if (isHead){ h = top = [r]; if (r.cells.length > 1) r.classList.add("b-hrow"); return; }
+      if (r.cells.length === 1 && r.cells[0].colSpan > 1 && bWords(r) < 16 && !r.matches(".reveal") && el.rows[x + 1] && el.rows[x + 1].cells.length > 1){ h = top.concat([r]); return; }   /* a section row belongs to the rows under it */
+      o.kids.push({el:r, kids:[], heads:/-tot\b/.test(r.className) ? top : h, w:bWords(r), row:1});
+    });
+    return o;
+  }
+  var own = !!(el.__bs && el.__bs.length) || [].some.call(el.childNodes, function(n){ return n.nodeType === 3 && n.textContent.trim(); }),
+      block = ch.filter(function(c){ return !B_INLINE.test(c.tagName) && !c.matches(B_NEVER); });
+  if (own || !block.length || el.matches(B_LEAF)){
+    if (!own && block.length > 1 && !el.matches("figure,.diagram,svg,.row,.mq")) o.sub = block;
+    return o;
+  }
+  var stick = [], lab = bLabel(el, ch);
+  if (lab){ o.lab = lab; stick = [lab]; }
+  ch.forEach(function(c){
+    if (c === lab || c.matches(B_NEVER) || c.matches(B_HEAD)) return;
+    if (bHeading(c)){ stick = [c]; o.last = c; return; }
+    var k = bNode(c); if (!k) return;
+    k.heads = lab && stick[0] !== lab ? [lab].concat(stick) : stick; o.kids.push(k);
+  });
+  if (!o.kids.length) return stick.length ? {el:el, kids:[], heads:[], w:o.w} : null;
+  return o;
+}
+function minorPx(){ return Math.min(innerHeight * .0334, innerWidth * .0195); }
+function bWalk(n, f){ f(n); n.kids.forEach(function(k){ bWalk(k, f); }); }
+function bUndo(i){
+  var p = bPlans[i]; if (!p) return;
+  p.undo.forEach(function(u){ if (u[1] === null) u[0].removeAttribute("style"); else u[0].setAttribute("style", u[1]); });
+  [].forEach.call(slides[i].querySelectorAll("[class*='b-']"), function(e){
+    [].slice.call(e.classList).forEach(function(c){ if (/^b-(?!dash$)/.test(c)) e.classList.remove(c); }); });
+  [].slice.call(slides[i].classList).forEach(function(c){ if (/^b-/.test(c)) slides[i].classList.remove(c); });
+  slides[i].style.removeProperty("--bk"); slides[i].style.removeProperty("--b-pic"); slides[i].style.removeProperty("--b-flow");
+  delete bPlans[i]; [].forEach.call(slides[i].querySelectorAll("svg.dwg"), function(g){ phDwg(g, false); });
+}
+
+/* ---- work out the screens for one slide (it must be the slide on show) */
+function bMake(i){
+  var s = slides[i], wrap = s.querySelector(":scope > .wrap") || s, plan = {pages:[], undo:[]}; bPlans[i] = plan;
+  var had = new Set();
+  function keep(el){ if (!had.has(el)){ had.add(el); plan.undo.push([el, el.getAttribute("style")]); } }   /* so the slide can be put back exactly */
+  function style(el, prop, val){ keep(el);
+    el.style.setProperty(prop.replace(/[A-Z]/g, function(c){ return "-" + c.toLowerCase(); }), val, "important"); }
+  if (s.querySelector(".credits")){ s.classList.add("b-ref"); plan.ref = 1; plan.pages = [{on:[], ref:1, min:0, max:stepEls(i).length}]; return plan; }
+  /* small print stays in the whole-slide view and Read mode */
+  [].forEach.call(s.querySelectorAll("[class$='-syl'],[class*='-syl '],.credline,.ltnote,p.small"), function(e){
+    if (/-syl\b/.test(e.className) || !e.matches("p.small") || /Present with|^Images?:/.test(e.textContent)) e.classList.add("b-skip"); });
+  var root = {el:wrap, kids:[], heads:[]}; [].forEach.call(wrap.children, function(c){ var k = bNode(c); if (k) root.kids.push(k); });
+  var stick = []; /* headings that sit loose in the slide */
+  if (!root.kids.length){ plan.pages = [{on:[], min:0, max:stepEls(i).length}]; return plan; }
+  bWalk(root, function(n){ if (n.kids.length === 2){ var p = n.kids[0].el.getBoundingClientRect(), q = n.kids[1].el.getBoundingClientRect(); n.side = p.right <= q.left + 3 || q.right <= p.left + 3; } });
+  var tag = s.querySelector(".eyebrow .ltags, .eyebrow .rhome"), eb = tag && tag.closest(".eyebrow"); if (eb && tag.getBoundingClientRect().top > eb.getBoundingClientRect().top + minorPx() * .9) s.classList.add("b-tagdown");
+  var hd = s.querySelector("h1,h2"); if (hd && bWords(hd) > 9) s.classList.add("b-long");
+
+  /* no text smaller than classroom size */
+  var H = innerHeight, txt = Math.min(H * .0445, innerWidth * .026), minor = Math.min(H * .0334, innerWidth * .0195),
+      tw = document.createTreeWalker(wrap, NodeFilter.SHOW_TEXT), t, seen = new Set();
+  while ((t = tw.nextNode())){
+    var p = t.parentElement; if (!t.textContent.trim() || seen.has(p)) continue; seen.add(p);
+    if (p.closest("svg,.credits,.b-skip,h1,h2,.ltvh,.notes,.eyebrow")) continue;
+    var fs = parseFloat(getComputedStyle(p).fontSize), mn = p.closest(B_MINOR), mi = !!mn && !(mn.matches("p.small,.body.small,div.small,[class*='-gloss']") && bWords(mn) > 30), bg = !p.closest(".opts,.tf") && p.closest(B_BADGE);
+    if (getComputedStyle(p).textTransform === "uppercase" && !/^[^A-Za-z]*[a-z]/.test(p.textContent)){ style(p, "textTransform", "none"); style(p, "letterSpacing", "0"); }   /* capitals are harder to read from a distance */
+    if (bg){ if (fs < minor * .985){ style(p, "fontSize", "var(--b-minor)"); if (bg.offsetHeight && (bg.scrollWidth > bg.clientWidth + 1 || bg.clientHeight < minor * 1.3) && getComputedStyle(bg).display !== "inline"){ style(bg, "minWidth", "1.75em"); style(bg, "minHeight", "1.75em"); style(bg, "width", "auto"); style(bg, "height", "auto"); } } continue; }
+    if (fs < txt * .985) style(p, "fontSize", !mi ? "var(--b-txt)" : fs < minor * 1.02 ? "var(--b-minor)" : "max(var(--b-minor),calc(var(--b-txt)*" + (fs / txt).toFixed(3) + "))");
+  }
+
+  bWalk(root, function(n){ if (!n.lab) return;
+    if (bWords(n.lab) < 2 && !/^(rgba\(0, 0, 0, 0\)|transparent)$/.test(getComputedStyle(n.lab).backgroundColor)){ style(n.lab, "minWidth", "1.9em"); style(n.lab, "textAlign", "center"); style(n.lab, "borderRadius", "4px"); }
+    var c = getComputedStyle(n.el).gridTemplateColumns.split(" "); if (/grid/.test(getComputedStyle(n.el).display) && c.length === 2) style(n.el, "gridTemplateColumns", bWords(n.lab) > 1 ? "fit-content(24%) minmax(0,1fr)" : "max-content minmax(0,1fr)"); });
+  /* a list of terms: the term sits beside its meaning */
+  [].forEach.call(wrap.querySelectorAll("dl"), function(d){ if (getComputedStyle(d).display === "grid") style(d, "gridTemplateColumns", "fit-content(26%) minmax(0,1fr)"); });
+  /* pale tinted boxes become a plain rule in the same colour */
+  if (!s.classList.contains("statement")) [].forEach.call(wrap.querySelectorAll("*"), function(e){
+    if (e.closest("svg,button,.match,.b-skip") || e.querySelector(":scope > img") || e.matches(B_BADGE + ",img,input")) return;
+    var cs = getComputedStyle(e); if (cs.position === "absolute") return; var m = cs.backgroundColor.match(/[\d.]+/g); if (!m || (m.length > 3 && +m[3] === 0)) return; m = m.map(Number);
+    if (Math.min(m[0], m[1], m[2]) < 200 && !(m.length > 3 && m[3] < .3)) return;
+    style(e, "background", "transparent");
+    if (parseFloat(cs.borderLeftWidth) >= 3 || parseFloat(cs.borderTopWidth) >= 2 || parseFloat(cs.borderBottomWidth) >= 1 || cs.display === "inline" || e.matches("td,th,tr,table")) return;
+    if (Math.min(m[0], m[1], m[2]) > 250) return;
+    style(e, "borderLeft", ".45vw solid color-mix(in srgb, rgb(" + m.slice(0, 3).join(",") + ") 45%, var(--deep))"); });
+  /* a picture or diagram beside its text stays on every screen of that text */
+  bWalk(root, function(n){
+    var two = n.el !== wrap && n.kids.length === 2 && /grid|flex/.test(getComputedStyle(n.el).display) && n.kids.some(function(k){ return bMediaOnly(k.el); }) && n.kids.some(function(k){ return k.w > 11 && !bMediaOnly(k.el); }) && n.side;
+    if (!n.el.matches(".split,.cols.c2,.annot") && !two) return;
+    if (two) n.el.classList.add("b-two");
+    var cands = [];
+    n.kids.forEach(function(side, x){
+      if (bMediaOnly(side.el) && side.el.querySelectorAll("img,svg").length === 1) cands.push([side, x, n]);
+      else if (side.el.matches(".stack")) side.kids.forEach(function(k){ if (bMediaOnly(k.el) && k.el.querySelectorAll("img,svg").length === 1) cands.push([k, x, side]); });
+    });
+    var cr = cands.length === 1 && cands[0][0].el.closest(".reveal"); if (cands.length !== 1 || (cands[0][0].el.matches("[data-veil]") && cands[0][0].el.querySelector(".reveal")) || (cr && cr !== stepEls(i)[0]) || (cr && cr.contains(n.el))) return;
+    if ([].some.call(n.el.querySelectorAll("table"), function(t){ return t.rows[0] && t.rows[0].cells.length > 2; })) return;   /* a wide table needs the whole width */
+    var c = cands[0]; c[0].el.classList.add("b-pin"); n.el.classList.add("b-media");
+    if (c[1] > 0) n.el.classList.add("b-right"); if (c[0].el.querySelector("svg")) n.el.classList.add("b-dia");
+    n.pin = c[0]; c[0].isPin = 1;
+  });
+  /* card grids: fewer, wider columns */
+  bWalk(root, function(n){
+    if (n.el === wrap || n.pin || n.kids.length < 2 || n.el.matches(".split,.cols.c2,.vocab,.annot,.stack,dl")) return;
+    var cs = getComputedStyle(n.el); if (cs.display !== "grid") return;
+    var tr = cs.gridTemplateColumns.split(" ").map(parseFloat); if (tr.length < 2 || tr[0] < 90) return;
+    var avg = n.w / n.kids.length, pics = n.kids.filter(function(k){ return bHasMedia(k.el); }).length > n.kids.length / 2,
+        most = avg <= 7 ? 4 : avg <= (pics ? 20 : 15) ? 3 : avg <= 45 ? 2 : 1;
+    n.grid = Math.min(tr.length, most); style(n.el, "gridTemplateColumns", "repeat(var(--b-cols)," + "minmax(0,1fr))");
+    n.kids.forEach(function(k){ var f = k.el.firstElementChild; if (f && (f.matches("img,figure") || (bMediaOnly(f) && f.querySelector("img")))) k.pic = 1; });
+  });
+
+  bWalk(root, function(n){ if (!n.isPin && !n.kids.length && bHasMedia(n.el) && n.el.matches("figure,.diagram,[class*='diag'],div")) n.el.classList.add("b-flowfig"); });
+
+  [].forEach.call(wrap.querySelectorAll(".b-pin img,.b-flowfig img"), function(m){ var pa = m.parentElement; if ([].some.call(pa.children, function(c){ return c !== m && getComputedStyle(c).position === "absolute"; }) && !(pa.matches("figure") && pa.querySelector("figcaption"))) pa.classList.add("b-overlay"); });
+  /* everything the script may hide */
+  var all = [], heads = new Set(), par = new Map();
+  bWalk(root, function(n){ if (n !== root) all.push(n); n.heads.forEach(function(h){ heads.add(h); }); n.kids.forEach(function(k){ par.set(k, n); }); });
+  var byEl = new Map(); all.forEach(function(n){ byEl.set(n.el, n); });
+  function leafOf(el){ while (el && el !== wrap){ if (byEl.has(el)) return byEl.get(el); el = el.parentElement; } return null; }
+
+  function paint(pg){
+    heads.forEach(function(h){ h.classList.add("b-off"); });
+    (function go(n, forced){
+      var on = forced || pg.on.indexOf(n) >= 0 || pg.with.indexOf(n) >= 0, any = on;
+      n.kids.forEach(function(k){
+        if (go(k, on)){ any = true; k.heads.forEach(function(h){ h.classList.remove("b-off"); }); } });
+      if (n.pin && any){ var q = n.pin; bWalk(q, function(k){ k.el.classList.remove("b-off"); k.heads.forEach(function(h){ h.classList.remove("b-off"); }); }); while (q && q !== n){ q.el.classList.remove("b-off"); q = par.get(q); }
+        n.el.classList.toggle("b-solo", !n.kids.some(function(k){ return bShows(k, n.pin); })); }
+      if (n.grid && any){ var vis = n.kids.filter(function(k){ return !k.el.classList.contains("b-off"); }); keep(n.el); n.el.style.setProperty("--b-cols", Math.max(1, Math.min(n.grid, vis.length)));
+        n.kids.forEach(function(k){ k.el.classList.toggle("b-side", !!k.pic && vis.length === 1); }); }
+      if (n !== root){ n.el.classList.toggle("b-off", !any); if (n.more) n.more.forEach(function(e){ e.classList.toggle("b-off", !any); }); }
+      return any;
+    })(root, false);
+    s.classList.toggle("b-cont", !!pg.cont); s.classList.toggle("b-q", !!pg.q); s.classList.toggle("ph-lone", !!pg.lone); s.classList.toggle("b-stack", !pg.asis);
+    s.style.setProperty("--bk", pg.k || 1); phDraw(s);
+    [].forEach.call(s.querySelectorAll(".b-win"), function(e){ e.classList.remove("b-win", "b-up", "b-dn"); e.style.maxHeight = ""; });
+    [].forEach.call(s.querySelectorAll(".b-first"), function(e){ e.classList.remove("b-first"); });
+    if (pg.cont){ var f = root; while (f){ f = f.kids.filter(function(k){ return !k.isPin && !k.el.classList.contains("b-off"); })[0]; if (f) f.el.classList.add("b-first"); } }
+    s.style.removeProperty("--b-pic");
+    [].forEach.call(s.querySelectorAll(".b-pin"), function(pn){ var im = pn.querySelector("img,svg"), box = s.getBoundingClientRect(), isImg = im && im.tagName === "IMG"; if (!im) return;
+      keep(pn); pn.style.removeProperty("--b-picw"); if (!im.getBoundingClientRect().height) return;
+      for (var g = 0; g < 3; g++){ var ov = pn.getBoundingClientRect().bottom + s.scrollTop - (box.top + s.clientHeight - parseFloat(getComputedStyle(s).paddingBottom)), h = im.getBoundingClientRect().height, to = Math.max(innerHeight * .28, h - ov - 6);
+        if (ov <= -2 || to >= h) break;
+        if (isImg) pn.style.setProperty("--b-picw", Math.floor(im.getBoundingClientRect().width * to / h) + "px"); else s.style.setProperty("--b-pic", to + "px"); } });
+    s.style.removeProperty("--b-flow");
+    var flow = [].filter.call(s.querySelectorAll(".b-flowfig img,.b-flowfig svg"), function(e){ return e.getBoundingClientRect().height > 40; });
+    if (flow.length){ var big = Math.max.apply(null, flow.map(function(e){ return e.getBoundingClientRect().height; })), least = innerHeight * (flow.some(function(e){ return e.tagName === "svg" || e.tagName === "SVG"; }) ? .46 : .3), g = 0, ex;
+      while (g++ < 7 && big > least && (ex = Math.max(wrap.scrollHeight, wrap.getBoundingClientRect().height) - room()) > 1){ big = Math.max(least, big - Math.max(6, ex * .55)); s.style.setProperty("--b-flow", big + "px"); } }
+    if (pg.win){ keep(pg.win.el); pg.win.el.classList.add("b-win"); pg.win.el.style.maxHeight = pg.winH + "px"; pg.win.el.scrollTop = 0; }
+  }
+  function bShows(n, pin){ return n !== pin && !n.el.classList.contains("b-off") && (n.kids.length ? n.kids.some(function(k){ return bShows(k, pin); }) : true); }
+  function room(){ var c = getComputedStyle(s); return s.clientHeight - parseFloat(c.paddingTop) - parseFloat(c.paddingBottom); }
+  function over(pg){ paint(pg); return Math.max(wrap.scrollHeight, wrap.getBoundingClientRect().height) - room(); }
+  function words(pg){ var w = 0; pg.on.concat(pg.with).forEach(function(n){ w += n.isPin ? 0 : n.w; }); return w; }
+  function cap(pg){   /* a source may be longer than other text, but nothing unrelated joins it */
+    return pg.on.concat(pg.with).every(function(n){ return n.sent || n.el.closest(".src,.ans") || n.el.dataset.hl || n.el.querySelector("[data-hl]"); }) ? 135 : 95; }
+  function wide(){ if (wrap.scrollWidth <= wrap.clientWidth + 3) return false; var edge = wrap.getBoundingClientRect().left + wrap.clientWidth + 3;
+    return [].some.call(wrap.querySelectorAll("*"), function(e){ if (e.closest(".b-off,.b-win,.pm")) return false; var r = e.getBoundingClientRect(); return r.width > 1 && r.right > edge; }); }
+  function fits(pg){ return over(pg) <= 1 && !wide() && (pg.on.length + pg.with.length < 2 || words(pg) <= cap(pg)); }
+
+  bWalk(root, function(n){ if (n.el.tagName !== "TABLE" || n.kids.length < 1) return;
+    var hs = n.kids[0].heads[0]; if (!hs || hs.cells.length < 3) return;
+    var ok = n.kids.every(function(k){ var pg = {on:[k], with:[], cont:true, k:.92}; return over(pg) <= 1 && !wide(); }); if (ok) return;
+    n.kids.forEach(function(k){ [].forEach.call(k.el.cells, function(c, x){ if (hs.cells[x]) c.setAttribute("data-bh", hs.cells[x].textContent.trim()); if (!c.textContent.trim()) c.classList.add("b-empty"); }); k.card = 1; });
+    n.el.classList.add("b-rowcard"); });
+
+  var pages = plan.pages, cur;
+  function fresh(extra){ var pg = {on:[], with:[], cont:pages.length > 0}; for (var k in extra) pg[k] = extra[k]; pages.push(pg); cur = pg; return pg; }
+  function mates(n){   /* what a step needs beside it: the lit phrase, the marked option, the lit part of a diagram */
+    var out = [], els = [n.el].concat([].slice.call(n.el.querySelectorAll("[data-hl],[data-also]")));
+    els.forEach(function(e){
+      ["hl", "also"].forEach(function(a){ if (!e.dataset[a]) return;
+        [].forEach.call(s.querySelectorAll(e.dataset[a]), function(t){ var l = leafOf(t); if (l && l !== n && !l.isPin && !n.el.contains(l.el) && out.indexOf(l) < 0) out.push(l); }); }); });
+    if (n.el.matches(".reveal") && n.el.parentElement){ var m = n.el.parentElement.querySelector(":scope > [data-mark]");
+      if (m){ var t = s.querySelector(m.dataset.mark), l = t && leafOf(t); if (l && l !== n) out.push(l); } }
+    return out.length > 2 ? out.slice(0, 1) : out;
+  }
+  function leader(n){ return !n.kids.length && !bHasMedia(n.el) && !n.el.matches(".reveal,li,tr") && (/[:?]$/.test(n.el.textContent.trim()) || n.el.matches(".qprompt")) && n.w < 45; }
+  function tryOn(n){
+    if (cur.with.length && mates(n).length) return false;        /* one question at a time beside a source */
+    if (cur.item && (n.w > 30 || n.kids.length || bHasMedia(n.el))) return false;   /* after an answer, only a closing line may join it */
+    var need = mates(n).filter(function(m){ return !shown(m); });
+    if (need.length) return false;
+    cur.on.push(n); if (fits(cur)) return true; cur.on.pop(); return false;
+  }
+  function shown(m){ var q = m; while (q){ if (cur.on.indexOf(q) >= 0 || cur.with.indexOf(q) >= 0) return true; q = par.get(q); } return false; }
+  function alone(n, k){ var pg = {on:[n], with:[], cont:!!cur && (cur.on.length || cur.with.length ? true : cur.cont), k:k || 1}; return over(pg) <= 1 && !wide(); }
+  function turn(n){   /* a new screen, bringing along a lead-in line and whatever the step points at */
+    var last = cur && cur.on[cur.on.length - 1], bring = null;
+    if (last && leader(last) && cur.on.length > 1 && !last.el.closest(".src")){ cur.on.pop(); bring = last; }
+    fresh(); if (bring) cur.on.push(bring);
+    var m = mates(n); if (m.length){ cur.with = m; }
+  }
+  function qa(n){ if (n.kids.length < 2) return false; var c = n.kids.filter(function(k){ return !k.el.matches(".reveal") && k.el.querySelector(".reveal") && !k.kids.length; }).length; return c >= 2 && c >= n.kids.length * .6; }
+
+  function shrink(pg){ var ks = [1, .92, .84]; for (var j = 0; j < 3; j++){ pg.k = ks[j]; if (over(pg) <= 1 && !wide()) return true; } return false; }
+  function settle(n){   /* n is alone on a fresh screen and still too tall */
+    cur.on.push(n);
+    if (cur.with.length){
+      var w = cur.with[0]; if (fitsLoose()) return;
+      var lh = parseFloat(getComputedStyle(w.el).lineHeight) || txt * 1.4, L;
+      for (L = 9; L >= 3; L--){ cur.win = w; cur.winH = Math.round(lh * L); if (over(cur) <= 1) return; }
+      if (shrink(cur)) return;
+      cur.with = []; cur.win = null; cur.k = 1; if (over(cur) <= 1 || shrink(cur)) return;
+    } else if (shrink(cur)) return;
+    cur.k = 1; cur.on.pop();
+    if (n.kids.length || explode(n)){ n.kids.forEach(place); return; }
+    cur.on.push(n); cur.k = .84; paint(cur);
+  }
+  function explode(n){   /* open up a block that is too tall: its own blocks first, then its sentences */
+    if (n.card && !n.kids.length){
+      var cells = [].slice.call(n.el.cells); n.kids = cells.slice(1).map(function(c){ return {el:c, kids:[], heads:[cells[0]], w:bWords(c)}; }).filter(function(k){ return k.w; });
+      if (n.kids.length < 2){ n.kids = []; return false; } n.card = 0; adopt(n); return true; }
+    if (n.kids.length || n.el.matches("figure,svg,img,.diagram,tr") || n.sent) return false;
+    var ch = [].slice.call(n.el.children).filter(function(c){ return !c.matches(B_NEVER); }),
+        own = !!(n.el.__bs && n.el.__bs.length) || [].some.call(n.el.childNodes, function(x){ return x.nodeType === 3 && x.textContent.trim(); }), kids = [], stick = [];
+    if (!own && ch.length){
+      var labs = [], lw = 0;   /* number, short title, question: they stay above their text on every screen */
+      while (ch.length > 1 && !ch[0].matches(".reveal") && !bHasMedia(ch[0]) && (lw += bWords(ch[0])) <= (n.el.matches(".row,.mq") ? 26 : 18) && bWords(ch[0]) <= bWords(ch[ch.length - 1])) labs.push(ch.shift());
+      stick = labs;
+      ch.forEach(function(c){ if (bHeading(c)){ stick = labs.concat([c]); return; }
+        var k = bNode(c); if (k){ k.heads = stick; kids.push(k); } });
+    }
+    if (kids.length < 2 && !(kids.length && stick.length)){
+      var S = bSentences(n.el); if (S.length < 2) return false;
+      kids = S.map(function(g){ var w = 0; g.forEach(function(x){ w += (x.textContent.match(/[A-Za-z0-9][^\s]*/g) || []).length; }); return {el:g[0], more:g.slice(1), kids:[], heads:[], w:w, sent:1}; });
+    }
+    n.kids = kids; adopt(n); return true;
+  }
+  function adopt(n){ bWalk(n, function(m){ if (m !== n){ all.push(m); byEl.set(m.el, m); } m.heads.forEach(function(h){ heads.add(h); }); m.kids.forEach(function(k){ par.set(k, m); }); }); }
+  function fitsLoose(){ return over(cur) <= 1 && !wide(); }
+
+  function place(n){
+    if (n.isPin) return;
+    if (qa(n)) return questions(n);
+    if (tryOn(n)) return;
+    if (n.kids.filter(function(k){ return mates(k).length; }).length > 1){ paint(cur); n.kids.forEach(place); return; }
+    var solo = alone(n, 1), src = n.el.matches(".src,.ans,.note");
+    if (n.kids.length && !(solo && n.w <= 95) && !(src && alone(n, .84))){ paint(cur); n.kids.forEach(place); return; }
+    if (cur.on.length || cur.with.length) turn(n);
+    else { var m = mates(n); if (m.length) cur.with = m; }
+    if (tryOnFresh(n)) return;
+    settle(n);
+  }
+  function tryOnFresh(n){ cur.on.push(n); if (over(cur) <= 1 && !wide()) return true; cur.on.pop(); return false; }
+  function questions(n){
+    /* every question on one screen first, then one question with its answer at a time */
+    var start = cur, mark = pages.length;
+    var probe = {on:cur.on.concat([n]), with:cur.with, cont:cur.cont};
+    if (fits(probe) ){ cur.on.push(n); return; }
+    var ans = n.el.querySelectorAll(".reveal");   /* one-word answers simply appear in place */
+    if (ans.length > 1 && [].every.call(ans, function(a){ return bWords(a) <= 4 && !bHasMedia(a); })){ n.kids.forEach(place); return; }
+    if (cur.on.length){ var lead = cur.on[cur.on.length - 1]; var t2 = {on:cur.on.concat([n]), with:[], cont:cur.cont, q:1}; if (cur.on.some(function(o){ return o.el.matches(".reveal") || o.el.querySelector(".reveal"); }) || over(t2) > 1){ turn(n); cur.with = []; } }
+    cur.q = 1; cur.on.push(n);
+    var ok = shrink(cur);
+    if (!ok){ cur.on.pop(); cur.k = 1; n.kids.forEach(function(k){ cur.on.push(k); if (over(cur) > 1 && cur.on.length > 1){ cur.on.pop(); shrink(cur); fresh({q:1}); cur.on.push(k); } }); shrink(cur); }
+    n.kids.forEach(function(k){
+      fresh(); if (!k.el.querySelector(".reveal") && !k.el.matches(".reveal")){ cur.on.push(k); return; }
+      cur.item = 1; if (!tryOnFresh(k)) settle(k); else cur.on.indexOf(k) < 0 && cur.on.push(k); });
+  }
+
+  /* 1. does the slide's own layout fit at full size?  2. if not, one column of large blocks, screen by screen */
+  var whole = {on:root.kids.slice(), with:[], asis:1}, totalW = root.kids.reduce(function(a, k){ return a + k.w; }, 0), thin = false;
+  if (totalW <= 125 && over(whole) <= 1 && !wide()){
+    bWalk(root, function(n){ if (n.pin || !n.el.matches(".split,.cols,.vocab,.annot")) return; n.kids.forEach(function(k){ if (k.el.clientWidth && k.el.clientWidth < txt * 10.5 && k.w > 6) thin = true; }); });
+    if (!thin) pages.push(whole);
+  }
+  if (!pages.length){
+    bWalk(root, function(n){ if (!n.pin) return; var g = n.pin.el.querySelector("svg"); if (!g) return; paint({on:root.kids.slice(), with:[]});
+      var sm = 99; [].forEach.call(g.querySelectorAll("text"), function(e){ var M = e.getScreenCTM(); if (M && /[A-Za-z0-9]/.test(e.textContent)) sm = Math.min(sm, parseFloat(getComputedStyle(e).fontSize) * Math.abs(M.d)); });
+      if (sm < innerHeight * .029 || g.matches(".dwg[data-w]")) fresh({on:[n.pin], solo:1}); });
+    if (pages.length) fresh(); else fresh();
+    root.kids.forEach(place);
+    for (var x = pages.length - 1; x >= 0; x--) if (!pages[x].on.length) pages.splice(x, 1);
+    /* a lonely line at the end joins the screen before it if there is room */
+    for (x = pages.length - 1; x > 0; x--){ var a = pages[x - 1], b = pages[x], wa = words(a), wb = words(b);
+      if (a.solo || a.q || b.q) continue;
+      if (x === pages.length - 1 && wb <= 26 && !b.item && !b.with.length && (a.item || a.with.length) && !b.on.some(function(n){ return bHasMedia(n.el) || n.el.matches(".reveal"); })){   /* a closing line sits under the last answer */
+        var c = {on:a.on.concat(b.on), with:a.with, cont:x > 1, item:a.item, win:a.win, winH:a.winH}, lh = a.win ? parseFloat(getComputedStyle(a.win.el).lineHeight) : 0, okc = shrink(c);
+        while (!okc && a.win && c.winH - lh >= lh * 3.9){ c.winH -= lh; c.k = 1; okc = over(c) <= 1 && !wide(); }
+        if (okc){ pages.splice(x - 1, 2, c); } continue; }
+      if (a.item || b.item || a.win || b.win || a.with.length || b.with.length || b.on.some(function(n){ return mates(n).length || bHasMedia(n.el); })) continue;
+      var j = {on:a.on.concat(b.on), with:[], cont:x > 1}, small = Math.min(wa, wb) <= 34;
+      if (wa + wb > (small ? 140 : 95)) continue;
+      if (over(j) <= 1 && !wide() || (small && shrink(j))){ pages.splice(x - 1, 2, j); } }
+    pages.forEach(function(pg, x){ pg.cont = x > 0; });
+  }
+  phLast(pages, paint, words, shrink, over, wide, s);
+  /* sparse screens grow a little */
+  pages.forEach(function(pg){ if ((pg.k || 1) !== 1 || pg.win || pg.ref) return; pg.k = 1.17; if (over(pg) > -room() * .06 || wide()) pg.k = 1; });
+
+  /* which steps belong to which screen */
+  var R = stepEls(i), at = 0, where = R.map(function(r){
+    for (var p = 0; p < pages.length; p++){ var pg = pages[p]; if (pg.q) continue;
+      if (pg.on.some(function(n){ return n.el === r || n.el.contains(r) || r.contains(n.el); })) return p; }
+    return -1; });
+  where = where.map(function(p, r){ if (p < 0){ p = r ? -1 : -1; } if (p < 0){ /* an unseen step (e.g. marking the right option) stays with the block before it */
+      var best = at; for (var q = 0; q < pages.length; q++) if (pages[q].on.some(function(n){ return n.el.compareDocumentPosition(R[r]) & 4; })) best = q; else if (pages[q].on.length) break; p = best; }
+    at = Math.max(at, p); return at; });
+  pages.forEach(function(pg, p){
+    var n = 0; where.forEach(function(w, r){ if (w <= p) n = r + 1; }); pg.max = n; pg.min = p ? pages[p - 1].max : 0;
+    var f = pg.on[0]; pg.auto = p > 0 && pg.max > pg.min && (pg.item || (f && pg.on.every(function(n){ return n.el.closest(".reveal"); }))) ? 1 : 0; });
+  if (pages.length) pages[pages.length - 1].max = R.length;
+  plan.paint = paint; plan.over = over; plan.wide = wide; plan.leafOf = leafOf;
+  return plan;
+}
+
+/* ---- show a screen */
+function bShow(){
+  var i = cur, key = innerWidth + "x" + innerHeight;
+  var late = [].filter.call(slides[i].querySelectorAll("img"), function(m){ return !m.complete; });
+  late.forEach(function(m){ if (m.__bw) return; m.__bw = 1; ["load", "error"].forEach(function(ev){ m.addEventListener(ev, function(){ if (!bOn || reading) return; bUndo(i); if (cur === i) bShow(); }, {once:true}); }); });
+  if (key !== bKey){ Object.keys(bPlans).forEach(function(k){ bUndo(+k); }); bKey = key; }
+  var plan = bPlans[i], s = slides[i];
+  if (!plan) plan = bMake(i);
+  if (bPage[i] >= plan.pages.length) bPage[i] = plan.pages.length - 1;
+  var pg = plan.pages[bPage[i]];
+  if (plan.paint) plan.paint(pg);
+  applySteps(i); bLight(i, pg); s.scrollTop = 0;
+  bSeg.innerHTML = plan.pages.map(function(_, n){ return '<i' + (n <= bPage[i] ? ' class="done"' : "") + '></i>'; }).join("");
+  bSeg.classList.toggle("one", plan.pages.length < 2);
+  root.classList.toggle("b-stmt", s.classList.contains("statement"));
+  counter.textContent = (i + 1) + " / " + slides.length + (plan.pages.length > 1 ? "  ·  screen " + (bPage[i] + 1) + " of " + plan.pages.length : "");
+}
+function bLight(i, pg){
+  var R = stepEls(i), last = R[steps[i] - 1];
+  [].forEach.call(slides[i].querySelectorAll(".b-now"), function(e){ e.classList.remove("b-now"); });
+  if (last && last.dataset.hl && steps[i] > pg.min) [].forEach.call(slides[i].querySelectorAll(last.dataset.hl), function(e){ e.classList.add("b-now"); });
+  if (!pg.win) return;
+  var w = pg.win.el, now = w.querySelector(".b-now"), max = w.scrollHeight - w.clientHeight;
+  if (pg.scroll) w.scrollTop = pg.at;
+  else if (now){ var lh = parseFloat(getComputedStyle(w).lineHeight) || 40, a = now.getClientRects()[0].top - w.getBoundingClientRect().top + w.scrollTop;
+    w.scrollTop = Math.max(0, Math.min(max, Math.round((a - lh * 1.05) / lh) * lh)); }
+  w.classList.toggle("b-up", w.scrollTop > 3 && !pg.scroll); w.classList.toggle("b-dn", w.scrollTop < max - 3 && !pg.scroll);
+}
+var bBase = {render:render, goTo:goTo, next:next, prev:prev, setRead:setRead};
+render = function(){ bBase.render(); if (bOn && !reading){ if (steps[cur] === 0) bPage[cur] = 0; bShow(); } };
+goTo = function(i, atEnd){
+  if (!bOn || reading) return bBase.goTo(i, atEnd);
+  i = Math.max(0, Math.min(slides.length - 1, i));
+  if (i !== cur){ cur = i; steps[i] = 0; bPage[i] = 0; bBase.render(); bShow();
+    if (atEnd){ bPage[i] = bPlans[i].pages.length - 1; steps[i] = stepEls(i).length; bShow(); } }
+  else render();
+};
+next = function(){
+  if (!bOn || reading) return bBase.next();
+  var P = bPlans[cur].pages, pg = P[bPage[cur]];
+  if (steps[cur] < pg.max){ steps[cur]++; bShow(); }
+  else if (bPage[cur] < P.length - 1){ bPage[cur]++; pg = P[bPage[cur]]; steps[cur] = pg.min; if (pg.auto) steps[cur]++; bShow(); }
+  else if (cur < slides.length - 1) goTo(cur + 1, false);
+};
+prev = function(){
+  if (!bOn || reading) return bBase.prev();
+  var P = bPlans[cur].pages, pg = P[bPage[cur]];
+  if (steps[cur] > pg.min + pg.auto){ steps[cur]--; bShow(); }
+  else if (bPage[cur] > 0){ bPage[cur]--; steps[cur] = P[bPage[cur]].max; bShow(); }
+  else if (cur > 0) goTo(cur - 1, true);
+};
+function setBoard(on, quiet){
+  if (!on) Object.keys(bPlans).forEach(function(k){ bUndo(+k); });
+  bOn = on; root.classList.toggle("board", on && !reading); if (!on) root.classList.remove("b-stmt");
+  if (bBtn){ bBtn.setAttribute("aria-pressed", on ? "false" : "true"); }
+  if (!quiet){ try{ localStorage.setItem("ah11-board", on ? "on" : "off"); }catch(e){} }
+  if (!reading){ if (on) steps[cur] = 0; render(); }
+}
+setRead = function(on, quiet){
+  if (on){ Object.keys(bPlans).forEach(function(k){ bUndo(+k); }); root.classList.remove("board", "b-stmt"); }
+  else if (bOn) root.classList.add("board");
+  bBase.setRead(on, quiet);
+};
+if (bBtn) bBtn.addEventListener("click", function(){ setBoard(!bOn); });
+document.addEventListener("keydown", function(e){
+  if (e.metaKey || e.ctrlKey || e.altKey || reading || !overview.hidden) return;
+  if (e.key === "w" || e.key === "W") setBoard(!bOn);
+});
+/* a click on a picture, or Z, fills the screen with it; any key or click goes back to the same place */
+var bBig = null;
+function bPics(){
+  var L = [];
+  [].forEach.call(slides[cur].querySelectorAll("img,svg"), function(m){
+    var r = m.getBoundingClientRect(); if (r.width < innerWidth * .06 || r.height < innerHeight * .06 || m.closest(".eyebrow,.mk,button")) return;
+    var box = m.closest(".b-overlay"); if (!box && m.matches("svg")){ box = m.parentElement;   /* a drawing takes its frame with it, so its own styles still apply */
+      if ([].some.call(box.children, function(c){ return c !== m && !c.matches("figcaption") && c.getBoundingClientRect().height > 1; })) return; }
+    L.push({el:box || m, m:m}); });
+  return L;
+}
+function bZoom(p){
+  if (bBig){ phDwg(bBig.m, bBig.was); try{ bBig.el.hidePopover(); }catch(e){} bBig.el.removeAttribute("popover"); ["style", "class"].forEach(function(n){ if (bBig[n] === null) bBig.el.removeAttribute(n); else bBig.el.setAttribute(n, bBig[n]); }); bBig = null; }
+  if (!p || !p.el.showPopover) return;
+  var was = p.m.classList.contains("wide"); phDwg(p.m, true); var m = p.m, v = m.viewBox && m.viewBox.baseVal, ratio = m.naturalWidth ? m.naturalWidth / m.naturalHeight : v && v.width ? v.width / v.height : m.getBoundingClientRect().width / m.getBoundingClientRect().height;
+  bBig = {el:p.el, m:m, was:was, style:p.el.getAttribute("style"), "class":p.el.getAttribute("class")};
+  var w = Math.floor(Math.min(innerWidth * .97, innerHeight * .96 * ratio));
+  p.el.classList.add("b-big"); [["width", w + "px"], ["height", Math.floor(w / ratio) + "px"], ["border", "0"]].forEach(function(x){ p.el.style.setProperty(x[0], x[1], "important"); });
+  p.el.setAttribute("popover", "manual"); p.el.showPopover();
+}
+document.addEventListener("keydown", function(e){
+  if (!bOn || reading || !overview.hidden || e.metaKey || e.ctrlKey || e.altKey || e.key === "Shift") return;
+  var z = e.key === "z" || e.key === "Z"; if (!bBig && !z) return;
+  e.preventDefault(); e.stopImmediatePropagation();
+  if (!z) return bZoom(null);
+  var was = bBig && bBig.m; bZoom(null); var L = bPics(), at = L.map(function(p){ return p.m; }).indexOf(was); bZoom(L[at + 1]);
+}, true);
+document.addEventListener("click", function(e){
+  if (!bOn || reading) return;
+  if (bBig){ e.preventDefault(); e.stopPropagation(); return bZoom(null); }
+  if (!deck.contains(e.target) || e.target.closest("a,button,.chip")) return;
+  var hit = bPics().filter(function(p){ return p.el === e.target || p.el.contains(e.target); })[0];
+  if (hit){ e.stopPropagation(); bZoom(hit); }
+}, true);
+window.addEventListener("resize", function(){ bZoom(null); });
+
+/* paper gets the ordinary slide: put it back before printing, then return to the same screen */
+function bPaper(printing){
+  if (!bOn || reading) return;
+  bZoom(null);
+  if (printing){ Object.keys(bPlans).forEach(function(k){ bUndo(+k); }); root.classList.remove("board", "b-stmt"); }
+  else if (!root.classList.contains("board")){ root.classList.add("board"); bShow(); }
+}
+window.addEventListener("beforeprint", function(){ bPaper(true); });
+window.addEventListener("afterprint", function(){ bPaper(false); });
+var bTimer = null;
+window.addEventListener("resize", function(){ clearTimeout(bTimer); bTimer = setTimeout(function(){ if (bOn && !reading) bShow(); }, 160); });
+window.addEventListener("load", function(){ if (bOn && !reading){ Object.keys(bPlans).forEach(function(k){ bUndo(+k); }); bShow(); } });
+var bSaved = null; try{ bSaved = localStorage.getItem("ah11-board"); }catch(e){}
+bOn = !/[?&]whole\b/.test(location.search) && bSaved !== "off";
+if (bOn){ root.classList.add("board"); [].forEach.call(document.querySelectorAll("#deck img[loading]"), function(m){ m.loading = "eager"; }); }
+if (bBtn) bBtn.setAttribute("aria-pressed", bOn ? "false" : "true");
+window.__board = {go:function(i){ goTo(i); }, next:function(){ next(); }, prev:function(){ prev(); },
+  plan:function(i){ return bPlans[i]; }, state:function(){ return {cur:cur, page:bPage[cur], step:steps[cur], pages:bPlans[cur] ? bPlans[cur].pages.length : 0}; }};
+
+/* ---------------------------------------------------------------- design 3: slide types, markers, controls */
+(function(){
+  var words = /^(\s*\S+)(\s[\s\S]*)?$/;
+  function marker(m, b){            /* after the first word, so it always sits on the line where the passage starts */
+    var w = document.createTreeWalker(m, NodeFilter.SHOW_TEXT), t; while ((t = w.nextNode()) && !t.textContent.trim()); if (!t) return;
+    var few = m.closest(".quote,.para,p,li,.ans") || m.parentElement;
+    var x = t.textContent.match(/^\s*\S+/)[0].length, i = document.createElement("i"); i.className = "pm"; i.setAttribute("aria-hidden", "true"); i.dataset.b = b;
+    var rest = t.splitText(x); rest.parentNode.insertBefore(i, rest); if (t.parentNode !== m) m.insertBefore(i, m.childNodes[1] || null);
+    if (few.querySelectorAll(".match[data-step]").length > 3 && bWords(few) < 45) m.insertBefore(i, m.firstChild); }
+  slides.forEach(function(s, n){
+    var fig = n === 0 && s.querySelector("figure"); if (fig && fig.querySelectorAll("img,svg").length === 1 && s.querySelector(".split .stack h1")){ s.classList.add("ph-title"); fig.classList.add("ph-pic");
+      var im = fig.querySelector("img"); if (!im || /map|plan|diagram/i.test(im.getAttribute("src")) && im.src.indexOf("data:") < 0) fig.classList.add("ph-all"); }
+    /* a diagram laid out in rows and columns stays in one piece */
+    if ([].some.call(s.querySelectorAll("[style*='grid-column']"), function(e){ return e.parentElement.querySelectorAll(":scope > [style*='grid-column']").length > 7; })) s.classList.add("ph-whole"); if (s.classList.contains("ph-whole")) [].forEach.call(s.querySelectorAll("[style*='grid-column']"), function(e){ e.dataset.phc = parseInt(e.style.gridColumnStart, 10) % 2; });
+    if (/^Today.s goals/.test(s.dataset.title || "") && s.querySelectorAll(".cols.c2 > .card").length === 2) s.classList.add("ph-goals");
+    var no = {}, L = s.querySelectorAll(".mq[data-c]"), A = s.querySelectorAll(".anote[data-hl]"), k = 0;
+    function step(a){ return (a.dataset.hl.match(/data-step=["']?(\w+)/) || [])[1]; }
+    [].forEach.call(L, function(q){ var w = q.querySelector(".sw"), t = document.createTreeWalker(q, NodeFilter.SHOW_TEXT), x, own; while ((x = t.nextNode()) && !x.textContent.trim());
+      own = x && x.textContent.match(/^\s*(\d)\s*\u00b7\s*/); k++;
+      if (!no[q.dataset.c]) no[q.dataset.c] = own ? own[1] : k;
+      if (w) w.dataset.b = no[q.dataset.c];
+      if (w && own && own[1] === String(no[q.dataset.c])){ var r = x.splitText(own[0].length), sp = document.createElement("span"); sp.className = "ph-num"; r.parentNode.insertBefore(sp, r); sp.appendChild(x); } });   /* "1 · " is on the badge already */
+    [].forEach.call(A, function(a){ var st = step(a), l = a.querySelector(".mk"); if (!st) return; if (/\d$/.test(st)) a.dataset.c = "m" + st.slice(-1); if (!k && l && !no[st]) no[st] = l.textContent.trim(); });
+    if (!k && A.length > 2 && s.querySelector(".annot .match")){   /* the list of moves down the side */
+      var ol = document.createElement("ol"); var mh = A[0].parentElement.firstElementChild; ol.dataset.h = mh && !mh.matches(".anote,.reveal") && bWords(mh) < 10 ? mh.textContent.trim() : ""; ol.className = "ph-strip"; ol.setAttribute("aria-hidden", "true");
+      [].forEach.call(A, function(a){ var li = document.createElement("li"), nm = a.querySelector("b"); li.dataset.b = (a.querySelector(".mk") || {textContent:""}).textContent.trim(); if (a.dataset.c) li.dataset.c = a.dataset.c; li.textContent = nm ? nm.textContent : ""; ol.appendChild(li); });
+      if ([].some.call(ol.children, function(li){ return li.textContent.length > 13; })) ol.classList.add("ph-long"); s.appendChild(ol); s.classList.add("ph-moves");
+      [].forEach.call(A[0].parentElement.children, function(c){ if (!c.matches(".anote,.reveal") && bWords(c) < 10) c.classList.add("ph-mh"); }); }   /* "The five moves": the list down the side says it already */
+    [].forEach.call(s.querySelectorAll(".match[data-step]"), function(m){ var b = no[m.dataset.step]; if (!b) return; marker(m, b);
+      var h = m.closest(".quote,.para,p,li,.ans") || m.parentElement; h.classList.add("ph-mark"); if (h.querySelectorAll(".match[data-step]").length > 3 && bWords(h) < 45) h.classList.add("ph-inline");
+      var x = m.nextElementSibling; if (x && x.matches(".mk")) x.classList.add("ph-inmk"); });
+    [].forEach.call(s.querySelectorAll(".ans"), function(a){ if (!a.querySelector(".match")) a.classList.add("ph-ans"); });
+  });
+})();
+function phTidy(){        /* passages that start on one line: a later marker drops a line if its passage does, or stands to the left of the first */
+  [].forEach.call(slides[cur].querySelectorAll(".ph-mark:not(.ph-inline)"), function(h){ var put = [], lh = parseFloat(getComputedStyle(h).lineHeight) || 50, media = h.closest(".b-media:not(.b-right),.split:not(.b-stack *)");
+    function clash(x, y, w, t){ return put.some(function(q){ return Math.abs(q.x - x) < w - 1 && Math.abs(q.y - y) < t - 1; }); }
+    [].forEach.call(h.querySelectorAll(".pm"), function(p){ p.style.transform = ""; p.classList.remove("pm-hide"); var r = p.getBoundingClientRect(), m = [].filter.call(p.parentElement.getClientRects(), function(c){ return c.width > 3; });
+      if (!r.height || !p.parentElement.classList.contains("on")) return; if (!m.length){ p.classList.add("pm-hide"); return; }
+      var x = r.left, y = r.top, w = r.width, t = r.height, low = m[m.length - 1].bottom;
+      if (clash(x, y, w, t)){
+        if (put.some(function(q){ return q.b === p.dataset.b && Math.abs(q.y - y) < t; })){ p.classList.add("pm-hide"); return; }
+        if (y + lh < low - 4 && !clash(x, y + lh, w, t)) y += lh;
+        else { var left = media ? 0 : 3; while (left-- && clash(x, y, w, t) && x - w * 1.12 > 4) x -= w * 1.12; if (clash(x, y, w, t)) y += lh; }
+        p.style.transform = "translate(" + (x - r.left) + "px," + (y - r.top) + "px)"; }
+      put.push({x:x, y:y, b:p.dataset.b}); }); }); }
+function phTitle(){       /* a long lesson title steps down until it fits beside the photograph */
+  var s = slides[cur]; if (!s.classList.contains("ph-title")) return; var st = s.querySelector(".stack"), h = s.querySelector("h1"), v = 11.5;
+  do { s.style.setProperty("--ph-h1", "min(" + v + "vh," + (v * .557).toFixed(2) + "vw)"); v -= .5; } while (v > 6 && (st.scrollHeight > s.clientHeight + 1 || h.scrollWidth > h.clientWidth + 2)); }
+function phBoxes(s){      /* a thin box all round becomes one ruled line along the top */
+  if (s.__phb) return; s.__phb = 1;
+  [].forEach.call(s.querySelectorAll(".wrap *"), function(e){ if (e.closest("svg,button,.bank,.b-overlay,figure,table,.cornell,.ph-title,.ph-goals") || e.matches(B_BADGE + ",img,input,.optional,.rhome,.ltags,.lk,.match")) return;
+    var c = getComputedStyle(e); if (/inline/.test(c.display) || c.position === "absolute") return;
+    if (["Left", "Right", "Bottom", "Top"].every(function(d){ return parseFloat(c["border" + d + "Width"]) >= 1; }) && e.offsetWidth > innerWidth * .08 && bWords(e) > 3) { var held = getComputedStyle(e, "::after").position === "absolute" || getComputedStyle(e, "::before").position === "absolute" || [].some.call(e.children, function(k){ return getComputedStyle(k).position === "absolute"; });
+      e.classList.add("ph-box"); if (!held) e.classList.add("ph-flat"); } }); }
+function phDwg(g, wide){  /* the drawing on its own screen, or the arrangement with larger labels that stands beside the text */
+  if (!g || !g.dataset || !g.dataset.w) return; var v = wide ? g.dataset.w : g.dataset.s; if (g.getAttribute("viewBox") !== v) g.setAttribute("viewBox", v); g.classList.toggle("wide", !!wide); }
+function phDraw(s){ [].forEach.call(s.querySelectorAll("svg.dwg"), function(g){ var m = g.closest(".b-media"); phDwg(g, !(m && !m.classList.contains("b-solo") && g.closest(".b-pin"))); }); }
+function phLabels(s){     /* words inside a map, plan or diagram grow to reading size, as far as there is room round them */
+  var want = Math.min(innerHeight * .0305, innerWidth * .0172);
+  [].forEach.call(s.querySelectorAll("svg"), function(g){ if (g.closest(".eyebrow,.mk,button") || g.matches(".dwg")) return; var G = g.getBoundingClientRect(); if (G.width < 200) return;
+    [].forEach.call(g.querySelectorAll(".ph-s"), function(e){ e.classList.remove("ph-s"); e.style.removeProperty("--ph-s"); e.style.removeProperty("--ph-o"); });
+    function R(e){ var r = e.getBoundingClientRect(); return {l:r.left, t:r.top, r:r.right, b:r.bottom, w:r.width, h:r.height}; }
+    function hit(a, b, m){ return a.l < b.r + m && b.l < a.r + m && a.t < b.b + m && b.t < a.b + m; }
+    function inn(a, b, m){ return a.l >= b.l - m && a.r <= b.r + m && a.t >= b.t - m && a.b <= b.b + m; }
+    var T = [].filter.call(g.querySelectorAll("text"), function(e){ return e.textContent.trim() && e.getBoundingClientRect().width > 1 && !e.closest("defs"); }).map(function(e){ var M = e.getScreenCTM(); return {e:e, r:R(e), fs:parseFloat(getComputedStyle(e.querySelector("tspan") || e).fontSize) * Math.hypot(M.b, M.d), turn:/rotate/.test(e.getAttribute("transform") || "") || Math.abs(M.b) > .02}; });
+    var S = [].filter.call(g.querySelectorAll("rect,circle,ellipse,polygon,path"), function(e){ return !e.closest("defs,marker,clipPath") && e.getBoundingClientRect().width > 4; }).map(function(e){ return {e:e, r:R(e), c:e.matches("circle,ellipse")}; }).filter(function(x){ return x.r.w * x.r.h < G.width * G.height * .5; });
+    T.forEach(function(t){ if (t.turn || t.fs >= want - .4 || t.fs < 5) return; var a = t.r, box = null;
+      S.forEach(function(x){ if (inn(a, x.r, 1) && (!box || x.r.w * x.r.h < box.r.w * box.r.h)) box = x; });
+      var an = getComputedStyle(t.e).textAnchor, ox = an === "middle" ? .5 : an === "end" ? 1 : 0, dot = box && box.c, near = S.filter(function(x){ return x !== box && !hit(a, x.r, 0); });
+      function grown(r, k, o){ var w = r.w * k, h = r.h * k, l = r.l + (r.w - w) * o, u = r.t + (r.h - h) / 2; return {l:l, t:u, r:l + w, b:u + h, w:w, h:h}; }
+      for (var k = want / t.fs; k > 1.04; k -= .06){ var b = grown(a, k, dot ? .5 : ox), c = dot ? grown(box.r, k, .5) : b;
+        if (!inn(c, {l:G.left, t:G.top, r:G.right, b:G.bottom}, 0)) continue;
+        if (box && !dot && !inn(b, box.r, -1)) continue;
+        if (T.some(function(q){ return q !== t && hit(c, q.r, 2) && !hit(a, q.r, 0); }) || near.some(function(x){ return hit(c, x.r, 0) && !(dot && x.r.w > c.w * 3); })) continue;
+        [t.e].concat(dot ? [box.e] : []).forEach(function(e){ e.classList.add("ph-s"); e.style.setProperty("--ph-s", k.toFixed(3)); e.style.setProperty("--ph-o", (dot ? 50 : ox * 100) + "% 50%"); });
+        t.r = b; t.k = k; if (dot) box.r = c; break; } if (box && !dot) t.box = box; });
+    S.forEach(function(x){ var L = T.filter(function(t){ return t.box === x; }); if (L.length < 3) return; var m = Math.min.apply(null, L.map(function(t){ return t.k || 1; }));   /* the lines of a key stay the same size as each other */
+      L.forEach(function(t){ if (t.k){ if (m > 1.03) t.e.style.setProperty("--ph-s", m.toFixed(3)); else t.e.classList.remove("ph-s"); } }); }); }); }
+function phPanels(){      /* a source panel runs to the edge of the screen on any side where nothing stands beside it */
+  var s = slides[cur], w = s.querySelector(".wrap"), W = w && w.getBoundingClientRect(); if (!W) return; var strip = s.classList.contains("ph-moves") && s.querySelector(".anote:not(.b-off)");
+  [].forEach.call(s.querySelectorAll(".src"), function(e){ var r = e.getBoundingClientRect(); if (!r.height) return;
+    e.style.setProperty("--pl", !strip && r.left - W.left < 4 ? "5vw" : "1.2vw"); e.style.setProperty("--pr", W.right - r.right < 4 ? "5vw" : "1.2vw"); }); }
+function phGrow(s, p){    /* one short question or answer on a screen is shown in bigger words */
+  if (!p.over) return; var room = s.clientHeight * .9;
+  p.pages.forEach(function(g){ if ((g.k || 1) < 1 || g.win || g.ref || g.asis || g.ovw || g.q) return; var was = g.k || 1, w = 0; g.on.concat(g.with).forEach(function(n){ w += n.w; }); if (w > 60 || g.on.concat(g.with).some(function(n){ return bHasMedia(n.el); })) return;
+    p.paint(g); if (s.querySelector(".b-media:not(.b-off) .b-pin:not(.b-off)")) return;
+    [1.4, 1.3].some(function(k){ g.k = k; if (p.over(g) < -room * .3 && !p.wide()) return true; g.k = was; return false; }); }); }
+function phPairs(s, p){   /* a diagram in rows and columns: two columns to a screen, then what runs under it */
+  if (!s.classList.contains("ph-whole") || p.pages.length < 2) return; var cell = s.querySelector("[style*='grid-column']"), G = cell.parentElement, P = [[], [], []], R = [].slice.call(s.querySelectorAll(".reveal"));
+  p.pages.forEach(function(g){ g.on.concat(g.with).forEach(function(n){ var c = n.el; while (c.parentElement && c.parentElement !== G && c !== s) c = c.parentElement; var x = c.parentElement === G ? parseInt(c.style.gridColumnStart, 10) : 0; var L = P[x ? (x < 3 ? 0 : 1) : 2]; if (L.indexOf(n) < 0) L.push(n); }); });
+  var at = 0, pages = P.filter(function(l){ return l.length; }).map(function(l, x){ var n = at; R.forEach(function(r, q){ if (l.some(function(m){ return m.el === r || m.el.contains(r) || r.contains(m.el); })) n = Math.max(n, q + 1); }); var g = {on:l, with:[], cont:x > 0, k:1, min:at, max:n, auto:0}; at = n; return g; });
+  pages[pages.length - 1].max = R.length; pages.forEach(function(g){ [1.1, 1, .92, .84, .78].some(function(k){ g.k = k; return p.over(g) <= 1; }); }); p.pages.length = 0; pages.forEach(function(g){ p.pages.push(g); }); }
+function phCaps(s, p){    /* a picture shows its caption on the first screen it appears on */
+  if (!p.paint || !s.querySelector(".b-pin figcaption")) return;
+  for (var x = 0; x < p.pages.length; x++){ p.paint(p.pages[x]); if ([].some.call(s.querySelectorAll(".b-pin"), function(n){ return n.getBoundingClientRect().height > 1; })){ p.pages[x].cap = 1; return; } } }
+/* after the last move, the whole paragraph once more with every colour on */
+var phMake = bMake; bMake = function(i){ var s = slides[i]; s.classList.remove("ph-ovw", "ph-cap", "ph-tight"); phBoxes(s); var p = phMake(i); phPairs(s, p); phGrow(s, p); phCaps(s, p); if (!s.classList.contains("ph-moves") || p.pages.length < 3) return p;
+  var on = [], seen = p.pages[p.pages.length - 1]; [].forEach.call(s.querySelectorAll(".annot .match"), function(m){ var h = m.closest(".ans,.para,.quote,.src"), l = h && p.leafOf(h); if (!l || l.el !== h) l = p.leafOf(m);   /* all of it, with the words between the coloured phrases */ if (l && on.indexOf(l) < 0) on.push(l); });
+  if (!on.length) return p;
+  /* a line of credit that had a screen to itself sits under the whole paragraph instead */
+  var lone = p.pages.filter(function(g, x){ return x && g.max === g.min && g.on.length && g.on.every(function(n){ return n.w < 32 && n.el.closest(B_MINOR + ",.attrib,.prov"); }); })[0],
+      pg = {on:on, with:[], cont:true, ovw:1, min:seen.max, max:seen.max, auto:0}, fit = function(){ return [1, .92, .84, .78, .72, .74, .71, .69].some(function(k, n){ pg.k = k; pg.tight = n > 4; s.classList.toggle("ph-tight", pg.tight); return p.over(pg) <= 1; }); };
+  s.classList.add("ph-ovw");
+  var ok; if (lone){ pg.on = on.concat(lone.on.filter(function(n){ return !on.some(function(o){ return o.el.contains(n.el); }); })); if ((ok = fit())) p.pages.splice(p.pages.indexOf(lone), 1); else { pg.on = on; ok = fit(); } } else ok = fit();
+  s.classList.remove("ph-ovw", "ph-tight"); if (ok) p.pages.push(pg);
+  return p; };
+function phMoves(){ var s = slides[cur]; if (!s.classList.contains("ph-moves")) return; var A = [].slice.call(s.querySelectorAll(".anote[data-hl]")), at = -1;
+  A.forEach(function(a, n){ if (a.getBoundingClientRect().height) at = n; });
+  [].forEach.call(s.querySelectorAll(".ph-strip li"), function(li, n){ li.className = n < at ? "done" : n === at ? "now" : ""; }); }
+var phShow = bShow; bShow = function(){ var s = slides[cur], O = [].slice.call(s.querySelectorAll(".b-overlay")); O.forEach(function(o){ o.style.removeProperty("--ph-ow"); }); phTitle(); if (!bPlans[cur]) phShow(); var pg = bPlans[cur].pages[Math.min(bPage[cur], bPlans[cur].pages.length - 1)]; s.classList.toggle("ph-ovw", !!pg.ovw); s.classList.toggle("ph-tight", !!pg.tight); s.classList.toggle("ph-cap", !!pg.cap); phShow(); phTitle(); [].forEach.call(s.querySelectorAll(".b-overlay"), function(o){ var m = o.querySelector("img"), w = m && m.getBoundingClientRect().width; if (w && !(o.closest(".b-pin") && !o.matches(".b-pin"))) o.style.setProperty("--ph-ow", w + "px"); });   /* numbers and labels sit on the picture itself */
+  O.forEach(function(o){ var R = o.getBoundingClientRect(); if (!R.height) return; [].forEach.call(o.children, function(c){ if (c.tagName === "IMG" || c.querySelector("i") || bWords(c) < 1 || !/[A-Za-z]{3}/.test(c.textContent)) return; c.style.removeProperty("--ph-dx");
+    var r = c.getBoundingClientRect(), dx = r.left < R.left + 6 ? R.left + 6 - r.left : r.right > R.right - 6 ? R.right - 6 - r.right : 0; if (dx) c.style.setProperty("--ph-dx", dx + "px"); }); });   /* a place name that would be cut off at the edge moves in */
+  phLabels(s); phMoves(); phPanels(); phTidy(); };
+var phIdle; ["pointermove", "pointerdown"].forEach(function(e){ window.addEventListener(e, function(){ root.classList.add("awake"); clearTimeout(phIdle); phIdle = setTimeout(function(){ root.classList.remove("awake"); }, 3000); }); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ if (bOn && !reading){ Object.keys(bPlans).forEach(function(k){ bUndo(+k); }); bShow(); } });
+/* the classroom view is white unless T is pressed, whatever the computer's own light or dark setting */
+var phSaved = null; try{ phSaved = localStorage.getItem("ah11-theme"); }catch(e){}
+if (!phSaved && bOn && !/[?&]read\b/.test(location.search)) root.setAttribute("data-theme", "light");
+
+function phSmall(s){      /* nothing on this screen but a few words in small type */
+  var big = 0, n = 0, w = document.createTreeWalker(s, 4), t;
+  while (t = w.nextNode()){ var p = t.parentElement; if (!t.textContent.trim() || p.closest("h1,h2,.eyebrow,.notes,.unveil,.showans,.ltvh,script,style,button,.pm,.ph-strip,.b-off,.b-skip,svg")) continue;
+    var r = document.createRange(); r.selectNodeContents(t); if (![].some.call(r.getClientRects(), function(q){ return q.width > 2 && q.height > 2; })) continue;
+    n++; if (parseFloat(getComputedStyle(p).fontSize) > innerHeight * .036) big++; }
+  return n && !big && ![].some.call(s.querySelectorAll("img,svg"), function(e){ return !e.closest(".eyebrow,.mk") && e.getBoundingClientRect().width > 60; }); }
+function phLast(pages, paint, words, shrink, over, wide, s){
+  for (var x = pages.length - 1; x > 0; x--){ var b = pages[x], a = pages[x - 1]; if (b.win || b.ref || words(b) > 90) continue;
+    paint(b); if (!phSmall(s)) continue; b.lone = 1;
+    if (a.solo || a.asis || a.ref || (a.q && b.on.some(function(n){ return n.el.matches(".reveal") || n.el.closest(".reveal") || n.el.querySelector(".reveal"); }))) continue;
+    if (b.with.length && a.with.length && b.with[0] !== a.with[0]) continue;
+    var c = {on:a.on.concat(b.on), with:a.with.length ? a.with : b.with, cont:x > 1, item:a.item, q:a.q, win:a.win, winH:a.winH}, ok = shrink(c);
+    /* a source is never made shorter to fit one more line: its margin marks must stay beside their lines */
+    if (ok) pages.splice(x - 1, 2, c); } }
 function slideFromHash(){
   var m = location.hash.match(/^#(\d+)$/);
   return m ? Math.max(0, Math.min(slides.length - 1, +m[1] - 1)) : -1;
