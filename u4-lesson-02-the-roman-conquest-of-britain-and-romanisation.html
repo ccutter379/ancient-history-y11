@@ -771,6 +771,25 @@ html:not(.read) .u4l02-dense.u4l02-ls .figure img, .u4l02-ls .figure img{max-hei
 .u4l02-ls .card.sm .body{font-size:calc(var(--fs-body)*.8); line-height:1.35;}
 .u4l02-ls .card.accent .body{font-size:calc(var(--fs-body)*.9);}
 .u4l02-ls .note .body{font-size:calc(var(--fs-body)*.84);}
+
+/* extra practice: Bath and Fishbourne (added 29 December 2026) */
+.u4l02-bath{display:grid; grid-template-columns:.5fr 1.5fr; gap:clamp(12px,1.6vw,28px); align-items:start;}
+.u4l02-bath > *{min-width:0;}
+.u4l02-bath .stack{gap:.55em;}
+.u4l02-bath .figure img{width:auto; max-width:100%; max-height:52vh; margin:0 auto; object-fit:contain; background:none; box-shadow:none;}
+.u4l02-bath .src .body{font-size:calc(var(--fs-body)*.86); line-height:1.38;}
+.u4l02-bath .src .body + .body, .u4l02-bath .src .body + .quote{margin-top:.4em;}
+.u4l02-bath .note .body{max-width:none;}
+@media (min-width:901px){ .u4l02-bath .cols.c2.u4l02-two{grid-template-columns:1.35fr 1fr;} }
+.u4l02-bath .note .body{font-size:calc(var(--fs-body)*.84); line-height:1.36;}
+@media (max-width:900px){ .u4l02-bath{grid-template-columns:1fr;} .u4l02-bath .figure img{max-height:56vh;} }
+@media (max-height:820px){
+  html:not(.read) .u4l02-places .u4l02-bath .src .body{font-size:calc(var(--fs-body)*.76); line-height:1.32;}
+  html:not(.read) .u4l02-places .u4l02-bath .src .quote.sm{font-size:calc(var(--fs-body)*.74); line-height:1.32;}
+  html:not(.read) .u4l02-places .u4l02-bath .qprompt{font-size:calc(var(--fs-body)*.84); margin:.1em 0;}
+  html:not(.read) .u4l02-places .u4l02-bath .note .body{font-size:calc(var(--fs-body)*.74); line-height:1.3;}
+  html:not(.read) .u4l02-places .u4l02-bath .note{padding:.35em .8em;}
+}
 </style>
 </head>
 <body>
@@ -1459,6 +1478,39 @@ html:not(.read) .u4l02-dense.u4l02-ls .figure img, .u4l02-ls .figure img{max-hei
 </div>
 </section>
 
+<section class="slide" data-sec="Practice and review" data-title="Practice — a goddess with two names, and a palace" data-kind="practice">
+<div class="wrap prac u4l02-dense u4l02-places">
+  <p class="eyebrow">Practice and review · extra practice · continuity and change · two places to picture</p>
+  <h2>A goddess with two names, and a palace for a king?</h2>
+  <div class="u4l02-bath">
+    <figure class="figure contain"><img src="images/u4l02-sulis-minerva-head-bath.jpg" alt="Gilded bronze head from an almost life-size statue, thought to be Sulis Minerva; found in Bath in 1727, now in the Roman Baths museum" loading="lazy"><figcaption>Gilded bronze head from an almost life-size statue, thought to be Sulis Minerva; found in Bath in 1727, now in the Roman Baths museum — <span class="cr">Photo: Tristan Surtel · CC BY-SA 4.0</span></figcaption></figure>
+    <div class="stack">
+      <div class="cols c2 u4l02-two">
+        <div class="src">
+          <div class="k">Bath · in Latin, Aquae Sulis</div>
+          <p class="body">The Latin name means the waters of Sulis, the local goddess of the hot spring. Under Roman rule her name was joined to that of the Roman goddess Minerva, and a stone temple and baths were built beside the spring.</p>
+          <p class="quote sm">To the goddess Sulis Minerva … Gaius Curiatius Saturninus, centurion of the Second Legion Augusta, willingly and deservedly fulfilled his vow for himself and his kindred.</p>
+          <p class="prov">Altar from Bath, 161 CE or later (RIB 146, translation from RIB Online)</p>
+        </div>
+        <div class="src">
+          <div class="k">Fishbourne · beside Chichester</div>
+          <p class="body">A palace built about 75 CE, with mosaic floors and formal gardens. It is the largest Roman palace known north of the Alps. It was probably the home of Togidubnus, the king in the Chichester inscription, but no one has proved it.</p>
+          <p class="body"><b>Remember the dates:</b> both places were built up in the years after Boudicca’s revolt.</p>
+        </div>
+      </div>
+      <div class="veil-parts u4l02-qs" data-veil="Answer first — then show the answers">
+        <p class="qprompt">1 · At Bath, what continued and what changed?</p>
+        <div class="note vp reveal" data-code="evidence"><p class="body"><b>Continued:</b> the spring and its goddess. One tombstone names a “priest of the goddess Sulis”, without Minerva. <b>Changed:</b> a Roman name beside hers, a stone temple and baths, and prayers carved in Latin.</p></div>
+        <p class="qprompt">2 · Who set up the altar? What can it not tell you?</p>
+        <div class="note vp reveal" data-code="counter"><p class="body">A Roman centurion. It shows a soldier honouring a local goddess. It cannot tell you how the local farmers worshipped, or what they thought of the new temple.</p></div>
+        <p class="qprompt">3 · Which view fits each place better: Millett’s or Mattingly’s?</p>
+        <div class="note vp reveal" data-code="judgement"><p class="body"><b>Fishbourne</b> fits Millett: if it was Togidubnus’s, a British king used a Roman way of life to show his status. <b>Bath</b> is less simple: old and new are mixed, and we hear mostly from soldiers, priests and visitors. So Mattingly’s question stays open: how did everyone else experience Roman rule?</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
 <section class="slide" data-sec="Close" data-title="Sources and credits" data-kind="intro">
 <div class="wrap u4l02-dense">
   <p class="eyebrow">Sources and credits</p>
@@ -1471,8 +1523,10 @@ html:not(.read) .u4l02-dense.u4l02-ls .figure img, .u4l02-ls .figure img{max-hei
     <div class="stack">
       <div class="card quiet"><div class="k">Syllabus</div>
         <p class="small">Outcomes and content: NSW Education Standards Authority (NESA), <i>Ancient History 11–12 Syllabus</i> (2024). © NESA.</p></div>
+      <div class="card quiet u4l02-cite"><div class="k">Bath and Fishbourne</div>
+        <p class="small"><a href="https://romaninscriptionsofbritain.org/inscriptions/146">RIB 146</a> and <a href="https://romaninscriptionsofbritain.org/inscriptions/155">RIB 155</a> (RIB Online, text CC BY 4.0). Barry Cunliffe, <a href="https://library.oapen.org/bitstream/id/769f6264-dc41-4b61-b205-02493257dc73/SAL_RR_vol_XXIV.pdf"><i>Roman Bath</i></a> (Society of Antiquaries, 1969). <a href="https://sussexpast.co.uk/attraction/fishbourne-roman-palace/">Sussex Past</a>. J. Manley and D. Rudkin, <i>Sussex Archaeological Collections</i> 141 (2003).</p></div>
       <div class="card quiet u4l02-cite"><div class="k">Images</div>
-        <ul class="small credits"><li><b>A gold coin of Claudius celebrating victory in Britain (DE BRITANN), struck in Rome about 46–47 CE</b> · Photo: Classical Numismatic Group (CNG) · <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a> · <a href="https://commons.wikimedia.org/wiki/File:CLAUDIUS_-_RIC_I_33_-_831177.jpg">source</a></li><li><b>A Roman-period copy of a Claudian silver coin with DE BRITANN, about 46–54 CE, found in Staffordshire</b> · Photo: Vic Allnatt, Birmingham Museums Trust / Portable Antiquities Scheme · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Roman_Coin,_silver_denarius_of_Claudius_I_(obverse_and_reverse)_(FindID_782857).jpg">source</a></li><li><b>The Chichester inscription of the British king Togidubnus (RIB 91), 43–80 CE</b> · Photo: Udimu; retouched by Hic et nunc · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Chichester_stela-2.jpg">source</a></li></ul>
+        <ul class="small credits"><li><b>A gold coin of Claudius celebrating victory in Britain (DE BRITANN), struck in Rome about 46–47 CE</b> · Photo: Classical Numismatic Group (CNG) · <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a> · <a href="https://commons.wikimedia.org/wiki/File:CLAUDIUS_-_RIC_I_33_-_831177.jpg">source</a></li><li><b>A Roman-period copy of a Claudian silver coin with DE BRITANN, about 46–54 CE, found in Staffordshire</b> · Photo: Vic Allnatt, Birmingham Museums Trust / Portable Antiquities Scheme · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Roman_Coin,_silver_denarius_of_Claudius_I_(obverse_and_reverse)_(FindID_782857).jpg">source</a></li><li><b>The Chichester inscription of the British king Togidubnus (RIB 91), 43–80 CE</b> · Photo: Udimu; retouched by Hic et nunc · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Chichester_stela-2.jpg">source</a></li><li><b>Gilded bronze head of Sulis Minerva, found in Bath in 1727</b> · Photo: Tristan Surtel · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Bronze_head_of_Sulis_Minerva_at_Roman_Baths.jpg">source</a></li></ul>
         <p class="small">All images are openly licensed, and were resized or cropped for the web. Each is shared under the licence shown.</p></div>
     </div>
   </div>
